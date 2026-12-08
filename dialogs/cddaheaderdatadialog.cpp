@@ -36,7 +36,6 @@ CDDAHeaderDataDialog::CDDAHeaderDataDialog(Audex::CDInfoModel *cddaModel, std::o
     QDialogButtonBox *buttonBox = new QDialogButtonBox(QDialogButtonBox::Ok | QDialogButtonBox::Apply | QDialogButtonBox::Cancel);
     okButton = buttonBox->button(QDialogButtonBox::Ok);
     applyButton = buttonBox->button(QDialogButtonBox::Apply);
-    okButton->setDefault(true);
     okButton->setShortcut(Qt::CTRL | Qt::Key_Return);
     connect(buttonBox, &QDialogButtonBox::accepted, this, &CDDAHeaderDataDialog::slotAccepted);
     connect(buttonBox, &QDialogButtonBox::rejected, this, &CDDAHeaderDataDialog::reject);
@@ -46,6 +45,7 @@ CDDAHeaderDataDialog::CDDAHeaderDataDialog(Audex::CDInfoModel *cddaModel, std::o
     mainLayout->addWidget(widget);
     mainLayout->addWidget(buttonBox);
     ui.setupUi(widget);
+    okButton->setDefault(true);
 
     const QStringList genres = Audex::Genres::presets();
     KCompletion *comp = ui.kcombobox_genre->completionObject();
