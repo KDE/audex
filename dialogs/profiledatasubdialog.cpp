@@ -32,7 +32,6 @@ ProfileDataSubDialog::ProfileDataSubDialog(ProfileModel *profileModel, const int
 
     auto *buttonBox = new QDialogButtonBox(buttons);
     QPushButton *okButton = buttonBox->button(QDialogButtonBox::Ok);
-    okButton->setDefault(true);
     okButton->setShortcut(Qt::CTRL | Qt::Key_Return);
     connect(buttonBox, &QDialogButtonBox::accepted, this, &ProfileDataSubDialog::slotAccepted);
     connect(buttonBox, &QDialogButtonBox::rejected, this, &QDialog::reject);
@@ -47,6 +46,9 @@ ProfileDataSubDialog::ProfileDataSubDialog(ProfileModel *profileModel, const int
     mainLayout->addWidget(m_content);
     mainLayout->addWidget(buttonBox);
     setLayout(mainLayout);
+
+    // Only once the button is inside the dialog does QDialog take it as its default
+    okButton->setDefault(true);
 }
 
 QVariant ProfileDataSubDialog::storedValue(const int column) const

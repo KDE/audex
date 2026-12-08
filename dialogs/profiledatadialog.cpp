@@ -133,13 +133,13 @@ ProfileDataDialog::ProfileDataDialog(ProfileModel *profileModel, const int profi
 
         QDialogButtonBox *buttonBox = new QDialogButtonBox(QDialogButtonBox::Ok | QDialogButtonBox::Cancel | QDialogButtonBox::Apply);
         QPushButton *okButton = buttonBox->button(QDialogButtonBox::Ok);
-        okButton->setDefault(true);
         okButton->setShortcut(Qt::CTRL | Qt::Key_Return);
         applyButton = buttonBox->button(QDialogButtonBox::Apply);
         connect(buttonBox, &QDialogButtonBox::accepted, this, &ProfileDataDialog::slotAccepted);
         connect(buttonBox, &QDialogButtonBox::rejected, this, &ProfileDataDialog::reject);
         connect(applyButton, &QPushButton::clicked, this, &ProfileDataDialog::slotApplied);
         mainLayout->addWidget(buttonBox);
+        okButton->setDefault(true); // only now the dialog registers it
 
         ui.qlineedit_name->setText(profile_model->data(profile_model->index(profile_row, PROFILE_MODEL_COLUMN_NAME_INDEX)).toString());
         connect(ui.qlineedit_name, &QLineEdit::textEdited, this, &ProfileDataDialog::trigger_changed);
@@ -204,12 +204,12 @@ ProfileDataDialog::ProfileDataDialog(ProfileModel *profileModel, const int profi
 
         QDialogButtonBox *buttonBox = new QDialogButtonBox(QDialogButtonBox::Ok | QDialogButtonBox::Cancel);
         QPushButton *okButton = buttonBox->button(QDialogButtonBox::Ok);
-        okButton->setDefault(true);
         okButton->setShortcut(Qt::CTRL | Qt::Key_Return);
         connect(buttonBox, &QDialogButtonBox::accepted, this, &ProfileDataDialog::slotAccepted);
         connect(buttonBox, &QDialogButtonBox::rejected, this, &ProfileDataDialog::reject);
 
         mainLayout->addWidget(buttonBox);
+        okButton->setDefault(true); // only now the dialog registers it
 
         ui.qlineedit_name->setText(i18n("New Profile"));
         ui.kiconbutton_icon->setIcon(DEFAULT_ICON);
