@@ -77,16 +77,21 @@
   <summary xml:lang="zh-TW">從您的 CD-ROM 光碟取出音訊</summary>
   <description>
     <p>
-      Audex is a CD ripper application. It extracts the audio from your CDs
-      with its own secure extraction engine: read offset correction, drive
-      cache defeat, optional C2 error pointers and verification of every
-      track against the AccurateRip and CUETools databases. Each rip is
-      documented in a well-known log style.
+      Audex is a CD ripper. Its own extraction engine reads audio CDs securely:
+      it corrects the read offset of the drive, defeats its cache, can use C2
+      error pointers and verifies every track against the AccurateRip and
+      CUETools databases. Each rip is documented in a log that tools such as
+      MusicBrainz Picard can read.
     </p>
     <p>
-      Metadata comes from MusicBrainz, CD-Text, CDDB and covers from the
-      Cover Art Archive. The audio is encoded while ripping to FLAC, MP3,
-      Opus or through any command-line encoder you configure.
+      Metadata comes from MusicBrainz, CD-Text and gnudb, cover art from the
+      Cover Art Archive. While ripping, Audex encodes to FLAC, MP3, Opus, AIFF
+      or WAV, and outside of Flatpak and Snap also through any command-line
+      encoder you configure. Cue sheets and playlists can be written as well.
+    </p>
+    <p>
+      For scripting or headless environments, there is the command-line tool
+      audex-cli.
     </p>
     <p xml:lang="ar">أوديكس هو تطبيق لاستخراج الصوت من الأقراص المضغوطة. يتيح لك استخراج الصوت من الأقراص المضغوطة حتى تتمكن من الاستماع إليها على حاسوبك والأجهزة الأخرى. يتضمن تكاملات CDDB وMusicBrainz لجلب البيانات الوصفية وأغلفة الأقراص المضغوطة إذا كانت متوفرة.</p>
     <p xml:lang="ca">L'Audex és una aplicació d'extracció de CD. Permet extreure l'àudio dels CD per a permetre escoltar-los en l'ordinador i en altres dispositius. Inclou una integració amb el CDDB i el MusicBrainz per a obtenir les metadades i caràtules dels CD si estan disponibles.</p>
@@ -170,6 +175,7 @@
   </developer>
   <provides>
     <binary>audex</binary>
+    <binary>audex-cli</binary>
     <id>org.kde.audex.desktop</id>
   </provides>
   <launchable type="desktop-id">org.kde.audex.desktop</launchable>
