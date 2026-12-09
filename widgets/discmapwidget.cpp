@@ -252,7 +252,7 @@ void DiscMapWidget::paintEvent(QPaintEvent *event)
         return t.state == TrackState::Unconfirmed || t.state == TrackState::Rereading;
     });
     if (!rereads || m_scan >= 0) {
-        QString percent = QStringLiteral("%1%").arg(m_percent);
+        QString percent = i18nc("Percent value", "%1%", m_percent);
         if (m_scan >= 0 && !m_scanCaption.isEmpty())
             percent = m_scanCaption + QLatin1Char(' ') + percent;
         const QSizeF textSize(fm.horizontalAdvance(percent) + 8, fm.height());
