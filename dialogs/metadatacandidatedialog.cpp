@@ -25,7 +25,8 @@ MetadataCandidateDialog::MetadataCandidateDialog(const Audex::MetadataCandidates
 
     list = new QListWidget(this);
     for (const Audex::MetadataCandidate &candidate : candidates) {
-        auto *item = new QListWidgetItem(u"%1: %2"_s.arg(candidate.providerName, candidate.description()), list);
+        // i18n: %1 is where the candidate comes from (MusicBrainz, gnudb, CD-Text), %2 describes the candidate
+        auto *item = new QListWidgetItem(i18nc("metadata source: candidate", "%1: %2", candidate.providerName, candidate.description()), list);
         if (candidate.score > 0)
             // i18n: %1 is a number from 0 to 100; write the percent sign as usual in your language
             item->setToolTip(i18n("Match quality: %1%", candidate.score));

@@ -801,8 +801,9 @@ void MainWindow::drives_updated()
         const auto sameName = [&d](const DiscController::DriveInfo &other) {
             return other.entry.displayName == d.entry.displayName;
         };
-        const QString name = std::count_if(drives.cbegin(), drives.cend(), sameName) > 1 ? u"%1 (%2)"_s.arg(d.entry.displayName, d.entry.id)
-                                                                                          : d.entry.displayName;
+        const bool sameModel = std::count_if(drives.cbegin(), drives.cend(), sameName) > 1;
+        // i18n: %1 is the name of the drive, %2 its device; shown only when two drives of the same model are attached
+        const QString name = sameModel ? i18nc("@item:inlistbox drive name (device)", "%1 (%2)", d.entry.displayName, d.entry.id) : d.entry.displayName;
         switch (d.medium) {
         case DiscController::Medium::Audio:
             m_driveComboBox->addItem(QIcon::fromTheme(u"media-optical-audio"_s), i18nc("@item:inlistbox drive and its disc", "%1 – audio CD", name), d.udi);

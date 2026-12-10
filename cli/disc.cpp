@@ -72,10 +72,13 @@ int info(const QStringList &arguments)
     out << field(Tr::tr("Read offset"), savedOffsetText(disc.driveModel));
     out << field(Tr::tr("Medium"), disc.info.mediumDescription().toString());
     out << field(Tr::tr("Audio"), Tr::tr("%n track(s), %1", nullptr, int(audio.size())).arg(duration(toc.audioEndLba() - toc.audioStartLba())));
-    out << field(Tr::tr("Disc IDs"), u"CDDB %1, MusicBrainz %2"_s.arg(disc.info.cddbDiscId(), disc.info.musicBrainzDiscId()));
+    out << field(Tr::tr("Disc IDs"),
+                 //: %1 is the CDDB disc ID, %2 the MusicBrainz disc ID
+                 Tr::tr("CDDB %1, MusicBrainz %2").arg(disc.info.cddbDiscId(), disc.info.musicBrainzDiscId()));
     if (!disc.discCandidates.isEmpty()) {
         const Metadata::Album &album = disc.discCandidates.first().album;
-        out << field(u"CD-Text"_s, u"%1 / %2"_s.arg(album.text(Metadata::Field::Artist), album.text(Metadata::Field::Album)));
+        //: %1 is the artist, %2 the album, as the CD-Text gives them
+        out << field(u"CD-Text"_s, Tr::tr("%1 / %2", "artist / album").arg(album.text(Metadata::Field::Artist), album.text(Metadata::Field::Album)));
     } else {
         out << field(u"CD-Text"_s, Tr::tr("none", "CD-Text"));
     }

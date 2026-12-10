@@ -245,7 +245,8 @@ void DriveAssistantDialog::checkFinished(const Audex::Rip::FeatureCheck &check)
     item->setText(1, check.summary);
     item->setIcon(0, verdictIcon(check.verdict));
 
-    ui.plainTextEdit_details->appendPlainText(u"%1: %2"_s.arg(check.name, check.summary));
+    // i18n: %1 is the name of a drive check, %2 its result
+    ui.plainTextEdit_details->appendPlainText(i18nc("drive check: result", "%1: %2", check.name, check.summary));
     for (const QString &line : check.details)
         ui.plainTextEdit_details->appendPlainText(u"    "_s + line);
     ui.progressBar->setValue(ui.progressBar->value() + 1);

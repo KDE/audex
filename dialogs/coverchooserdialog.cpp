@@ -184,7 +184,8 @@ CoverChooserDialog::CoverChooserDialog(const Audex::Metadata::Album &album, QWid
 
     const QString artist = album.text(Field::Artist);
     const QString title = album.text(Field::Album);
-    m_title = artist.isEmpty() ? title : title.isEmpty() ? artist : u"%1 – %2"_s.arg(artist, title);
+    // i18n: %1 is the artist, %2 the album
+    m_title = artist.isEmpty() ? title : title.isEmpty() ? artist : i18nc("artist – album", "%1 – %2", artist, title);
 
     const QString release = album.text(Field::MusicBrainzReleaseId);
     const QString group = album.text(Field::MusicBrainzReleaseGroupId);

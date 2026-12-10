@@ -70,8 +70,10 @@ ExtractingProgressDialog::ExtractingProgressDialog(ProfileModel *profile_model,
     m_drive = drive;
     m_driveUdi = driveUdi;
 
-    QString title = u"%1 - %2"_s.arg(cdda_model->artist(), cdda_model->album());
-    ui.label_header->setText(title);
+    const QString artist = cdda_model->artist();
+    const QString album = cdda_model->album();
+    // i18n: %1 is the artist, %2 the album
+    ui.label_header->setText(artist.isEmpty() ? album : album.isEmpty() ? artist : i18nc("artist – album", "%1 – %2", artist, album));
 
     p_image_file = profile_model->isCurrentImage();
 
