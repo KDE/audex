@@ -218,17 +218,18 @@ int offset(const QStringList &arguments)
             print(stderr, Tr::tr("Cannot save %1: %2").arg(OffsetStore::path(), saveError));
             return ExitError;
         }
-        out << field(
-            Tr::tr("Saved"),
-            Tr::tr("%1 samples for \"%2\", measured with %n disc(s)", nullptr, int(entry.discs.size())).arg(signedNumber(entry.offset), disc.driveModel));
+        out << field(Tr::tr("Saved"),
+                     //: %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
+                     Tr::tr("%1 for \"%2\", measured with %n disc(s)", nullptr, int(entry.discs.size())).arg(samplesText(entry.offset), disc.driveModel));
         out << field(QString(), Tr::tr("in %1").arg(OffsetStore::path()));
         if (before && before->offset != detection.offset)
+            //: %1 is the read offset saved before, with its unit, e.g. "+6 samples"
             warnings << Tr::tr(
-                            "Before, %1 samples were saved (measured with %n disc(s)). A disc whose database entries come from another "
+                            "Before, %1 were saved (measured with %n disc(s)). A disc whose database entries come from another "
                             "pressing gives a different result; measure again with another disc.",
                             nullptr,
                             int(before->discs.size()))
-                            .arg(signedNumber(before->offset));
+                            .arg(samplesText(before->offset));
         else if (entry.discs.size() < 2)
             warnings << Tr::tr("Measured with one disc so far. Confirm it with one or two other discs.");
     }
