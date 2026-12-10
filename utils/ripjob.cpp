@@ -194,9 +194,10 @@ void RipJob::run()
     if (rq.inaccurateStream)
         say(Rip::LogLevel::Warning,
             rq.inaccurateStreamMeasured
-                ? tr("This drive does not read accurately: the drive test measured reads up to %1 samples off after a seek (no \"accurate stream\"). "
-                     "Audex cannot compensate for this: secure mode reports almost every sector as suspicious, fast mode delivers shifted audio.")
-                      .arg(rq.jitterSamples)
+                ? tr("This drive does not read accurately: the drive test measured reads up to %n sample(s) off after a seek (no \"accurate stream\"). "
+                     "Audex cannot compensate for this: secure mode reports almost every sector as suspicious, fast mode delivers shifted audio.",
+                     nullptr,
+                     rq.jitterSamples)
                 : tr("The drive reports that it does not read accurately (no \"accurate stream\"; not tested). If so, secure mode reports almost "
                      "every sector as suspicious and fast mode delivers shifted audio. The drive test measures it."));
 
@@ -323,7 +324,9 @@ void RipJob::run()
             if (p.shift != 0 && options.accurateRipShifts.isEmpty()) {
                 options.accurateRipShifts.append(p.shift);
                 say(Rip::LogLevel::Info,
-                    tr("The AccurateRip database knows another pressing of this disc (offset %1 samples); it is checked as well.").arg(p.shift));
+                    //: %1 is a number of samples, possibly negative
+                    tr("The AccurateRip database knows another pressing of this disc (offset %1 sample(s)); it is checked as well.", nullptr, std::abs(p.shift))
+                        .arg(p.shift));
             }
         }
     }

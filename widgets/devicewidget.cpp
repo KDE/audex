@@ -325,8 +325,11 @@ void deviceWidget::offsetFetchFinished(const QList<Audex::AccurateRip::DriveOffs
     spinBox_sampleShift->setValue(match->offset);
     m_fetchMessage->setMessageType(KMessageWidget::Positive);
     m_fetchMessage->setText(
-        // i18n: %1 is the drive model, %2 a number of samples with sign, e.g. +6
-        i18n("The read offset of \"%1\" is %2 samples (AccurateRip drive database). The value has been entered.", match->name, match->offset));
+        // i18n: %1 is a number of samples, possibly negative, %2 the drive model
+        i18np("The read offset of \"%2\" is %1 sample (AccurateRip drive database). The value has been entered.",
+              "The read offset of \"%2\" is %1 samples (AccurateRip drive database). The value has been entered.",
+              match->offset,
+              match->name));
     m_fetchMessage->animatedShow();
 }
 

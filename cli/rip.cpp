@@ -185,7 +185,8 @@ int rip(const QStringList &arguments)
         if (const std::optional<OffsetStore::Entry> saved = OffsetStore::load().find(disc.driveModel)) {
             readOffset = saved->offset;
             if (talk)
-                print(stderr, Tr::tr("Read offset %1 samples, saved for \"%2\".").arg(signedNumber(saved->offset), disc.driveModel));
+                //: %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
+                print(stderr, Tr::tr("Read offset %1, saved for \"%2\".").arg(samplesText(saved->offset), disc.driveModel));
         }
     }
     if (!readOffset) {

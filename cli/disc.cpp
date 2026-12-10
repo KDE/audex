@@ -179,7 +179,7 @@ int offset(const QStringList &arguments)
     QStringList out;
     QStringList warnings;
     out << field(Tr::tr("Drive"), u"%1 (%2)"_s.arg(disc.driveName, drive.id));
-    out << field(Tr::tr("Read offset"), Tr::tr("%1 samples").arg(signedNumber(detection.offset)));
+    out << field(Tr::tr("Read offset"), samplesText(detection.offset));
     out << field(QString(), detection.details);
 
     // what other users of the model submitted, as a second opinion
@@ -193,11 +193,14 @@ int offset(const QStringList &arguments)
         out << field(Tr::tr("Drive list"), Tr::tr("this model is not listed at AccurateRip"));
     } else {
         const bool agrees = listed->offset == detection.offset;
-        out << field(
-            Tr::tr("Drive list"),
-            (agrees ? Tr::tr("%1 samples for \"%2\" (agrees)") : Tr::tr("%1 samples for \"%2\" (differs)")).arg(signedNumber(listed->offset), listed->name));
+        //: %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
+        const QString agreeing = Tr::tr("%1 for \"%2\" (agrees)");
+        //: %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
+        const QString differing = Tr::tr("%1 for \"%2\" (differs)");
+        out << field(Tr::tr("Drive list"), (agrees ? agreeing : differing).arg(samplesText(listed->offset), listed->name));
         if (!agrees)
-            warnings << Tr::tr("AccurateRip lists %1 samples for this model. Measure again with another disc.").arg(signedNumber(listed->offset));
+            //: %1 is the read offset with its unit, e.g. "+6 samples"
+            warnings << Tr::tr("AccurateRip lists %1 for this model. Measure again with another disc.").arg(samplesText(listed->offset));
     }
 
     if (disc.driveModel.isEmpty()) {

@@ -309,14 +309,16 @@ FeatureCheck checkStream(Context &ctx, DriveFeatures &f)
         } else {
             ++shifted;
             f.jitterSamples = std::max(f.jitterSamples, std::abs(*shift));
-            c.details << Tr::tr("LBA %1: the second read is shifted by %2 samples").arg(p).arg(*shift);
+            //: %1 is a sector address, %2 a number of samples, possibly negative
+            c.details << Tr::tr("LBA %1: the second read is shifted by %2 sample(s)", nullptr, std::abs(*shift)).arg(p).arg(*shift);
         }
     }
 
     if (shifted > 0) {
         f.accurateStream = Feature::No;
-        c.summary = Tr::tr("no: reads are up to %1 samples off after a seek; Audex cannot compensate for this, rips with this drive are not reliable")
-                        .arg(f.jitterSamples);
+        c.summary = Tr::tr("no: reads are up to %n sample(s) off after a seek; Audex cannot compensate for this, rips with this drive are not reliable",
+                           nullptr,
+                           f.jitterSamples);
     } else if (aligned >= 2) {
         f.accurateStream = Feature::Yes;
         c.summary = Tr::tr("yes: repeated reads line up exactly");
