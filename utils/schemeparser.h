@@ -64,7 +64,10 @@ class SchemeParser
 {
 public:
     // placeholders_parameters: return the actually found placeholders with their parameters as QMap
-    const QString parseScheme(const QString &scheme, const Placeholders &placeholders, PlaceholdersParameters *placeholders_parameters = nullptr);
+    // shell_quote: the result runs through /bin/sh with each placeholder inside
+    // double quotes, so every inserted value is escaped for that
+    const QString
+    parseScheme(const QString &scheme, const Placeholders &placeholders, PlaceholdersParameters *placeholders_parameters = nullptr, bool shell_quote = false);
 
     const QString parsePerTrackFilenameScheme(const QString &scheme,
                                               const int trackno,
@@ -296,10 +299,16 @@ private:
 
     QString p_error_string;
 
-    const QString mask_inner_quotes(const QString &string) const
+    // inside double quotes the shell treats only \ " $ and ` specially
+    static QString quote_for_shell(const QString &string)
     {
-        QString result = string;
-        result.replace('"', "\\\"");
+        QString result;
+        result.reserve(string.size());
+        for (const QChar c : string) {
+            if (c == QLatin1Char('\\') || c == QLatin1Char('"') || c == QLatin1Char('$') || c == QLatin1Char('`'))
+                result.append(QLatin1Char('\\'));
+            result.append(c);
+        }
         return result;
     }
 };

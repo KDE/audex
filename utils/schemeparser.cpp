@@ -22,11 +22,16 @@
 #define IS_DATETIME(val) (val.type() == QVariant::DateTime || val.type() == QVariant::Date || val.type() == QVariant::Time)
 #endif
 
-const QString SchemeParser::parseScheme(const QString &scheme, const Placeholders &placeholders, PlaceholdersParameters *placeholders_parameters)
+const QString
+SchemeParser::parseScheme(const QString &scheme, const Placeholders &placeholders, PlaceholdersParameters *placeholders_parameters, const bool shell_quote)
 {
     p_error_string.clear();
 
     QString result;
+    // values are escaped last: parameters such as left or replace_chars work on the plain text
+    const auto append_value = [&result, shell_quote](const QString &value) {
+        result.append(shell_quote ? quote_for_shell(value) : value);
+    };
 
     bool region_placeholdername = false;
     int index_placeholdername = 0;
@@ -49,7 +54,7 @@ const QString SchemeParser::parseScheme(const QString &scheme, const Placeholder
                     placeholdername.append(c);
                 } else if (c == '}') {
                     if (placeholders.contains(placeholdername)) {
-                        result.append(placeholders[placeholdername].toString());
+                        append_value(placeholders[placeholdername].toString());
                     }
                     if (placeholders_parameters)
                         placeholders_parameters->insert(placeholdername, Parameters());
@@ -194,7 +199,7 @@ const QString SchemeParser::parseScheme(const QString &scheme, const Placeholder
                             }
                         }
 
-                        result.append(value.toString());
+                        append_value(value.toString());
 
                         region_parameters_in_braces = false;
                         region_in_braces = false;
@@ -218,7 +223,7 @@ const QString SchemeParser::parseScheme(const QString &scheme, const Placeholder
             } else {
                 if (!c.isLetterOrNumber() && c != QChar('_')) {
                     if (placeholders.contains(placeholdername)) {
-                        result.append(placeholders[placeholdername].toString());
+                        append_value(placeholders[placeholdername].toString());
                     }
                     if (placeholders_parameters)
                         placeholders_parameters->insert(placeholdername, Parameters());
@@ -252,7 +257,7 @@ const QString SchemeParser::parseScheme(const QString &scheme, const Placeholder
     }
 
     if (placeholders.contains(placeholdername)) {
-        result.append(placeholders[placeholdername].toString());
+        append_value(placeholders[placeholdername].toString());
     }
 
     if (placeholders_parameters && !placeholdername.isEmpty())
@@ -366,14 +371,14 @@ const QString SchemeParser::parsePerTrackCommandScheme(const QString &scheme,
     placeholders.insert(VAR_INPUT_FILE, input);
     placeholders.insert(VAR_OUTPUT_FILE, output);
 
-    placeholders.insert(VAR_ALBUM_ARTIST, mask_inner_quotes(artist));
-    placeholders.insert(VAR_ALBUM_TITLE, mask_inner_quotes(title));
-    placeholders.insert(VAR_TRACK_ARTIST, mask_inner_quotes(tartist));
-    placeholders.insert(VAR_TRACK_TITLE, mask_inner_quotes(ttitle));
-    placeholders.insert(VAR_DATE, mask_inner_quotes(date));
-    placeholders.insert(VAR_GENRE, mask_inner_quotes(genre));
+    placeholders.insert(VAR_ALBUM_ARTIST, artist);
+    placeholders.insert(VAR_ALBUM_TITLE, title);
+    placeholders.insert(VAR_TRACK_ARTIST, tartist);
+    placeholders.insert(VAR_TRACK_TITLE, ttitle);
+    placeholders.insert(VAR_DATE, date);
+    placeholders.insert(VAR_GENRE, genre);
     placeholders.insert(VAR_ISRC, isrc);
-    placeholders.insert(VAR_ENCODER, mask_inner_quotes(encoder));
+    placeholders.insert(VAR_ENCODER, encoder);
 
     placeholders.insert(VAR_AUDEX, AUDEX_VERSION_STRING);
 
@@ -456,7 +461,8 @@ const QString SchemeParser::parsePerTrackCommandScheme(const QString &scheme,
             placeholders.insert(VAR_COVER_FILE, cover_filepath);
     }
 
-    return parseScheme(scheme, placeholders);
+    // the command runs through /bin/sh: no value may end its quotes or be evaluated
+    return parseScheme(scheme, placeholders, nullptr, true);
 }
 
 const QString SchemeParser::parseFilenameScheme(const QString &text,
