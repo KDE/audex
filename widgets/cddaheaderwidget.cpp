@@ -13,6 +13,7 @@
 
 #include <KActionCollection>
 #include <KColorScheme>
+#include <KFormat>
 #include <KLocalizedString>
 
 #include <QApplication>
@@ -317,8 +318,7 @@ QString CDDAHeaderWidget::factsText() const
     if (tracks > 0) {
         facts << i18np("%1 track", "%1 tracks", tracks);
         const qint64 seconds = (sectors + Audex::Cdda::SectorsPerSecond / 2) / Audex::Cdda::SectorsPerSecond;
-        facts << (seconds >= 3600 ? u"%1:%2:%3"_s.arg(seconds / 3600).arg(seconds / 60 % 60, 2, 10, QLatin1Char('0')).arg(seconds % 60, 2, 10, QLatin1Char('0'))
-                                  : u"%1:%2"_s.arg(seconds / 60).arg(seconds % 60, 2, 10, QLatin1Char('0')));
+        facts << KFormat().formatDuration(seconds * 1000, seconds >= 3600 ? KFormat::DefaultDuration : KFormat::FoldHours); // 1:12:30 or 45:10
     }
     return facts.join(u" · "_s);
 }

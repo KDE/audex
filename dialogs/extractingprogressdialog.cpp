@@ -21,13 +21,13 @@
 #include <QLocale>
 #include <QPointer>
 #include <QPushButton>
-#include <QTime>
 #include <QUrl>
 #include <QVBoxLayout>
 
 #include <KBusyIndicatorWidget>
 #include <KColorScheme>
 #include <KConfigGroup>
+#include <KFormat>
 #include <KLocalizedString>
 #include <KMessageBox>
 #include <KShell>
@@ -696,7 +696,7 @@ void ExtractingProgressDialog::update_verification_row()
 void ExtractingProgressDialog::update_time()
 {
     const qint64 secs = m_clock.elapsed() / 1000;
-    ui.label_time->setText(QTime(0, 0).addSecs(int(secs)).toString(secs >= 3600 ? u"h:mm:ss"_s : u"m:ss"_s));
+    ui.label_time->setText(KFormat().formatDuration(secs * 1000, secs >= 3600 ? KFormat::DefaultDuration : KFormat::FoldHours));
 }
 
 QString ExtractingProgressDialog::outputFolder() const

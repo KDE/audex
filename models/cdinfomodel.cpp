@@ -30,7 +30,10 @@ namespace
 QString formatLength(int sectors)
 {
     const int seconds = sectors / Cdda::SectorsPerSecond;
-    return u"%1:%2"_s.arg(seconds / 60).arg(seconds % 60, 2, 10, QLatin1Char('0'));
+    //: length of a track in the track list: %1 minutes, %2 seconds with two digits
+    return QCoreApplication::translate("Audex::CDInfoModel", "%1:%2", "track length")
+        .arg(seconds / 60)
+        .arg(seconds % 60, 2, 10, QLatin1Char('0'));
 }
 
 int columnForField(Field field)
