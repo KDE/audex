@@ -11,6 +11,7 @@
 #include <QFont>
 #include <QGuiApplication>
 #include <QImageWriter>
+#include <QLocale>
 #include <QMimeDatabase>
 #include <QPainter>
 #include <QPalette>
@@ -158,7 +159,7 @@ QVariant CDInfoModel::data(const QModelIndex &index, int role) const
             if (role == Qt::EditRole)
                 return entry.sectorCount();
             if (!entry.audio)
-                return tr("%1 MiB").arg(double(entry.sectorCount()) * 2048.0 / (1024.0 * 1024.0), 0, 'f', 1);
+                return QLocale().formattedDataSize(qint64(entry.sectorCount()) * 2048, 1); // user data of mode 1 sectors
             return formatLength(entry.sectorCount());
         default:
             return QVariant();
