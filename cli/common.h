@@ -35,6 +35,7 @@ enum ExitCode {
 void print(FILE *stream, const QString &text);
 QString hex8(quint32 v);
 QString signedNumber(int v); // "+6", "-12", "0"
+QString samplesText(int offset); // "+6 samples", one translatable message for the number and its unit
 QString duration(int sectors); // "4:12.33" (minutes:seconds.frames)
 // "Label:" padded to the value column of the result tables
 QString field(const QString &label, const QString &value);

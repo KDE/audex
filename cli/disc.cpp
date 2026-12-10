@@ -36,7 +36,8 @@ QString savedOffsetText(const QString &model)
     const std::optional<OffsetStore::Entry> saved = OffsetStore::load().find(model);
     if (!saved)
         return Tr::tr("none (measure it with \"audex-cli offset\")");
-    return Tr::tr("%1 samples, measured with %n disc(s)", nullptr, int(saved->discs.size())).arg(signedNumber(saved->offset));
+    //: %1 is the read offset with its unit, e.g. "+6 samples"
+    return Tr::tr("%1, measured with %n disc(s)", nullptr, int(saved->discs.size())).arg(samplesText(saved->offset));
 }
 
 QString onOff(bool on)

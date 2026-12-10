@@ -61,6 +61,13 @@ QString signedNumber(int v)
     return v > 0 ? u"+%1"_s.arg(v) : QString::number(v);
 }
 
+QString samplesText(int offset)
+{
+    // the plural follows the amount; the text keeps the sign
+    //: %1 is a read offset with its sign, e.g. +6 or -1164
+    return Tr::tr("%1 sample(s)", nullptr, std::abs(offset)).arg(signedNumber(offset));
+}
+
 QString duration(int sectors)
 {
     const int frames = sectors % Cdda::SectorsPerSecond;
