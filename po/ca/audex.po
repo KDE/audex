@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: audex\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 00:12+0000\n"
-"PO-Revision-Date: 2026-10-12 17:56+0200\n"
+"POT-Creation-Date: 2026-12-11 03:13+0000\n"
+"PO-Revision-Date: 2026-12-10 17:15+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -782,7 +782,7 @@ msgstr "Esquema de caràtules:"
 #: dialogs/profiledatacuesheetdialog.cpp:28
 #, kde-format
 msgid "Cue Sheet Settings"
-msgstr "Configuració del full de muntatge"
+msgstr "Configuració del full CUE"
 
 #. i18n: ectx: property (text), widget (QLabel, label_scheme)
 #: dialogs/profiledatacuesheetwidgetUI.ui:33
@@ -1000,7 +1000,7 @@ msgstr "Crea una llista de resum"
 #: dialogs/profiledatawidgetUI.ui:244
 #, kde-format
 msgid "Create cue sheet"
-msgstr "Crea un full de muntatge"
+msgstr "Crea un full CUE"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_playlist)
 #: dialogs/profiledatawidgetUI.ui:257
@@ -1203,15 +1203,14 @@ msgid ""
 "\n"
 "Divider:"
 msgstr ""
-"Si us plau, establiu una cadena que divideixi. Cal tenir presents els espais "
-"buits.\n"
+"Establiu una cadena divisòria. Cal tenir presents els espais buits.\n"
 "\n"
 "Divisor:"
 
 #: mainwindow.cpp:348
 #, kde-format
 msgid "Do you really want to swap all artists and titles?"
-msgstr "De veres voleu canviar tots els artistes i títols?"
+msgstr "Segur que voleu canviar tots els artistes i títols?"
 
 #: mainwindow.cpp:349
 #, kde-format
@@ -1222,7 +1221,7 @@ msgstr "Canvia els artistes i títols"
 #, kde-format
 msgid "Do you really want to capitalize all artists and titles?"
 msgstr ""
-"De veres voleu posar en majúscula la primera lletra de tots els artistes i "
+"Segur que voleu posar en majúscula la primera lletra de tots els artistes i "
 "títols?"
 
 #: mainwindow.cpp:364
@@ -1233,7 +1232,7 @@ msgstr "Posa en majúscula la primera lletra dels artistes i títols"
 #: mainwindow.cpp:378
 #, kde-format
 msgid "Do you really want to autofill track artists?"
-msgstr "De veres voleu omplir automàticament els artistes de la pista?"
+msgstr "Segur que voleu omplir automàticament els artistes de la pista?"
 
 #: mainwindow.cpp:379
 #, kde-format
@@ -1455,7 +1454,7 @@ msgstr "Error desconegut. No s'ha trobat un índex en el model del perfil."
 #: models/profilemodel.cpp:305
 #, kde-format
 msgid "This is an internal error. Please report."
-msgstr "Això és un error intern. Si us plau, informeu-ho."
+msgstr "Això és un error intern, informeu-ho."
 
 #: models/profilemodel.cpp:381
 #, kde-format
@@ -1465,7 +1464,7 @@ msgstr "El nom del perfil no pot estar buit."
 #: models/profilemodel.cpp:381
 #, kde-format
 msgid "You have given no name for the profile. Please set one."
-msgstr "No heu indicat cap nom per al perfil. Si us plau, establiu-ne un."
+msgstr "No heu indicat cap nom per al perfil. Establiu-ne un."
 
 #: models/profilemodel.cpp:395
 #, kde-format
@@ -1488,8 +1487,7 @@ msgstr "No s'ha definit el perfil del codificador."
 #: models/profilemodel.cpp:407
 #, kde-format
 msgid "You have given no encoder for the profile. Please set one."
-msgstr ""
-"No heu indicat cap codificador per al perfil. Si us plau, establiu-ne un."
+msgstr "No heu indicat cap codificador per al perfil. Establiu-ne un."
 
 #: models/profilemodel.cpp:414
 #, kde-format
@@ -1524,7 +1522,7 @@ msgstr "El nom de la caràtula no pot estar buit."
 #: models/profilemodel.cpp:453
 #, kde-format
 msgid "You have given no name for the cover. Please set one."
-msgstr "No heu indicat cap nom per a la caràtula. Si us plau, establiu-ne un."
+msgstr "No heu indicat cap nom per a la caràtula. Establiu-ne un."
 
 #: models/profilemodel.cpp:463
 #, kde-format
@@ -1548,9 +1546,7 @@ msgstr "El nom de la llista de reproducció no pot estar buit."
 #: models/profilemodel.cpp:473
 #, kde-format
 msgid "You have given no name for the playlist. Please set one."
-msgstr ""
-"No heu indicat cap nom per a la llista de reproducció. Si us plau, establiu-"
-"ne un."
+msgstr "No heu indicat cap nom per a la llista de reproducció. Establiu-ne un."
 
 #: models/profilemodel.cpp:493
 #, kde-format
@@ -1609,8 +1605,7 @@ msgstr "El nom de fitxer del full de muntatge no pot estar buit."
 #: models/profilemodel.cpp:533
 #, kde-format
 msgid "You have given no name for the cue sheet. Please set one."
-msgstr ""
-"No heu indicat cap nom per al full de muntatge. Si us plau, establiu-ne un."
+msgstr "No heu indicat cap nom per al full CUE. Establiu-ne un."
 
 #: models/profilemodel.cpp:546
 #, kde-format
@@ -1856,7 +1851,7 @@ msgstr "WAVE (RAW sense comprimir)"
 #: widgets/lamewidgetUI.ui:130
 #, kde-format
 msgid "Custom"
-msgstr "Personalitzada"
+msgstr "Personalitzat"
 
 #: utils/encoderwrapper.cpp:61
 #, kde-format
@@ -1956,12 +1951,12 @@ msgstr "S'ha trobat un caràcter il·legal a l'índex %1: «%2»"
 msgid "Unclosed quote found"
 msgstr "S'ha trobat una cometa sense tancar"
 
-#: utils/schemeparser.cpp:65
+#: utils/schemeparser.cpp:70
 #, kde-format
 msgid "Illegal character found at index %1: %2"
 msgstr "S'ha trobat un caràcter il·legal a l'índex %1: %2"
 
-#: utils/schemeparser.cpp:116
+#: utils/schemeparser.cpp:121
 #, kde-format
 msgid ""
 "replace_char_list parameter needs two more parameters replace_char_list_from "
@@ -1970,18 +1965,18 @@ msgstr ""
 "El paràmetre «replace_char_list» necessita dos paràmetres més "
 "«replace_char_list_from» i «and replace_char_list_to» de la mateixa mida."
 
-#: utils/schemeparser.cpp:262
+#: utils/schemeparser.cpp:267
 #, kde-format
 msgid "Unclosed brace."
 msgstr "Parèntesi sense tancar."
 
-#: utils/schemeparser.cpp:447
+#: utils/schemeparser.cpp:452
 #, kde-format
 msgid "Could not create temporary cover file: %1"
 msgstr "No s'ha pogut crear un fitxer temporal de caràtula: %1"
 
 # skip-rule: barb-igual_a
-#: utils/schemeparser.h:154
+#: utils/schemeparser.h:157
 #, kde-format
 msgid ""
 "<p>The following placeholders will be replaced with their particular meaning:"
@@ -2017,7 +2012,7 @@ msgstr ""
 "i la versió del codificador.</td></tr><tr><td><tt>$audex</tt></td><td>El nom "
 "i la versió de l'Audex.</td></tr></table>"
 
-#: utils/schemeparser.h:171
+#: utils/schemeparser.h:174
 #, kde-format
 msgid ""
 "<p>Placeholders in Audex can have parameters in the form key=value. E.g. <tt>"
@@ -2077,7 +2072,7 @@ msgstr ""
 "td><td>Cadena</td><td>Una cadena que se situarà <b>després</b> del valor.</"
 "td></tr></table>"
 
-#: utils/schemeparser.h:192
+#: utils/schemeparser.h:195
 #, kde-format
 msgid ""
 "<table><tr><th>Placeholder</th><th>Description</th></tr><tr><td>$tartist</"
@@ -2099,7 +2094,7 @@ msgstr ""
 "de la pista (només és disponible si el dispositiu ho implementa).</td></tr></"
 "table>"
 
-#: utils/schemeparser.h:204
+#: utils/schemeparser.h:207
 #, kde-format
 msgid ""
 "<table><tr><th>Placeholder</th><th>Specific parameter</th><th>Description</"
@@ -2128,7 +2123,7 @@ msgstr ""
 "JPEG). <i><b>Nota:</b> El LAME descarta fitxers de caràtula superiors a 128 "
 "KiB.</i></td></tr></table>"
 
-#: utils/schemeparser.h:218
+#: utils/schemeparser.h:221
 #, kde-format
 msgid ""
 "<table><tr><th>Placeholder</th><th>Specific parameter</th><th>Description</"
