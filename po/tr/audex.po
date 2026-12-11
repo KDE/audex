@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: playground-multimedia-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:01+0000\n"
-"PO-Revision-Date: 2026-11-26 18:53+0300\n"
+"POT-Creation-Date: 2026-12-11 01:04+0000\n"
+"PO-Revision-Date: 2026-12-10 19:31+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -34,8 +34,7 @@ msgstr "Ü&st Veri"
 
 #. i18n: ectx: Menu (fetch)
 #: audexui.rc:17
-#, fuzzy, kde-format
-#| msgid "Fetch"
+#, kde-format
 msgctxt "@title:menu"
 msgid "Fetch"
 msgstr "Getir"
@@ -45,7 +44,7 @@ msgstr "Getir"
 #, kde-format
 msgctxt "@title:menu"
 msgid "Title Correction Tools"
-msgstr "Başlık Düzeltme Aracı"
+msgstr "Başlık Düzeltme Araçları"
 
 #. i18n: ectx: Menu (settings)
 #: audexui.rc:35
@@ -64,11 +63,13 @@ msgid ""
 "No genre list found: genres.json is not installed, or not where Audex looks "
 "for its data. Type the genre."
 msgstr ""
+"Tür listesi bulunamadı: genres.json kurulu değil veya Audex’in verilerini "
+"aradığı yerde değil. Türü yazın."
 
 #: dialogs/cddaheaderdatadialog.cpp:69
 #, kde-format
 msgid "Not checked: the HDCD detection is turned off or has not finished yet."
-msgstr ""
+msgstr "Denetlenmedi: HDCD algılaması kapalı veya henüz tamamlanmadı."
 
 #: dialogs/cddaheaderdatadialog.cpp:71 widgets/cddaheaderwidget.cpp:739
 #, kde-format
@@ -76,16 +77,18 @@ msgid ""
 "HDCD encoded disc. The bit-perfect rip preserves all HDCD information; see "
 "the README for decoding with FFmpeg."
 msgstr ""
+"HDCD kodlu disk. Bit bit mükemmel ses aktarma, tüm HDCD bilgilerini korur; "
+"FFmpeg ile kod çözmek için README’ye bakın."
 
 #: dialogs/cddaheaderdatadialog.cpp:73
 #, kde-format
 msgid "No HDCD encoding found on this disc."
-msgstr ""
+msgstr "Bu diskte herhangi bir HDCD kodlaması bulunamadı."
 
 #: dialogs/cddaheaderdatadialog.cpp:84
 #, kde-format
 msgid "No track is flagged with pre-emphasis."
-msgstr ""
+msgstr "Hiçbir parça, ön vurgu ile işaretlenmemiş."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_various)
 #: dialogs/cddaheaderdatawidgetUI.ui:21
@@ -104,14 +107,14 @@ msgstr "Çoklu CD"
 #: dialogs/cddaheaderdatawidgetUI.ui:37
 #, kde-format
 msgid "HDCD"
-msgstr ""
+msgstr "HDCD"
 
 #. i18n: CD term: the treble was raised at mastering and has to be lowered for playback
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_preemphasis)
 #: dialogs/cddaheaderdatawidgetUI.ui:44
 #, kde-format
 msgid "Pre-emphasis"
-msgstr ""
+msgstr "Ön vurgu"
 
 #. i18n: ectx: property (text), widget (QLabel, label_artist)
 #: dialogs/cddaheaderdatawidgetUI.ui:59
@@ -171,52 +174,51 @@ msgstr "CDDB disk kimliği:"
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Front"
-msgstr ""
+msgstr "Ön"
 
 #: dialogs/coverchooserdialog.cpp:38
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Back"
-msgstr ""
+msgstr "Arka"
 
 #: dialogs/coverchooserdialog.cpp:40
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Booklet"
-msgstr ""
+msgstr "Kitapçık"
 
 #. i18n: the disc itself
 #: dialogs/coverchooserdialog.cpp:43
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Medium"
-msgstr ""
+msgstr "Orta"
 
 #. i18n: the inlay behind the disc in a jewel case
 #: dialogs/coverchooserdialog.cpp:46
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Tray"
-msgstr ""
+msgstr "Tepsi"
 
 #. i18n: the paper strip around Japanese releases
 #: dialogs/coverchooserdialog.cpp:49
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Obi"
-msgstr ""
+msgstr "Obi"
 
 #. i18n: the narrow side of the case
 #: dialogs/coverchooserdialog.cpp:52
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Spine"
-msgstr ""
+msgstr "Sırt"
 
 #. i18n: the image for a single track
 #: dialogs/coverchooserdialog.cpp:55
-#, fuzzy, kde-format
-#| msgid "Track"
+#, kde-format
 msgctxt "@item cover art type"
 msgid "Track"
 msgstr "Parça"
@@ -226,77 +228,76 @@ msgstr "Parça"
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Liner"
-msgstr ""
+msgstr "Kapak yuvası"
 
 #: dialogs/coverchooserdialog.cpp:60
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Sticker"
-msgstr ""
+msgstr "Çıkartma"
 
 #: dialogs/coverchooserdialog.cpp:62
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Poster"
-msgstr ""
+msgstr "Poster"
 
 #. i18n: the inscription in the inner ring of the disc
 #: dialogs/coverchooserdialog.cpp:65
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Matrix/Runout"
-msgstr ""
+msgstr "Matris/Çıkış oluğu yazısı"
 
 #: dialogs/coverchooserdialog.cpp:67
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Top"
-msgstr ""
+msgstr "Üst"
 
 #: dialogs/coverchooserdialog.cpp:69
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Bottom"
-msgstr ""
+msgstr "Alt"
 
 #. i18n: a panel of a fold-out package such as a digipak
 #: dialogs/coverchooserdialog.cpp:72
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Panel"
-msgstr ""
+msgstr "Panel"
 
 #. i18n: a scan with a watermark
 #: dialogs/coverchooserdialog.cpp:75
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Watermark"
-msgstr ""
+msgstr "Filigran"
 
 #. i18n: a scan that has not been edited
 #: dialogs/coverchooserdialog.cpp:78
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Raw/Unedited"
-msgstr ""
+msgstr "Ham/Düzenlenmemiş"
 
 #: dialogs/coverchooserdialog.cpp:80
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Other"
-msgstr ""
+msgstr "Diğer"
 
 #: dialogs/coverchooserdialog.cpp:89
 #, kde-format
 msgctxt "@item separator in a list of cover art types"
 msgid ", "
-msgstr ""
+msgstr ", "
 
 #: dialogs/coverchooserdialog.cpp:141
-#, fuzzy, kde-format
-#| msgid "Remove Cover"
+#, kde-format
 msgid "Choose Cover"
-msgstr "Kapağı Kaldır"
+msgstr "Kapak Seç"
 
 #: dialogs/coverchooserdialog.cpp:162
 #, kde-format
@@ -305,145 +306,151 @@ msgid ""
 "a>, for this release and, marked as such, for the release chosen for all "
 "releases of the album."
 msgstr ""
+"Bu sürüme ait ve albümün tüm sürümleri için seçilen sürüme ait <a href="
+"\"https://coverartarchive.org/\">Cover Art Archive</a>’dan görseller."
 
 #: dialogs/coverchooserdialog.cpp:169
-#, fuzzy, kde-format
-#| msgid "Save Cover"
+#, kde-format
 msgid "Use Cover"
-msgstr "Kapağı Kaydet"
+msgstr "Kapağı Kullan"
+
+#. i18n: %1 is the artist, %2 the album
+#: dialogs/coverchooserdialog.cpp:188 dialogs/extractingprogressdialog.cpp:76
+#, kde-format
+msgctxt "artist – album"
+msgid "%1 – %2"
+msgstr ""
 
 #. i18n: a cover image without a type
-#: dialogs/coverchooserdialog.cpp:222
+#: dialogs/coverchooserdialog.cpp:223
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Image"
-msgstr ""
+msgstr "Görsel"
 
-#: dialogs/coverchooserdialog.cpp:224
+#: dialogs/coverchooserdialog.cpp:225
 #, kde-format
 msgid "(other release)"
-msgstr ""
+msgstr "(başka yayım)"
 
-#: dialogs/coverchooserdialog.cpp:230
+#: dialogs/coverchooserdialog.cpp:231
 #, kde-format
 msgid "From the release chosen for all releases of this album."
-msgstr ""
+msgstr "Bu albümün tüm yayımları için seçilmiş olan yayımdan."
 
-#: dialogs/coverchooserdialog.cpp:230
+#: dialogs/coverchooserdialog.cpp:231
 #, kde-format
 msgid "From this release."
-msgstr ""
+msgstr "Bu yayımdan."
 
-#: dialogs/coverchooserdialog.cpp:247
+#: dialogs/coverchooserdialog.cpp:248
 #, kde-format
 msgid "The image is no longer available."
-msgstr ""
+msgstr "Bu görsel artık kullanılamıyor."
 
-#: dialogs/coverchooserdialog.cpp:289
+#: dialogs/coverchooserdialog.cpp:290
 #, kde-format
 msgid "Downloading the cover..."
-msgstr ""
+msgstr "Kapak indiriliyor…"
 
-#: dialogs/coverchooserdialog.cpp:291
+#: dialogs/coverchooserdialog.cpp:292
 #, kde-format
 msgid "Looking up the covers at the Cover Art Archive..."
-msgstr ""
+msgstr "Cover Art Archive içindeki kapaklara bakılıyor…"
 
-#: dialogs/coverchooserdialog.cpp:293
+#: dialogs/coverchooserdialog.cpp:294
 #, kde-format
 msgid "The Cover Art Archive has no covers for this album."
-msgstr ""
+msgstr "Cover Art Archive bünyesinde bu albüm için bir kapak yok."
 
-#: dialogs/coverchooserdialog.cpp:295
+#: dialogs/coverchooserdialog.cpp:296
 #, kde-format
 msgid "One image. Pick it to use it as the cover."
 msgid_plural "%1 images. Pick one to use it as the cover."
-msgstr[0] ""
-msgstr[1] ""
-
-#: dialogs/coverchooserdialog.cpp:305
-#, kde-format
-msgid "Cover Art Archive: image of another release of “%1”."
-msgstr ""
+msgstr[0] "1 görsel. Kapak olarak kullanmak için bunu seçin."
+msgstr[1] "%1 görsel. Kapak olarak kullanmak için bir tanesini seçin."
 
 #: dialogs/coverchooserdialog.cpp:306
 #, kde-format
+msgid "Cover Art Archive: image of another release of “%1”."
+msgstr "Cover Art Archive: Başka bir “%1” yayımı için olan görsel."
+
+#: dialogs/coverchooserdialog.cpp:307
+#, kde-format
 msgid "Cover Art Archive: image of the release “%1”."
-msgstr ""
+msgstr "Cover Art Archive: “%1” yayımı için olan görsel."
 
 #. i18n: %2 is the list of image types, e.g. "Front, Booklet"
-#: dialogs/coverchooserdialog.cpp:310
+#: dialogs/coverchooserdialog.cpp:311
 #, kde-format
 msgid "Cover Art Archive: image of another release of “%1” (%2)."
-msgstr ""
+msgstr "Cover Art Archive: Başka bir “%1” yayımı için olan görsel (%2)."
 
 #. i18n: %2 is the list of image types, e.g. "Front, Booklet"
-#: dialogs/coverchooserdialog.cpp:312
+#: dialogs/coverchooserdialog.cpp:313
 #, kde-format
 msgid "Cover Art Archive: image of the release “%1” (%2)."
-msgstr ""
+msgstr "Cover Art Archive: “%1” yayımı için olan görsel (%2)."
 
 #. i18n: how many sectors the drive delivers per read command
 #: dialogs/driveassistantdialog.cpp:34
 #, kde-format
 msgid "Read command size"
-msgstr ""
+msgstr "Komut boyutunu oku"
 
 #. i18n: a cache in the drive that holds audio it has read; secure re-reads have to bypass it
 #: dialogs/driveassistantdialog.cpp:37
-#, fuzzy, kde-format
-#| msgid "Audio Disc"
+#, kde-format
 msgid "Audio cache"
-msgstr "Ses Diski"
+msgstr "Ses ön belleği"
 
 #. i18n: accurate stream: CD drive term, the drive delivers the same audio at the same position after a seek
 #: dialogs/driveassistantdialog.cpp:40 widgets/devicewidget.cpp:166
 #, kde-format
 msgid "Accurate stream"
-msgstr ""
+msgstr "Hatasız akış"
 
 #. i18n: C2 error pointers: CD drive term, flags the drive sets for bytes it could not correct
 #: dialogs/driveassistantdialog.cpp:43
 #, kde-format
 msgid "C2 error pointers"
-msgstr ""
+msgstr "C2 hata işaretçileri"
 
 #. i18n: reading into the lead-in or lead-out, the areas before the first and after the last track
 #: dialogs/driveassistantdialog.cpp:46
 #, kde-format
 msgid "Overread"
-msgstr ""
+msgstr "Fazladan okuma"
 
 #. i18n: CD term: the sub-channel that carries positions, pregaps and ISRCs
 #: dialogs/driveassistantdialog.cpp:49
 #, kde-format
 msgid "Q sub-channel"
-msgstr ""
+msgstr "Q alt kanalı"
 
 #. i18n: read offset: the shift, in samples, by which a drive model delivers the audio too early or too late
 #. i18n: read offset: the shift, in samples, by which a drive model delivers the audio too early or too late
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_offset)
 #: dialogs/driveassistantdialog.cpp:52 widgets/devicewidgetUI.ui:199
-#, fuzzy, kde-format
-#| msgid "Sample offset"
+#, kde-format
 msgid "Read offset"
-msgstr "Örnek ofset"
+msgstr "Okuma ofseti"
 
 #. i18n: CD term: the sub-channels R to W, which carry the CD+G graphics
 #: dialogs/driveassistantdialog.cpp:55
 #, kde-format
 msgid "R-W sub-channel (CD+G)"
-msgstr ""
+msgstr "R-W alt kanalı (CD+G)"
 
 #: dialogs/driveassistantdialog.cpp:78
 #, kde-format
 msgid "Drive Assistant"
-msgstr ""
+msgstr "Sürücü Yardımcısı"
 
-#: dialogs/driveassistantdialog.cpp:87 dialogs/driveassistantdialog.cpp:261
+#: dialogs/driveassistantdialog.cpp:87 dialogs/driveassistantdialog.cpp:262
 #, kde-format
 msgid "Start Test"
-msgstr ""
+msgstr "Sınamayı Başlat"
 
 #: dialogs/driveassistantdialog.cpp:90
 #, kde-format
@@ -451,124 +458,141 @@ msgid ""
 "Stores the results for this drive and fills in the settings that follow from "
 "them."
 msgstr ""
+"Bu sürücüye ilişkin sonuçları kaydeder ve bunlardan doğan ayarları doldurur."
 
 #. i18n: %1 is the name of the drive
 #: dialogs/driveassistantdialog.cpp:100
 #, kde-format
 msgid "Drive: %1"
-msgstr ""
+msgstr "Sürücü: %1"
 
 #: dialogs/driveassistantdialog.cpp:101
 #, kde-format
 msgid "Check"
-msgstr ""
+msgstr "Denetle"
 
 #: dialogs/driveassistantdialog.cpp:101
 #, kde-format
 msgid "Result"
-msgstr ""
+msgstr "Sonuç"
 
 #: dialogs/driveassistantdialog.cpp:135
-#, fuzzy, kde-format
-#| msgid "Start ripping whole cd..."
+#, kde-format
 msgid "Stopping the test..."
-msgstr "Bütün CD’yi dönüştürme başlatılıyor…"
+msgstr "Sınama durduruluyor…"
 
 #: dialogs/driveassistantdialog.cpp:181
 #, kde-format
 msgid "The disc in the drive has no audio tracks."
-msgstr ""
+msgstr "Sürücüdeki diskte ses parçası yok."
 
 #: dialogs/driveassistantdialog.cpp:199
 #, kde-format
 msgid "not measured: this disc is not in the AccurateRip database"
-msgstr ""
+msgstr "Ölçülmedi: Bu disk, AccurateRip veri tabanında yok."
 
 #: dialogs/driveassistantdialog.cpp:200
 #, kde-format
 msgctxt "@info %1 is the reason"
 msgid "not measured: %1"
-msgstr ""
+msgstr "Ölçülmedi: %1"
 
 #: dialogs/driveassistantdialog.cpp:208
 #, kde-format
 msgid "%1 sample"
 msgid_plural "%1 samples"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 örnek"
+msgstr[1] "%1 örnek"
 
 #: dialogs/driveassistantdialog.cpp:208
 #, kde-format
 msgid "not measured"
-msgstr ""
+msgstr "Ölçülmedi"
 
 #. i18n: %1 is the name of a check, e.g. Audio cache
 #: dialogs/driveassistantdialog.cpp:232
 #, kde-format
 msgid "Measuring: %1..."
-msgstr ""
+msgstr "Ölçülüyor: %1…"
 
 #: dialogs/driveassistantdialog.cpp:236
 #, kde-format
 msgid "running..."
+msgstr "Çalışıyor…"
+
+#. i18n: %1 is the name of a drive check, %2 its result
+#: dialogs/driveassistantdialog.cpp:249
+#, kde-format
+msgctxt "drive check: result"
+msgid "%1: %2"
 msgstr ""
 
-#: dialogs/driveassistantdialog.cpp:255
+#: dialogs/driveassistantdialog.cpp:256
 #, kde-format
 msgid "Finishing the test and releasing the drive..."
-msgstr ""
+msgstr "Sınama bitiriliyor ve sürücü bırakılıyor…"
 
-#: dialogs/driveassistantdialog.cpp:261
+#: dialogs/driveassistantdialog.cpp:262
 #, kde-format
 msgid "Stop"
-msgstr ""
+msgstr "Durdur"
 
-#: dialogs/driveassistantdialog.cpp:267
+#: dialogs/driveassistantdialog.cpp:268
 #, kde-format
 msgid "Measuring..."
-msgstr ""
+msgstr "Ölçülüyor…"
 
-#: dialogs/driveassistantdialog.cpp:277
+#: dialogs/driveassistantdialog.cpp:278
 #, kde-format
 msgid "The drive could not be tested: %1"
-msgstr ""
+msgstr "Sürücü sınanamadı: %1"
 
-#: dialogs/driveassistantdialog.cpp:281
+#: dialogs/driveassistantdialog.cpp:282
 #, kde-format
 msgid "Stopped. Nothing has been changed."
-msgstr ""
+msgstr "Durdu. Değişen bir şey yok."
 
-#: dialogs/driveassistantdialog.cpp:289
+#: dialogs/driveassistantdialog.cpp:290
 #, kde-format
 msgid ""
 "The drive stopped answering after a command timed out. Switch it off and on "
 "again (a USB drive: unplug it) before using it. Apply stores what was "
 "measured."
 msgstr ""
+"Bir komut zaman aşımına uğradıktan sonra sürücü yanıt vermeyi durdurdu. "
+"Kullanmadan önce kapatıp yeniden açın (USB sürücüsü: Fişini çekin). "
+"Uygulamak, ölçülenleri depolar."
 
-#: dialogs/driveassistantdialog.cpp:291
+#: dialogs/driveassistantdialog.cpp:292
 #, kde-format
 msgid ""
 "The drive stopped answering during the check \"%1\". Switch it off and on "
 "again (a USB drive: unplug it) before using it. Apply stores what was "
 "measured."
 msgstr ""
+"Sürücü, “%1” denetimi sırasında yanıt vermeyi durdurdu. Kullanmadan önce "
+"kapatıp yeniden açın (USB sürücüsü: Fişini çekin). Uygulamak, ölçülenleri "
+"depolar."
 
 #. i18n: Apply is the button of this dialog; use its usual translation
-#: dialogs/driveassistantdialog.cpp:299
+#: dialogs/driveassistantdialog.cpp:300
 #, kde-format
 msgid ""
 "Done. Apply stores the results for this drive, fills in the settings that "
 "follow from them and enters the read offset %1."
 msgstr ""
+"Tamamlandı. Uygulamak, bu sürücü için olan sonuçları depolar; onlardan kalan "
+"ayarları doldurur ve %1 okuma ofsetine girer."
 
 #. i18n: Apply is the button of this dialog; use its usual translation
-#: dialogs/driveassistantdialog.cpp:301
+#: dialogs/driveassistantdialog.cpp:302
 #, kde-format
 msgid ""
 "Done. Apply stores the results for this drive and fills in the settings that "
 "follow from them."
 msgstr ""
+"Tamamlandı. Uygulamak, bu sürücü için olan sonuçları depolar; onlardan kalan "
+"ayarları doldurur."
 
 #. i18n: ectx: property (text), widget (QLabel, label_intro)
 #: dialogs/driveassistantwidgetUI.ui:28
@@ -578,6 +602,9 @@ msgid ""
 "measures how the drive behaves. Nothing is written to the disc. Use a clean "
 "audio CD; it takes about two minutes."
 msgstr ""
+"Audex, sürücüdeki diskin birkaç kısa bölümünü okur ve sürücünün nasıl "
+"davrandığını ölçer. Diske hiçbir şey yazılmaz. Temiz bir ses CD’si kullanın; "
+"bu işlem, yaklaşık iki dakika sürer."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_offset)
 #: dialogs/driveassistantwidgetUI.ui:38
@@ -587,40 +614,43 @@ msgid ""
 "measure the read offset of the drive. Needs a disc that the database knows "
 "and an internet connection.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Sürücünün okuma ofsetini ölçmek için diski AccurateRip "
+"veri tabanıyla karşılaştırır. Veri tabanının bildiği bir diske ve internet "
+"bağlantısına gereksinim duyar.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_offset)
 #: dialogs/driveassistantwidgetUI.ui:41
 #, kde-format
 msgid "Also measure the read offset (needs the AccurateRip database)"
-msgstr ""
+msgstr "Okuma ofsetini de ölç (AccurateRip veri tabanı gerekir)"
 
 #. i18n: ectx: property (toolTip), widget (KBusyIndicatorWidget, busyIndicator)
 #: dialogs/driveassistantwidgetUI.ui:81
 #, kde-format
 msgid "The test is running."
-msgstr ""
+msgstr "Sınama sürüyor."
 
 #. i18n: ectx: property (text), widget (QLabel, label_status)
 #: dialogs/driveassistantwidgetUI.ui:94
 #, kde-format
 msgid "Insert an audio CD and start the test."
-msgstr ""
+msgstr "Bir ses CD’si takın ve sınamayı başlatın."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_details)
 #: dialogs/driveassistantwidgetUI.ui:106 widgets/discplaceholder.cpp:27
 #, kde-format
 msgid "Details"
-msgstr ""
+msgstr "Ayrıntılar"
 
 #: dialogs/errordialog.cpp:33 dialogs/errordialog.cpp:100
 #, kde-format
 msgid "Warning"
-msgstr ""
+msgstr "Uyarı"
 
 #: dialogs/errordialog.cpp:33 dialogs/errordialog.cpp:100
 #, kde-format
 msgid "Error"
-msgstr ""
+msgstr "Hata"
 
 #. i18n: ectx: property (text), widget (QPushButton, kpushbutton_copy)
 #: dialogs/errordialog.cpp:71 dialogs/errordialog.cpp:84
@@ -632,42 +662,40 @@ msgstr "Kopyala"
 #: dialogs/errordialog.cpp:73
 #, kde-format
 msgid "Copy to clipboard"
-msgstr ""
+msgstr "Panoya kopyala"
 
 #: dialogs/errordialog.cpp:81
 #, kde-format
 msgid "Copied"
-msgstr ""
+msgstr "Kopyalandı"
 
 #: dialogs/errordialog.cpp:97
 #, kde-format
 msgid "Unknown error."
-msgstr ""
+msgstr "Bilinmeyen hata."
 
 #: dialogs/extractingprogressdialog.cpp:45
 #, kde-format
 msgid "Rip And Encode"
-msgstr "Dönüştür ve Kodla"
-
-#: dialogs/extractingprogressdialog.cpp:78
-#, fuzzy, kde-format
-#| msgid "Ripping OK."
-msgid "Ripping..."
-msgstr "Dönüştürme tamamlandı."
+msgstr "Sesi Aktar ve Kodla"
 
 #: dialogs/extractingprogressdialog.cpp:80
-#: dialogs/extractingprogressdialog.cpp:203
-#, fuzzy, kde-format
-#| msgid "Settings.."
-msgid "Starting..."
-msgstr "Ayarlar.."
+#, kde-format
+msgid "Ripping..."
+msgstr "Ses aktarılıyor…"
 
-#: dialogs/extractingprogressdialog.cpp:137
+#: dialogs/extractingprogressdialog.cpp:82
+#: dialogs/extractingprogressdialog.cpp:205
+#, kde-format
+msgid "Starting..."
+msgstr "Başlatılıyor…"
+
+#: dialogs/extractingprogressdialog.cpp:139
 #, kde-format
 msgid "Cannot Start Ripping"
-msgstr ""
+msgstr "Sesi Aktarmaya Başlanamıyor"
 
-#: dialogs/extractingprogressdialog.cpp:146
+#: dialogs/extractingprogressdialog.cpp:148
 #, kde-format
 msgid ""
 "The drive test found that this drive does not read accurately: after every "
@@ -692,9 +720,29 @@ msgid_plural ""
 "\n"
 "Please use another drive."
 msgstr[0] ""
+"Sürücü sınaması, bu sürücünün doğru okumadığını tespit etti: Diskteki başka "
+"bir konuma her geçişten sonra, okumaları %1 örneğe kadar kapalı (“hatasız "
+"akış” yok).\n"
+"\n"
+"Audex bunu telafi edemez. Güvenli kipte hemen hemen her sektör şüpheli "
+"olarak raporlanacaktır ve sesi aktarma saatlerce sürecektir; hızlı kipte ses "
+"kaydırılır ve AccurateRip bunu onaylamaz. İkisi de kullanılabilir bir kopya "
+"vermez.\n"
+"\n"
+"Lütfen başka bir sürücü kullanın."
 msgstr[1] ""
+"Sürücü sınaması, bu sürücünün doğru okumadığını tespit etti: Diskteki başka "
+"bir konuma her geçişten sonra, okumaları %1 örneğe kadar kapalı (“hatasız "
+"akış” yok).\n"
+"\n"
+"Audex bunu telafi edemez. Güvenli kipte hemen hemen her sektör şüpheli "
+"olarak raporlanacaktır ve sesi aktarma saatlerce sürecektir; hızlı kipte ses "
+"kaydırılır ve AccurateRip bunu onaylamaz. İkisi de kullanılabilir bir kopya "
+"vermez.\n"
+"\n"
+"Lütfen başka bir sürücü kullanın."
 
-#: dialogs/extractingprogressdialog.cpp:158
+#: dialogs/extractingprogressdialog.cpp:160
 #, kde-format
 msgid ""
 "This drive reports that it does not read accurately (no \"accurate stream"
@@ -704,146 +752,145 @@ msgid ""
 "The drive has not been tested yet. The drive test in the device settings "
 "measures it in about two minutes."
 msgstr ""
+"Bu sürücü doğru şekilde okunmadığını bildiriyor (“hatasız akış” yok). Bu "
+"doğruysa güvenli kip hemen hemen her sektörü şüpheli olarak rapor edecektir; "
+"hızlı kip ise sesin değişmesini sağlayacaktır.\n"
+"\n"
+"Sürücü henüz sınanmadı. Aygıt ayarlarındaki sürücü sınaması, bunu yaklaşık "
+"iki dakika içinde ölçer."
 
-#: dialogs/extractingprogressdialog.cpp:163
+#: dialogs/extractingprogressdialog.cpp:165
 #, kde-format
 msgid "Drive Does Not Read Accurately"
-msgstr ""
+msgstr "Sürücü Doğru Okuyamıyor"
 
-#: dialogs/extractingprogressdialog.cpp:164
+#: dialogs/extractingprogressdialog.cpp:166
 #, kde-format
 msgid "Rip Anyway"
-msgstr ""
+msgstr "Yine de Sesi Aktar"
 
-#: dialogs/extractingprogressdialog.cpp:174
+#: dialogs/extractingprogressdialog.cpp:176
 #, kde-format
 msgid "The following files already exist. Do you want to overwrite them?"
 msgstr ""
+"Aşağıdaki dosyalar hâlihazırda var. Üzerilerine yazmak istiyor musunuz?"
 
-#: dialogs/extractingprogressdialog.cpp:176
-#, fuzzy, kde-format
-#| msgid "Folder \"%1\" already exists."
+#: dialogs/extractingprogressdialog.cpp:178
+#, kde-format
 msgid "Files Already Exist"
-msgstr "“%1” klasörü hâlihazırda var."
+msgstr "Dosyalar Hâlihazırda Var"
 
 #. i18n: %1 is a folder, %2 and %3 are data sizes such as 1.2 GB
-#: dialogs/extractingprogressdialog.cpp:189
+#: dialogs/extractingprogressdialog.cpp:191
 #, kde-format
 msgid ""
 "The output folder %1 has %2 free, but the rip needs about %3. Start it "
 "anyway?"
 msgstr ""
+"%1 çıktı klasöründe %2 boş alan var; ancak sesi aktarma işlemi %3 kadar "
+"alana gereksinim duyuyor. Yine de başlatılsın mı?"
 
-#: dialogs/extractingprogressdialog.cpp:193
+#: dialogs/extractingprogressdialog.cpp:195
 #, kde-format
 msgid "Not Enough Disk Space"
-msgstr ""
+msgstr "Yetersiz Disk Alanı"
 
-#: dialogs/extractingprogressdialog.cpp:194
+#: dialogs/extractingprogressdialog.cpp:196
 #, kde-format
 msgid "Start Anyway"
-msgstr ""
+msgstr "Yine de Başlat"
 
-#: dialogs/extractingprogressdialog.cpp:277
-#, fuzzy, kde-format
-#| msgid "Do you really want to cancel extraction?"
-msgid "Do you really want to cancel the extraction?"
-msgstr "Aktarımı iptal etmeyi gerçekten istiyor musunuz?"
-
-#: dialogs/extractingprogressdialog.cpp:278
 #: dialogs/extractingprogressdialog.cpp:279
-#, fuzzy, kde-format
-#| msgid "Cancel extraction"
+#, kde-format
+msgid "Do you really want to cancel the extraction?"
+msgstr "Çıkarmayı iptal etmeyi gerçekten istiyor musunuz?"
+
+#: dialogs/extractingprogressdialog.cpp:280
+#: dialogs/extractingprogressdialog.cpp:281
+#, kde-format
 msgid "Cancel Extraction"
-msgstr "Aktarımı İptal Et"
+msgstr "Çıkarmayı İptal Et"
 
-#: dialogs/extractingprogressdialog.cpp:288
-#: dialogs/extractingprogressdialog.cpp:289
-#, fuzzy, kde-format
-#| msgid "Cancel"
+#: dialogs/extractingprogressdialog.cpp:290
+#: dialogs/extractingprogressdialog.cpp:291
+#, kde-format
 msgid "Canceling..."
-msgstr "İptal"
-
-#: dialogs/extractingprogressdialog.cpp:304
-#, fuzzy, kde-format
-#| msgid "Write single file"
-msgid "Whole CD as image file"
-msgstr "Tek dosyaya yaz"
+msgstr "İptal ediliyor…"
 
 #: dialogs/extractingprogressdialog.cpp:306
 #, kde-format
-msgid "Track %1 again in secure mode"
-msgstr ""
+msgid "Whole CD as image file"
+msgstr "Tüm CD’yi tek bir kalıp olarak"
 
 #: dialogs/extractingprogressdialog.cpp:308
-#, fuzzy, kde-format
-#| msgid "Track %1"
+#, kde-format
+msgid "Track %1 again in secure mode"
+msgstr "Parça %1, yeniden güvenli kipte"
+
+#: dialogs/extractingprogressdialog.cpp:310
+#, kde-format
 msgid "Track %1 of %2"
-msgstr "Parça %1"
+msgstr "Parça %1 / %2"
 
-#: dialogs/extractingprogressdialog.cpp:319
-#: dialogs/extractingprogressdialog.cpp:414
-#, fuzzy, kde-format
-#| msgid "SKIP (sector %1, time pos %2)"
+#: dialogs/extractingprogressdialog.cpp:321
+#: dialogs/extractingprogressdialog.cpp:416
+#, kde-format
 msgid "Sector %1 of %2"
-msgstr "ATLA (dilim %1, zaman konumu %2)"
-
-#: dialogs/extractingprogressdialog.cpp:320
-#: dialogs/extractingprogressdialog.cpp:415
-#, fuzzy, kde-format
-#| msgid "Skip read errors"
-msgid "%1 read error"
-msgid_plural "%1 read errors"
-msgstr[0] "Okuma hatalarını atla"
-msgstr[1] "Okuma hatalarını atla"
+msgstr "Dilim %1 / %2"
 
 #: dialogs/extractingprogressdialog.cpp:322
+#: dialogs/extractingprogressdialog.cpp:417
+#, kde-format
+msgid "%1 read error"
+msgid_plural "%1 read errors"
+msgstr[0] "%1 okuma hatası"
+msgstr[1] "%1 okuma hatası"
+
+#: dialogs/extractingprogressdialog.cpp:324
 #, kde-format
 msgctxt "sector, re-read, read errors"
 msgid "%1 · re-read %2 of %3 · %4"
-msgstr ""
+msgstr "%1 · %2 / %3 yeniden okunuyor · %4"
 
-#: dialogs/extractingprogressdialog.cpp:324
-#: dialogs/extractingprogressdialog.cpp:416
+#: dialogs/extractingprogressdialog.cpp:326
+#: dialogs/extractingprogressdialog.cpp:418
 #, kde-format
 msgctxt "sector, read errors"
 msgid "%1 · %2"
-msgstr ""
+msgstr "%1 · %2"
 
-#: dialogs/extractingprogressdialog.cpp:393
+#: dialogs/extractingprogressdialog.cpp:395
 #, kde-format
 msgid "Finishing..."
-msgstr ""
-
-#: dialogs/extractingprogressdialog.cpp:400
-#, kde-format
-msgctxt "caption before the percentage on the disc map"
-msgid "CD+G"
-msgstr ""
+msgstr "Bitiriliyor…"
 
 #: dialogs/extractingprogressdialog.cpp:402
 #, kde-format
-msgid "Differing sectors of the CD+G graphics again"
-msgstr ""
+msgctxt "caption before the percentage on the disc map"
+msgid "CD+G"
+msgstr "CD+G"
 
 #: dialogs/extractingprogressdialog.cpp:404
 #, kde-format
-msgid "CD+G graphics, pass %1 of 2"
-msgstr ""
+msgid "Differing sectors of the CD+G graphics again"
+msgstr "CD+G grafiklerinin dilimlerinin farkı yeniden alınıyor…"
 
-#: dialogs/extractingprogressdialog.cpp:459
-#, fuzzy, kde-format
-#| msgid "Ripping finished"
-msgid "Ripping canceled."
-msgstr "Dönüştürme tamamlandı"
+#: dialogs/extractingprogressdialog.cpp:406
+#, kde-format
+msgid "CD+G graphics, pass %1 of 2"
+msgstr "CD+G grafikleri, geçiş %1 / 2…"
 
 #: dialogs/extractingprogressdialog.cpp:461
-#, fuzzy, kde-format
-#| msgid "Ripping finished"
-msgid "Ripping failed."
-msgstr "Dönüştürme tamamlandı"
+#, kde-format
+msgid "Ripping canceled."
+msgstr "Sesi aktarma iptal edildi."
 
-#: dialogs/extractingprogressdialog.cpp:464
+#: dialogs/extractingprogressdialog.cpp:463
+#, kde-format
+msgid "Ripping failed."
+msgstr "Sesi aktarma başarısız oldu."
+
+#: dialogs/extractingprogressdialog.cpp:466
 #, kde-format
 msgid "%1 position could not be read reliably; the audio may contain errors."
 msgid_plural ""
@@ -851,101 +898,101 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: dialogs/extractingprogressdialog.cpp:469
+#: dialogs/extractingprogressdialog.cpp:471
 #, kde-format
 msgid "%1 track does not match the AccurateRip database."
 msgid_plural "%1 tracks do not match the AccurateRip database."
 msgstr[0] ""
 msgstr[1] ""
 
-#: dialogs/extractingprogressdialog.cpp:471
+#: dialogs/extractingprogressdialog.cpp:473
 #, kde-format
 msgid "%1 track does not match the CUETools database."
 msgid_plural "%1 tracks do not match the CUETools database."
 msgstr[0] ""
 msgstr[1] ""
 
-#: dialogs/extractingprogressdialog.cpp:492
-#: dialogs/extractingprogressdialog.cpp:580
+#: dialogs/extractingprogressdialog.cpp:494
+#: dialogs/extractingprogressdialog.cpp:582
 #, fuzzy, kde-format
 #| msgid "Cancel"
 msgid "Canceled"
 msgstr "İptal"
 
-#: dialogs/extractingprogressdialog.cpp:494
-#: dialogs/extractingprogressdialog.cpp:508
+#: dialogs/extractingprogressdialog.cpp:496
+#: dialogs/extractingprogressdialog.cpp:510
 #, kde-format
 msgid "Not performed"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:500
+#: dialogs/extractingprogressdialog.cpp:502
 #, kde-format
 msgid "%1 track extracted without read errors"
 msgid_plural "%1 tracks extracted without read errors"
 msgstr[0] ""
 msgstr[1] ""
 
-#: dialogs/extractingprogressdialog.cpp:502
+#: dialogs/extractingprogressdialog.cpp:504
 #, kde-format
 msgid "Extracted with %1 unreliable position"
 msgid_plural "Extracted with %1 unreliable positions"
 msgstr[0] ""
 msgstr[1] ""
 
-#: dialogs/extractingprogressdialog.cpp:503
+#: dialogs/extractingprogressdialog.cpp:505
 #, kde-format
 msgid "Extracted with warnings, see rip log"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:504
+#: dialogs/extractingprogressdialog.cpp:506
 #, fuzzy, kde-format
 #| msgid "Extracting finished."
 msgid "Extraction failed"
 msgstr "Aktarım tamamlandı."
 
-#: dialogs/extractingprogressdialog.cpp:508
-#: dialogs/extractingprogressdialog.cpp:684
+#: dialogs/extractingprogressdialog.cpp:510
+#: dialogs/extractingprogressdialog.cpp:686
 #, kde-format
 msgid "Not requested"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:510
+#: dialogs/extractingprogressdialog.cpp:512
 #, kde-format
 msgid "The repaired image could not be verified"
 msgstr ""
 
 #. i18n: AccurateRip and CTDB (CUETools database) are names of online databases
-#: dialogs/extractingprogressdialog.cpp:513
+#: dialogs/extractingprogressdialog.cpp:515
 #, kde-format
 msgid "%1 track confirmed by AccurateRip or CTDB"
 msgid_plural "%1 tracks confirmed by AccurateRip or CTDB"
 msgstr[0] ""
 msgstr[1] ""
 
-#: dialogs/extractingprogressdialog.cpp:517
+#: dialogs/extractingprogressdialog.cpp:519
 #, kde-format
 msgid "%2 of %1 track confirmed"
 msgid_plural "%2 of %1 tracks confirmed"
 msgstr[0] ""
 msgstr[1] ""
 
-#: dialogs/extractingprogressdialog.cpp:519
+#: dialogs/extractingprogressdialog.cpp:521
 #, kde-format
 msgid "Database mismatches detected"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:521
+#: dialogs/extractingprogressdialog.cpp:523
 #, fuzzy, kde-format
 #| msgid "CDD Lookup Failure"
 msgid "Database lookup failed"
 msgstr "CDD Arama Başarısız Oldu"
 
-#: dialogs/extractingprogressdialog.cpp:523
+#: dialogs/extractingprogressdialog.cpp:525
 #, kde-format
 msgid "Verification incomplete, see rip log"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:530
+#: dialogs/extractingprogressdialog.cpp:532
 #, kde-format
 msgid "%1 optional output task failed"
 msgid_plural "%1 optional output tasks failed"
@@ -953,79 +1000,78 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. i18n: %1 is the folder the audio files were written to
-#: dialogs/extractingprogressdialog.cpp:534
+#: dialogs/extractingprogressdialog.cpp:536
 #, fuzzy, kde-format
 #| msgid "Save %1"
 msgid "Saved to %1"
 msgstr "Kaydet %1"
 
-#: dialogs/extractingprogressdialog.cpp:535
+#: dialogs/extractingprogressdialog.cpp:537
 #, kde-format
 msgid "Audio saved, but some output operations failed, see rip log"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:536
+#: dialogs/extractingprogressdialog.cpp:538
 #, fuzzy, kde-format
 #| msgid "Output File"
 msgid "Audio output failed"
 msgstr "Çıktı Dosyası"
 
-#: dialogs/extractingprogressdialog.cpp:539
+#: dialogs/extractingprogressdialog.cpp:541
 #, kde-format
 msgid "External command running separately, result pending"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:553
-#, fuzzy, kde-format
-#| msgid "Show Rip Log…"
+#: dialogs/extractingprogressdialog.cpp:555
+#, kde-format
 msgid "Show Rip Log..."
-msgstr "Dönüştürme Günlüğünü Göster…"
+msgstr "Aktarma Günlüğünü Göster…"
 
-#: dialogs/extractingprogressdialog.cpp:558
+#: dialogs/extractingprogressdialog.cpp:560
 #, kde-format
 msgid "Open Folder"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:572
+#: dialogs/extractingprogressdialog.cpp:574
 #, fuzzy, kde-format
 #| msgid "Finished!"
 msgid "Finished"
 msgstr "Tamamlandı!"
 
-#: dialogs/extractingprogressdialog.cpp:576
+#: dialogs/extractingprogressdialog.cpp:578
 #, kde-format
 msgid "Finished with warnings"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:584
+#: dialogs/extractingprogressdialog.cpp:586
 #, fuzzy, kde-format
 #| msgid "Failed!"
 msgid "Failed"
 msgstr "Başarısız!"
 
 #. i18n: %1 is what is being read, %2 the read speed as a multiple of the normal playback speed of a CD
-#: dialogs/extractingprogressdialog.cpp:677
+#: dialogs/extractingprogressdialog.cpp:679
 #, kde-format
 msgctxt "what is read, read speed"
 msgid "%1 · %2×"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:688
+#: dialogs/extractingprogressdialog.cpp:690
 #, kde-format
 msgid "Waiting for the first track"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:693
+#: dialogs/extractingprogressdialog.cpp:695
 #, kde-format
 msgid "%2 of %1 track confirmed so far"
 msgid_plural "%2 of %1 tracks confirmed so far"
 msgstr[0] ""
 msgstr[1] ""
 
-#: dialogs/extractingprogressdialog.cpp:745
+#: dialogs/extractingprogressdialog.cpp:747
 #, kde-format
 msgid "Ripping log"
-msgstr "Günlük dönüştürülüyor"
+msgstr "Günlük aktarılıyor…"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, details_button)
 #: dialogs/extractingprogresswidgetUI.ui:33
@@ -1077,8 +1123,15 @@ msgstr ""
 msgid "Select Album Information"
 msgstr "Aygıt Bilgisi"
 
+#. i18n: %1 is where the candidate comes from (MusicBrainz, gnudb, CD-Text), %2 describes the candidate
+#: dialogs/metadatacandidatedialog.cpp:29
+#, kde-format
+msgctxt "metadata source: candidate"
+msgid "%1: %2"
+msgstr ""
+
 #. i18n: %1 is a number from 0 to 100; write the percent sign as usual in your language
-#: dialogs/metadatacandidatedialog.cpp:31
+#: dialogs/metadatacandidatedialog.cpp:32
 #, kde-format
 msgid "Match quality: %1%"
 msgstr ""
@@ -1129,13 +1182,7 @@ msgstr "Ad/Şema:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_mcn_isrc)
 #: dialogs/profiledatacuewidgetUI.ui:41
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>Write Media Catalog Number (MCN) and International "
-#| "Standard Recording Codes (ISRC, ISO 3901) of the tracks into the cue "
-#| "sheet (if your drive have the capability).</p><p>Depending in your drive "
-#| "it could take a few seconds at the end of your ripping process to fetch "
-#| "those numbers and codes.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>Write Media Catalog Number (MCN) and International "
 "Standard Recording Codes (ISRC, ISO 3901) of the tracks into the cue sheet "
@@ -1144,9 +1191,8 @@ msgid ""
 msgstr ""
 "<html><head/><body><p>Parçaların Ortam Katalog Numarasını (MCN) ve "
 "Uluslararası Standart Kayıt Kodlarını (ISRC, ISO 3901) ses çizelgesine yazın "
-"(eğer sürücünüz bu özelliğe sahipse).</p><p>Sürücünüze bağlı olarak, "
-"kopyalama işleminizin sonunda bu numaraları ve kodları getirmek birkaç "
-"saniye sürebilir.</p></body></html>"
+"(eğer sürücünüz bu özelliğe sahipse).</p><p>Sürücünüze bağlı olarak, aktarma "
+"işleminizin sonunda birkaç saniye sürebilir.</p></body></html>"
 
 #. i18n: MCN: media catalog number (the barcode of the disc); ISRC: International Standard Recording Code
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_mcn_isrc)
@@ -1643,13 +1689,12 @@ msgstr ""
 #: mainwindow.cpp:347
 #, kde-format
 msgid "Rip..."
-msgstr "Dönüştür…"
+msgstr "Aktar…"
 
 #: mainwindow.cpp:354
-#, fuzzy, kde-format
-#| msgid "Rip..."
+#, kde-format
 msgid "Check Rip..."
-msgstr "Dönüştür…"
+msgstr "Aktarmayı Denetle…"
 
 #: mainwindow.cpp:356
 #, kde-format
@@ -1862,122 +1907,130 @@ msgstr ""
 msgid "Autofill artists"
 msgstr "Sanatçıları otomatik doldur"
 
-#: mainwindow.cpp:808
+#. i18n: %1 is the name of the drive, %2 its device; shown only when two drives of the same model are attached
+#: mainwindow.cpp:806
+#, fuzzy, kde-format
+#| msgid "Copy"
+msgctxt "@item:inlistbox drive name (device)"
+msgid "%1 (%2)"
+msgstr "Kopyala"
+
+#: mainwindow.cpp:809
 #, kde-format
 msgctxt "@item:inlistbox drive and its disc"
 msgid "%1 – audio CD"
 msgstr ""
 
-#: mainwindow.cpp:811
+#: mainwindow.cpp:812
 #, kde-format
 msgctxt "@item:inlistbox drive and its disc"
 msgid "%1 – no audio CD"
 msgstr ""
 
-#: mainwindow.cpp:814
+#: mainwindow.cpp:815
 #, kde-format
 msgctxt "@item:inlistbox drive and its disc"
 msgid "%1 – no disc"
 msgstr ""
 
-#: mainwindow.cpp:820 mainwindow.cpp:926 widgets/devicewidget.cpp:415
+#: mainwindow.cpp:821 mainwindow.cpp:927 widgets/devicewidget.cpp:418
 #, fuzzy, kde-format
 #| msgid "No cover found."
 msgid "No optical drive found"
 msgstr "Kapak bulunamadı."
 
-#: mainwindow.cpp:926
+#: mainwindow.cpp:927
 #, kde-format
 msgid "Connect a CD drive or switch it on."
 msgstr ""
 
-#: mainwindow.cpp:929
+#: mainwindow.cpp:930
 #, kde-format
 msgid "No disc in %1"
 msgstr ""
 
-#: mainwindow.cpp:929
+#: mainwindow.cpp:930
 #, kde-format
 msgid "Insert an audio CD to rip it."
 msgstr ""
 
-#: mainwindow.cpp:933
+#: mainwindow.cpp:934
 #, fuzzy, kde-format
 #| msgid "No audio CD detected"
 msgid "No audio CD in %1"
 msgstr "Algılanan ses CD’si yok"
 
-#: mainwindow.cpp:934
+#: mainwindow.cpp:935
 #, kde-format
 msgid "The disc in this drive has no audio tracks."
 msgstr ""
 
-#: mainwindow.cpp:938
+#: mainwindow.cpp:939
 #, kde-format
 msgid "Reading the CD…"
 msgstr ""
 
-#: mainwindow.cpp:944
+#: mainwindow.cpp:945
 #, kde-format
 msgid "The CD in %1 cannot be read"
 msgstr ""
 
-#: mainwindow.cpp:1031
+#: mainwindow.cpp:1032
 #, kde-format
 msgid ""
 "gnudb requires an email address with every request. Please enter one in the "
 "settings."
 msgstr ""
 
-#: mainwindow.cpp:1032 mainwindow.cpp:1052 mainwindow.cpp:1054
+#: mainwindow.cpp:1033 mainwindow.cpp:1053 mainwindow.cpp:1055
 #, fuzzy, kde-format
 #| msgid "&Metadata"
 msgid "Metadata Lookup"
 msgstr "Ü&st Veri"
 
-#: mainwindow.cpp:1052
+#: mainwindow.cpp:1053
 #, kde-format
 msgid "The metadata lookup failed."
 msgstr ""
 
-#: mainwindow.cpp:1054
+#: mainwindow.cpp:1055
 #, kde-format
 msgid "No metadata found for this disc."
 msgstr ""
 
-#: mainwindow.cpp:1102
+#: mainwindow.cpp:1103
 #, kde-format
 msgid ""
 "Cover Art Archive: the cover chosen for all releases of “%1”; this release "
 "has none of its own."
 msgstr ""
 
-#: mainwindow.cpp:1103
+#: mainwindow.cpp:1104
 #, kde-format
 msgid "Cover Art Archive: front cover of the release “%1”."
 msgstr ""
 
 #. i18n: %1 is the name of a metadata service, e.g. MusicBrainz
-#: mainwindow.cpp:1110
+#: mainwindow.cpp:1111
 #, kde-format
 msgid "%1 offers no cover for this album."
 msgstr ""
 
-#: mainwindow.cpp:1111
+#: mainwindow.cpp:1112
 #, kde-format
 msgid ""
 "Only the release group has a cover, and its use is turned off in the "
 "settings."
 msgstr ""
 
-#: mainwindow.cpp:1187
+#: mainwindow.cpp:1188
 #, fuzzy, kde-format
 #| msgid "No cover found."
 msgid "No cover was found for “%1”."
 msgstr "Kapak bulunamadı."
 
 #. i18n: %1 is one sentence or more naming the missing plugins
-#: mainwindow.cpp:1299
+#: mainwindow.cpp:1300
 #, kde-format
 msgid "Profiles that need a missing encoder plugin are disabled. %1"
 msgstr ""
@@ -2705,59 +2758,59 @@ msgstr ""
 msgid "Embed cover in music file"
 msgstr "Kapağı müzik dosyasına göm"
 
-#: widgets/cddaheaderwidget.cpp:201 widgets/cddaheaderwidget.cpp:281
+#: widgets/cddaheaderwidget.cpp:202 widgets/cddaheaderwidget.cpp:282
 #, kde-format
 msgid "Unknown Album"
 msgstr ""
 
-#: widgets/cddaheaderwidget.cpp:204 widgets/cddaheaderwidget.cpp:282
+#: widgets/cddaheaderwidget.cpp:205 widgets/cddaheaderwidget.cpp:283
 #, fuzzy, kde-format
 #| msgid "Track Artist"
 msgid "Unknown Artist"
 msgstr "Parça Sanatçısı"
 
-#: widgets/cddaheaderwidget.cpp:250 widgets/cddaheaderwidget.cpp:277
+#: widgets/cddaheaderwidget.cpp:251 widgets/cddaheaderwidget.cpp:278
 #, kde-format
 msgid "No audio CD detected"
 msgstr "Algılanan ses CD’si yok"
 
 #. i18n: CD term: the treble was raised at mastering; a short badge in capital letters
-#: widgets/cddaheaderwidget.cpp:263
+#: widgets/cddaheaderwidget.cpp:264
 #, kde-format
 msgctxt "badge in the disc header"
 msgid "PRE-EMPHASIS"
 msgstr ""
 
-#: widgets/cddaheaderwidget.cpp:283
+#: widgets/cddaheaderwidget.cpp:284
 #, kde-format
 msgctxt "accessible name of the disc header: album, artist"
 msgid "%1 by %2"
 msgstr ""
 
-#: widgets/cddaheaderwidget.cpp:291
+#: widgets/cddaheaderwidget.cpp:292
 #, fuzzy, kde-format
 #| msgid "No cover found."
 msgid "No cover"
 msgstr "Kapak bulunamadı."
 
-#: widgets/cddaheaderwidget.cpp:291
+#: widgets/cddaheaderwidget.cpp:292
 #, kde-format
 msgid "With cover"
 msgstr ""
 
-#: widgets/cddaheaderwidget.cpp:304
+#: widgets/cddaheaderwidget.cpp:305
 #, kde-format
 msgctxt "disc number in the disc header"
 msgid "Disc %1 of %2"
 msgstr ""
 
-#: widgets/cddaheaderwidget.cpp:306
+#: widgets/cddaheaderwidget.cpp:307
 #, kde-format
 msgctxt "disc number in the disc header"
 msgid "Disc %1"
 msgstr ""
 
-#: widgets/cddaheaderwidget.cpp:318
+#: widgets/cddaheaderwidget.cpp:319
 #, fuzzy, kde-format
 #| msgid "Track"
 msgid "%1 track"
@@ -3033,6 +3086,11 @@ msgid ""
 "with it are not usable: secure mode reports almost every sector as "
 "suspicious, fast mode delivers shifted audio. Please use another drive."
 msgstr ""
+"Bu sürücü doğru bir şekilde okumuyor (“hatasız akış ”yok): Diskteki her "
+"atlamadan sonra okumaları kapalıdır ve Audex bunu telafi edemez. Ortaya "
+"çıkan aktarmalar kullanılamaz: Güvenli kip hemen hemen her sektörü şüpheli "
+"olarak bildirecektir; hızlı kip ise sesin değişmesini sağlar. Lütfen başka "
+"bir sürücü kullanın."
 
 #: widgets/devicewidget.cpp:157
 #, kde-format
@@ -3053,8 +3111,8 @@ msgstr[1] ""
 #, kde-format
 msgid "No accurate stream, %1 sample off"
 msgid_plural "No accurate stream, %1 samples off"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Hatasız akış yok, %1 örnek doğru değil"
+msgstr[1] "Hatasız akış yok, %1 örnek doğru değil"
 
 #. i18n: %1 is how many reads far away on the disc empty the audio cache of the drive
 #: widgets/devicewidget.cpp:171
@@ -3103,10 +3161,9 @@ msgstr ""
 
 #. i18n: the drive cannot read into the lead-in or the lead-out
 #: widgets/devicewidget.cpp:189
-#, fuzzy, kde-format
-#| msgid "Cannot open file"
+#, kde-format
 msgid "Cannot overread"
-msgstr "Dosya açılamıyor"
+msgstr "Fazladan okunamıyor"
 
 #: widgets/devicewidget.cpp:191
 #, kde-format
@@ -3174,7 +3231,7 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, pushButton_fetchOffset)
-#: widgets/devicewidget.cpp:311 widgets/devicewidget.cpp:336
+#: widgets/devicewidget.cpp:311 widgets/devicewidget.cpp:339
 #: widgets/devicewidgetUI.ui:249
 #, kde-format
 msgid "Fetch from AccurateRip"
@@ -3188,20 +3245,24 @@ msgid ""
 "similar model name via the link below and enter the offset manually."
 msgstr ""
 
-#. i18n: %1 is the drive model, %2 a number of samples with sign, e.g. +6
+#. i18n: %1 is a number of samples, possibly negative, %2 the drive model
 #: widgets/devicewidget.cpp:329
 #, kde-format
 msgid ""
-"The read offset of \"%1\" is %2 samples (AccurateRip drive database). The "
+"The read offset of \"%2\" is %1 sample (AccurateRip drive database). The "
 "value has been entered."
-msgstr ""
+msgid_plural ""
+"The read offset of \"%2\" is %1 samples (AccurateRip drive database). The "
+"value has been entered."
+msgstr[0] ""
+msgstr[1] ""
 
-#: widgets/devicewidget.cpp:340
+#: widgets/devicewidget.cpp:343
 #, kde-format
 msgid "Could not fetch the AccurateRip drive database: %1"
 msgstr ""
 
-#: widgets/devicewidget.cpp:449
+#: widgets/devicewidget.cpp:452
 #, kde-format
 msgid "Insert an audio CD into this drive first."
 msgstr ""
@@ -3227,6 +3288,11 @@ msgid ""
 "cache, C2 error pointers, overread, Q sub-channel and, on request, the read "
 "offset. The settings below are filled in from the result.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Sürücüdeki CD’nin birkaç kısa bölümünü okur ve "
+"sürücünün nasıl davrandığını ölçer: Okuma komutu boyutu, hatasız akış, ses "
+"ön belleği, C2 hata işaretçileri, fazladan okuma, Q alt kanalı ve istek "
+"üzerine okuma ofseti. Aşağıdaki ayarlar sonuçtan doldurulur.</p></body></"
+"html>"
 
 #. i18n: ectx: property (text), widget (QPushButton, pushButton_assistant)
 #: widgets/devicewidgetUI.ui:69
@@ -3292,24 +3358,22 @@ msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_overread)
 #: widgets/devicewidgetUI.ui:150
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>Specify the maximum number of retry attempts when a "
-#| "faulty sector is encountered.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>Try to read into the lead-in and lead-out areas. Only "
 "useful with a matching sample shift; most drives cannot overread.</p></"
 "body></html>"
 msgstr ""
-"<html><head/><body><p>Hatalı bir dilim algılandığında yapılacak en çok "
-"yeniden deneme sayısını belirtin.</p></body></html>"
+"<html><head/><body><p>Giriş ve çıkış alanlarını okumaya çalışın. Yalnızca "
+"eşleşen örnek kaydırmada kullanışlıdır; çoğu sürücü fazladan okuyamaz.</p></"
+"body></html>"
 
 #. i18n: lead-in, lead-out: CD terms for the areas before the first and after the last track
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_overread)
 #: widgets/devicewidgetUI.ui:153
 #, kde-format
 msgid "Overread into lead-in and lead-out"
-msgstr ""
+msgstr "Giriş ve çıkış alanlarını fazladan oku"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_retries)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, spinBox_retriesOnReadError)
@@ -3742,11 +3806,9 @@ msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_ripping)
 #: widgets/generalsettingswidgetUI.ui:307
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Audio ripping application"
+#, kde-format
 msgid "Ripping and verification"
-msgstr "Ses aktarma uygulaması"
+msgstr "Aktarma ve Doğrulama"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_detectGaps)
 #: widgets/generalsettingswidgetUI.ui:313

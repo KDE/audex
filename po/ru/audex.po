@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ru\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:01+0000\n"
-"PO-Revision-Date: 2026-10-22 05:43+0200\n"
+"POT-Creation-Date: 2026-12-11 01:04+0000\n"
+"PO-Revision-Date: 2026-12-10 08:00+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -38,8 +38,7 @@ msgstr "&Метаданные"
 
 #. i18n: ectx: Menu (fetch)
 #: audexui.rc:17
-#, fuzzy, kde-format
-#| msgid "Fetch"
+#, kde-format
 msgctxt "@title:menu"
 msgid "Fetch"
 msgstr "Получить"
@@ -68,11 +67,13 @@ msgid ""
 "No genre list found: genres.json is not installed, or not where Audex looks "
 "for its data. Type the genre."
 msgstr ""
+"Список жанров не найден: файл genres.json не установлен или лежит не там, "
+"где Audex ищет свои данные. Введите жанр вручную."
 
 #: dialogs/cddaheaderdatadialog.cpp:69
 #, kde-format
 msgid "Not checked: the HDCD detection is turned off or has not finished yet."
-msgstr ""
+msgstr "Не проверено: обнаружение HDCD отключено или ещё не завершено."
 
 #: dialogs/cddaheaderdatadialog.cpp:71 widgets/cddaheaderwidget.cpp:739
 #, kde-format
@@ -80,16 +81,18 @@ msgid ""
 "HDCD encoded disc. The bit-perfect rip preserves all HDCD information; see "
 "the README for decoding with FFmpeg."
 msgstr ""
+"Диск закодирован в HDCD. Побитово точная копия сохраняет все данные HDCD; о "
+"декодировании с помощью FFmpeg см. README."
 
 #: dialogs/cddaheaderdatadialog.cpp:73
 #, kde-format
 msgid "No HDCD encoding found on this disc."
-msgstr ""
+msgstr "Кодирование HDCD на этом диске не обнаружено."
 
 #: dialogs/cddaheaderdatadialog.cpp:84
 #, kde-format
 msgid "No track is flagged with pre-emphasis."
-msgstr ""
+msgstr "Ни одна дорожка не помечена флагом предыскажения."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_various)
 #: dialogs/cddaheaderdatawidgetUI.ui:21
@@ -108,14 +111,14 @@ msgstr "Несколько компакт-дисков"
 #: dialogs/cddaheaderdatawidgetUI.ui:37
 #, kde-format
 msgid "HDCD"
-msgstr ""
+msgstr "HDCD"
 
 #. i18n: CD term: the treble was raised at mastering and has to be lowered for playback
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_preemphasis)
 #: dialogs/cddaheaderdatawidgetUI.ui:44
 #, kde-format
 msgid "Pre-emphasis"
-msgstr ""
+msgstr "Предыскажение"
 
 #. i18n: ectx: property (text), widget (QLabel, label_artist)
 #: dialogs/cddaheaderdatawidgetUI.ui:59
@@ -175,52 +178,51 @@ msgstr "Идентификатор диска в CDDB:"
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Front"
-msgstr ""
+msgstr "Лицевая сторона"
 
 #: dialogs/coverchooserdialog.cpp:38
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Back"
-msgstr ""
+msgstr "Оборотная сторона"
 
 #: dialogs/coverchooserdialog.cpp:40
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Booklet"
-msgstr ""
+msgstr "Буклет"
 
 #. i18n: the disc itself
 #: dialogs/coverchooserdialog.cpp:43
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Medium"
-msgstr ""
+msgstr "Диск"
 
 #. i18n: the inlay behind the disc in a jewel case
 #: dialogs/coverchooserdialog.cpp:46
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Tray"
-msgstr ""
+msgstr "Вкладыш"
 
 #. i18n: the paper strip around Japanese releases
 #: dialogs/coverchooserdialog.cpp:49
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Obi"
-msgstr ""
+msgstr "Оби"
 
 #. i18n: the narrow side of the case
 #: dialogs/coverchooserdialog.cpp:52
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Spine"
-msgstr ""
+msgstr "Корешок"
 
 #. i18n: the image for a single track
 #: dialogs/coverchooserdialog.cpp:55
-#, fuzzy, kde-format
-#| msgid "Track"
+#, kde-format
 msgctxt "@item cover art type"
 msgid "Track"
 msgstr "Дорожка"
@@ -230,77 +232,76 @@ msgstr "Дорожка"
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Liner"
-msgstr ""
+msgstr "Внутренний конверт"
 
 #: dialogs/coverchooserdialog.cpp:60
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Sticker"
-msgstr ""
+msgstr "Наклейка"
 
 #: dialogs/coverchooserdialog.cpp:62
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Poster"
-msgstr ""
+msgstr "Плакат"
 
 #. i18n: the inscription in the inner ring of the disc
 #: dialogs/coverchooserdialog.cpp:65
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Matrix/Runout"
-msgstr ""
+msgstr "Матрица"
 
 #: dialogs/coverchooserdialog.cpp:67
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Top"
-msgstr ""
+msgstr "Верх"
 
 #: dialogs/coverchooserdialog.cpp:69
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Bottom"
-msgstr ""
+msgstr "Низ"
 
 #. i18n: a panel of a fold-out package such as a digipak
 #: dialogs/coverchooserdialog.cpp:72
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Panel"
-msgstr ""
+msgstr "Разворот"
 
 #. i18n: a scan with a watermark
 #: dialogs/coverchooserdialog.cpp:75
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Watermark"
-msgstr ""
+msgstr "Водяной знак"
 
 #. i18n: a scan that has not been edited
 #: dialogs/coverchooserdialog.cpp:78
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Raw/Unedited"
-msgstr ""
+msgstr "Необработанный"
 
 #: dialogs/coverchooserdialog.cpp:80
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Other"
-msgstr ""
+msgstr "Другое"
 
 #: dialogs/coverchooserdialog.cpp:89
 #, kde-format
 msgctxt "@item separator in a list of cover art types"
 msgid ", "
-msgstr ""
+msgstr ", "
 
 #: dialogs/coverchooserdialog.cpp:141
-#, fuzzy, kde-format
-#| msgid "Remove Cover"
+#, kde-format
 msgid "Choose Cover"
-msgstr "Удалить обложку"
+msgstr "Выбор обложки"
 
 #: dialogs/coverchooserdialog.cpp:162
 #, kde-format
@@ -309,148 +310,156 @@ msgid ""
 "a>, for this release and, marked as such, for the release chosen for all "
 "releases of the album."
 msgstr ""
+"Изображения из <a href=\"https://coverartarchive.org/\">Cover Art Archive</"
+"a> для этого выпуска, а также (с соответствующей пометкой) для выпуска, "
+"выбранного для всех выпусков альбома."
 
 #: dialogs/coverchooserdialog.cpp:169
-#, fuzzy, kde-format
-#| msgid "Save Cover"
+#, kde-format
 msgid "Use Cover"
-msgstr "Сохранить обложку"
+msgstr "Использовать обложку"
+
+#. i18n: %1 is the artist, %2 the album
+#: dialogs/coverchooserdialog.cpp:188 dialogs/extractingprogressdialog.cpp:76
+#, fuzzy, kde-format
+#| msgctxt "@item:inlistbox drive and its disc"
+#| msgid "%1 – no disc"
+msgctxt "artist – album"
+msgid "%1 – %2"
+msgstr "%1 – нет диска"
 
 #. i18n: a cover image without a type
-#: dialogs/coverchooserdialog.cpp:222
+#: dialogs/coverchooserdialog.cpp:223
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Image"
-msgstr ""
+msgstr "Изображение"
 
-#: dialogs/coverchooserdialog.cpp:224
+#: dialogs/coverchooserdialog.cpp:225
 #, kde-format
 msgid "(other release)"
-msgstr ""
+msgstr "(другой выпуск)"
 
-#: dialogs/coverchooserdialog.cpp:230
+#: dialogs/coverchooserdialog.cpp:231
 #, kde-format
 msgid "From the release chosen for all releases of this album."
-msgstr ""
+msgstr "Из выпуска, выбранного для всех выпусков этого альбома."
 
-#: dialogs/coverchooserdialog.cpp:230
+#: dialogs/coverchooserdialog.cpp:231
 #, kde-format
 msgid "From this release."
-msgstr ""
+msgstr "Из этого выпуска."
 
-#: dialogs/coverchooserdialog.cpp:247
+#: dialogs/coverchooserdialog.cpp:248
 #, kde-format
 msgid "The image is no longer available."
-msgstr ""
+msgstr "Изображение больше недоступно."
 
-#: dialogs/coverchooserdialog.cpp:289
+#: dialogs/coverchooserdialog.cpp:290
 #, kde-format
 msgid "Downloading the cover..."
-msgstr ""
+msgstr "Загрузка обложки..."
 
-#: dialogs/coverchooserdialog.cpp:291
+#: dialogs/coverchooserdialog.cpp:292
 #, kde-format
 msgid "Looking up the covers at the Cover Art Archive..."
-msgstr ""
+msgstr "Поиск обложек в Cover Art Archive..."
 
-#: dialogs/coverchooserdialog.cpp:293
+#: dialogs/coverchooserdialog.cpp:294
 #, kde-format
 msgid "The Cover Art Archive has no covers for this album."
-msgstr ""
+msgstr "В Cover Art Archive нет обложек для этого альбома."
 
-#: dialogs/coverchooserdialog.cpp:295
+#: dialogs/coverchooserdialog.cpp:296
 #, kde-format
 msgid "One image. Pick it to use it as the cover."
 msgid_plural "%1 images. Pick one to use it as the cover."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-
-#: dialogs/coverchooserdialog.cpp:305
-#, kde-format
-msgid "Cover Art Archive: image of another release of “%1”."
-msgstr ""
+msgstr[0] "%1 изображение. Выберите одно, чтобы использовать его как обложку."
+msgstr[1] "%1 изображения. Выберите одно, чтобы использовать его как обложку."
+msgstr[2] "%1 изображений. Выберите одно, чтобы использовать его как обложку."
+msgstr[3] "Одно изображение. Выберите его, чтобы использовать как обложку."
 
 #: dialogs/coverchooserdialog.cpp:306
 #, kde-format
+msgid "Cover Art Archive: image of another release of “%1”."
+msgstr "Cover Art Archive: изображение другого выпуска «%1»."
+
+#: dialogs/coverchooserdialog.cpp:307
+#, kde-format
 msgid "Cover Art Archive: image of the release “%1”."
-msgstr ""
+msgstr "Cover Art Archive: изображение выпуска «%1»."
 
 #. i18n: %2 is the list of image types, e.g. "Front, Booklet"
-#: dialogs/coverchooserdialog.cpp:310
+#: dialogs/coverchooserdialog.cpp:311
 #, kde-format
 msgid "Cover Art Archive: image of another release of “%1” (%2)."
-msgstr ""
+msgstr "Cover Art Archive: изображение другого выпуска «%1» (%2)."
 
 #. i18n: %2 is the list of image types, e.g. "Front, Booklet"
-#: dialogs/coverchooserdialog.cpp:312
+#: dialogs/coverchooserdialog.cpp:313
 #, kde-format
 msgid "Cover Art Archive: image of the release “%1” (%2)."
-msgstr ""
+msgstr "Cover Art Archive: изображение выпуска «%1» (%2)."
 
 #. i18n: how many sectors the drive delivers per read command
 #: dialogs/driveassistantdialog.cpp:34
 #, kde-format
 msgid "Read command size"
-msgstr ""
+msgstr "Размер команды чтения"
 
 #. i18n: a cache in the drive that holds audio it has read; secure re-reads have to bypass it
 #: dialogs/driveassistantdialog.cpp:37
-#, fuzzy, kde-format
-#| msgid "Audio Disc"
+#, kde-format
 msgid "Audio cache"
-msgstr "Аудиодиск"
+msgstr "Кэш привода"
 
 #. i18n: accurate stream: CD drive term, the drive delivers the same audio at the same position after a seek
 #: dialogs/driveassistantdialog.cpp:40 widgets/devicewidget.cpp:166
 #, kde-format
 msgid "Accurate stream"
-msgstr ""
+msgstr "Точный поток (Accurate Stream)"
 
 #. i18n: C2 error pointers: CD drive term, flags the drive sets for bytes it could not correct
 #: dialogs/driveassistantdialog.cpp:43
 #, kde-format
 msgid "C2 error pointers"
-msgstr ""
+msgstr "Указатели ошибок C2"
 
 #. i18n: reading into the lead-in or lead-out, the areas before the first and after the last track
 #: dialogs/driveassistantdialog.cpp:46
 #, kde-format
 msgid "Overread"
-msgstr ""
+msgstr "Чтение вводной и выводной областей"
 
 #. i18n: CD term: the sub-channel that carries positions, pregaps and ISRCs
 #: dialogs/driveassistantdialog.cpp:49
 #, kde-format
 msgid "Q sub-channel"
-msgstr ""
+msgstr "Субканал Q"
 
 #. i18n: read offset: the shift, in samples, by which a drive model delivers the audio too early or too late
 #. i18n: read offset: the shift, in samples, by which a drive model delivers the audio too early or too late
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_offset)
 #: dialogs/driveassistantdialog.cpp:52 widgets/devicewidgetUI.ui:199
-#, fuzzy, kde-format
-#| msgid "Sample offset"
+#, kde-format
 msgid "Read offset"
-msgstr "Смещение отсчёта"
+msgstr "Смещение чтения"
 
 #. i18n: CD term: the sub-channels R to W, which carry the CD+G graphics
 #: dialogs/driveassistantdialog.cpp:55
 #, kde-format
 msgid "R-W sub-channel (CD+G)"
-msgstr ""
+msgstr "Субканалы R-W (CD+G)"
 
 #: dialogs/driveassistantdialog.cpp:78
-#, fuzzy, kde-format
-#| msgid "Drive tray open"
+#, kde-format
 msgid "Drive Assistant"
-msgstr "Лоток привода открыт"
+msgstr "Мастер настройки привода"
 
-#: dialogs/driveassistantdialog.cpp:87 dialogs/driveassistantdialog.cpp:261
+#: dialogs/driveassistantdialog.cpp:87 dialogs/driveassistantdialog.cpp:262
 #, kde-format
 msgid "Start Test"
-msgstr ""
+msgstr "Начать тест"
 
 #: dialogs/driveassistantdialog.cpp:90
 #, kde-format
@@ -458,126 +467,144 @@ msgid ""
 "Stores the results for this drive and fills in the settings that follow from "
 "them."
 msgstr ""
+"Сохранить результаты для этого привода и заполнить вытекающие из них "
+"параметры."
 
 #. i18n: %1 is the name of the drive
 #: dialogs/driveassistantdialog.cpp:100
 #, kde-format
 msgid "Drive: %1"
-msgstr ""
+msgstr "Привод: %1"
 
 #: dialogs/driveassistantdialog.cpp:101
 #, kde-format
 msgid "Check"
-msgstr ""
+msgstr "Проверка"
 
 #: dialogs/driveassistantdialog.cpp:101
 #, kde-format
 msgid "Result"
-msgstr ""
+msgstr "Результат"
 
 #: dialogs/driveassistantdialog.cpp:135
-#, fuzzy, kde-format
-#| msgid "Start ripping whole cd..."
+#, kde-format
 msgid "Stopping the test..."
-msgstr "Начало копирования всего диска…"
+msgstr "Остановка теста..."
 
 #: dialogs/driveassistantdialog.cpp:181
 #, kde-format
 msgid "The disc in the drive has no audio tracks."
-msgstr ""
+msgstr "На диске в приводе нет звуковых дорожек."
 
 #: dialogs/driveassistantdialog.cpp:199
 #, kde-format
 msgid "not measured: this disc is not in the AccurateRip database"
-msgstr ""
+msgstr "не измерено: этого диска нет в базе данных AccurateRip"
 
 #: dialogs/driveassistantdialog.cpp:200
 #, kde-format
 msgctxt "@info %1 is the reason"
 msgid "not measured: %1"
-msgstr ""
+msgstr "не измерено: %1"
 
 #: dialogs/driveassistantdialog.cpp:208
 #, kde-format
 msgid "%1 sample"
 msgid_plural "%1 samples"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%1 сэмпл"
+msgstr[1] "%1 сэмпла"
+msgstr[2] "%1 сэмплов"
+msgstr[3] "%1 сэмпл"
 
 #: dialogs/driveassistantdialog.cpp:208
 #, kde-format
 msgid "not measured"
-msgstr ""
+msgstr "не измерено"
 
 #. i18n: %1 is the name of a check, e.g. Audio cache
 #: dialogs/driveassistantdialog.cpp:232
 #, kde-format
 msgid "Measuring: %1..."
-msgstr ""
+msgstr "Измерение: %1..."
 
 #: dialogs/driveassistantdialog.cpp:236
 #, kde-format
 msgid "running..."
+msgstr "выполняется..."
+
+#. i18n: %1 is the name of a drive check, %2 its result
+#: dialogs/driveassistantdialog.cpp:249
+#, kde-format
+msgctxt "drive check: result"
+msgid "%1: %2"
 msgstr ""
 
-#: dialogs/driveassistantdialog.cpp:255
+#: dialogs/driveassistantdialog.cpp:256
 #, kde-format
 msgid "Finishing the test and releasing the drive..."
-msgstr ""
+msgstr "Завершение теста и освобождение привода..."
 
-#: dialogs/driveassistantdialog.cpp:261
+#: dialogs/driveassistantdialog.cpp:262
 #, kde-format
 msgid "Stop"
-msgstr ""
+msgstr "Остановить"
 
-#: dialogs/driveassistantdialog.cpp:267
+#: dialogs/driveassistantdialog.cpp:268
 #, kde-format
 msgid "Measuring..."
-msgstr ""
+msgstr "Измерение..."
 
-#: dialogs/driveassistantdialog.cpp:277
+#: dialogs/driveassistantdialog.cpp:278
 #, kde-format
 msgid "The drive could not be tested: %1"
-msgstr ""
+msgstr "Не удалось протестировать привод: %1"
 
-#: dialogs/driveassistantdialog.cpp:281
+#: dialogs/driveassistantdialog.cpp:282
 #, kde-format
 msgid "Stopped. Nothing has been changed."
-msgstr ""
+msgstr "Остановлено. Ничего не изменено."
 
-#: dialogs/driveassistantdialog.cpp:289
+#: dialogs/driveassistantdialog.cpp:290
 #, kde-format
 msgid ""
 "The drive stopped answering after a command timed out. Switch it off and on "
 "again (a USB drive: unplug it) before using it. Apply stores what was "
 "measured."
 msgstr ""
+"Привод перестал отвечать после истечения времени ожидания команды. Прежде "
+"чем пользоваться им, выключите и снова включите его (USB-привод — отключите "
+"от компьютера). Кнопка «Применить» сохранит то, что успело измериться."
 
-#: dialogs/driveassistantdialog.cpp:291
+#: dialogs/driveassistantdialog.cpp:292
 #, kde-format
 msgid ""
 "The drive stopped answering during the check \"%1\". Switch it off and on "
 "again (a USB drive: unplug it) before using it. Apply stores what was "
 "measured."
 msgstr ""
+"Привод перестал отвечать во время проверки «%1». Прежде чем пользоваться им, "
+"выключите и снова включите его (USB-привод — отключите от компьютера). "
+"Кнопка «Применить» сохранит то, что успело измериться."
 
 #. i18n: Apply is the button of this dialog; use its usual translation
-#: dialogs/driveassistantdialog.cpp:299
+#: dialogs/driveassistantdialog.cpp:300
 #, kde-format
 msgid ""
 "Done. Apply stores the results for this drive, fills in the settings that "
 "follow from them and enters the read offset %1."
 msgstr ""
+"Готово. Кнопка «Применить» сохранит результаты для этого привода, заполнит "
+"вытекающие из них параметры и введёт смещение чтения %1."
 
 #. i18n: Apply is the button of this dialog; use its usual translation
-#: dialogs/driveassistantdialog.cpp:301
+#: dialogs/driveassistantdialog.cpp:302
 #, kde-format
 msgid ""
 "Done. Apply stores the results for this drive and fills in the settings that "
 "follow from them."
 msgstr ""
+"Готово. Кнопка «Применить» сохранит результаты для этого привода и заполнит "
+"вытекающие из них параметры."
 
 #. i18n: ectx: property (text), widget (QLabel, label_intro)
 #: dialogs/driveassistantwidgetUI.ui:28
@@ -587,6 +614,9 @@ msgid ""
 "measures how the drive behaves. Nothing is written to the disc. Use a clean "
 "audio CD; it takes about two minutes."
 msgstr ""
+"Audex прочитает несколько коротких фрагментов диска, вставленного в привод, "
+"и измерит поведение привода. На диск ничего не записывается. Используйте "
+"чистый, без загрязнений, аудио-CD; проверка занимает около двух минут."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_offset)
 #: dialogs/driveassistantwidgetUI.ui:38
@@ -596,40 +626,43 @@ msgid ""
 "measure the read offset of the drive. Needs a disc that the database knows "
 "and an internet connection.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Сравнить диск с базой данных AccurateRip, чтобы "
+"измерить смещение чтения привода. Нужны диск, известный базе данных, и "
+"подключение к Интернету.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_offset)
 #: dialogs/driveassistantwidgetUI.ui:41
 #, kde-format
 msgid "Also measure the read offset (needs the AccurateRip database)"
-msgstr ""
+msgstr "Измерять также смещение чтения (нужна база данных AccurateRip)"
 
 #. i18n: ectx: property (toolTip), widget (KBusyIndicatorWidget, busyIndicator)
 #: dialogs/driveassistantwidgetUI.ui:81
 #, kde-format
 msgid "The test is running."
-msgstr ""
+msgstr "Выполняется тест."
 
 #. i18n: ectx: property (text), widget (QLabel, label_status)
 #: dialogs/driveassistantwidgetUI.ui:94
 #, kde-format
 msgid "Insert an audio CD and start the test."
-msgstr ""
+msgstr "Вставьте аудио-CD и начните тест."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_details)
 #: dialogs/driveassistantwidgetUI.ui:106 widgets/discplaceholder.cpp:27
 #, kde-format
 msgid "Details"
-msgstr ""
+msgstr "Подробности"
 
 #: dialogs/errordialog.cpp:33 dialogs/errordialog.cpp:100
 #, kde-format
 msgid "Warning"
-msgstr ""
+msgstr "Предупреждение"
 
 #: dialogs/errordialog.cpp:33 dialogs/errordialog.cpp:100
 #, kde-format
 msgid "Error"
-msgstr ""
+msgstr "Ошибка"
 
 #. i18n: ectx: property (text), widget (QPushButton, kpushbutton_copy)
 #: dialogs/errordialog.cpp:71 dialogs/errordialog.cpp:84
@@ -641,42 +674,40 @@ msgstr "Копировать"
 #: dialogs/errordialog.cpp:73
 #, kde-format
 msgid "Copy to clipboard"
-msgstr ""
+msgstr "Копировать в буфер обмена"
 
 #: dialogs/errordialog.cpp:81
 #, kde-format
 msgid "Copied"
-msgstr ""
+msgstr "Скопировано"
 
 #: dialogs/errordialog.cpp:97
 #, kde-format
 msgid "Unknown error."
-msgstr ""
+msgstr "Неизвестная ошибка."
 
 #: dialogs/extractingprogressdialog.cpp:45
 #, kde-format
 msgid "Rip And Encode"
 msgstr "Копировать и кодировать"
 
-#: dialogs/extractingprogressdialog.cpp:78
-#, fuzzy, kde-format
-#| msgid "Ripping OK."
-msgid "Ripping..."
-msgstr "Успешное копирование."
-
 #: dialogs/extractingprogressdialog.cpp:80
-#: dialogs/extractingprogressdialog.cpp:203
-#, fuzzy, kde-format
-#| msgid "Settings.."
-msgid "Starting..."
-msgstr "Настроить..."
+#, kde-format
+msgid "Ripping..."
+msgstr "Копирование..."
 
-#: dialogs/extractingprogressdialog.cpp:137
+#: dialogs/extractingprogressdialog.cpp:82
+#: dialogs/extractingprogressdialog.cpp:205
+#, kde-format
+msgid "Starting..."
+msgstr "Запуск..."
+
+#: dialogs/extractingprogressdialog.cpp:139
 #, kde-format
 msgid "Cannot Start Ripping"
-msgstr ""
+msgstr "Невозможно начать копирование"
 
-#: dialogs/extractingprogressdialog.cpp:146
+#: dialogs/extractingprogressdialog.cpp:148
 #, kde-format
 msgid ""
 "The drive test found that this drive does not read accurately: after every "
@@ -701,11 +732,51 @@ msgid_plural ""
 "\n"
 "Please use another drive."
 msgstr[0] ""
+"Тест привода показал, что этот привод читает неточно: после каждого перехода "
+"к другой позиции на диске прочитанные данные смещаются на величину до %1 "
+"сэмпла (нет «точного потока»).\n"
+"\n"
+"Audex не может это компенсировать. В надёжном режиме почти каждый сектор "
+"будет помечен как подозрительный, и копирование займёт много часов; в "
+"быстром режиме звук окажется смещён, и AccurateRip его не подтвердит. "
+"Пригодной копии не получится ни в том, ни в другом случае.\n"
+"\n"
+"Используйте другой привод."
 msgstr[1] ""
+"Тест привода показал, что этот привод читает неточно: после каждого перехода "
+"к другой позиции на диске прочитанные данные смещаются на величину до %1 "
+"сэмплов (нет «точного потока»).\n"
+"\n"
+"Audex не может это компенсировать. В надёжном режиме почти каждый сектор "
+"будет помечен как подозрительный, и копирование займёт много часов; в "
+"быстром режиме звук окажется смещён, и AccurateRip его не подтвердит. "
+"Пригодной копии не получится ни в том, ни в другом случае.\n"
+"\n"
+"Используйте другой привод."
 msgstr[2] ""
+"Тест привода показал, что этот привод читает неточно: после каждого перехода "
+"к другой позиции на диске прочитанные данные смещаются на величину до %1 "
+"сэмплов (нет «точного потока»).\n"
+"\n"
+"Audex не может это компенсировать. В надёжном режиме почти каждый сектор "
+"будет помечен как подозрительный, и копирование займёт много часов; в "
+"быстром режиме звук окажется смещён, и AccurateRip его не подтвердит. "
+"Пригодной копии не получится ни в том, ни в другом случае.\n"
+"\n"
+"Используйте другой привод."
 msgstr[3] ""
+"Тест привода показал, что этот привод читает неточно: после каждого перехода "
+"к другой позиции на диске прочитанные данные смещаются на величину до %1 "
+"сэмпла (нет «точного потока»).\n"
+"\n"
+"Audex не может это компенсировать. В надёжном режиме почти каждый сектор "
+"будет помечен как подозрительный, и копирование займёт много часов; в "
+"быстром режиме звук окажется смещён, и AccurateRip его не подтвердит. "
+"Пригодной копии не получится ни в том, ни в другом случае.\n"
+"\n"
+"Используйте другой привод."
 
-#: dialogs/extractingprogressdialog.cpp:158
+#: dialogs/extractingprogressdialog.cpp:160
 #, kde-format
 msgid ""
 "This drive reports that it does not read accurately (no \"accurate stream"
@@ -715,344 +786,337 @@ msgid ""
 "The drive has not been tested yet. The drive test in the device settings "
 "measures it in about two minutes."
 msgstr ""
+"Привод сообщает, что читает неточно (нет «точного потока»). Если это так, в "
+"надёжном режиме почти каждый сектор будет помечен как подозрительный, а в "
+"быстром режиме звук окажется смещён.\n"
+"\n"
+"Привод ещё не проверялся. Проверка привода в параметрах устройства занимает "
+"около двух минут."
 
-#: dialogs/extractingprogressdialog.cpp:163
+#: dialogs/extractingprogressdialog.cpp:165
 #, kde-format
 msgid "Drive Does Not Read Accurately"
-msgstr ""
+msgstr "Привод читает неточно"
 
-#: dialogs/extractingprogressdialog.cpp:164
+#: dialogs/extractingprogressdialog.cpp:166
 #, kde-format
 msgid "Rip Anyway"
-msgstr ""
-
-#: dialogs/extractingprogressdialog.cpp:174
-#, kde-format
-msgid "The following files already exist. Do you want to overwrite them?"
-msgstr ""
+msgstr "Всё равно копировать"
 
 #: dialogs/extractingprogressdialog.cpp:176
-#, fuzzy, kde-format
-#| msgid "Folder \"%1\" already exists."
+#, kde-format
+msgid "The following files already exist. Do you want to overwrite them?"
+msgstr "Следующие файлы уже существуют. Заменить их?"
+
+#: dialogs/extractingprogressdialog.cpp:178
+#, kde-format
 msgid "Files Already Exist"
-msgstr "Папка «%1» уже существует."
+msgstr "Файлы уже существуют"
 
 #. i18n: %1 is a folder, %2 and %3 are data sizes such as 1.2 GB
-#: dialogs/extractingprogressdialog.cpp:189
+#: dialogs/extractingprogressdialog.cpp:191
 #, kde-format
 msgid ""
 "The output folder %1 has %2 free, but the rip needs about %3. Start it "
 "anyway?"
 msgstr ""
+"В папке назначения %1 свободно %2, а для копирования нужно около %3. Всё "
+"равно начать?"
 
-#: dialogs/extractingprogressdialog.cpp:193
+#: dialogs/extractingprogressdialog.cpp:195
 #, kde-format
 msgid "Not Enough Disk Space"
-msgstr ""
+msgstr "Недостаточно места на диске"
 
-#: dialogs/extractingprogressdialog.cpp:194
+#: dialogs/extractingprogressdialog.cpp:196
 #, kde-format
 msgid "Start Anyway"
-msgstr ""
+msgstr "Всё равно начать"
 
-#: dialogs/extractingprogressdialog.cpp:277
-#, fuzzy, kde-format
-#| msgid "Do you really want to cancel extraction?"
-msgid "Do you really want to cancel the extraction?"
-msgstr "Действительно отменить копирование?"
-
-#: dialogs/extractingprogressdialog.cpp:278
 #: dialogs/extractingprogressdialog.cpp:279
-#, fuzzy, kde-format
-#| msgid "Cancel extraction"
+#, kde-format
+msgid "Do you really want to cancel the extraction?"
+msgstr "Действительно отменить извлечение?"
+
+#: dialogs/extractingprogressdialog.cpp:280
+#: dialogs/extractingprogressdialog.cpp:281
+#, kde-format
 msgid "Cancel Extraction"
-msgstr "Отменить копирование"
+msgstr "Отмена извлечения"
 
-#: dialogs/extractingprogressdialog.cpp:288
-#: dialogs/extractingprogressdialog.cpp:289
-#, fuzzy, kde-format
-#| msgid "Cancel"
+#: dialogs/extractingprogressdialog.cpp:290
+#: dialogs/extractingprogressdialog.cpp:291
+#, kde-format
 msgid "Canceling..."
-msgstr "Отмена"
-
-#: dialogs/extractingprogressdialog.cpp:304
-#, fuzzy, kde-format
-#| msgid "Write single file"
-msgid "Whole CD as image file"
-msgstr "Записать единый файл"
+msgstr "Отмена..."
 
 #: dialogs/extractingprogressdialog.cpp:306
 #, kde-format
-msgid "Track %1 again in secure mode"
-msgstr ""
+msgid "Whole CD as image file"
+msgstr "Весь CD в файл образа"
 
 #: dialogs/extractingprogressdialog.cpp:308
-#, fuzzy, kde-format
-#| msgid "Track %1"
-msgid "Track %1 of %2"
-msgstr "Дорожка %1"
+#, kde-format
+msgid "Track %1 again in secure mode"
+msgstr "Дорожка %1 повторно в надёжном режиме"
 
-#: dialogs/extractingprogressdialog.cpp:319
-#: dialogs/extractingprogressdialog.cpp:414
+#: dialogs/extractingprogressdialog.cpp:310
+#, kde-format
+msgid "Track %1 of %2"
+msgstr "Дорожка %1 из %2"
+
+#: dialogs/extractingprogressdialog.cpp:321
+#: dialogs/extractingprogressdialog.cpp:416
 #, kde-format
 msgid "Sector %1 of %2"
-msgstr ""
-
-#: dialogs/extractingprogressdialog.cpp:320
-#: dialogs/extractingprogressdialog.cpp:415
-#, fuzzy, kde-format
-#| msgid "Skip read errors"
-msgid "%1 read error"
-msgid_plural "%1 read errors"
-msgstr[0] "Пропустить ошибки чтения"
-msgstr[1] "Пропустить ошибки чтения"
-msgstr[2] "Пропустить ошибки чтения"
-msgstr[3] "Пропустить ошибки чтения"
+msgstr "Сектор %1 из %2"
 
 #: dialogs/extractingprogressdialog.cpp:322
+#: dialogs/extractingprogressdialog.cpp:417
+#, kde-format
+msgid "%1 read error"
+msgid_plural "%1 read errors"
+msgstr[0] "%1 ошибка чтения"
+msgstr[1] "%1 ошибки чтения"
+msgstr[2] "%1 ошибок чтения"
+msgstr[3] "%1 ошибка чтения"
+
+#: dialogs/extractingprogressdialog.cpp:324
 #, kde-format
 msgctxt "sector, re-read, read errors"
 msgid "%1 · re-read %2 of %3 · %4"
-msgstr ""
+msgstr "%1 · повторное чтение %2 из %3 · %4"
 
-#: dialogs/extractingprogressdialog.cpp:324
-#: dialogs/extractingprogressdialog.cpp:416
+#: dialogs/extractingprogressdialog.cpp:326
+#: dialogs/extractingprogressdialog.cpp:418
 #, kde-format
 msgctxt "sector, read errors"
 msgid "%1 · %2"
-msgstr ""
+msgstr "%1 · %2"
 
-#: dialogs/extractingprogressdialog.cpp:393
+#: dialogs/extractingprogressdialog.cpp:395
 #, kde-format
 msgid "Finishing..."
-msgstr ""
-
-#: dialogs/extractingprogressdialog.cpp:400
-#, kde-format
-msgctxt "caption before the percentage on the disc map"
-msgid "CD+G"
-msgstr ""
+msgstr "Завершение..."
 
 #: dialogs/extractingprogressdialog.cpp:402
 #, kde-format
-msgid "Differing sectors of the CD+G graphics again"
-msgstr ""
+msgctxt "caption before the percentage on the disc map"
+msgid "CD+G"
+msgstr "CD+G"
 
 #: dialogs/extractingprogressdialog.cpp:404
 #, kde-format
-msgid "CD+G graphics, pass %1 of 2"
-msgstr ""
+msgid "Differing sectors of the CD+G graphics again"
+msgstr "Повторное чтение различающихся секторов графики CD+G"
 
-#: dialogs/extractingprogressdialog.cpp:459
-#, fuzzy, kde-format
-#| msgid "Ripping finished"
-msgid "Ripping canceled."
-msgstr "Копирование завершено"
+#: dialogs/extractingprogressdialog.cpp:406
+#, kde-format
+msgid "CD+G graphics, pass %1 of 2"
+msgstr "Графика CD+G, проход %1 из 2"
 
 #: dialogs/extractingprogressdialog.cpp:461
-#, fuzzy, kde-format
-#| msgid "Ripping finished"
-msgid "Ripping failed."
-msgstr "Копирование завершено"
+#, kde-format
+msgid "Ripping canceled."
+msgstr "Копирование отменено."
 
-#: dialogs/extractingprogressdialog.cpp:464
+#: dialogs/extractingprogressdialog.cpp:463
+#, kde-format
+msgid "Ripping failed."
+msgstr "Ошибка копирования."
+
+#: dialogs/extractingprogressdialog.cpp:466
 #, kde-format
 msgid "%1 position could not be read reliably; the audio may contain errors."
 msgid_plural ""
 "%1 positions could not be read reliably; the audio may contain errors."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-
-#: dialogs/extractingprogressdialog.cpp:469
-#, kde-format
-msgid "%1 track does not match the AccurateRip database."
-msgid_plural "%1 tracks do not match the AccurateRip database."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%1 позицию не удалось надёжно прочитать; в звуке возможны ошибки."
+msgstr[1] "%1 позиции не удалось надёжно прочитать; в звуке возможны ошибки."
+msgstr[2] "%1 позиций не удалось надёжно прочитать; в звуке возможны ошибки."
+msgstr[3] "%1 позицию не удалось надёжно прочитать; в звуке возможны ошибки."
 
 #: dialogs/extractingprogressdialog.cpp:471
 #, kde-format
+msgid "%1 track does not match the AccurateRip database."
+msgid_plural "%1 tracks do not match the AccurateRip database."
+msgstr[0] "%1 дорожка не совпадает с базой данных AccurateRip."
+msgstr[1] "%1 дорожки не совпадают с базой данных AccurateRip."
+msgstr[2] "%1 дорожек не совпадают с базой данных AccurateRip."
+msgstr[3] "%1 дорожка не совпадает с базой данных AccurateRip."
+
+#: dialogs/extractingprogressdialog.cpp:473
+#, kde-format
 msgid "%1 track does not match the CUETools database."
 msgid_plural "%1 tracks do not match the CUETools database."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-
-#: dialogs/extractingprogressdialog.cpp:492
-#: dialogs/extractingprogressdialog.cpp:580
-#, fuzzy, kde-format
-#| msgid "Cancel"
-msgid "Canceled"
-msgstr "Отмена"
+msgstr[0] "%1 дорожка не совпадает с базой данных CUETools."
+msgstr[1] "%1 дорожки не совпадают с базой данных CUETools."
+msgstr[2] "%1 дорожек не совпадают с базой данных CUETools."
+msgstr[3] "%1 дорожка не совпадает с базой данных CUETools."
 
 #: dialogs/extractingprogressdialog.cpp:494
-#: dialogs/extractingprogressdialog.cpp:508
+#: dialogs/extractingprogressdialog.cpp:582
+#, kde-format
+msgid "Canceled"
+msgstr "Отменено"
+
+#: dialogs/extractingprogressdialog.cpp:496
+#: dialogs/extractingprogressdialog.cpp:510
 #, kde-format
 msgid "Not performed"
-msgstr ""
-
-#: dialogs/extractingprogressdialog.cpp:500
-#, kde-format
-msgid "%1 track extracted without read errors"
-msgid_plural "%1 tracks extracted without read errors"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr "Не выполнено"
 
 #: dialogs/extractingprogressdialog.cpp:502
 #, kde-format
-msgid "Extracted with %1 unreliable position"
-msgid_plural "Extracted with %1 unreliable positions"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-
-#: dialogs/extractingprogressdialog.cpp:503
-#, kde-format
-msgid "Extracted with warnings, see rip log"
-msgstr ""
+msgid "%1 track extracted without read errors"
+msgid_plural "%1 tracks extracted without read errors"
+msgstr[0] "%1 дорожка извлечена без ошибок чтения"
+msgstr[1] "%1 дорожки извлечены без ошибок чтения"
+msgstr[2] "%1 дорожек извлечено без ошибок чтения"
+msgstr[3] "%1 дорожка извлечена без ошибок чтения"
 
 #: dialogs/extractingprogressdialog.cpp:504
-#, fuzzy, kde-format
-#| msgid "Extracting finished."
-msgid "Extraction failed"
-msgstr "Копирование завершено."
-
-#: dialogs/extractingprogressdialog.cpp:508
-#: dialogs/extractingprogressdialog.cpp:684
 #, kde-format
-msgid "Not requested"
-msgstr ""
+msgid "Extracted with %1 unreliable position"
+msgid_plural "Extracted with %1 unreliable positions"
+msgstr[0] "Извлечено с %1 ненадёжной позицией"
+msgstr[1] "Извлечено с %1 ненадёжными позициями"
+msgstr[2] "Извлечено с %1 ненадёжными позициями"
+msgstr[3] "Извлечено с %1 ненадёжной позицией"
+
+#: dialogs/extractingprogressdialog.cpp:505
+#, kde-format
+msgid "Extracted with warnings, see rip log"
+msgstr "Извлечено с предупреждениями, см. журнал копирования"
+
+#: dialogs/extractingprogressdialog.cpp:506
+#, kde-format
+msgid "Extraction failed"
+msgstr "Ошибка извлечения"
 
 #: dialogs/extractingprogressdialog.cpp:510
+#: dialogs/extractingprogressdialog.cpp:686
+#, kde-format
+msgid "Not requested"
+msgstr "Не запрошено"
+
+#: dialogs/extractingprogressdialog.cpp:512
 #, kde-format
 msgid "The repaired image could not be verified"
-msgstr ""
+msgstr "Не удалось проверить исправленный образ"
 
 #. i18n: AccurateRip and CTDB (CUETools database) are names of online databases
-#: dialogs/extractingprogressdialog.cpp:513
+#: dialogs/extractingprogressdialog.cpp:515
 #, kde-format
 msgid "%1 track confirmed by AccurateRip or CTDB"
 msgid_plural "%1 tracks confirmed by AccurateRip or CTDB"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-
-#: dialogs/extractingprogressdialog.cpp:517
-#, kde-format
-msgid "%2 of %1 track confirmed"
-msgid_plural "%2 of %1 tracks confirmed"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%1 дорожка подтверждена AccurateRip или CTDB"
+msgstr[1] "%1 дорожки подтверждены AccurateRip или CTDB"
+msgstr[2] "%1 дорожек подтверждено AccurateRip или CTDB"
+msgstr[3] "%1 дорожка подтверждена AccurateRip или CTDB"
 
 #: dialogs/extractingprogressdialog.cpp:519
 #, kde-format
-msgid "Database mismatches detected"
-msgstr ""
+msgid "%2 of %1 track confirmed"
+msgid_plural "%2 of %1 tracks confirmed"
+msgstr[0] "Подтверждено дорожек: %2 из %1"
+msgstr[1] "Подтверждено дорожек: %2 из %1"
+msgstr[2] "Подтверждено дорожек: %2 из %1"
+msgstr[3] "Подтверждено дорожек: %2 из %1"
 
 #: dialogs/extractingprogressdialog.cpp:521
-#, fuzzy, kde-format
-#| msgid "CDD Lookup Failure"
-msgid "Database lookup failed"
-msgstr "Ошибка поиска в CDDB"
+#, kde-format
+msgid "Database mismatches detected"
+msgstr "Обнаружены несовпадения с базами данных"
 
 #: dialogs/extractingprogressdialog.cpp:523
 #, kde-format
-msgid "Verification incomplete, see rip log"
-msgstr ""
+msgid "Database lookup failed"
+msgstr "Ошибка поиска в базах данных"
 
-#: dialogs/extractingprogressdialog.cpp:530
+#: dialogs/extractingprogressdialog.cpp:525
+#, kde-format
+msgid "Verification incomplete, see rip log"
+msgstr "Проверка не завершена, см. журнал копирования"
+
+#: dialogs/extractingprogressdialog.cpp:532
 #, kde-format
 msgid "%1 optional output task failed"
 msgid_plural "%1 optional output tasks failed"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Необязательных задач вывода с ошибкой: %1"
+msgstr[1] "Необязательных задач вывода с ошибкой: %1"
+msgstr[2] "Необязательных задач вывода с ошибкой: %1"
+msgstr[3] "Необязательных задач вывода с ошибкой: %1"
 
 #. i18n: %1 is the folder the audio files were written to
-#: dialogs/extractingprogressdialog.cpp:534
-#, fuzzy, kde-format
-#| msgid "Save %1"
+#: dialogs/extractingprogressdialog.cpp:536
+#, kde-format
 msgid "Saved to %1"
-msgstr "Сохранить %1"
+msgstr "Сохранено в %1"
 
-#: dialogs/extractingprogressdialog.cpp:535
+#: dialogs/extractingprogressdialog.cpp:537
 #, kde-format
 msgid "Audio saved, but some output operations failed, see rip log"
 msgstr ""
+"Звук сохранён, но некоторые операции вывода завершились с ошибкой, см. "
+"журнал копирования"
 
-#: dialogs/extractingprogressdialog.cpp:536
-#, fuzzy, kde-format
-#| msgid "Output File"
+#: dialogs/extractingprogressdialog.cpp:538
+#, kde-format
 msgid "Audio output failed"
-msgstr "Выходной файл"
+msgstr "Ошибка вывода звука"
 
-#: dialogs/extractingprogressdialog.cpp:539
+#: dialogs/extractingprogressdialog.cpp:541
 #, kde-format
 msgid "External command running separately, result pending"
-msgstr ""
+msgstr "Внешняя команда выполняется отдельно, результат ещё не получен"
 
-#: dialogs/extractingprogressdialog.cpp:553
-#, fuzzy, kde-format
-#| msgid "Show Rip Log…"
+#: dialogs/extractingprogressdialog.cpp:555
+#, kde-format
 msgid "Show Rip Log..."
-msgstr "Показать журнал копирования…"
+msgstr "Показать журнал копирования..."
 
-#: dialogs/extractingprogressdialog.cpp:558
+#: dialogs/extractingprogressdialog.cpp:560
 #, kde-format
 msgid "Open Folder"
-msgstr ""
+msgstr "Открыть папку"
 
-#: dialogs/extractingprogressdialog.cpp:572
-#, fuzzy, kde-format
-#| msgid "Finished!"
+#: dialogs/extractingprogressdialog.cpp:574
+#, kde-format
 msgid "Finished"
-msgstr "Завершено!"
+msgstr "Завершено"
 
-#: dialogs/extractingprogressdialog.cpp:576
+#: dialogs/extractingprogressdialog.cpp:578
 #, kde-format
 msgid "Finished with warnings"
-msgstr ""
+msgstr "Завершено с предупреждениями"
 
-#: dialogs/extractingprogressdialog.cpp:584
-#, fuzzy, kde-format
-#| msgid "Failed!"
+#: dialogs/extractingprogressdialog.cpp:586
+#, kde-format
 msgid "Failed"
-msgstr "Ошибка!"
+msgstr "Ошибка"
 
 #. i18n: %1 is what is being read, %2 the read speed as a multiple of the normal playback speed of a CD
-#: dialogs/extractingprogressdialog.cpp:677
+#: dialogs/extractingprogressdialog.cpp:679
 #, kde-format
 msgctxt "what is read, read speed"
 msgid "%1 · %2×"
-msgstr ""
+msgstr "%1 · %2×"
 
-#: dialogs/extractingprogressdialog.cpp:688
+#: dialogs/extractingprogressdialog.cpp:690
 #, kde-format
 msgid "Waiting for the first track"
-msgstr ""
+msgstr "Ожидание первой дорожки"
 
-#: dialogs/extractingprogressdialog.cpp:693
+#: dialogs/extractingprogressdialog.cpp:695
 #, kde-format
 msgid "%2 of %1 track confirmed so far"
 msgid_plural "%2 of %1 tracks confirmed so far"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Пока подтверждено дорожек: %2 из %1"
+msgstr[1] "Пока подтверждено дорожек: %2 из %1"
+msgstr[2] "Пока подтверждено дорожек: %2 из %1"
+msgstr[3] "Пока подтверждено дорожек: %2 из %1"
 
-#: dialogs/extractingprogressdialog.cpp:745
+#: dialogs/extractingprogressdialog.cpp:747
 #, kde-format
 msgid "Ripping log"
 msgstr "Журнал копирования"
@@ -1067,51 +1131,54 @@ msgstr "Показать или скрыть подробности"
 #: dialogs/extractingprogresswidgetUI.ui:117
 #, kde-format
 msgid "Time since the rip started"
-msgstr ""
+msgstr "Время с начала копирования"
 
 #. i18n: ectx: property (text), widget (QLabel, stage_extraction_name)
 #: dialogs/extractingprogresswidgetUI.ui:171
-#, fuzzy, kde-format
-#| msgid "Cancel extraction"
+#, kde-format
 msgid "Extraction"
-msgstr "Отменить копирование"
+msgstr "Извлечение"
 
 #. i18n: ectx: property (text), widget (QLabel, stage_verification_name)
 #: dialogs/extractingprogresswidgetUI.ui:209
 #, kde-format
 msgid "Verification"
-msgstr ""
+msgstr "Проверка"
 
 #. i18n: ectx: property (text), widget (QLabel, stage_output_name)
 #: dialogs/extractingprogresswidgetUI.ui:247
-#, fuzzy, kde-format
-#| msgid "Output File"
+#, kde-format
 msgid "Output"
-msgstr "Выходной файл"
+msgstr "Вывод"
 
 #: dialogs/logviewdialog.cpp:56 dialogs/logviewdialog.cpp:69
-#, fuzzy, kde-format
-#| msgid "Save %1"
+#, kde-format
 msgctxt "@title:window"
 msgid "Save Log"
-msgstr "Сохранить %1"
+msgstr "Сохранение журнала"
 
 #: dialogs/logviewdialog.cpp:69
 #, kde-format
 msgid "The log could not be saved to %1."
-msgstr ""
+msgstr "Не удалось сохранить журнал в %1."
 
 #: dialogs/metadatacandidatedialog.cpp:21
-#, fuzzy, kde-format
-#| msgid "Device information"
+#, kde-format
 msgid "Select Album Information"
-msgstr "Сведения об устройстве"
+msgstr "Выбор сведений об альбоме"
+
+#. i18n: %1 is where the candidate comes from (MusicBrainz, gnudb, CD-Text), %2 describes the candidate
+#: dialogs/metadatacandidatedialog.cpp:29
+#, kde-format
+msgctxt "metadata source: candidate"
+msgid "%1: %2"
+msgstr ""
 
 #. i18n: %1 is a number from 0 to 100; write the percent sign as usual in your language
-#: dialogs/metadatacandidatedialog.cpp:31
+#: dialogs/metadatacandidatedialog.cpp:32
 #, kde-format
 msgid "Match quality: %1%"
-msgstr ""
+msgstr "Качество совпадения: %1 %"
 
 #: dialogs/profiledatacoverdialog.cpp:11
 #, kde-format
@@ -1135,7 +1202,7 @@ msgstr "×"
 #: dialogs/profiledatacoverwidgetUI.ui:73
 #, kde-format
 msgid "Store as PNG instead of JPEG"
-msgstr ""
+msgstr "Сохранять в PNG вместо JPEG"
 
 #. i18n: ectx: property (text), widget (QLabel, label_scheme)
 #: dialogs/profiledatacoverwidgetUI.ui:86
@@ -1159,24 +1226,17 @@ msgstr "Имя/схема:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_mcn_isrc)
 #: dialogs/profiledatacuewidgetUI.ui:41
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>Write Media Catalog Number (MCN) and International "
-#| "Standard Recording Codes (ISRC, ISO 3901) of the tracks into the cue "
-#| "sheet (if your drive have the capability).</p><p>Depending in your drive "
-#| "it could take a few seconds at the end of your ripping process to fetch "
-#| "those numbers and codes.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>Write Media Catalog Number (MCN) and International "
 "Standard Recording Codes (ISRC, ISO 3901) of the tracks into the cue sheet "
 "(if your drive have the capability).</p><p>Depending on your drive it could "
 "take a few seconds at the end of your ripping process.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Записать номер диска в каталоге носителей (MCN) и "
+"<html><head/><body><p>Записывать номер диска в каталоге носителей (MCN) и "
 "международные стандартные коды записей (ISRC, ISO 3901) дорожек в файл "
-"разметки (если такая возможность поддерживается устройством).</p><p>В конце "
-"процесса копирования на получение этих номеров и кодов может потребоваться "
-"несколько секунд (в зависимости от устройства).</p></body></html>"
+"разметки (CUE), если привод это поддерживает.</p><p>В зависимости от привода "
+"это может занять несколько секунд в конце копирования.</p></body></html>"
 
 #. i18n: MCN: media catalog number (the barcode of the disc); ISRC: International Standard Recording Code
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_mcn_isrc)
@@ -1188,12 +1248,12 @@ msgstr "Добавить значения MCN и ISRC (если доступно
 #: dialogs/profiledatadialog.cpp:99
 #, kde-format
 msgid "One file per track"
-msgstr ""
+msgstr "Отдельный файл для каждой дорожки"
 
 #: dialogs/profiledatadialog.cpp:100
 #, kde-format
 msgid "Whole disc as one image file"
-msgstr ""
+msgstr "Весь диск в один файл образа"
 
 #: dialogs/profiledatadialog.cpp:132
 #, kde-format
@@ -1214,22 +1274,23 @@ msgstr "Новый профиль"
 #, kde-format
 msgid "Only used when ripping one file per track"
 msgstr ""
+"Используется только при копировании в отдельные файлы для каждой дорожки"
 
 #: dialogs/profiledatadialog.cpp:316
 #, kde-format
 msgid "Only used when ripping the whole disc as one image file"
-msgstr ""
+msgstr "Используется только при копировании всего диска в один файл образа"
 
 #: dialogs/profiledatadialog.cpp:333
 #, kde-format
 msgctxt "@item encoder"
 msgid "%1 (not installed)"
-msgstr ""
+msgstr "%1 (не установлен)"
 
 #: dialogs/profiledatadialog.cpp:334 models/profilemodel.cpp:521
 #, kde-format
 msgid "An image requires a lossless encoder."
-msgstr ""
+msgstr "Для образа нужен кодировщик без потерь."
 
 #. i18n: %1 is a sentence naming the missing plugin
 #: dialogs/profiledatadialog.cpp:347
@@ -1238,26 +1299,25 @@ msgid ""
 "%1 The settings are kept, but the profile cannot be used until the plugin is "
 "installed."
 msgstr ""
+"%1 Параметры сохранены, но профилем нельзя пользоваться, пока модуль не "
+"установлен."
 
 #: dialogs/profiledatahookdialog.cpp:11
-#, fuzzy, kde-format
-#| msgid "Cover Settings"
+#, kde-format
 msgid "Command Settings"
-msgstr "Параметры обложки"
+msgstr "Параметры команды"
 
 #. i18n: ectx: property (text), widget (QLabel, label_command)
 #: dialogs/profiledatahookwidgetUI.ui:27
-#, fuzzy, kde-format
-#| msgid "Command Scheme:"
+#, kde-format
 msgid "Command:"
-msgstr "Схема команды:"
+msgstr "Команда:"
 
 #. i18n: ectx: property (placeholderText), widget (SchemeEdit, schemeedit_command)
 #: dialogs/profiledatahookwidgetUI.ui:37 widgets/schemeedit.cpp:113
-#, fuzzy, kde-format
-#| msgid "Please set a command scheme"
+#, kde-format
 msgid "Please set a command"
-msgstr "Укажите схему команды"
+msgstr "Укажите команду"
 
 #: dialogs/profiledatalogfiledialog.cpp:11
 #, kde-format
@@ -1289,10 +1349,9 @@ msgstr "Кодировщик"
 
 #. i18n: ectx: property (text), widget (QLabel, label_output)
 #: dialogs/profiledatawidgetUI.ui:50
-#, fuzzy, kde-format
-#| msgid "Output File"
+#, kde-format
 msgid "Output:"
-msgstr "Выходной файл"
+msgstr "Вывод:"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, kcombobox_output)
 #: dialogs/profiledatawidgetUI.ui:60
@@ -1301,13 +1360,14 @@ msgid ""
 "Rip one file per track, or the whole disc as one image file (lossless "
 "encoders only)"
 msgstr ""
+"Копировать в отдельный файл для каждой дорожки или весь диск в один файл "
+"образа (только для кодировщиков без потерь)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_encoder)
 #: dialogs/profiledatawidgetUI.ui:67
-#, fuzzy, kde-format
-#| msgid "Encoder"
+#, kde-format
 msgid "Encoder:"
-msgstr "Кодировщик"
+msgstr "Кодировщик:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_3)
 #: dialogs/profiledatawidgetUI.ui:107
@@ -1340,14 +1400,13 @@ msgstr "Заменить пробелы символами подчёркива�
 #, kde-format
 msgid ""
 "A length parameter in the scheme, e.g. ${trackno length=3}, takes precedence."
-msgstr ""
+msgstr "Параметр длины в схеме, например ${trackno length=3}, имеет приоритет."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_2digitstracknum)
 #: dialogs/profiledatawidgetUI.ui:181
-#, fuzzy, kde-format
-#| msgid "Set 2 digits track number (e.g. 01, 02, 03)…"
+#, kde-format
 msgid "Set 2 digits track number (e.g. 01, 02, 03)..."
-msgstr "Установить двухзначный номер дорожки (например, 01, 02, 03…)"
+msgstr "Использовать двузначные номера дорожек (например, 01, 02, 03)..."
 
 #. i18n: the tab for ripping the whole disc into one image file, not a picture
 #. i18n: ectx: attribute (title), widget (QWidget, tab_image)
@@ -1355,15 +1414,14 @@ msgstr "Установить двухзначный номер дорожки (�
 #, kde-format
 msgctxt "@title:tab"
 msgid "Image"
-msgstr ""
+msgstr "Образ"
 
 #. i18n: a scheme is a file name pattern with placeholders such as $artist
 #. i18n: ectx: property (text), widget (QLabel, label_image_scheme)
 #: dialogs/profiledatawidgetUI.ui:217
-#, fuzzy, kde-format
-#| msgid "Cover scheme:"
+#, kde-format
 msgid "Image scheme:"
-msgstr "Схема обложки:"
+msgstr "Схема образа:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_ctdb_repair)
 #: dialogs/profiledatawidgetUI.ui:231
@@ -1375,12 +1433,18 @@ msgid ""
 "the CTDB verification for image rips. Without differences nothing is "
 "downloaded or changed.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Если после копирования база данных CUETools (CTDB) "
+"сообщает о расхождениях, Audex загружает из неё данные для восстановления и "
+"исправляет образ. Образ заменяется, только если после исправления он "
+"совпадает с базой данных.</p><p>Включает проверку по CTDB при копировании в "
+"образ. Если расхождений нет, ничего не загружается и не изменяется.</p></"
+"body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_ctdb_repair)
 #: dialogs/profiledatawidgetUI.ui:234
 #, kde-format
 msgid "Repair with the CUETools database if differences are found"
-msgstr ""
+msgstr "Исправлять по базе данных CUETools при обнаружении расхождений"
 
 #. i18n: keep &lt;name&gt;.unrepaired.&lt;suffix&gt; as it is
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_ctdb_repair_keep_original)
@@ -1390,12 +1454,14 @@ msgid ""
 "Keep the image as it was read next to the repaired one, as \"<name>."
 "unrepaired.<suffix>\"."
 msgstr ""
+"Сохранять образ в прочитанном виде рядом с исправленным под именем «<name>."
+"unrepaired.<suffix>»."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_ctdb_repair_keep_original)
 #: dialogs/profiledatawidgetUI.ui:262
 #, kde-format
 msgid "Keep the unrepaired image file"
-msgstr ""
+msgstr "Сохранять неисправленный файл образа"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_2)
 #: dialogs/profiledatawidgetUI.ui:288
@@ -1417,8 +1483,7 @@ msgstr "Сохранить файл обложки"
 #: dialogs/profiledatawidgetUI.ui:332 dialogs/profiledatawidgetUI.ui:358
 #: dialogs/profiledatawidgetUI.ui:375 dialogs/profiledatawidgetUI.ui:382
 #: dialogs/profiledatawidgetUI.ui:403
-#, fuzzy, kde-format
-#| msgid "Settings.."
+#, kde-format
 msgid "Settings..."
 msgstr "Настроить..."
 
@@ -1440,6 +1505,14 @@ msgid ""
 "Read pregaps and indexes from the Q sub-channel&quot; the cue sheet has no "
 "pregaps.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Файл разметки (CUE) описывает диск: где в "
+"скопированных файлах находятся дорожки, паузы перед дорожками (pregap) и "
+"индексы. С ним копию можно позже повторно проверить по AccurateRip и базе "
+"данных CUETools или записать так же, как оригинал.</p><p>При копировании в "
+"отдельные файлы для каждой дорожки паузы перед дорожками размещаются "
+"согласно параметру «Паузы перед дорожками в файлах дорожек» (общие "
+"параметры). Без параметра «Читать паузы перед дорожками и индексы из "
+"субканала Q» пауз перед дорожками в файле разметки нет.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_cue)
 #: dialogs/profiledatawidgetUI.ui:368
@@ -1457,7 +1530,7 @@ msgstr "Сохранить файл журнала"
 #: dialogs/profiledatawidgetUI.ui:396
 #, kde-format
 msgid "Run command after rip"
-msgstr ""
+msgstr "Выполнять команду после копирования"
 
 #: main.cpp:27
 #, kde-format
@@ -1471,10 +1544,9 @@ msgid "Audio ripping application"
 msgstr "Приложение для копирования звука"
 
 #: main.cpp:31
-#, fuzzy, kde-format
-#| msgid "Copyright © 2007-2025 Marco Nelles"
+#, kde-format
 msgid "Copyright © 2007-2026 Marco Nelles"
-msgstr "© Marco Nelles, 2007-2025"
+msgstr "© Marco Nelles, 2007-2026"
 
 #: main.cpp:34
 #, kde-format
@@ -1510,72 +1582,72 @@ msgstr "Разработка"
 #: main.cpp:37 mainwindow.cpp:296 widgets/generalsettingswidgetUI.ui:79
 #, kde-format
 msgid "MusicBrainz"
-msgstr ""
+msgstr "MusicBrainz"
 
 #: main.cpp:37
 #, kde-format
 msgid "Provides online disc lookup database"
-msgstr ""
+msgstr "Предоставляет сетевую базу данных для поиска дисков"
 
 #: main.cpp:38
 #, kde-format
 msgid "AccurateRip"
-msgstr ""
+msgstr "AccurateRip"
 
 #: main.cpp:38
 #, kde-format
 msgid "Provides CD ripping accuracy verification"
-msgstr ""
+msgstr "Предоставляет проверку точности копирования CD"
 
 #: main.cpp:39
 #, kde-format
 msgid "CUETools database"
-msgstr ""
+msgstr "База данных CUETools"
 
 #: main.cpp:40
 #, kde-format
 msgid "Provides rip verification and recovery data"
-msgstr ""
+msgstr "Предоставляет проверку копий и данные для восстановления"
 
 #: main.cpp:43
 #, kde-format
 msgid "Gregory S. Chudov"
-msgstr ""
+msgstr "Gregory S. Chudov"
 
 #: main.cpp:44
 #, kde-format
 msgid "CUETools; the CTDB verification and repair follow its implementation"
-msgstr ""
+msgstr "CUETools; проверка и исправление по CTDB следуют его реализации"
 
 #: main.cpp:47
 #, kde-format
 msgid "René Mogensen"
-msgstr ""
+msgstr "René Mogensen"
 
 #: main.cpp:47
 #, kde-format
 msgid "gnudb.org; Provides online disc lookup database"
-msgstr ""
+msgstr "gnudb.org; предоставляет сетевую базу данных для поиска дисков"
 
 #: main.cpp:48
 #, kde-format
 msgid "Thomas Schmitt"
-msgstr ""
+msgstr "Thomas Schmitt"
 
 #: main.cpp:49
 #, kde-format
 msgid "libburn; the CD-R/RW manufacturer codes follow its table"
-msgstr ""
+msgstr "libburn; коды производителей CD-R/RW взяты из её таблицы"
 
 #: main.cpp:52
 #, kde-format
 msgid "Chris Moeller"
-msgstr ""
+msgstr "Chris Moeller"
 
 #: main.cpp:53
 #, kde-format
 msgid "FFmpeg's HDCD filter; the HDCD detection is ported from it"
-msgstr ""
+msgstr "Фильтр HDCD из FFmpeg; обнаружение HDCD перенесено из него"
 
 #: main.cpp:56
 #, kde-format
@@ -1583,10 +1655,9 @@ msgid "credativ GmbH"
 msgstr "credativ GmbH"
 
 #: main.cpp:56
-#, fuzzy, kde-format
-#| msgid "Special thanks to credativ GmbH (Germany) for support"
+#, kde-format
 msgid "Special thanks to credativ GmbH (Germany)"
-msgstr "Особая благодарность компании credativ GmbH (Германия) за поддержку"
+msgstr "Особая благодарность компании credativ GmbH (Германия)"
 
 #: main.cpp:57
 #, kde-format
@@ -1606,7 +1677,7 @@ msgstr "serge.uliss@gmail.com, translation-team@basealt.ru"
 #: mainwindow.cpp:159 mainwindow.cpp:291 widgets/generalsettingswidgetUI.ui:84
 #, kde-format
 msgid "CD-Text"
-msgstr "CD-Тест"
+msgstr "CD-Text"
 
 #: mainwindow.cpp:239 widgets/discplaceholder.cpp:25
 #, kde-format
@@ -1616,13 +1687,13 @@ msgstr "Извлечь диск"
 #: mainwindow.cpp:250
 #, kde-format
 msgid "Select the drive to rip from"
-msgstr ""
+msgstr "Выберите привод для копирования"
 
 #. i18n: the drive selection in the toolbar
 #: mainwindow.cpp:255
 #, kde-format
 msgid "Drive"
-msgstr ""
+msgstr "Привод"
 
 #: mainwindow.cpp:261
 #, kde-format
@@ -1644,7 +1715,7 @@ msgstr "Профиль"
 #: mainwindow.cpp:301 widgets/generalsettingswidgetUI.ui:89
 #, kde-format
 msgid "gnudb (CDDB)"
-msgstr ""
+msgstr "gnudb (CDDB)"
 
 #. i18n: look up the album information online
 #: mainwindow.cpp:311 mainwindow.cpp:323
@@ -1662,12 +1733,12 @@ msgstr "Изменить"
 #: mainwindow.cpp:339
 #, kde-format
 msgid "Clear"
-msgstr ""
+msgstr "Очистить"
 
 #: mainwindow.cpp:341
 #, kde-format
 msgid "Removes artist, titles and the cover of this disc"
-msgstr ""
+msgstr "Удалить исполнителя, названия и обложку этого диска"
 
 #. i18n: rip: copy the audio of the CD into files
 #: mainwindow.cpp:347
@@ -1676,10 +1747,9 @@ msgid "Rip..."
 msgstr "Копировать…"
 
 #: mainwindow.cpp:354
-#, fuzzy, kde-format
-#| msgid "Rip..."
+#, kde-format
 msgid "Check Rip..."
-msgstr "Копировать…"
+msgstr "Проверить копию..."
 
 #: mainwindow.cpp:356
 #, kde-format
@@ -1687,6 +1757,8 @@ msgid ""
 "Reads a finished rip back and checks it against its rip log, AccurateRip and "
 "the CUETools database"
 msgstr ""
+"Прочитать готовую копию и проверить её по журналу копирования, AccurateRip и "
+"базе данных CUETools"
 
 #: mainwindow.cpp:363
 #, kde-format
@@ -1732,29 +1804,31 @@ msgid ""
 "\n"
 "The environment variable AUDEX_ENCODER_PLUGIN_PATH adds further folders."
 msgstr ""
+"Модули кодировщиков ищутся в:\n"
+"%1\n"
+"\n"
+"Дополнительные папки можно указать в переменной окружения "
+"AUDEX_ENCODER_PLUGIN_PATH."
 
 #: mainwindow.cpp:505
-#, fuzzy, kde-format
-#| msgid "Do you really want to swap all artists and titles?"
+#, kde-format
 msgid "Do you really want to remove artist, titles and the cover of this disc?"
-msgstr "Действительно поменять местами поля исполнителей и названий?"
+msgstr "Действительно удалить исполнителя, названия и обложку этого диска?"
 
 #: mainwindow.cpp:506
-#, fuzzy, kde-format
-#| msgid "&Metadata"
+#, kde-format
 msgid "Clear Metadata"
-msgstr "&Метаданные"
+msgstr "Очистка метаданных"
 
 #: mainwindow.cpp:530
 #, kde-format
 msgid "No usable profile is selected."
-msgstr ""
+msgstr "Не выбран пригодный для использования профиль."
 
 #: mainwindow.cpp:530
-#, fuzzy, kde-format
-#| msgid "No drive status available"
+#, kde-format
 msgid "Profile not available"
-msgstr "Информация о приводе недоступна"
+msgstr "Профиль недоступен"
 
 #: mainwindow.cpp:536
 #, kde-format
@@ -1762,12 +1836,14 @@ msgid ""
 "The profile creates an image, which requires a lossless encoder (FLAC, WAVE "
 "or AIFF). Please change the profile."
 msgstr ""
+"Профиль создаёт образ, для которого нужен кодировщик без потерь (FLAC, WAVE "
+"или AIFF). Измените профиль."
 
 #. i18n: a rip of the whole disc into one image file
 #: mainwindow.cpp:538
 #, kde-format
 msgid "Image rip"
-msgstr ""
+msgstr "Копирование в образ"
 
 #: mainwindow.cpp:548
 #, kde-format
@@ -1782,17 +1858,17 @@ msgstr "Пустая обложка"
 #: mainwindow.cpp:589 mainwindow.cpp:595 mainwindow.cpp:629
 #, kde-format
 msgid "Check Rip"
-msgstr ""
+msgstr "Проверка копии"
 
 #: mainwindow.cpp:589
 #, kde-format
 msgid "Rip logs (*.log);;All files (*)"
-msgstr ""
+msgstr "Журналы копирования (*.log);;Все файлы (*)"
 
 #: mainwindow.cpp:594
 #, kde-format
 msgid "Checking the rip..."
-msgstr ""
+msgstr "Проверка копии..."
 
 #: mainwindow.cpp:594
 #, kde-format
@@ -1802,27 +1878,27 @@ msgstr "Отмена"
 #: mainwindow.cpp:629
 #, kde-format
 msgid "The rip cannot be checked."
-msgstr ""
+msgstr "Невозможно проверить копию."
 
 #: mainwindow.cpp:635
 #, kde-format
 msgid "Check Rip: Everything Is Fine"
-msgstr ""
+msgstr "Проверка копии: всё в порядке"
 
 #: mainwindow.cpp:638
 #, kde-format
 msgid "Check Rip: Not Confirmed"
-msgstr ""
+msgstr "Проверка копии: не подтверждена"
 
 #: mainwindow.cpp:641
 #, kde-format
 msgid "Check Rip: Not Correct"
-msgstr ""
+msgstr "Проверка копии: содержит ошибки"
 
 #: mainwindow.cpp:644
 #, kde-format
 msgid "Check Rip: Not Checked Completely"
-msgstr ""
+msgstr "Проверка копии: проверена не полностью"
 
 #: mainwindow.cpp:655
 #, kde-format
@@ -1886,141 +1962,151 @@ msgstr "Действительно автоматически заполнить
 msgid "Autofill artists"
 msgstr "Автоматически заполнить исполнителей"
 
-#: mainwindow.cpp:808
+#. i18n: %1 is the name of the drive, %2 its device; shown only when two drives of the same model are attached
+#: mainwindow.cpp:806
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu placeholder name, the text it inserts"
+#| msgid "%1 (%2)"
+msgctxt "@item:inlistbox drive name (device)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: mainwindow.cpp:809
 #, kde-format
 msgctxt "@item:inlistbox drive and its disc"
 msgid "%1 – audio CD"
-msgstr ""
+msgstr "%1 – аудио-CD"
 
-#: mainwindow.cpp:811
+#: mainwindow.cpp:812
 #, kde-format
 msgctxt "@item:inlistbox drive and its disc"
 msgid "%1 – no audio CD"
-msgstr ""
+msgstr "%1 – не аудио-CD"
 
-#: mainwindow.cpp:814
+#: mainwindow.cpp:815
 #, kde-format
 msgctxt "@item:inlistbox drive and its disc"
 msgid "%1 – no disc"
-msgstr ""
+msgstr "%1 – нет диска"
 
-#: mainwindow.cpp:820 mainwindow.cpp:926 widgets/devicewidget.cpp:415
-#, fuzzy, kde-format
-#| msgid "No cover found."
+#: mainwindow.cpp:821 mainwindow.cpp:927 widgets/devicewidget.cpp:418
+#, kde-format
 msgid "No optical drive found"
-msgstr "Обложки не найдены."
+msgstr "Оптический привод не найден"
 
-#: mainwindow.cpp:926
+#: mainwindow.cpp:927
 #, kde-format
 msgid "Connect a CD drive or switch it on."
-msgstr ""
+msgstr "Подключите или включите привод CD."
 
-#: mainwindow.cpp:929
-#, fuzzy, kde-format
-#| msgid "No disc in drive"
+#: mainwindow.cpp:930
+#, kde-format
 msgid "No disc in %1"
-msgstr "Нет диска в приводе"
+msgstr "Нет диска в %1"
 
-#: mainwindow.cpp:929
+#: mainwindow.cpp:930
 #, kde-format
 msgid "Insert an audio CD to rip it."
-msgstr ""
-
-#: mainwindow.cpp:933
-#, fuzzy, kde-format
-#| msgid "No audio CD detected"
-msgid "No audio CD in %1"
-msgstr "Аудиодисков не обнаружено"
+msgstr "Вставьте аудио-CD, чтобы скопировать его."
 
 #: mainwindow.cpp:934
 #, kde-format
-msgid "The disc in this drive has no audio tracks."
-msgstr ""
+msgid "No audio CD in %1"
+msgstr "Нет аудио-CD в %1"
 
-#: mainwindow.cpp:938
+#: mainwindow.cpp:935
+#, kde-format
+msgid "The disc in this drive has no audio tracks."
+msgstr "На диске в этом приводе нет звуковых дорожек."
+
+#: mainwindow.cpp:939
 #, kde-format
 msgid "Reading the CD…"
-msgstr ""
+msgstr "Чтение CD…"
 
-#: mainwindow.cpp:944
+#: mainwindow.cpp:945
 #, kde-format
 msgid "The CD in %1 cannot be read"
-msgstr ""
+msgstr "Невозможно прочитать CD в %1"
 
-#: mainwindow.cpp:1031
+#: mainwindow.cpp:1032
 #, kde-format
 msgid ""
 "gnudb requires an email address with every request. Please enter one in the "
 "settings."
 msgstr ""
+"gnudb требует адрес электронной почты в каждом запросе. Укажите его в "
+"параметрах."
 
-#: mainwindow.cpp:1032 mainwindow.cpp:1052 mainwindow.cpp:1054
-#, fuzzy, kde-format
-#| msgid "&Metadata"
+#: mainwindow.cpp:1033 mainwindow.cpp:1053 mainwindow.cpp:1055
+#, kde-format
 msgid "Metadata Lookup"
-msgstr "&Метаданные"
+msgstr "Поиск метаданных"
 
-#: mainwindow.cpp:1052
+#: mainwindow.cpp:1053
 #, kde-format
 msgid "The metadata lookup failed."
-msgstr ""
+msgstr "Ошибка поиска метаданных."
 
-#: mainwindow.cpp:1054
+#: mainwindow.cpp:1055
 #, kde-format
 msgid "No metadata found for this disc."
-msgstr ""
+msgstr "Метаданные для этого диска не найдены."
 
-#: mainwindow.cpp:1102
+#: mainwindow.cpp:1103
 #, kde-format
 msgid ""
 "Cover Art Archive: the cover chosen for all releases of “%1”; this release "
 "has none of its own."
 msgstr ""
+"Cover Art Archive: обложка, выбранная для всех выпусков «%1»; у этого "
+"выпуска своей нет."
 
-#: mainwindow.cpp:1103
+#: mainwindow.cpp:1104
 #, kde-format
 msgid "Cover Art Archive: front cover of the release “%1”."
-msgstr ""
+msgstr "Cover Art Archive: лицевая сторона обложки выпуска «%1»."
 
 #. i18n: %1 is the name of a metadata service, e.g. MusicBrainz
-#: mainwindow.cpp:1110
+#: mainwindow.cpp:1111
 #, kde-format
 msgid "%1 offers no cover for this album."
-msgstr ""
+msgstr "%1 не предлагает обложку для этого альбома."
 
-#: mainwindow.cpp:1111
+#: mainwindow.cpp:1112
 #, kde-format
 msgid ""
 "Only the release group has a cover, and its use is turned off in the "
 "settings."
 msgstr ""
+"Обложка есть только у группы выпусков, а её использование отключено в "
+"параметрах."
 
-#: mainwindow.cpp:1187
-#, fuzzy, kde-format
-#| msgid "No cover found."
+#: mainwindow.cpp:1188
+#, kde-format
 msgid "No cover was found for “%1”."
-msgstr "Обложки не найдены."
+msgstr "Обложка для «%1» не найдена."
 
 #. i18n: %1 is one sentence or more naming the missing plugins
-#: mainwindow.cpp:1299
+#: mainwindow.cpp:1300
 #, kde-format
 msgid "Profiles that need a missing encoder plugin are disabled. %1"
-msgstr ""
+msgstr "Профили, которым нужен отсутствующий модуль кодировщика, отключены. %1"
 
 #: models/profilemodel.cpp:133
 #, kde-format
 msgid "%1: the whole disc as one image file"
-msgstr ""
+msgstr "%1: весь диск в один файл образа"
 
 #: models/profilemodel.cpp:134
 #, kde-format
 msgid "%1: one file per track"
-msgstr ""
+msgstr "%1: отдельный файл для каждой дорожки"
 
 #: models/profilemodel.cpp:301
 #, kde-format
 msgid "Unknown error. No index found in profile model."
-msgstr "Неизвестная ошибка! В модели профиля не найдено индексов."
+msgstr "Неизвестная ошибка. В модели профиля не найдено индексов."
 
 #: models/profilemodel.cpp:301 models/profilemodel.cpp:515
 #, kde-format
@@ -2075,16 +2161,13 @@ msgid "The image file format is unknown."
 msgstr "Неизвестный формат изображения."
 
 #: models/profilemodel.cpp:448
-#, fuzzy, kde-format
-#| msgid ""
-#| "Your given image file format is unknown. Please choose on of these "
-#| "formats: JPEG, PNG, TIFF or BMP."
+#, kde-format
 msgid ""
 "Your given image file format is unknown. Please choose one of these formats: "
 "JPEG or PNG."
 msgstr ""
-"Неизвестный формат изображения. Используйте один из этих форматов: JPEG, "
-"PNG, TIFF или BMP."
+"Неизвестный формат изображения. Используйте один из этих форматов: JPEG или "
+"PNG."
 
 #: models/profilemodel.cpp:457
 #, kde-format
@@ -2119,28 +2202,27 @@ msgstr "Укажите имя файла журнала."
 #: models/profilemodel.cpp:515
 #, kde-format
 msgid "Unknown output type."
-msgstr ""
+msgstr "Неизвестный тип вывода."
 
 #: models/profilemodel.cpp:522
 #, kde-format
 msgid "Please choose FLAC, WAVE or AIFF as encoder, or rip one file per track."
 msgstr ""
+"Выберите кодировщик FLAC, WAVE или AIFF либо копируйте в отдельные файлы для "
+"каждой дорожки."
 
 #: models/profilemodel.cpp:531
-#, fuzzy, kde-format
-#| msgid "Profile filename scheme is not defined."
+#, kde-format
 msgid "Image filename scheme is not defined."
-msgstr "Не указана схема именования файлов."
+msgstr "Не указана схема имени файла образа."
 
 #: models/profilemodel.cpp:532
-#, fuzzy, kde-format
-#| msgid "You have given no filename scheme for the profile. Please set one."
+#, kde-format
 msgid "You have given no filename scheme for the image file. Please set one."
-msgstr "Укажите схему именования файлов в профиле."
+msgstr "Укажите схему имени файла образа."
 
 #: models/profilemodel.cpp:544
-#, fuzzy, kde-format
-#| msgid "Cue filename name must not be empty."
+#, kde-format
 msgid "Cue sheet name must not be empty."
 msgstr "Имя файла разметки не может быть пустым."
 
@@ -2153,88 +2235,85 @@ msgstr "Укажите имя файла разметки."
 #, kde-format
 msgctxt "%1 is the encoder, e.g. FLAC"
 msgid "%1 Image (CUE)"
-msgstr ""
+msgstr "Образ %1 (CUE)"
 
 #: models/profilemodel.cpp:982
-#, fuzzy, kde-format
-#| msgid "Copy"
+#, kde-format
 msgctxt "@item name of a copied profile"
 msgid "%1 (Copy)"
-msgstr "Копировать"
+msgstr "%1 (копия)"
 
 #: models/profilemodel.cpp:1038
-#, fuzzy, kde-format
+#, kde-format
 msgid "Cannot save the profiles."
-msgstr "Создать профиль"
+msgstr "Не удалось сохранить профили."
 
 #: models/profilemodel.cpp:1038
 #, kde-format
 msgid "The file %1 cannot be written."
-msgstr ""
+msgstr "Не удалось записать файл %1."
 
 #: models/profilemodel.cpp:1053
-#, fuzzy, kde-format
-#| msgid "Profile filename scheme is not defined."
+#, kde-format
 msgid "Profile file not found."
-msgstr "Не указана схема именования файлов."
+msgstr "Файл профилей не найден."
 
 #: models/profilemodel.cpp:1053
-#, fuzzy, kde-format
+#, kde-format
 msgid "The file %1 does not exist."
-msgstr "Временный каталог «%1» не существует."
+msgstr "Файл %1 не существует."
 
 #: models/profilemodel.cpp:1061
-#, fuzzy, kde-format
-#| msgid "No cover found."
+#, kde-format
 msgid "No profiles found."
-msgstr "Обложки не найдены."
+msgstr "Профили не найдены."
 
 #: models/profilemodel.cpp:1061
 #, kde-format
 msgid "The file %1 does not contain any profiles."
-msgstr ""
+msgstr "Файл %1 не содержит профилей."
 
 #: models/profilemodel.cpp:1075
 #, kde-format
 msgid "These profiles used a custom encoder and rip to WAVE now: %1"
 msgstr ""
+"Эти профили использовали пользовательский кодировщик и теперь копируют в "
+"WAVE: %1"
 
 #: models/profilemodel.cpp:1077
 #, kde-format
 msgid "The command after the rip of these profiles is ignored: %1"
-msgstr ""
+msgstr "Команда после копирования в этих профилях не выполняется: %1"
 
 #: models/profilemodel.cpp:1078
 #, kde-format
 msgid "This version of Audex cannot start other programs."
-msgstr ""
+msgstr "Эта версия Audex не может запускать другие программы."
 
 #: utils/encoderassistant.cpp:130
 #, kde-format
 msgid "The MP3 encoder plugin is not installed (it requires %1)."
-msgstr ""
+msgstr "Модуль кодировщика MP3 не установлен (требуется %1)."
 
 #: utils/encoderassistant.cpp:132
 #, kde-format
 msgid "The Opus encoder plugin is not installed (it requires %1)."
-msgstr ""
+msgstr "Модуль кодировщика Opus не установлен (требуется %1)."
 
 #: utils/encoderassistant.cpp:134
 #, kde-format
 msgid "The FLAC encoder plugin is not installed (it requires %1)."
-msgstr ""
+msgstr "Модуль кодировщика FLAC не установлен (требуется %1)."
 
 #: utils/encoderassistant.cpp:136
-#, fuzzy, kde-format
-#| msgid "Profile encoder is not defined."
+#, kde-format
 msgid "The AIFF encoder plugin is not installed."
-msgstr "Не указан кодировщик."
+msgstr "Модуль кодировщика AIFF не установлен."
 
 #: utils/encoderassistant.cpp:138
-#, fuzzy, kde-format
-#| msgid "Profile encoder is not defined."
+#, kde-format
 msgid "The encoder is not available."
-msgstr "Не указан кодировщик."
+msgstr "Кодировщик недоступен."
 
 #: utils/encoderassistant.h:49
 #, kde-format
@@ -2257,15 +2336,14 @@ msgid "WAVE (Raw Uncompressed)"
 msgstr "WAVE (без сжатия)"
 
 #: utils/encoderassistant.h:82
-#, fuzzy, kde-format
-#| msgid "WAVE (Raw Uncompressed)"
+#, kde-format
 msgid "AIFF (Raw Uncompressed)"
-msgstr "WAVE (без сжатия)"
+msgstr "AIFF (без сжатия)"
 
 #: utils/encoderassistant.h:88
 #, kde-format
 msgid "Custom (External Encoder)"
-msgstr ""
+msgstr "Пользовательский (внешний кодировщик)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButton_custom)
 #: utils/encoderassistant.h:89 widgets/lamewidgetUI.ui:134
@@ -2276,18 +2354,18 @@ msgstr "Свой вариант"
 #: utils/parameters.cpp:52
 #, kde-format
 msgid "Invalid parameters at position %1."
-msgstr ""
+msgstr "Недопустимые параметры в позиции %1."
 
 #: utils/riprequestbuilder.cpp:278
 #, kde-format
 msgid "The name scheme results in an empty file name."
-msgstr ""
+msgstr "По схеме имени получается пустое имя файла."
 
 #. i18n: title of audio hidden before track 1 (in its pregap), used when the disc names none
 #: utils/riprequestbuilder.cpp:358
 #, kde-format
 msgid "Hidden Track"
-msgstr ""
+msgstr "Скрытая дорожка"
 
 #. i18n: title of a track the disc names none for; %1 is its number
 #: utils/riprequestbuilder.cpp:360
@@ -2296,48 +2374,46 @@ msgid "Track %1"
 msgstr "Дорожка %1"
 
 #: utils/riprequestbuilder.cpp:379
-#, fuzzy, kde-format
-#| msgid "No disc in drive"
+#, kde-format
 msgid "No disc in drive."
-msgstr "Нет диска в приводе"
+msgstr "В приводе нет диска."
 
 #: utils/riprequestbuilder.cpp:383
 #, kde-format
 msgid "No tracks selected."
-msgstr ""
+msgstr "Дорожки не выбраны."
 
 #: utils/riprequestbuilder.cpp:391
-#, fuzzy, kde-format
+#, kde-format
 msgid "The output format \"%1\" is not available."
-msgstr "Нет информации о статусе"
+msgstr "Выходной формат «%1» недоступен."
 
 #: utils/riprequestbuilder.cpp:401
 #, kde-format
 msgid ""
 "The encoder command cannot be used. Please edit the command in the profile."
-msgstr ""
+msgstr "Команду кодировщика невозможно использовать. Измените её в профиле."
 
 #: utils/riprequestbuilder.cpp:405
 #, kde-format
 msgid "No encoder command configured."
-msgstr ""
+msgstr "Команда кодировщика не задана."
 
 #: utils/riprequestbuilder.cpp:415
 #, kde-format
 msgid "Please set a file suffix for the custom encoder in the profile."
-msgstr ""
+msgstr "Укажите в профиле расширение файла для пользовательского кодировщика."
 
 #: utils/riprequestbuilder.cpp:423
-#, fuzzy, kde-format
-#| msgid "Profile filename scheme is not defined."
+#, kde-format
 msgid "The file name scheme is invalid: %1"
-msgstr "Не указана схема именования файлов."
+msgstr "Недопустимая схема имени файла: %1"
 
 #. i18n: %1 is the scheme, %2 the error in it
 #: utils/riprequestbuilder.cpp:441
 #, kde-format
 msgid "The name scheme \"%1\" is invalid: %2"
-msgstr ""
+msgstr "Недопустимая схема имени «%1»: %2"
 
 #: utils/riprequestbuilder.cpp:450
 #, kde-format
@@ -2345,117 +2421,116 @@ msgid ""
 "Several tracks would be written to the same file. Use a file name scheme "
 "that contains the track number."
 msgstr ""
+"Несколько дорожек будут записаны в один и тот же файл. Используйте схему "
+"имени файла, содержащую номер дорожки."
 
 #: utils/riprequestbuilder.cpp:456
-#, fuzzy, kde-format
-#| msgid "Unable to create folder \"%1\"."
+#, kde-format
 msgid "Cannot create the output folder %1."
-msgstr "Не удалось создать папку «%1»."
+msgstr "Не удалось создать папку назначения %1."
 
 #: utils/riprequestbuilder.cpp:463
 #, kde-format
 msgid "Cannot write to the output folder %1."
-msgstr ""
+msgstr "Нет доступа на запись в папку назначения %1."
 
 #. i18n: %1 is a file, %2 the reason the system gives
 #: utils/riprequestbuilder.cpp:668 utils/riprequestbuilder.cpp:725
 #, kde-format
 msgid "Cannot write %1: %2"
-msgstr ""
+msgstr "Не удалось записать %1: %2"
 
 #: utils/riprequestbuilder.cpp:679
 #, kde-format
 msgid "The cover cannot be decoded and is not saved."
-msgstr ""
+msgstr "Не удалось декодировать обложку, она не сохранена."
 
 #: utils/riprequestbuilder.cpp:685
 #, kde-format
 msgid "Cover saved to %1."
-msgstr ""
+msgstr "Обложка сохранена в %1."
 
 #: utils/riprequestbuilder.cpp:688
-#, fuzzy, kde-format
-#| msgid "Unable to save cover \"%1\"."
+#, kde-format
 msgid "Cannot save the cover to %1."
-msgstr "Не удалось сохранить обложку «%1»."
+msgstr "Не удалось сохранить обложку в %1."
 
 #: utils/riprequestbuilder.cpp:722
-#, fuzzy, kde-format
-#| msgid "Playlist name must not be empty."
+#, kde-format
 msgid "Playlist saved to %1."
-msgstr "Название списка воспроизведения не может быть пустым."
+msgstr "Список воспроизведения сохранён в %1."
 
 #: utils/riprequestbuilder.cpp:731
 #, kde-format
 msgid "Cannot write the playlist: no audio files were saved."
 msgstr ""
+"Не удалось записать список воспроизведения: не сохранено ни одного звукового "
+"файла."
 
 #: utils/riprequestbuilder.cpp:761
 #, kde-format
 msgid "Cannot write the CUE sheet: no audio files were saved."
 msgstr ""
+"Не удалось записать файл разметки (CUE): не сохранено ни одного звукового "
+"файла."
 
 #: utils/riprequestbuilder.cpp:773 utils/riprequestbuilder.cpp:795
 #, kde-format
 msgid "Cannot start command: %1"
-msgstr ""
+msgstr "Не удалось запустить команду: %1"
 
 #: utils/riprequestbuilder.cpp:789
 #, kde-format
 msgid "Command started: %1"
-msgstr ""
+msgstr "Команда запущена: %1"
 
 #: utils/riprequestbuilder.cpp:803
-#, fuzzy, kde-format
-#| msgid "Command Scheme:"
+#, kde-format
 msgid "Command finished: %1"
-msgstr "Схема команды:"
+msgstr "Команда завершена: %1"
 
 #: utils/riprequestbuilder.cpp:805
 #, kde-format
 msgid "The command failed (exit code %1): %2"
-msgstr ""
+msgstr "Ошибка выполнения команды (код возврата %1): %2"
 
 #. i18n: %2 is the command line, %3 what the command wrote as error output
 #: utils/riprequestbuilder.cpp:808
 #, kde-format
 msgid "The command failed (exit code %1): %2 — %3"
-msgstr ""
+msgstr "Ошибка выполнения команды (код возврата %1): %2 — %3"
 
 #. i18n: %1 is the name of a placeholder
 #: utils/schemeparser.cpp:24
 #, kde-format
 msgid "%1 is not available in this scheme and is left out."
-msgstr ""
+msgstr "Заменитель %1 недоступен в этой схеме и будет пропущен."
 
 #. i18n: %1 is a placeholder as written in the scheme, %2 the name of the parameter
 #: utils/schemeparser.cpp:27
 #, kde-format
 msgid "%1: the parameter %2 is unknown and ignored."
-msgstr ""
+msgstr "%1: неизвестный параметр %2 пропущен."
 
 #: utils/schemeparser.cpp:37
-#, fuzzy, kde-format
-#| msgid "Unclosed brace."
+#, kde-format
 msgid "Unclosed brace at position %1."
-msgstr "Незакрытые скобки."
+msgstr "Незакрытая скобка в позиции %1."
 
 #: utils/schemeparser.cpp:39
-#, fuzzy, kde-format
-#| msgid "Illegal character found at index %1: %2"
+#, kde-format
 msgid "Illegal character \"%1\" at position %2."
-msgstr "По индексу %1 обнаружен недопустимый символ: %2"
+msgstr "Недопустимый символ «%1» в позиции %2."
 
 #: utils/schemeparser.cpp:41
-#, fuzzy, kde-format
-#| msgid "Unclosed quote found"
+#, kde-format
 msgid "Unclosed quote at position %1."
-msgstr "Найдены незакрытые кавычки"
+msgstr "Незакрытая кавычка в позиции %1."
 
 #: utils/schemeparser.cpp:43
 #, kde-format
 msgid "Parameter without a value at position %1."
-msgstr ""
+msgstr "Параметр без значения в позиции %1."
 
 #. i18n: replace_char_list_from and replace_char_list_to are parameter names, do not translate them
 #: utils/schemeparser.cpp:46
@@ -2464,18 +2539,20 @@ msgid ""
 "Position %1: replace_char_list_from and replace_char_list_to must have the "
 "same number of characters."
 msgstr ""
+"Позиция %1: replace_char_list_from и replace_char_list_to должны содержать "
+"одинаковое число символов."
 
 #. i18n: %1 is a program, e.g. opusenc
 #: utils/schemeparser.cpp:56
 #, kde-format
 msgid "%1 was not found. Is it installed?"
-msgstr ""
+msgstr "Программа %1 не найдена. Она установлена?"
 
 #. i18n: %1 is a placeholder as written, e.g. ${title lowercase=true}
 #: utils/schemeparser.cpp:64
 #, kde-format
 msgid "%1: parameters are not supported in a command."
-msgstr ""
+msgstr "%1: параметры в команде не поддерживаются."
 
 #. i18n: %1 is a placeholder as written in the command, e.g. $cover
 #: utils/schemeparser.cpp:67
@@ -2484,32 +2561,18 @@ msgid ""
 "%1 cannot be filled in: Audex embeds the cover itself and does not write a "
 "cover file."
 msgstr ""
+"Невозможно подставить значение %1: Audex сам встраивает обложку и не "
+"записывает файл обложки."
 
 #. i18n: %1 is a placeholder as written, e.g. $tittle
 #: utils/schemeparser.cpp:74
 #, kde-format
 msgid "%1 is not a known placeholder."
-msgstr ""
+msgstr "%1 — неизвестный заменитель."
 
 #. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
 #: utils/schemeparser.cpp:93
-#, fuzzy, kde-format
-#| msgid ""
-#| "<p>The following placeholders will be replaced with their particular "
-#| "meaning:</p><table><tr><th>Placeholder</th><th>Description</th></"
-#| "tr><tr><td><tt>$artist</tt></td><td>The artist of the CD. If your CD is a "
-#| "compilation then this tag represents the title in most cases.</td></"
-#| "tr><tr><td><tt>$title</tt></td><td>The title of the CD. If your CD is a "
-#| "compilation then this tag represents the subtitle in most cases.</td></"
-#| "tr><tr><td><tt>$date</tt></td><td>The release date of the CD. In almost "
-#| "all cases this is the year.</td></tr><tr><td><tt>$genre</tt></td><td>The "
-#| "genre of the CD.</td></tr><tr><td><tt>$cdno</tt></td><td>The CD number of "
-#| "a multi-CD album. Often compilations consist of several CDs. <i>Note:</i> "
-#| "If the multi-CD flag is <b>not</b> set for the current CD then this value "
-#| "will be empty.</td></tr><tr><td><tt>$nooftracks</tt></td><td>The total "
-#| "number of audio tracks of the CD.</td></tr><tr><td><tt>$encoder</tt></"
-#| "td><td>Encoder name and version.</td></tr><tr><td><tt>$audex</tt></"
-#| "td><td>Audex name and version.</td></tr></table>"
+#, kde-format
 msgid ""
 "<p>The following placeholders will be replaced with their particular meaning:"
 "</p><table><tr><th>Placeholder</th><th>Description</th></tr><tr><td><tt>"
@@ -2545,39 +2608,15 @@ msgstr ""
 "td></tr><tr><td><tt>$nooftracks</tt></td><td>Общее количество звуковых "
 "дорожек на компакт-диске.</td></tr><tr><td><tt>$encoder</tt></"
 "td><td>Название и версия кодировщика.</td></tr><tr><td><tt>$audex</tt></"
-"td><td>Название и версия Audex.</td></tr></table>"
+"td><td>Название и версия Audex.</td></tr><tr><td><tt>$discid</tt>, <tt>$mcn</"
+"tt></td><td>Идентификатор диска CDDB и номер компакт-диска в каталоге "
+"носителей (Media Catalog Number).</td></tr><tr><td><tt>$today</tt>, <tt>"
+"$now</tt></td><td>Текущая дата (ГГГГ-ММ-ДД) и время (чч-мм-сс).</td></tr></"
+"table>"
 
 #. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
 #: utils/schemeparser.cpp:115
-#, fuzzy, kde-format
-#| msgid ""
-#| "<p>Placeholders in Audex can have parameters in the form key=value. E.g. "
-#| "<tt>${title lowercase=true}</tt>. In this example the title will be "
-#| "lowercased. The following general parameters can be used with "
-#| "placeholders:</p><table><tr><th>Key</th><th>Value</th><th>Description</"
-#| "th></tr><tr><td><tt>lowercase</tt></td><td>true/false</td><td>The "
-#| "placeholder value will be lowercased.</td></tr><tr><td><tt>uppercase</"
-#| "tt></td><td>true/false</td><td>The placeholder value will be uppercased.</"
-#| "td></tr><tr><td><tt>underscores</tt></td><td>true/false</td><td>Replace "
-#| "the spaces of the placeholder value with underscores.</td></"
-#| "tr><tr><td><tt>fat32compatible</tt></td><td>true/false</td><td>Replace "
-#| "illegal filename characters of a FAT32 filesystem with underscores.</td></"
-#| "tr><tr><td><tt>replace_chars</tt></td><td>true/false</td><td>Replace "
-#| "characters. This parameter needs two additional keys of the same value "
-#| "size:<tt>replace_char_list_from</tt>, <tt>replace_char_list_to</tt>. "
-#| "These are lists of characters. The first character "
-#| "of<tt>replace_char_list_from</tt> will be replaced by the first character "
-#| "of <tt>replace_char_list_to</tt> and so on.</td></tr><tr><td><tt>left</"
-#| "tt></td><td>Number</td><td>Take nth characters from the left of the "
-#| "placeholder value.</td></tr><tr><td><tt>length</tt></td><td>Number</"
-#| "td><td>If the placeholder value is a number expand it to the given "
-#| "length. Furthermore you can define a fill character with the additional "
-#| "key <tt>fillchar</tt>. Default fillchar is '0'.</td></tr><tr><td><tt>pre</"
-#| "tt></td><td>String</td><td>A string which will be placed <b>before</b> "
-#| "the value. Especially useful for command line parameters which should not "
-#| "be set at all if the value is empty.</td></tr><tr><td><tt>post</tt></"
-#| "td><td>String</td><td>A string which will be placed <b>after</b> the "
-#| "value.</td></tr></table>"
+#, kde-format
 msgid ""
 "<p>Placeholders in Audex can have parameters in the form key=value. E.g. <tt>"
 "${title lowercase=true}</tt>. In this example the title will be lowercased. "
@@ -2613,45 +2652,42 @@ msgid ""
 msgstr ""
 "<p>Заменители в Audex могут иметь параметры вида ключ=значение. Например: "
 "<tt>${title lowercase=true}</tt>. В этом примере название будет в нижнем "
-"регистре. С заменителями можно использовать следующие общие параметры:</"
-"p><table><tr><th>Ключ</th><th>Значение</th><th>Описание</th></"
-"tr><tr><td><tt>lowercase</tt></td><td>true/false</td><td>Значение заменителя "
-"будет в нижнем регистре.</td></tr><tr><td><tt>uppercase</tt></td><td>true/"
-"false</td><td>Значение заменителя будет в верхнем регистре.</td></"
-"tr><tr><td><tt>underscores</tt></td><td>true/false</td><td>Заменить пробелы "
-"в значении заменителя символами подчёркивания.</td></"
-"tr><tr><td><tt>fat32compatible</tt></td><td>true/false</td><td>Заменить в "
-"названии файла те символы, использование которых не допускается в файловой "
-"системе FAT32, символами подчёркивания.</td></tr><tr><td><tt>replace_chars</"
-"tt></td><td>true/false</td><td>Заменить символы. Для этого параметра "
-"требуются два дополнительных ключа со значениями одинакового размера: "
-"<tt>replace_char_list_from</tt> и <tt>replace_char_list_to</tt>. Это списки "
-"символов. Первый символ из списка <tt>replace_char_list_from</tt> будет "
-"заменён первым символом из списка <tt>replace_char_list_to</tt> и так далее."
-"</td></tr><tr><td><tt>left</tt></td><td>Число</td><td>Взять указанное "
-"количество символов из левой части значения заменителя.</td></"
-"tr><tr><td><tt>length</tt></td><td>Число</td><td>Если значение заменителя "
-"является числом, увеличить его до указанной длины. Кроме того, можно указать "
+"регистре. Параметры применяются в том порядке, в котором записаны, <tt>pre</"
+"tt> и <tt>post</tt> добавляются последними. С заменителями можно "
+"использовать следующие общие параметры:</p><table><tr><th>Ключ</"
+"th><th>Значение</th><th>Описание</th></tr><tr><td><tt>lowercase</tt></"
+"td><td>true/false</td><td>Значение заменителя будет в нижнем регистре.</td></"
+"tr><tr><td><tt>uppercase</tt></td><td>true/false</td><td>Значение заменителя "
+"будет в верхнем регистре.</td></tr><tr><td><tt>underscores</tt></td><td>true/"
+"false</td><td>Заменить пробелы в значении заменителя символами подчёркивания."
+"</td></tr><tr><td><tt>fat32compatible</tt></td><td>true/false</"
+"td><td>Заменить в имени файла те символы, использование которых не "
+"допускается в файловой системе FAT32, символами подчёркивания.</td></"
+"tr><tr><td><tt>replace_chars</tt></td><td>true/false</td><td>Заменить "
+"символы. Для этого параметра требуются два дополнительных ключа со "
+"значениями одинакового размера: <tt>replace_char_list_from</tt> и "
+"<tt>replace_char_list_to</tt>. Это списки символов. Первый символ из списка "
+"<tt>replace_char_list_from</tt> будет заменён первым символом из списка "
+"<tt>replace_char_list_to</tt> и так далее.</td></tr><tr><td><tt>left</tt></"
+"td><td>Число</td><td>Взять указанное количество символов из левой части "
+"значения заменителя.</td></tr><tr><td><tt>length</tt></td><td>Число</"
+"td><td>Если значение заменителя является числом, увеличить его до указанной "
+"длины (например, <tt>${trackno length=3}</tt>). Кроме того, можно указать "
 "символ-заполнитель с помощью дополнительного ключа <tt>fillchar</tt>. По "
 "умолчанию таким символом является «0».</td></tr><tr><td><tt>pre</tt></"
-"td><td>Строка</td><td>Строка, которая будет помещена <b>перед</b> значением. "
-"Особенно удобно для параметров командной строки, которые вообще не должны "
-"быть установлены, если значение пусто.</td></tr><tr><td><tt>post</tt></"
-"td><td>Строка</td><td>Строка, которая будет помещена <b>после</b> значения.</"
-"td></tr></table>"
+"td><td>Строка</td><td>Строка, которая будет помещена <b>перед</b> значением."
+"</td></tr><tr><td><tt>post</tt></td><td>Строка</td><td>Строка, которая будет "
+"помещена <b>после</b> значения.</td></tr><tr><td><tt>omit_if_empty</tt></"
+"td><td>true/false</td><td>Если значение заменителя пусто, он полностью "
+"пропускается вместе с <tt>pre</tt> и <tt>post</tt>. Например, <tt>${cdno "
+"omit_if_empty=true pre=\"CD \" post=\"/\"}</tt> добавляет папку CD, только "
+"если задан номер компакт-диска.</td></tr></table><p>Знак доллара "
+"записывается как <tt>$$</tt>. Кавычка внутри значения в кавычках "
+"записывается дважды, например <tt>pre='it''s '</tt>.</p>"
 
 #. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
 #: utils/schemeparser.cpp:142
-#, fuzzy, kde-format
-#| msgid ""
-#| "<table><tr><th>Placeholder</th><th>Description</th></tr><tr><td>$tartist</"
-#| "td><td>This is the artist of every track. It is especially useful on "
-#| "compilation CDs.</td></tr><tr><td>$ttitle</td><td>The track title. "
-#| "Normally each track on a CD has its own title, which is the name of the "
-#| "song.</td></tr><tr><td>$trackno</td><td>The track number. First track is "
-#| "1.</td></tr><tr><td><tt>$isrc</tt></td><td>The International Standard "
-#| "Recording Code (ISRC) of the track (only available if supported by your "
-#| "device).</td></tr></table>"
+#, kde-format
 msgid ""
 "<table><tr><th>Placeholder</th><th>Description</th></tr><tr><td><tt>"
 "$tartist</tt></td><td>This is the artist of every track. It is especially "
@@ -2662,15 +2698,15 @@ msgid ""
 "International Standard Recording Code (ISRC) of the track (only available if "
 "supported by your device).</td></tr></table>"
 msgstr ""
-"<table><tr><th>Заменитель</th><th>Описание</th></tr><tr><td>$tartist</"
-"td><td>Исполнитель каждой дорожки. Это поле особенно полезно для компакт-"
-"дисков со сборниками.</td></tr><tr><td>$ttitle</td><td>Название дорожки. "
-"Обычно у каждой дорожки на компакт-диске есть своё название, то есть "
-"название песни.</td></tr><tr><td>$trackno</td><td>Номер дорожки. Первая "
-"дорожка обозначается номером «1».</td></tr><tr><td><tt>$isrc</tt></"
-"td><td>Международный стандартный код записи (International Standard "
-"Recording Code, ISRC) дорожки (доступно только при условии поддержки "
-"устройством).</td></tr></table>"
+"<table><tr><th>Заменитель</th><th>Описание</th></tr><tr><td><tt>$tartist</"
+"tt></td><td>Исполнитель каждой дорожки. Это поле особенно полезно для "
+"компакт-дисков со сборниками.</td></tr><tr><td><tt>$ttitle</tt></"
+"td><td>Название дорожки. Обычно у каждой дорожки на компакт-диске есть своё "
+"название, то есть название песни.</td></tr><tr><td><tt>$trackno</tt></"
+"td><td>Номер дорожки. Первая дорожка обозначается номером «1».</td></"
+"tr><tr><td><tt>$isrc</tt></td><td>Международный стандартный код записи "
+"(International Standard Recording Code, ISRC) дорожки (доступно только при "
+"условии поддержки устройством).</td></tr></table>"
 
 #. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
 #: utils/schemeparser.cpp:155
@@ -2691,6 +2727,21 @@ msgid ""
 "Audex embeds the cover itself instead of writing a file. A command that uses "
 "them is refused before the rip starts.</p>"
 msgstr ""
+"<table><tr><th>Заменитель</th><th>Описание</th></tr><tr><td><tt>$o</tt></"
+"td><td>Файл, который должна записать команда.</td></tr><tr><td><tt>$tartist</"
+"tt>, <tt>$ttitle</tt>, <tt>$trackno</tt>, <tt>$isrc</tt></td><td>Данные "
+"дорожки. Заполняются при открытии файла этой дорожки. При копировании в один "
+"файл (образ диска) отдельной дорожки нет, поэтому используются данные "
+"альбома.</td></tr></table><p>Команда получает звук в формате WAVE со "
+"стандартного ввода: большинство кодировщиков читают его при указании <tt>-</"
+"tt>, некоторые — <tt>-i -</tt> или <tt>pipe:0</tt>.</p><p>Команда "
+"запускается не в командной оболочке: она один раз разбивается на аргументы, "
+"и уже потом в эти аргументы подставляются значения. Поэтому кавычка или "
+"пробел в названии дорожки не могут изменить командную строку, а <tt>$$</tt> "
+"— это просто знак доллара. Параметры заменителей (<tt>${title lowercase=true}"
+"</tt>) здесь не поддерживаются, а <tt>$cover</tt> невозможно заполнить, "
+"потому что Audex встраивает обложку сам, а не записывает её в файл. Команда, "
+"в которой они используются, отклоняется до начала копирования.</p>"
 
 #. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
 #: utils/schemeparser.cpp:172
@@ -2709,6 +2760,18 @@ msgid ""
 "lowercase=true}</tt>) are not supported, and a name Audex does not know is "
 "left in the command as it is.</p>"
 msgstr ""
+"<table><tr><th>Заменитель</th><th>Описание</th></tr><tr><td><tt>$files</tt></"
+"td><td>Список записанных звуковых файлов. Отдельным аргументом он "
+"превращается в один аргумент на каждый файл, внутри более длинного аргумента "
+"имена файлов объединяются через пробел.</td></tr><tr><td><tt>$dir</tt></"
+"td><td>Папка, в которую были записаны файлы.</td></tr><tr><td><tt>$$</tt></"
+"td><td>Просто знак доллара.</td></tr></table><p>Команда выполняется после "
+"успешного завершения копирования. Она запускается не в командной оболочке: "
+"команда один раз разбивается на аргументы, и уже потом в эти аргументы "
+"подставляются значения, поэтому заключать их в кавычки не нужно. Здесь "
+"доступны только перечисленные выше значения альбома — отдельной дорожки и "
+"<tt>$o</tt> нет, — параметры заменителей (<tt>${title lowercase=true}</tt>) "
+"не поддерживаются, а неизвестное Audex имя остаётся в команде как есть.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_suffix)
 #: widgets/aiffwidgetUI.ui:35 widgets/customwidgetUI.ui:103
@@ -2725,6 +2788,8 @@ msgid ""
 "The tags and the cover are written as ID3v2, as music players and DJ "
 "software read them from AIFF files."
 msgstr ""
+"Теги и обложка записываются в формате ID3v2: именно так их читают из файлов "
+"AIFF музыкальные проигрыватели и программы для диджеев."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_embedcover)
 #: widgets/aiffwidgetUI.ui:76 widgets/customwidgetUI.ui:86
@@ -2734,74 +2799,69 @@ msgstr ""
 msgid "Embed cover in music file"
 msgstr "Встроить обложку в файл"
 
-#: widgets/cddaheaderwidget.cpp:201 widgets/cddaheaderwidget.cpp:281
+#: widgets/cddaheaderwidget.cpp:202 widgets/cddaheaderwidget.cpp:282
 #, kde-format
 msgid "Unknown Album"
-msgstr ""
+msgstr "Неизвестный альбом"
 
-#: widgets/cddaheaderwidget.cpp:204 widgets/cddaheaderwidget.cpp:282
-#, fuzzy, kde-format
-#| msgid "Track Artist"
+#: widgets/cddaheaderwidget.cpp:205 widgets/cddaheaderwidget.cpp:283
+#, kde-format
 msgid "Unknown Artist"
-msgstr "Исполнитель дорожки"
+msgstr "Неизвестный исполнитель"
 
-#: widgets/cddaheaderwidget.cpp:250 widgets/cddaheaderwidget.cpp:277
+#: widgets/cddaheaderwidget.cpp:251 widgets/cddaheaderwidget.cpp:278
 #, kde-format
 msgid "No audio CD detected"
-msgstr "Аудиодисков не обнаружено"
+msgstr "Аудио-CD не обнаружен"
 
 #. i18n: CD term: the treble was raised at mastering; a short badge in capital letters
-#: widgets/cddaheaderwidget.cpp:263
+#: widgets/cddaheaderwidget.cpp:264
 #, kde-format
 msgctxt "badge in the disc header"
 msgid "PRE-EMPHASIS"
-msgstr ""
+msgstr "ПРЕДЫСКАЖЕНИЕ"
 
-#: widgets/cddaheaderwidget.cpp:283
+#: widgets/cddaheaderwidget.cpp:284
 #, kde-format
 msgctxt "accessible name of the disc header: album, artist"
 msgid "%1 by %2"
-msgstr ""
+msgstr "%1, исполнитель: %2"
 
-#: widgets/cddaheaderwidget.cpp:291
-#, fuzzy, kde-format
-#| msgid "No cover found."
+#: widgets/cddaheaderwidget.cpp:292
+#, kde-format
 msgid "No cover"
-msgstr "Обложки не найдены."
+msgstr "Без обложки"
 
-#: widgets/cddaheaderwidget.cpp:291
-#, fuzzy, kde-format
-#| msgid "Save cover"
+#: widgets/cddaheaderwidget.cpp:292
+#, kde-format
 msgid "With cover"
-msgstr "Сохранить обложку"
+msgstr "С обложкой"
 
-#: widgets/cddaheaderwidget.cpp:304
-#, fuzzy, kde-format
+#: widgets/cddaheaderwidget.cpp:305
+#, kde-format
 msgctxt "disc number in the disc header"
 msgid "Disc %1 of %2"
-msgstr "ID диска:"
+msgstr "Диск %1 из %2"
 
-#: widgets/cddaheaderwidget.cpp:306
-#, fuzzy, kde-format
+#: widgets/cddaheaderwidget.cpp:307
+#, kde-format
 msgctxt "disc number in the disc header"
 msgid "Disc %1"
-msgstr "ID диска:"
+msgstr "Диск %1"
 
-#: widgets/cddaheaderwidget.cpp:318
-#, fuzzy, kde-format
-#| msgid "Track"
+#: widgets/cddaheaderwidget.cpp:319
+#, kde-format
 msgid "%1 track"
 msgid_plural "%1 tracks"
-msgstr[0] "Дорожка"
-msgstr[1] "Дорожка"
-msgstr[2] "Дорожка"
-msgstr[3] "Дорожка"
+msgstr[0] "%1 дорожка"
+msgstr[1] "%1 дорожки"
+msgstr[2] "%1 дорожек"
+msgstr[3] "%1 дорожка"
 
 #: widgets/cddaheaderwidget.cpp:372
-#, fuzzy, kde-format
-#| msgid "Searching for covers..."
+#, kde-format
 msgid "Looking for a cover..."
-msgstr "Поиск обложек..."
+msgstr "Поиск обложки..."
 
 #: widgets/cddaheaderwidget.cpp:375
 #, kde-format
@@ -2809,54 +2869,55 @@ msgid "No cover found."
 msgstr "Обложки не найдены."
 
 #: widgets/cddaheaderwidget.cpp:376
-#, fuzzy, kde-format
-#| msgid "At least one job failed."
+#, kde-format
 msgid "Click to set one from a file."
-msgstr "Как минимум одно задание не было выполнено."
+msgstr "Нажмите, чтобы выбрать обложку из файла."
 
 #: widgets/cddaheaderwidget.cpp:379
 #, kde-format
 msgid "The cover could not be loaded: %1"
-msgstr ""
+msgstr "Не удалось загрузить обложку: %1"
 
 #: widgets/cddaheaderwidget.cpp:380
 #, kde-format
 msgid ""
 "Click to set one from a file, or use “Fetch Cover Again” in the context menu."
 msgstr ""
+"Нажмите, чтобы выбрать обложку из файла, или воспользуйтесь пунктом "
+"«Получить обложку заново» в контекстном меню."
 
 #: widgets/cddaheaderwidget.cpp:382
 #, kde-format
 msgid "No cover. Click to set one from a file."
-msgstr ""
+msgstr "Обложки нет. Нажмите, чтобы выбрать её из файла."
 
 #: widgets/cddaheaderwidget.cpp:386
 #, kde-format
 msgid "From the file %1."
-msgstr ""
+msgstr "Из файла %1."
 
 #. i18n: %1 is where the cover comes from, e.g. a web address
 #: widgets/cddaheaderwidget.cpp:389
 #, kde-format
 msgid "From %1."
-msgstr ""
+msgstr "Источник: %1."
 
 #: widgets/cddaheaderwidget.cpp:391
 #, kde-format
 msgid "Origin unknown."
-msgstr ""
+msgstr "Источник неизвестен."
 
 #. i18n: image format and file size of the cover, e.g. JPEG, 120 KB
 #: widgets/cddaheaderwidget.cpp:398
 #, kde-format
 msgid "%1, %2"
-msgstr ""
+msgstr "%1, %2"
 
 #. i18n: width, height, image format and file size of the cover
 #: widgets/cddaheaderwidget.cpp:400
 #, kde-format
 msgid "%1 × %2 pixels, %3, %4"
-msgstr ""
+msgstr "%1 × %2 пикселов, %3, %4"
 
 #: widgets/cddaheaderwidget.cpp:488
 #, kde-format
@@ -2866,12 +2927,12 @@ msgstr "Загрузить обложку"
 #: widgets/cddaheaderwidget.cpp:488
 #, kde-format
 msgid "Images (*.jpg *.jpeg *.png *.gif *.webp *.bmp)"
-msgstr ""
+msgstr "Изображения (*.jpg *.jpeg *.png *.gif *.webp *.bmp)"
 
 #: widgets/cddaheaderwidget.cpp:492
-#, fuzzy, kde-format
+#, kde-format
 msgid "Cannot load the cover."
-msgstr "Создать профиль"
+msgstr "Не удалось загрузить обложку."
 
 #: widgets/cddaheaderwidget.cpp:507
 #, kde-format
@@ -2879,9 +2940,9 @@ msgid "Save Cover"
 msgstr "Сохранить обложку"
 
 #: widgets/cddaheaderwidget.cpp:511
-#, fuzzy, kde-format
+#, kde-format
 msgid "Cannot save the cover."
-msgstr "Создать профиль"
+msgstr "Не удалось сохранить обложку."
 
 #: widgets/cddaheaderwidget.cpp:559
 #, kde-format
@@ -2890,37 +2951,38 @@ msgid ""
 "playback. The rip keeps it unchanged; see the README for de-emphasis with "
 "FFmpeg."
 msgstr ""
+"При мастеринге звука были подняты высокие частоты, и для воспроизведения "
+"нужна обратная коррекция (de-emphasis). При копировании звук не изменяется; "
+"как выполнить коррекцию с помощью FFmpeg, описано в README."
 
 #: widgets/cddaheaderwidget.cpp:562
 #, kde-format
 msgid "Pre-emphasis on all tracks."
-msgstr ""
+msgstr "Предыскажение на всех дорожках."
 
 #: widgets/cddaheaderwidget.cpp:566
 #, kde-format
 msgid "Pre-emphasis on track %2."
 msgid_plural "Pre-emphasis on tracks %2."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Предыскажение на дорожках %2."
+msgstr[1] "Предыскажение на дорожках %2."
+msgstr[2] "Предыскажение на дорожках %2."
+msgstr[3] "Предыскажение на дорожке %2."
 
 #: widgets/cddaheaderwidget.cpp:661
-#, fuzzy, kde-format
-#| msgid "No cover found."
+#, kde-format
 msgid "No cover found"
-msgstr "Обложки не найдены."
+msgstr "Обложка не найдена"
 
 #: widgets/cddaheaderwidget.cpp:661
 #, kde-format
 msgid "Cover could not be loaded"
-msgstr ""
+msgstr "Не удалось загрузить обложку"
 
 #: widgets/cddaheaderwidget.cpp:690
-#, fuzzy, kde-format
-#| msgid "Set Custom Cover..."
+#, kde-format
 msgid "Choose Cover..."
-msgstr "Установить другую обложку…"
+msgstr "Выбрать обложку..."
 
 #: widgets/cddaheaderwidget.cpp:691
 #, kde-format
@@ -2928,12 +2990,13 @@ msgid ""
 "Shows all images the Cover Art Archive has for this album (needs MusicBrainz "
 "metadata)."
 msgstr ""
+"Показать все изображения этого альбома в Cover Art Archive (требуются "
+"метаданные MusicBrainz)."
 
 #: widgets/cddaheaderwidget.cpp:696
-#, fuzzy, kde-format
-#| msgid "Fetch Cover From Google"
+#, kde-format
 msgid "Fetch Cover Again"
-msgstr "Загрузить обложку с Google"
+msgstr "Получить обложку заново"
 
 #: widgets/cddaheaderwidget.cpp:702
 #, kde-format
@@ -2951,10 +3014,9 @@ msgid "Show Full Size Cover..."
 msgstr "Показать обложку в полном размере…"
 
 #: widgets/cddaheaderwidget.cpp:717
-#, fuzzy, kde-format
-#| msgid "No Covers Found"
+#, kde-format
 msgid "Show Cover Source"
-msgstr "Обложки не найдены"
+msgstr "Показать источник обложки"
 
 #: widgets/cddaheaderwidget.cpp:718
 #, kde-format
@@ -2962,6 +3024,8 @@ msgid ""
 "Opens the page the cover comes from, e.g. the cover art of the release at "
 "MusicBrainz."
 msgstr ""
+"Открыть страницу, с которой получена обложка, например страницу обложек "
+"выпуска на MusicBrainz."
 
 #: widgets/cddaheaderwidget.cpp:723
 #, kde-format
@@ -2974,19 +3038,19 @@ msgid ""
 "CD+G disc: graphics in the sub-channel. Turn on \"Save CD+G graphics as .cdg "
 "files\" in the general settings to keep them."
 msgstr ""
+"Диск CD+G: графика в субканале. Чтобы сохранить её, включите параметр "
+"«Сохранять графику CD+G в файлы .cdg» в общих параметрах."
 
 #: widgets/cddaheaderwidget.cpp:745
-#, fuzzy, kde-format
-#| msgid "Ripping whole disc (%1:%2)..."
+#, kde-format
 msgid "Recordable disc (%1)."
-msgstr "Копирование всего диска (%1:%2)…"
+msgstr "Записываемый диск (%1)."
 
 #. i18n: %1 is CD-R or CD-RW, %2 details of the disc such as its manufacturer
 #: widgets/cddaheaderwidget.cpp:747
-#, fuzzy, kde-format
-#| msgid "Ripping whole disc (%1:%2)..."
+#, kde-format
 msgid "Recordable disc (%1, %2)."
-msgstr "Копирование всего диска (%1:%2)…"
+msgstr "Записываемый диск (%1, %2)."
 
 #: widgets/cddaheaderwidget.cpp:749
 #, kde-format
@@ -2994,6 +3058,8 @@ msgid ""
 "Usually a copy: AccurateRip confirms it only if it was burned bit-exact from "
 "a pressing. Burned discs age and can be harder to read."
 msgstr ""
+"Обычно это копия: AccurateRip подтвердит её, только если она записана бит в "
+"бит с заводского диска. Записанные диски стареют и могут хуже читаться."
 
 #: widgets/customwidget.cpp:38
 #, kde-format
@@ -3002,6 +3068,10 @@ msgid ""
 "a separate image file.</p><p>This works for all formats listed under \"Write "
 "tags to music file\" that can hold a picture.</p>"
 msgstr ""
+"<p>Встраивать изображение обложки в музыкальный файл, чтобы проигрыватели "
+"показывали его без отдельного файла изображения.</p><p>Работает для всех "
+"форматов из подсказки к параметру «Записывать теги в музыкальный файл», "
+"которые могут хранить изображение.</p>"
 
 #: widgets/customwidget.cpp:42
 #, kde-format
@@ -3012,6 +3082,12 @@ msgid ""
 "Audex is built with an older version of TagLib, the library it uses for "
 "tags. With TagLib 2 or newer, the cover goes into these files as well.</p>"
 msgstr ""
+"<p>Встраивать изображение обложки в музыкальный файл, чтобы проигрыватели "
+"показывали его без отдельного файла изображения.</p><p>Работает для MP3, "
+"FLAC, Ogg Vorbis, Opus и M4A. Файлы других форматов (например, WavPack или "
+"APE) получат теги, но не обложку: эта сборка Audex использует старую версию "
+"TagLib — библиотеки, с помощью которой записываются теги. С TagLib 2 и новее "
+"обложка встраивается и в эти файлы.</p>"
 
 #: widgets/customwidget.cpp:64
 #, kde-format
@@ -3019,6 +3095,8 @@ msgid ""
 "No encoder presets found: encoderpresets.json is not installed, or not where "
 "Audex looks for its data."
 msgstr ""
+"Предустановки кодировщиков не найдены: файл encoderpresets.json не "
+"установлен или находится не там, где Audex ищет свои данные."
 
 #. i18n: the encoder command, with placeholders such as $o
 #. i18n: ectx: property (text), widget (QLabel, label)
@@ -3029,10 +3107,9 @@ msgstr "Схема команды:"
 
 #. i18n: ectx: property (text), widget (QPushButton, qpushbutton_preset)
 #: widgets/customwidgetUI.ui:62
-#, fuzzy, kde-format
-#| msgid "Load..."
+#, kde-format
 msgid "Load preset..."
-msgstr "Загрузить…"
+msgstr "Загрузить предустановку..."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_tags)
 #: widgets/customwidgetUI.ui:71
@@ -3049,13 +3126,23 @@ msgid ""
 "General settings. Players need the pre-emphasis marker to play such "
 "recordings correctly.</p>"
 msgstr ""
+"<p>После завершения работы кодировщика Audex записывает в файл название, "
+"исполнителя, альбом и другие данные компакт-диска. Для этого используется "
+"TagLib — библиотека для работы с тегами, общая для многих музыкальных "
+"программ.</p><p>TagLib поддерживает MP3, FLAC, Ogg Vorbis, Opus, M4A (AAC, "
+"ALAC), WavPack, Monkey's Audio (APE), Musepack, TTA, WMA, AIFF и WAV. Формат "
+"определяется в основном по расширению, поэтому расширение должно "
+"соответствовать формату. Теги, записанные самим кодировщиком, заменяются. "
+"Файлы других форматов остаются без тегов, об этом сообщается в журнале "
+"копирования.</p><p>Без тегов файлы также теряют отметки предыскажения и "
+"HDCD, заданные в общих параметрах. Отметка предыскажения нужна "
+"проигрывателям, чтобы правильно воспроизводить такие записи.</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_tags)
 #: widgets/customwidgetUI.ui:74
-#, fuzzy, kde-format
-#| msgid "Write single file"
+#, kde-format
 msgid "Write tags to music file"
-msgstr "Записать единый файл"
+msgstr "Записывать теги в музыкальный файл"
 
 #: widgets/devicewidget.cpp:148
 #, kde-format
@@ -3065,6 +3152,11 @@ msgid ""
 "with it are not usable: secure mode reports almost every sector as "
 "suspicious, fast mode delivers shifted audio. Please use another drive."
 msgstr ""
+"Этот привод читает неточно (нет точного потока): после каждого перехода по "
+"диску прочитанные данные смещаются, и Audex не может это компенсировать. "
+"Копии, сделанные на нём, непригодны: в надёжном режиме почти каждый сектор "
+"отмечается как подозрительный, в быстром режиме звук получается сдвинутым. "
+"Используйте другой привод."
 
 #: widgets/devicewidget.cpp:157
 #, kde-format
@@ -3072,107 +3164,106 @@ msgid ""
 "This drive has not been tested yet. The test needs an audio CD and takes "
 "about two minutes."
 msgstr ""
+"Этот привод ещё не тестировался. Для теста нужен аудио-CD, он занимает около "
+"двух минут."
 
 #: widgets/devicewidget.cpp:164
 #, kde-format
 msgid "%1 sector per read command"
 msgid_plural "%1 sectors per read command"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%1 сектор на команду чтения"
+msgstr[1] "%1 сектора на команду чтения"
+msgstr[2] "%1 секторов на команду чтения"
+msgstr[3] "%1 сектор на команду чтения"
 
 #. i18n: %1 is how many samples the reads of the drive are off
 #: widgets/devicewidget.cpp:168
 #, kde-format
 msgid "No accurate stream, %1 sample off"
 msgid_plural "No accurate stream, %1 samples off"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Нет точного потока, смещение на %1 сэмпл"
+msgstr[1] "Нет точного потока, смещение на %1 сэмпла"
+msgstr[2] "Нет точного потока, смещение на %1 сэмплов"
+msgstr[3] "Нет точного потока, смещение на %1 сэмпл"
 
 #. i18n: %1 is how many reads far away on the disc empty the audio cache of the drive
 #: widgets/devicewidget.cpp:171
 #, kde-format
 msgid "Audio cache, %1 far read flushes it"
 msgid_plural "Audio cache, %1 far reads flush it"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Кэш привода, сбрасывается после %1 дальнего чтения"
+msgstr[1] "Кэш привода, сбрасывается после %1 дальних чтений"
+msgstr[2] "Кэш привода, сбрасывается после %1 дальних чтений"
+msgstr[3] "Кэш привода, сбрасывается после %1 дальнего чтения"
 
 #: widgets/devicewidget.cpp:173
-#, fuzzy, kde-format
-#| msgid "No audio CD detected"
+#, kde-format
 msgid "No audio cache"
-msgstr "Аудиодисков не обнаружено"
+msgstr "Нет кэша привода"
 
 #: widgets/devicewidget.cpp:175
 #, kde-format
 msgid "No C2 error pointers"
-msgstr ""
+msgstr "Нет указателей ошибок C2"
 
 #: widgets/devicewidget.cpp:177
 #, kde-format
 msgid "Reliable C2 error pointers"
-msgstr ""
+msgstr "Надёжные указатели ошибок C2"
 
 #: widgets/devicewidget.cpp:179
 #, kde-format
 msgid "Unreliable C2 error pointers"
-msgstr ""
+msgstr "Ненадёжные указатели ошибок C2"
 
 #. i18n: lead-in, lead-out: CD terms for the areas before the first and after the last track
 #: widgets/devicewidget.cpp:182
 #, kde-format
 msgid "Reads the lead-in and the lead-out"
-msgstr ""
+msgstr "Читает вводную и выводную области"
 
 #: widgets/devicewidget.cpp:184
 #, kde-format
 msgid "Reads the lead-out"
-msgstr ""
+msgstr "Читает выводную область"
 
 #: widgets/devicewidget.cpp:186
 #, kde-format
 msgid "Reads the lead-in"
-msgstr ""
+msgstr "Читает вводную область"
 
 #. i18n: the drive cannot read into the lead-in or the lead-out
 #: widgets/devicewidget.cpp:189
-#, fuzzy, kde-format
+#, kde-format
 msgid "Cannot overread"
-msgstr "Создать профиль"
+msgstr "Не читает вводную и выводную области"
 
 #: widgets/devicewidget.cpp:191
 #, kde-format
 msgid "No Q sub-channel"
-msgstr ""
+msgstr "Нет субканала Q"
 
 #: widgets/devicewidget.cpp:193
 #, kde-format
 msgid "No CD+G graphics (raw sub-channel)"
-msgstr ""
+msgstr "Нет графики CD+G (необработанного субканала)"
 
 #. i18n: %1 is the date and time of the drive test; the features of the drive follow, one per line
 #: widgets/devicewidget.cpp:196
-#, fuzzy, kde-format
-#| msgid "created on "
+#, kde-format
 msgid "Tested on %1:"
-msgstr "от "
+msgstr "Результат теста от %1:"
 
 #: widgets/devicewidget.cpp:212
-#, fuzzy, kde-format
-#| msgid "Settings.."
+#, kde-format
 msgid "Detecting..."
-msgstr "Настроить..."
+msgstr "Определение..."
 
 #. i18n: ectx: property (text), widget (QPushButton, pushButton_detectOffset)
 #: widgets/devicewidget.cpp:244 widgets/devicewidgetUI.ui:265
 #, kde-format
 msgid "Detect with inserted CD"
-msgstr ""
+msgstr "Определить по вставленному CD"
 
 #. i18n: %1 is a number of samples, %2 a sentence with details of the measurement
 #: widgets/devicewidget.cpp:253
@@ -3181,41 +3272,43 @@ msgid ""
 "Read offset %1 detected and entered. %2 Confirm it with a second CD: a disc "
 "from another pressing can shift the result."
 msgstr ""
+"Смещение чтения %1 определено и введено. %2 Проверьте его на другом CD: диск "
+"из другого тиража может сдвинуть результат."
 
 #: widgets/devicewidget.cpp:258
 #, kde-format
 msgid "This disc is not in the AccurateRip database; try another one."
-msgstr ""
+msgstr "Этого диска нет в базе данных AccurateRip; попробуйте другой."
 
 #: widgets/devicewidget.cpp:259
 #, kde-format
 msgid "The read offset could not be detected: %1"
-msgstr ""
+msgstr "Не удалось определить смещение чтения: %1"
 
 #: widgets/devicewidget.cpp:278
-#, fuzzy, kde-format
-#| msgid "(No disc detected)"
+#, kde-format
 msgid "No drive is selected."
-msgstr "(Дисков не обнаружено)"
+msgstr "Привод не выбран."
 
 #: widgets/devicewidget.cpp:293
-#, fuzzy, kde-format
-#| msgid "Fetch"
+#, kde-format
 msgid "Fetching..."
-msgstr "Получить"
+msgstr "Получение..."
 
 #: widgets/devicewidget.cpp:303
 #, kde-format
 msgid ""
 "This drive does not support C2 error pointers; the setting has no effect."
 msgstr ""
+"Этот привод не поддерживает указатели ошибок C2; параметр ни на что не "
+"влияет."
 
 #. i18n: ectx: property (text), widget (QPushButton, pushButton_fetchOffset)
-#: widgets/devicewidget.cpp:311 widgets/devicewidget.cpp:336
+#: widgets/devicewidget.cpp:311 widgets/devicewidget.cpp:339
 #: widgets/devicewidgetUI.ui:249
 #, kde-format
 msgid "Fetch from AccurateRip"
-msgstr ""
+msgstr "Получить из AccurateRip"
 
 #. i18n: %1 is the model name of the drive
 #: widgets/devicewidget.cpp:320
@@ -3224,37 +3317,55 @@ msgid ""
 "The drive \"%1\" was not found in the AccurateRip drive database. Look up a "
 "similar model name via the link below and enter the offset manually."
 msgstr ""
+"Привод «%1» не найден в базе данных приводов AccurateRip. Найдите похожую "
+"модель по ссылке ниже и введите смещение вручную."
 
-#. i18n: %1 is the drive model, %2 a number of samples with sign, e.g. +6
+#. i18n: %1 is a number of samples, possibly negative, %2 the drive model
 #: widgets/devicewidget.cpp:329
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "The read offset of \"%1\" is %2 samples (AccurateRip drive database). The "
+#| "value has been entered."
 msgid ""
-"The read offset of \"%1\" is %2 samples (AccurateRip drive database). The "
+"The read offset of \"%2\" is %1 sample (AccurateRip drive database). The "
 "value has been entered."
-msgstr ""
+msgid_plural ""
+"The read offset of \"%2\" is %1 samples (AccurateRip drive database). The "
+"value has been entered."
+msgstr[0] ""
+"Смещение чтения привода «%1» по базе данных приводов AccurateRip, в сэмплах: "
+"%2. Значение введено."
+msgstr[1] ""
+"Смещение чтения привода «%1» по базе данных приводов AccurateRip, в сэмплах: "
+"%2. Значение введено."
+msgstr[2] ""
+"Смещение чтения привода «%1» по базе данных приводов AccurateRip, в сэмплах: "
+"%2. Значение введено."
+msgstr[3] ""
+"Смещение чтения привода «%1» по базе данных приводов AccurateRip, в сэмплах: "
+"%2. Значение введено."
 
-#: widgets/devicewidget.cpp:340
+#: widgets/devicewidget.cpp:343
 #, kde-format
 msgid "Could not fetch the AccurateRip drive database: %1"
-msgstr ""
+msgstr "Не удалось получить базу данных приводов AccurateRip: %1"
 
-#: widgets/devicewidget.cpp:449
+#: widgets/devicewidget.cpp:452
 #, kde-format
 msgid "Insert an audio CD into this drive first."
-msgstr ""
+msgstr "Сначала вставьте аудио-CD в этот привод."
 
 #. i18n: ectx: property (text), widget (QLabel, label_device)
 #: widgets/devicewidgetUI.ui:23
 #, kde-format
 msgid "Settings for drive:"
-msgstr ""
+msgstr "Параметры привода:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_features)
 #: widgets/devicewidgetUI.ui:42
-#, fuzzy, kde-format
-#| msgid "Drive tray open"
+#, kde-format
 msgid "Drive features"
-msgstr "Лоток привода открыт"
+msgstr "Возможности привода"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, pushButton_assistant)
 #: widgets/devicewidgetUI.ui:66
@@ -3265,18 +3376,23 @@ msgid ""
 "cache, C2 error pointers, overread, Q sub-channel and, on request, the read "
 "offset. The settings below are filled in from the result.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Прочитать несколько коротких фрагментов CD в приводе и "
+"измерить, как ведёт себя привод: размер команды чтения, точный поток, кэш "
+"привода, указатели ошибок C2, чтение вводной и выводной областей, субканал Q "
+"и, по запросу, смещение чтения. Параметры ниже заполняются по результатам.</"
+"p></body></html>"
 
 #. i18n: ectx: property (text), widget (QPushButton, pushButton_assistant)
 #: widgets/devicewidgetUI.ui:69
 #, kde-format
 msgid "Test this drive..."
-msgstr ""
+msgstr "Протестировать привод..."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_accuracy)
 #: widgets/devicewidgetUI.ui:94
 #, kde-format
 msgid "Reading accuracy"
-msgstr ""
+msgstr "Точность чтения"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_secureMode)
 #: widgets/devicewidgetUI.ui:100
@@ -3288,13 +3404,18 @@ msgid ""
 "after the first read is not read a second time (not for image profiles).</"
 "p></body></html>"
 msgstr ""
+"<html><head/><body><p>Читать каждый сектор дважды и перечитывать "
+"различающееся, пока копии не совпадут. Медленнее, но ошибки чтения не "
+"останутся незамеченными. Если включена проверка по AccurateRip или CTDB, "
+"дорожка, подтверждённая базой данных после первого чтения, повторно не "
+"читается (кроме профилей образа).</p></body></html>"
 
 #. i18n: the reading mode that reads every sector at least twice; not a security feature
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_secureMode)
 #: widgets/devicewidgetUI.ui:103
 #, kde-format
 msgid "Secure mode"
-msgstr ""
+msgstr "Надёжный режим"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_useC2)
 #: widgets/devicewidgetUI.ui:128
@@ -3304,13 +3425,17 @@ msgid ""
 "trusted if the drive reports no C2 errors. In secure mode this replaces the "
 "second pass. Not all drives support C2 pointers.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Использовать указатели ошибок C2 привода: копия "
+"считается достоверной, только если привод не сообщает об ошибках C2. В "
+"надёжном режиме это заменяет второй проход. Указатели C2 поддерживаются не "
+"всеми приводами.</p></body></html>"
 
 #. i18n: C2 error pointers: CD drive term, flags the drive sets for bytes it could not correct
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_useC2)
 #: widgets/devicewidgetUI.ui:131
 #, kde-format
 msgid "Use C2 error pointers"
-msgstr ""
+msgstr "Использовать указатели ошибок C2"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_cacheDefeat)
 #: widgets/devicewidgetUI.ui:138
@@ -3320,34 +3445,35 @@ msgid ""
 "serving them from its cache: before every re-read a sector far away is read. "
 "Recommended for secure mode.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Заставлять привод действительно перечитывать секторы, "
+"а не отдавать их из кэша: перед каждым повторным чтением читается далеко "
+"расположенный сектор. Рекомендуется для надёжного режима.</p></body></html>"
 
 #. i18n: make the drive read again instead of answering from its cache
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_cacheDefeat)
 #: widgets/devicewidgetUI.ui:141
 #, kde-format
 msgid "Defeat drive cache"
-msgstr ""
+msgstr "Обходить кэш привода"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_overread)
 #: widgets/devicewidgetUI.ui:150
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>Specify the maximum number of retry attempts when a "
-#| "faulty sector is encountered.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>Try to read into the lead-in and lead-out areas. Only "
 "useful with a matching sample shift; most drives cannot overread.</p></"
 "body></html>"
 msgstr ""
-"<html><head/><body><p>Задайте максимальное количество попыток повторного "
-"чтения при обнаружении повреждённого сектора.</p></body></html>"
+"<html><head/><body><p>Пытаться читать вводную и выводную области. Имеет "
+"смысл только при соответствующем сдвиге в сэмплах; большинство приводов не "
+"умеют читать эти области.</p></body></html>"
 
 #. i18n: lead-in, lead-out: CD terms for the areas before the first and after the last track
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_overread)
 #: widgets/devicewidgetUI.ui:153
 #, kde-format
 msgid "Overread into lead-in and lead-out"
-msgstr ""
+msgstr "Читать вводную и выводную области"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_retries)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, spinBox_retriesOnReadError)
@@ -3360,6 +3486,12 @@ msgid ""
 "data are decided by the comparison rounds. Every attempt on a damaged sector "
 "can take seconds.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Сколько раз повторно читать сектор, который привод "
+"вообще не отдаёт, прежде чем Audex от него откажется. В надёжном режиме это "
+"ограничивает только повторное чтение секторов, не возвращающих никаких "
+"данных; судьба секторов, возвращающих данные, решается раундами сравнения. "
+"Каждая попытка прочитать повреждённый сектор может занимать несколько секунд."
+"</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_retries)
 #: widgets/devicewidgetUI.ui:165
@@ -3378,9 +3510,9 @@ msgid ""
 "decoration: underline; color:#2980b9;\">Accuraterip</span></a> database.</"
 "p></body></html>"
 msgstr ""
-"<html><head/><body><p>У некоторых приводов есть смещение отсчёта (sample "
-"offset) при чтении аудио-CD. Чтобы определить правильное смещение для своей "
-"модели привода, проверьте базу данных <a href=\"https://www.accuraterip.com/"
+"<html><head/><body><p>У некоторых приводов есть смещение чтения (в сэмплах) "
+"при чтении аудио-CD. Чтобы определить правильное смещение для своей модели "
+"привода, проверьте базу данных <a href=\"https://www.accuraterip.com/"
 "driveoffsets.htm\"><span style=\" text-decoration: underline; color:#2980b9;"
 "\">Accuraterip</span></a>.</p></body></html>"
 
@@ -3399,6 +3531,9 @@ msgid ""
 "AccurateRip drive database (accuraterip.com) and enters it into the spin box."
 "</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Найти смещение чтения для этой модели привода в базе "
+"данных приводов AccurateRip (accuraterip.com) и ввести его в поле.</p></"
+"body></html>"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, pushButton_detectOffset)
 #: widgets/devicewidgetUI.ui:262
@@ -3408,16 +3543,13 @@ msgid ""
 "Works with any disc that is in the AccurateRip database and takes about a "
 "minute.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Измерить смещение чтения по CD в приводе. Подходит "
+"любой диск, имеющийся в базе данных AccurateRip; занимает около минуты.</p></"
+"body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_offsetHint)
 #: widgets/devicewidgetUI.ui:287
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>Some drives have a sample offset when reading audio "
-#| "CDs. To determine the correct offset for your drive model, you can check "
-#| "the <a href=\"https://www.accuraterip.com/driveoffsets.htm\"><span style="
-#| "\" text-decoration: underline; color:#2980b9;\">Accuraterip</span></a> "
-#| "database.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p><small>If the drive is not found automatically, detect "
 "the offset with a CD that is in the AccurateRip database, or look up the "
@@ -3425,18 +3557,17 @@ msgid ""
 "\">AccurateRip drive offset list</a> and enter the value manually.</small></"
 "p></body></html>"
 msgstr ""
-"<html><head/><body><p>У некоторых приводов есть смещение отсчёта (sample "
-"offset) при чтении аудио-CD. Чтобы определить правильное смещение для своей "
-"модели привода, проверьте базу данных <a href=\"https://www.accuraterip.com/"
-"driveoffsets.htm\"><span style=\" text-decoration: underline; color:#2980b9;"
-"\">Accuraterip</span></a>.</p></body></html>"
+"<html><head/><body><p><small>Если привод не найден автоматически, определите "
+"смещение по CD, имеющемуся в базе данных AccurateRip, или найдите модель в "
+"<a href=\"https://www.accuraterip.com/driveoffsets.htm\">списке смещений "
+"приводов AccurateRip</a> и введите значение вручную.</small></p></body></"
+"html>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_speed)
 #: widgets/devicewidgetUI.ui:303
-#, fuzzy, kde-format
-#| msgid "Speed: 0x"
+#, kde-format
 msgid "Speed"
-msgstr "Скорость: 0x"
+msgstr "Скорость"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_readSpeed)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, spinBox_readSpeed)
@@ -3446,32 +3577,32 @@ msgid ""
 "<html><head/><body><p>Read speed in x (1x = 176.4 kB/s, 75 audio sectors per "
 "second). 0 lets the drive run at its maximum speed.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Скорость чтения в x (1x = 176,4 кБ/с, 75 звуковых "
+"секторов в секунду). При значении 0 привод работает на максимальной скорости."
+"</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_readSpeed)
 #: widgets/devicewidgetUI.ui:312
 #, kde-format
 msgid "Read speed (0 = maximum):"
-msgstr ""
+msgstr "Скорость чтения (0 — максимальная):"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_errorReadSpeed)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, spinBox_errorReadSpeed)
 #: widgets/devicewidgetUI.ui:338 widgets/devicewidgetUI.ui:354
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>Specify the maximum number of retry attempts when a "
-#| "faulty sector is encountered.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>Read speed in x while recovering errors. 0 keeps the "
 "normal read speed.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Задайте максимальное количество попыток повторного "
-"чтения при обнаружении повреждённого сектора.</p></body></html>"
+"<html><head/><body><p>Скорость чтения в x при восстановлении после ошибок. "
+"При значении 0 сохраняется обычная скорость чтения.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_errorReadSpeed)
 #: widgets/devicewidgetUI.ui:341
 #, kde-format
 msgid "Read speed on errors (0 = unchanged):"
-msgstr ""
+msgstr "Скорость чтения при ошибках (0 — без изменений):"
 
 #: widgets/discmapwidget.cpp:30
 #, kde-format
@@ -3480,23 +3611,25 @@ msgid ""
 "Yellow: not confirmed, read again in secure mode · Red: could not be read "
 "reliably"
 msgstr ""
+"Синий: прочитано · Зелёный: подтверждено AccurateRip или базой данных "
+"CUETools · Жёлтый: не подтверждено, в надёжном режиме читается повторно · "
+"Красный: не удалось надёжно прочитать"
 
 #: widgets/discmapwidget.cpp:255
-#, fuzzy, kde-format
-#| msgid "%p%"
+#, kde-format
 msgctxt "Percent value"
 msgid "%1%"
-msgstr "%p%"
+msgstr "%1 %"
 
 #: widgets/discplaceholder.cpp:24
 #, kde-format
 msgid "Open Tray"
-msgstr ""
+msgstr "Открыть лоток"
 
 #: widgets/discplaceholder.cpp:26
 #, kde-format
 msgid "Try Again"
-msgstr ""
+msgstr "Повторить"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: widgets/flacwidgetUI.ui:33
@@ -3522,19 +3655,19 @@ msgstr "Высокое"
 #: widgets/generalsettingswidget.cpp:52 widgets/generalsettingswidgetUI.ui:196
 #, kde-format
 msgid "Clear Cache"
-msgstr ""
+msgstr "Очистить кэш"
 
 #. i18n: %1 is the size of the cache, e.g. 2.4 MB
 #: widgets/generalsettingswidget.cpp:52
 #, kde-format
 msgid "Clear Cache (%1)"
-msgstr ""
+msgstr "Очистить кэш (%1)"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_reading)
 #: widgets/generalsettingswidgetUI.ui:21
 #, kde-format
 msgid "Reading the CD"
-msgstr ""
+msgstr "Чтение CD"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_hdcdDetect)
 #: widgets/generalsettingswidgetUI.ui:27
@@ -3544,13 +3677,16 @@ msgid ""
 "information when a disc is detected and mark HDCD discs in the header.</p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>При обнаружении диска проверять несколько секунд звука "
+"на наличие управляющей информации HDCD и отмечать диски HDCD в заголовке.</"
+"p></body></html>"
 
 #. i18n: HDCD (High Definition Compatible Digital): an encoding hidden in the audio of some CDs
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_hdcdDetect)
 #: widgets/generalsettingswidgetUI.ui:30
 #, kde-format
 msgid "Detect HDCD encoded discs"
-msgstr ""
+msgstr "Определять диски, закодированные в HDCD"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cdgDetect)
 #: widgets/generalsettingswidgetUI.ui:37
@@ -3561,20 +3697,23 @@ msgid ""
 "for drives on which the drive test found no raw sub-channel.</p></body></"
 "html>"
 msgstr ""
+"<html><head/><body><p>При обнаружении диска читать несколько секунд "
+"субканала и отмечать в заголовке диски с графикой CD+G (караоке). "
+"Пропускается для приводов, у которых тест не обнаружил необработанного "
+"субканала.</p></body></html>"
 
 #. i18n: CD+G: karaoke graphics stored in the sub-channel of a CD
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_cdgDetect)
 #: widgets/generalsettingswidgetUI.ui:40
 #, kde-format
 msgid "Detect CD+G graphics"
-msgstr ""
+msgstr "Определять графику CD+G"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_metadata)
 #: widgets/generalsettingswidgetUI.ui:50
-#, fuzzy, kde-format
-#| msgid "&Metadata"
+#, kde-format
 msgid "Metadata"
-msgstr "&Метаданные"
+msgstr "Метаданные"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cddbLookupAuto)
 #: widgets/generalsettingswidgetUI.ui:56
@@ -3584,12 +3723,16 @@ msgid ""
 "read: inserted, in the drive when Audex starts, or after switching the "
 "drive. Metadata that was cleared is not looked up again.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Искать исполнителя, альбом и названия дорожек при "
+"чтении диска: при вставке, если диск уже в приводе при запуске Audex, или "
+"после переключения привода. Очищенные метаданные повторно не ищутся.</p></"
+"body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_cddbLookupAuto)
 #: widgets/generalsettingswidgetUI.ui:59
 #, kde-format
 msgid "Fetch metadata automatically"
-msgstr ""
+msgstr "Получать метаданные автоматически"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_metadataProvider)
 #: widgets/generalsettingswidgetUI.ui:68
@@ -3601,18 +3744,23 @@ msgid ""
 "entries are less consistent than MusicBrainz and it requires a contact "
 "address.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Источник, к которому Audex обращается при поиске "
+"диска. CD-Text берётся с самого диска и не требует сети. gnudb продолжает "
+"базу данных freedb: в ней много старых сборников и региональных выпусков, но "
+"записи в ней менее согласованы, чем в MusicBrainz, и требуется контактный "
+"адрес.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_metadataProvider)
 #: widgets/generalsettingswidgetUI.ui:71
 #, kde-format
 msgid "Preferred metadata provider:"
-msgstr ""
+msgstr "Предпочтительный источник метаданных:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_gnudbEmail)
 #: widgets/generalsettingswidgetUI.ui:114
 #, kde-format
 msgid "Email address for gnudb:"
-msgstr ""
+msgstr "Адрес электронной почты для gnudb:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_gnudbEmail)
 #: widgets/generalsettingswidgetUI.ui:124
@@ -3622,12 +3770,15 @@ msgid ""
 "blocks requests without one. The address is only sent to gnudb when fetching "
 "data.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>gnudb требует контактный адрес для запросов и "
+"блокирует запросы без него. Адрес отправляется только в gnudb и только при "
+"получении данных.</p></body></html>"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_gnudbEmail)
 #: widgets/generalsettingswidgetUI.ui:127
 #, kde-format
 msgid "you@example.org"
-msgstr ""
+msgstr "you@example.org"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_onlineCache)
 #: widgets/generalsettingswidgetUI.ui:138
@@ -3637,12 +3788,15 @@ msgid ""
 "Archive are cached locally for faster re-lookups. Using the Fetch menu "
 "forces a fresh online lookup.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Ответы MusicBrainz, gnudb и Cover Art Archive "
+"кэшируются локально для ускорения повторного поиска. Команды меню «Получить» "
+"принудительно выполняют новый поиск в сети.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_onlineCache)
 #: widgets/generalsettingswidgetUI.ui:141
 #, kde-format
 msgid "Keep metadata in cache"
-msgstr ""
+msgstr "Хранить метаданные в кэше"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:148
@@ -3653,54 +3807,52 @@ msgid ""
 "</p><p><b>Never delete</b> keeps entries until the cache is cleared, without "
 "a size limit.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Сколько хранится запись кэша. Более старые записи "
+"обновляются. Кроме того, самые старые записи удаляются, когда размер кэша "
+"превышает 200 МиБ.</p><p><b>Не удалять</b> — хранить записи до очистки кэша, "
+"без ограничения размера.</p></body></html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:152
 #, kde-format
 msgid "1 week"
-msgstr ""
+msgstr "1 неделя"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:157
 #, kde-format
 msgid "1 month"
-msgstr ""
+msgstr "1 месяц"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:162
 #, kde-format
 msgid "3 months"
-msgstr ""
+msgstr "3 месяца"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:167
 #, kde-format
 msgid "1 year"
-msgstr ""
+msgstr "1 год"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:172
 #, kde-format
 msgid "Never delete"
-msgstr ""
+msgstr "Не удалять"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, pushButton_clearCache)
 #: widgets/generalsettingswidgetUI.ui:193
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p><span style=\" font-style:italic;\">Speed: 0×</"
-#| "span></p></body></html>"
+#, kde-format
 msgid "<html><head/><body><p>Clear metadata cache now.</p></body></html>"
-msgstr ""
-"<html><head/><body><p><span style=\" font-style:italic;\">Скорость: 0×</"
-"span></p></body></html>"
+msgstr "<html><head/><body><p>Очистить кэш метаданных.</p></body></html>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_cover)
 #: widgets/generalsettingswidgetUI.ui:208
-#, fuzzy, kde-format
-#| msgid "Cover File"
+#, kde-format
 msgid "Cover"
-msgstr "Файл обложки"
+msgstr "Обложка"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_coverLookupAuto)
 #: widgets/generalsettingswidgetUI.ui:214
@@ -3710,18 +3862,20 @@ msgid ""
 "automatically. After a manual lookup the cover is always fetched.</p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>Получать обложку и при автоматическом поиске "
+"метаданных. После поиска вручную обложка получается всегда.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_coverLookupAuto)
 #: widgets/generalsettingswidgetUI.ui:217
 #, kde-format
 msgid "Fetch the cover with the automatic lookup"
-msgstr ""
+msgstr "Получать обложку при автоматическом поиске"
 
 #. i18n: ectx: property (text), widget (QLabel, label_coverSize)
 #: widgets/generalsettingswidgetUI.ui:226
 #, kde-format
 msgid "Size:"
-msgstr ""
+msgstr "Размер:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:236
@@ -3730,30 +3884,33 @@ msgid ""
 "<html><head/><body><p>The Cover Art Archive offers every cover in these "
 "sizes. Originals are often scans of several megabytes.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Cover Art Archive предоставляет каждую обложку в этих "
+"размерах. Оригиналы часто представляют собой сканы размером в несколько "
+"мегабайт.</p></body></html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:240
 #, kde-format
 msgid "250 × 250 pixels"
-msgstr ""
+msgstr "250 × 250 пикселов"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:245
 #, kde-format
 msgid "500 × 500 pixels"
-msgstr ""
+msgstr "500 × 500 пикселов"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:250
 #, kde-format
 msgid "1200 × 1200 pixels"
-msgstr ""
+msgstr "1200 × 1200 пикселов"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:255
 #, kde-format
 msgid "Original size"
-msgstr ""
+msgstr "Исходный размер"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_coverReleaseGroupFallback)
 #: widgets/generalsettingswidgetUI.ui:278
@@ -3763,12 +3920,15 @@ msgid ""
 "issues, have no cover of their own at MusicBrainz. Then the cover chosen for "
 "all releases of the album is used.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Многие выпуски, например другие тиражи или "
+"переиздания, не имеют собственной обложки на MusicBrainz. В таком случае "
+"используется обложка, выбранная для всех выпусков альбома.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_coverReleaseGroupFallback)
 #: widgets/generalsettingswidgetUI.ui:281
 #, kde-format
 msgid "Use the release group's cover if the release has none"
-msgstr ""
+msgstr "Использовать обложку группы выпусков, если у выпуска её нет"
 
 #. i18n: ectx: property (text), widget (QLabel, label_coverSource)
 #: widgets/generalsettingswidgetUI.ui:288
@@ -3777,14 +3937,14 @@ msgid ""
 "Covers come from the <a href=\"https://coverartarchive.org/\">Cover Art "
 "Archive</a> and are fetched for albums found at MusicBrainz."
 msgstr ""
+"Обложки берутся из <a href=\"https://coverartarchive.org/\">Cover Art "
+"Archive</a> и получаются для альбомов, найденных в MusicBrainz."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_ripping)
 #: widgets/generalsettingswidgetUI.ui:307
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Audio ripping application"
+#, kde-format
 msgid "Ripping and verification"
-msgstr "Приложение для копирования звука"
+msgstr "Копирование и проверка"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_detectGaps)
 #: widgets/generalsettingswidgetUI.ui:313
@@ -3795,12 +3955,17 @@ msgid ""
 "rip log. Takes a few seconds per track. Left out for drives on which the "
 "drive test found no usable Q sub-channel.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Перед копированием читается субканал Q, чтобы найти "
+"паузы перед дорожками (pregap, INDEX 00) и дополнительные индексы. Они "
+"записываются в файл разметки и журнал копирования. Занимает несколько секунд "
+"на дорожку. Пропускается для приводов, у которых тест не обнаружил "
+"пригодного субканала Q.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_detectGaps)
 #: widgets/generalsettingswidgetUI.ui:316
 #, kde-format
 msgid "Read pregaps and indexes from the Q sub-channel"
-msgstr ""
+msgstr "Читать паузы перед дорожками и индексы из субканала Q"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_readIsrcMcn)
 #: widgets/generalsettingswidgetUI.ui:341
@@ -3810,21 +3975,23 @@ msgid ""
 "Needed only for tags and cue sheets; reading takes a few extra seconds per "
 "track.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Читать коды ISRC дорожек и номер в каталоге носителей "
+"(MCN). Нужно только для тегов и файлов разметки; чтение занимает несколько "
+"дополнительных секунд на дорожку.</p></body></html>"
 
 #. i18n: ISRC: International Standard Recording Code; media catalog number: the barcode of the disc
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_readIsrcMcn)
 #: widgets/generalsettingswidgetUI.ui:344
-#, fuzzy, kde-format
-#| msgid "Can read Media Catalog Number (MCN)"
+#, kde-format
 msgid "Read ISRCs and the media catalog number"
-msgstr "Может прочитать MCN"
+msgstr "Читать коды ISRC и номер в каталоге носителей"
 
 #. i18n: pregap: CD term for the part before index 1 of a track, often silence
 #. i18n: ectx: property (text), widget (QLabel, label_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:371
 #, kde-format
 msgid "Pregaps in track files:"
-msgstr ""
+msgstr "Паузы перед дорожками в файлах дорожек:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:381
@@ -3837,18 +4004,25 @@ msgid ""
 "database check the tracks as the TOC defines them either way. Images always "
 "contain the whole disc.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Куда помещается пауза перед дорожкой (INDEX 00), когда "
+"каждая дорожка записывается в отдельный файл. В конец предыдущей дорожки — "
+"так делает большинство программ копирования CD; в начало своей дорожки — "
+"тогда файл начинается с паузы (или вступительных слов, аплодисментов) перед "
+"музыкой. AccurateRip и база данных CUETools в любом случае проверяют дорожки "
+"так, как они заданы в TOC. Образы всегда содержат весь диск.</p></body></"
+"html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:385
 #, kde-format
 msgid "At the end of the previous track"
-msgstr ""
+msgstr "В конце предыдущей дорожки"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:390
 #, kde-format
 msgid "At the start of their own track"
-msgstr ""
+msgstr "В начале своей дорожки"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cdgRead)
 #: widgets/generalsettingswidgetUI.ui:413
@@ -3860,12 +4034,18 @@ msgid ""
 "image. Players such as VLC, mpv or karaoke software show them with the audio "
 "file of the same name.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Для дисков, на которых параметр «Определять графику CD"
+"+G» обнаружил графику: после звука дважды прочитать субканал и сохранить "
+"графику CD+G рядом со звуковыми файлами — по одному файлу .cdg на дорожку "
+"или один на образ. Проигрыватели, такие как VLC, mpv или программы для "
+"караоке, показывают её вместе со звуковым файлом с тем же именем.</p></"
+"body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_cdgRead)
 #: widgets/generalsettingswidgetUI.ui:416
 #, kde-format
 msgid "Save CD+G graphics as .cdg files"
-msgstr ""
+msgstr "Сохранять графику CD+G в файлы .cdg"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_accurateRipVerify)
 #: widgets/generalsettingswidgetUI.ui:423
@@ -3876,12 +4056,16 @@ msgid ""
 "mode, a track the database confirms after the first read is not read a "
 "second time.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Сравнивать скопированные дорожки с базой данных "
+"AccurateRip (accuraterip.com) и записывать результат в журнал копирования. В "
+"надёжном режиме дорожка, подтверждённая базой данных после первого чтения, "
+"повторно не читается.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_accurateRipVerify)
 #: widgets/generalsettingswidgetUI.ui:426
 #, kde-format
 msgid "Verify ripped tracks with AccurateRip"
-msgstr ""
+msgstr "Проверять скопированные дорожки по AccurateRip"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_ctdbVerify)
 #: widgets/generalsettingswidgetUI.ui:433
@@ -3892,24 +4076,29 @@ msgid ""
 "and writes the result to the rip log. In secure mode, a track the database "
 "confirms after the first read is not read a second time.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Сравнивать скопированные дорожки с базой данных "
+"CUETools (db.cuetools.net), в которой есть и диски, отсутствующие в "
+"AccurateRip, и записывать результат в журнал копирования. В надёжном режиме "
+"дорожка, подтверждённая базой данных после первого чтения, повторно не "
+"читается.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ctdbVerify)
 #: widgets/generalsettingswidgetUI.ui:436
 #, kde-format
 msgid "Verify ripped tracks with the CUETools database"
-msgstr ""
+msgstr "Проверять скопированные дорожки по базе данных CUETools"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_tagging)
 #: widgets/generalsettingswidgetUI.ui:446
 #, kde-format
 msgid "Tagging"
-msgstr ""
+msgstr "Теги"
 
 #. i18n: ectx: property (text), widget (QLabel, label_preEmphasisTag)
 #: widgets/generalsettingswidgetUI.ui:452
 #, kde-format
 msgid "Tag for tracks with pre-emphasis:"
-msgstr ""
+msgstr "Тег для дорожек с предыскажением:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_preEmphasisTag)
 #: widgets/generalsettingswidgetUI.ui:462
@@ -3920,6 +4109,11 @@ msgid ""
 "processing can de-emphasize them. An image gets it only if all tracks are "
 "flagged. Leave empty to write no tag.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Имя тега (со значением «1»), который записывается в "
+"дорожки, отмеченные на диске флагом предыскажения, чтобы проигрыватели или "
+"последующая обработка могли выполнить обратную коррекцию. Образ получает "
+"тег, только если отмечены все дорожки. Оставьте поле пустым, чтобы не "
+"записывать тег.</p></body></html>"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_preEmphasisTag)
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_hdcdTag)
@@ -3927,13 +4121,13 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:485
 #, kde-format
 msgid "No tag"
-msgstr ""
+msgstr "Без тега"
 
 #. i18n: ectx: property (text), widget (QLabel, label_hdcdTag)
 #: widgets/generalsettingswidgetUI.ui:472
 #, kde-format
 msgid "Tag for HDCD encoded tracks:"
-msgstr ""
+msgstr "Тег для дорожек, закодированных в HDCD:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_hdcdTag)
 #: widgets/generalsettingswidgetUI.ui:482
@@ -3946,6 +4140,13 @@ msgid ""
 "encoded. Needs &quot;Detect HDCD encoded discs&quot;. Leave empty to write "
 "no tag.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Имя тега (со значением «1»), который записывается в "
+"дорожки с управляющей информацией HDCD, чтобы их можно было позже найти и "
+"декодировать (звук сохраняется в том виде, в каком он записан на диске). "
+"Audex проверяет каждую дорожку при копировании; образ получает тег, если "
+"хотя бы одна из его дорожек закодирована в HDCD. Требуется параметр "
+"«Определять диски, закодированные в HDCD». Оставьте поле пустым, чтобы не "
+"записывать тег.</p></body></html>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_embedCoverScale)
 #: widgets/generalsettingswidgetUI.ui:492
@@ -3956,25 +4157,29 @@ msgid ""
 "and every file carries its own copy. The cover file of a profile is not "
 "affected.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Обложки большего размера уменьшаются перед "
+"встраиванием в музыкальные файлы. Многие проигрыватели и автомагнитолы не "
+"могут показывать большие обложки, а каждый файл хранит собственную копию. На "
+"файл обложки профиля это не влияет.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_embedCoverScale)
 #: widgets/generalsettingswidgetUI.ui:495
 #, kde-format
 msgid "Scale embedded covers down to at most:"
-msgstr ""
+msgstr "Уменьшать встраиваемые обложки максимум до:"
 
 #. i18n: unit after the number of a spin box; keep the leading space if your language puts one there
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_embedCoverMaxSize)
 #: widgets/generalsettingswidgetUI.ui:504
 #, kde-format
 msgid " px"
-msgstr ""
+msgstr " пикс."
 
 #. i18n: ectx: property (text), widget (QLabel, label_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:535
 #, kde-format
 msgid "Format of embedded covers:"
-msgstr ""
+msgstr "Формат встраиваемых обложек:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:547
@@ -3985,30 +4190,34 @@ msgid ""
 "it has; other formats become JPEG, or PNG if they are transparent.</p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>JPEG сохраняет фотографии компактными, PNG — без "
+"потерь, но для фотографий намного больше. «Оставлять JPEG или PNG» сохраняет "
+"обложку в исходном формате; другие форматы преобразуются в JPEG или в PNG, "
+"если в них есть прозрачность.</p></body></html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:551
 #, kde-format
 msgid "Keep JPEG or PNG"
-msgstr ""
+msgstr "Оставлять JPEG или PNG"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:556
 #, kde-format
 msgid "JPEG"
-msgstr ""
+msgstr "JPEG"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:561
 #, kde-format
 msgid "PNG"
-msgstr ""
+msgstr "PNG"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_after)
 #: widgets/generalsettingswidgetUI.ui:587
 #, kde-format
 msgid "After ripping"
-msgstr ""
+msgstr "После копирования"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_overwriteExistingFiles)
 #: widgets/generalsettingswidgetUI.ui:593
@@ -4017,19 +4226,21 @@ msgid ""
 "<html><head/><body><p>Replace existing files without asking. Off: Audex "
 "lists the files and asks before the rip starts.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Заменять существующие файлы без запроса. Если "
+"выключено, Audex перед началом копирования показывает список файлов и "
+"запрашивает подтверждение.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_overwriteExistingFiles)
 #: widgets/generalsettingswidgetUI.ui:596
 #, kde-format
 msgid "Overwrite existing files"
-msgstr "Перезаписать существующие файлы"
+msgstr "Заменять существующие файлы"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ejectCDTray)
 #: widgets/generalsettingswidgetUI.ui:603
-#, fuzzy, kde-format
-#| msgid "Eject CD tray after finished extraction"
+#, kde-format
 msgid "Eject CD tray after finish"
-msgstr "Извлекать диск после копирования"
+msgstr "Извлекать диск после завершения"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: widgets/generalsettingswidgetUI.ui:613
@@ -4041,7 +4252,7 @@ msgstr "Пути"
 #: widgets/generalsettingswidgetUI.ui:621
 #, kde-format
 msgid "Base path to store music files:"
-msgstr "Основной каталог для сохранения файлов:"
+msgstr "Основная папка для сохранения файлов:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: widgets/lamewidgetUI.ui:45
@@ -4075,8 +4286,7 @@ msgstr ""
 #. i18n: name of a preset of the LAME MP3 encoder
 #. i18n: ectx: property (text), widget (QRadioButton, radioButton_extreme)
 #: widgets/lamewidgetUI.ui:76
-#, fuzzy, kde-format
-#| msgid "Extreme (220...260 kbits/s)"
+#, kde-format
 msgid "Extreme (220...260 kbit/s)"
 msgstr "Высокое (220...260 кбит/с)"
 
@@ -4118,6 +4328,8 @@ msgid ""
 "Every frame gets the same bitrate. Otherwise the bitrate varies around the "
 "target (ABR)."
 msgstr ""
+"Все кадры кодируются с одинаковым битрейтом. Иначе битрейт колеблется вокруг "
+"целевого значения (ABR)."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_cbr)
 #: widgets/lamewidgetUI.ui:147
@@ -4150,10 +4362,9 @@ msgid "Delete profile"
 msgstr "Удалить профиль"
 
 #: widgets/profilewidget.cpp:121
-#, fuzzy, kde-format
-#| msgid "Load Profiles"
+#, kde-format
 msgid "Save Profiles"
-msgstr "Загрузить профили"
+msgstr "Сохранить профили"
 
 #: widgets/profilewidget.cpp:128
 #, kde-format
@@ -4193,7 +4404,7 @@ msgstr "Сохранить…"
 #: widgets/schemeedit.cpp:64
 #, kde-format
 msgid "Insert placeholder"
-msgstr ""
+msgstr "Вставить заменитель"
 
 #: widgets/schemeedit.cpp:74
 #, kde-format
@@ -4206,7 +4417,7 @@ msgstr "Справка"
 msgctxt ""
 "example of an encoder command: - is standard input, $o the output file"
 msgid "e.g. opusenc --quiet - $o"
-msgstr ""
+msgstr "например, opusenc --quiet - $o"
 
 #. i18n: a scheme is a file name pattern with placeholders such as $artist
 #: widgets/schemeedit.cpp:115
@@ -4218,13 +4429,12 @@ msgstr "Укажите схему"
 #, kde-format
 msgctxt "@action:inmenu placeholder name, the text it inserts"
 msgid "%1 (%2)"
-msgstr ""
+msgstr "%1 (%2)"
 
 #: widgets/schemeedit.cpp:143
-#, fuzzy, kde-format
-#| msgid "Album Title"
+#, kde-format
 msgid "Album"
-msgstr "Название альбома"
+msgstr "Альбом"
 
 #: widgets/schemeedit.cpp:144
 #, kde-format
@@ -4261,7 +4471,7 @@ msgstr "Кол-во дорожек"
 #: widgets/schemeedit.cpp:152
 #, kde-format
 msgid "Today"
-msgstr ""
+msgstr "Сегодня"
 
 #: widgets/schemeedit.cpp:155
 #, kde-format
@@ -4286,10 +4496,9 @@ msgstr "№ дорожки"
 
 #. i18n: the placeholders of the encoder command
 #: widgets/schemeedit.cpp:164
-#, fuzzy, kde-format
-#| msgid "Command Scheme:"
+#, kde-format
 msgid "Command"
-msgstr "Схема команды:"
+msgstr "Команда"
 
 #: widgets/schemeedit.cpp:165
 #, kde-format
@@ -4300,25 +4509,22 @@ msgstr "Выходной файл"
 #: widgets/schemeedit.cpp:168
 #, kde-format
 msgid "Hook"
-msgstr ""
+msgstr "Команда после копирования"
 
 #: widgets/schemeedit.cpp:169
-#, fuzzy, kde-format
-#| msgid "Write single file"
+#, kde-format
 msgid "Written Files"
-msgstr "Записать единый файл"
+msgstr "Записанные файлы"
 
 #: widgets/schemeedit.cpp:170
-#, fuzzy, kde-format
-#| msgid "Output File"
+#, kde-format
 msgid "Output Directory"
-msgstr "Выходной файл"
+msgstr "Папка назначения"
 
 #: widgets/schemeedit.cpp:172
-#, fuzzy, kde-format
-#| msgid "Filenames"
+#, kde-format
 msgid "File"
-msgstr "Имена файлов"
+msgstr "Файл"
 
 #: widgets/schemeedit.cpp:173
 #, kde-format
