@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-10 15:45-0300\n"
+"PO-Revision-Date: 2026-12-11 09:23-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -16,14 +16,12 @@ msgstr ""
 
 #. %1 is a read offset with its sign, e.g. +6 or -1164
 #: cli/common.cpp:68
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cli|"
-#| msgid "%1 samples"
+#, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 sample(s)"
 msgid_plural "%1 sample(s)"
-msgstr[0] "%1 amostras"
-msgstr[1] "%1 amostras"
+msgstr[0] "%1 amostra(s)"
+msgstr[1] "%1 amostra(s)"
 
 #: cli/common.cpp:110
 msgctxt "Audex::Cli|"
@@ -58,15 +56,12 @@ msgstr "nenhum (meça-o com \"audex-cli offset\")"
 
 #. %1 is the read offset with its unit, e.g. "+6 samples"
 #: cli/disc.cpp:40
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cli|"
-#| msgid "%1 samples, measured with %n disc(s)"
-#| msgid_plural "%1 samples, measured with %n disc(s)"
+#, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1, measured with %n disc(s)"
 msgid_plural "%1, measured with %n disc(s)"
-msgstr[0] "%1 amostras, medidas com %n disco(s)"
-msgstr[1] "%1 amostras, medidas com %n disco(s)"
+msgstr[0] "%1, medidas com %n disco(s)"
+msgstr[1] "%1, medidas com %n disco(s)"
 
 #: cli/disc.cpp:45
 msgctxt "Audex::Cli|HDCD flag"
@@ -136,14 +131,14 @@ msgstr "IDs do disco"
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "CDDB %1, MusicBrainz %2"
-msgstr ""
+msgstr "CDDB %1, MusicBrainz %2"
 
 #. %1 is the artist, %2 the album, as the CD-Text gives them
 #: cli/disc.cpp:82
 #, qt-format
 msgctxt "Audex::Cli|artist / album"
 msgid "%1 / %2"
-msgstr ""
+msgstr "%1 / %2"
 
 #: cli/disc.cpp:84
 msgctxt "Audex::Cli|CD-Text"
@@ -285,34 +280,26 @@ msgstr "este modelo não está listado no AccurateRip"
 
 #. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
 #: cli/disc.cpp:197
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cli|"
-#| msgid "%1 samples for \"%2\" (agrees)"
+#, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\" (agrees)"
-msgstr "%1 amostras para \"%2\" (concorda)"
+msgstr "%1 para \"%2\" (concorda)"
 
 #. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
 #: cli/disc.cpp:199
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cli|"
-#| msgid "%1 samples for \"%2\" (differs)"
+#, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\" (differs)"
-msgstr "%1 amostras para \"%2\" (difere)"
+msgstr "%1 para \"%2\" (difere)"
 
 #. %1 is the read offset with its unit, e.g. "+6 samples"
 #: cli/disc.cpp:203
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cli|"
-#| msgid ""
-#| "AccurateRip lists %1 samples for this model. Measure again with another "
-#| "disc."
+#, qt-format
 msgctxt "Audex::Cli|"
 msgid "AccurateRip lists %1 for this model. Measure again with another disc."
 msgstr ""
-"O AccurateRip lista %1 amostras para este modelo. Faça uma nova medição com "
-"outro disco."
+"O AccurateRip lista %1 para este modelo. Faça uma nova medição com outro "
+"disco."
 
 #: cli/disc.cpp:207
 msgctxt "Audex::Cli|"
@@ -336,15 +323,12 @@ msgstr "Salvo"
 
 #. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
 #: cli/disc.cpp:226
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cli|"
-#| msgid "%1 samples for \"%2\", measured with %n disc(s)"
-#| msgid_plural "%1 samples for \"%2\", measured with %n disc(s)"
+#, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\", measured with %n disc(s)"
 msgid_plural "%1 for \"%2\", measured with %n disc(s)"
-msgstr[0] "%1 amostras para \"%2\", medidas com %n disco(s)"
-msgstr[1] "%1 amostras para \"%2\", medidas com %n disco(s)"
+msgstr[0] "%1 para \"%2\", medidas com %n disco(s)"
+msgstr[1] "%1 para \"%2\", medidas com %n disco(s)"
 
 #: cli/disc.cpp:227
 #, qt-format
@@ -354,16 +338,7 @@ msgstr "em %1"
 
 #. %1 is the read offset saved before, with its unit, e.g. "+6 samples"
 #: cli/disc.cpp:230
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cli|"
-#| msgid ""
-#| "Before, %1 samples were saved (measured with %n disc(s)). A disc whose "
-#| "database entries come from another pressing gives a different result; "
-#| "measure again with another disc."
-#| msgid_plural ""
-#| "Before, %1 samples were saved (measured with %n disc(s)). A disc whose "
-#| "database entries come from another pressing gives a different result; "
-#| "measure again with another disc."
+#, qt-format
 msgctxt "Audex::Cli|"
 msgid ""
 "Before, %1 were saved (measured with %n disc(s)). A disc whose database "
@@ -374,12 +349,12 @@ msgid_plural ""
 "entries come from another pressing gives a different result; measure again "
 "with another disc."
 msgstr[0] ""
-"Anteriormente, %1 amostras foram salvas (medidas com %n disco(s)). Um disco "
-"cujas entradas no banco de dados provêm de outra prensagem gera um resultado "
+"Anteriormente, %1 foram salvas (medidas com %n disco(s)). Um disco cujas "
+"entradas no banco de dados provêm de outra prensagem gera um resultado "
 "diferente; realize a medição novamente com outro disco."
 msgstr[1] ""
-"Anteriormente, %1 amostras foram salvas (medidas com %n disco(s)). Um disco "
-"cujas entradas no banco de dados provêm de outra prensagem gera um resultado "
+"Anteriormente, %1 foram salvas (medidas com %n disco(s)). Um disco cujas "
+"entradas no banco de dados provêm de outra prensagem gera um resultado "
 "diferente; realize a medição novamente com outro disco."
 
 #: cli/disc.cpp:237
@@ -654,12 +629,10 @@ msgstr "--offset requer um número de amostras, por exemplo, +6 ou -1164."
 
 #. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
 #: cli/rip.cpp:189
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cli|"
-#| msgid "Read offset %1 samples, saved for \"%2\"."
+#, qt-format
 msgctxt "Audex::Cli|"
 msgid "Read offset %1, saved for \"%2\"."
-msgstr "%1 amostras de deslocamento de leitura, salvas para \"%2\"."
+msgstr "%1 de deslocamento de leitura, salvas para \"%2\"."
 
 #: cli/rip.cpp:194
 msgctxt "Audex::Cli|"
@@ -1067,21 +1040,15 @@ msgstr "LBA %1: ambas as leituras fornecem as mesmas amostras"
 
 #. %1 is a sector address, %2 a number of samples, possibly negative
 #: core/drivefeatures.cpp:313
-#, fuzzy, qt-format
-#| msgctxt "Audex::DriveFeatures|"
-#| msgid "LBA %1: the second read is shifted by %2 samples"
+#, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: the second read is shifted by %2 sample(s)"
 msgid_plural "LBA %1: the second read is shifted by %2 sample(s)"
-msgstr[0] "LBA %1: a segunda leitura está deslocada em %2 amostras"
-msgstr[1] "LBA %1: a segunda leitura está deslocada em %2 amostras"
+msgstr[0] "LBA %1: a segunda leitura está deslocada em %2 amostra(s)"
+msgstr[1] "LBA %1: a segunda leitura está deslocada em %2 amostra(s)"
 
 #: core/drivefeatures.cpp:319
-#, fuzzy, qt-format
-#| msgctxt "Audex::DriveFeatures|"
-#| msgid ""
-#| "no: reads are up to %1 samples off after a seek; Audex cannot compensate "
-#| "for this, rips with this drive are not reliable"
+#, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid ""
 "no: reads are up to %n sample(s) off after a seek; Audex cannot compensate "
@@ -1091,11 +1058,11 @@ msgid_plural ""
 "for this, rips with this drive are not reliable"
 msgstr[0] ""
 "não: após uma operação de busca, as leituras apresentam uma defasagem de até "
-"%1 amostras; o Audex não consegue compensar isso, portanto, as extrações "
+"%n amostra(s); o Audex não consegue compensar isso, portanto, as extrações "
 "feitas com esta unidade não são confiáveis"
 msgstr[1] ""
 "não: após uma operação de busca, as leituras apresentam uma defasagem de até "
-"%1 amostras; o Audex não consegue compensar isso, portanto, as extrações "
+"%n amostra(s); o Audex não consegue compensar isso, portanto, as extrações "
 "feitas com esta unidade não são confiáveis"
 
 #: core/drivefeatures.cpp:324
@@ -1808,7 +1775,7 @@ msgstr "Resposta inválida do MusicBrainz: %1"
 #, qt-format
 msgctxt "Audex::CDInfoModel|track length"
 msgid "%1:%2"
-msgstr ""
+msgstr "%1:%2"
 
 #: models/cdinfomodel.cpp:115
 msgctxt "Audex::CDInfoModel|"
@@ -2712,13 +2679,7 @@ msgid "Cannot open the drive: %1"
 msgstr "Não foi possível abrir a unidade: %1"
 
 #: utils/ripjob.cpp:197
-#, fuzzy, qt-format
-#| msgctxt "Audex::RipJob|"
-#| msgid ""
-#| "This drive does not read accurately: the drive test measured reads up to "
-#| "%1 samples off after a seek (no \"accurate stream\"). Audex cannot "
-#| "compensate for this: secure mode reports almost every sector as "
-#| "suspicious, fast mode delivers shifted audio."
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
 "This drive does not read accurately: the drive test measured reads up to %n "
@@ -2732,12 +2693,12 @@ msgid_plural ""
 "delivers shifted audio."
 msgstr[0] ""
 "Esta unidade não lê com precisão: o teste de unidade mediu leituras com até "
-"%1 erros após uma busca (sem \"fluxo preciso\"). O Audex não consegue "
+"%n amostra(s) após uma busca (sem \"fluxo preciso\"). O Audex não consegue "
 "compensar isso: o modo seguro reporta quase todos os setores como suspeitos, "
 "e o modo rápido apresenta áudio desalinhado."
 msgstr[1] ""
 "Esta unidade não lê com precisão: o teste de unidade mediu leituras com até "
-"%1 erros após uma busca (sem \"fluxo preciso\"). O Audex não consegue "
+"%n amostra(s) após uma busca (sem \"fluxo preciso\"). O Audex não consegue "
 "compensar isso: o modo seguro reporta quase todos os setores como suspeitos, "
 "e o modo rápido apresenta áudio desalinhado."
 
@@ -2818,11 +2779,7 @@ msgstr "Disco não encontrado no banco de dados do AccurateRip."
 
 #. %1 is a number of samples, possibly negative
 #: utils/ripjob.cpp:328
-#, fuzzy, qt-format
-#| msgctxt "Audex::RipJob|"
-#| msgid ""
-#| "The AccurateRip database knows another pressing of this disc (offset %1 "
-#| "samples); it is checked as well."
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
 "The AccurateRip database knows another pressing of this disc (offset %1 "
@@ -2832,10 +2789,10 @@ msgid_plural ""
 "sample(s)); it is checked as well."
 msgstr[0] ""
 "O banco de dados AccurateRip conhece uma outra prensagem deste disco "
-"(deslocamento de %1 amostras); ela também é verificada."
+"(deslocamento de %1 amostra(s)); ela também é verificada."
 msgstr[1] ""
 "O banco de dados AccurateRip conhece uma outra prensagem deste disco "
-"(deslocamento de %1 amostras); ela também é verificada."
+"(deslocamento de %1 amostra(s)); ela também é verificada."
 
 #: utils/ripjob.cpp:337
 msgctxt "Audex::RipJob|"

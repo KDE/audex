@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: audex\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:04+0000\n"
-"PO-Revision-Date: 2026-12-10 20:41+0200\n"
+"PO-Revision-Date: 2026-12-11 23:14+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -63,11 +63,13 @@ msgid ""
 "No genre list found: genres.json is not installed, or not where Audex looks "
 "for its data. Type the genre."
 msgstr ""
+"Не знайдено списку жанрів: genres.json не встановлено або файл зберігається "
+"не там, де Audex шукає дані. Введіть жанр."
 
 #: dialogs/cddaheaderdatadialog.cpp:69
 #, kde-format
 msgid "Not checked: the HDCD detection is turned off or has not finished yet."
-msgstr ""
+msgstr "Не позначено: виявлення HDCD вимкнено або ще не завершено."
 
 #: dialogs/cddaheaderdatadialog.cpp:71 widgets/cddaheaderwidget.cpp:739
 #, kde-format
@@ -75,16 +77,18 @@ msgid ""
 "HDCD encoded disc. The bit-perfect rip preserves all HDCD information; see "
 "the README for decoding with FFmpeg."
 msgstr ""
+"Диск у кодуванні HDCD. Ідеальне видобування зберігає усі відомості HDCD; "
+"див. README щодо декодування за допомогою FFmpeg."
 
 #: dialogs/cddaheaderdatadialog.cpp:73
 #, kde-format
 msgid "No HDCD encoding found on this disc."
-msgstr ""
+msgstr "На цьому диску не знайдено кодування HDCD."
 
 #: dialogs/cddaheaderdatadialog.cpp:84
 #, kde-format
 msgid "No track is flagged with pre-emphasis."
-msgstr ""
+msgstr "Жодну доріжку не позначено міткою попереднього виокремлення."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_various)
 #: dialogs/cddaheaderdatawidgetUI.ui:21
@@ -224,7 +228,7 @@ msgstr "Доріжка"
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Liner"
-msgstr ""
+msgstr "Лайнер"
 
 #: dialogs/coverchooserdialog.cpp:60
 #, kde-format
@@ -243,7 +247,7 @@ msgstr "Плакат"
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Matrix/Runout"
-msgstr ""
+msgstr "Матриця/Напис на внутрішньому кільці"
 
 #: dialogs/coverchooserdialog.cpp:67
 #, kde-format
@@ -288,7 +292,7 @@ msgstr "Інше"
 #, kde-format
 msgctxt "@item separator in a list of cover art types"
 msgid ", "
-msgstr ""
+msgstr ", "
 
 #: dialogs/coverchooserdialog.cpp:141
 #, kde-format
@@ -302,6 +306,9 @@ msgid ""
 "a>, for this release and, marked as such, for the release chosen for all "
 "releases of the album."
 msgstr ""
+"Зображення з <a href=\"https://coverartarchive.org/\">Cover Art Archive</a> "
+"— як для цього випуску, так і (відповідно позначені) для випуску, обраного "
+"як основний для всіх видань цього альбому."
 
 #: dialogs/coverchooserdialog.cpp:169
 #, kde-format
@@ -310,12 +317,10 @@ msgstr "Використати обкладинку"
 
 #. i18n: %1 is the artist, %2 the album
 #: dialogs/coverchooserdialog.cpp:188 dialogs/extractingprogressdialog.cpp:76
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox drive and its disc"
-#| msgid "%1 – no disc"
+#, kde-format
 msgctxt "artist – album"
 msgid "%1 – %2"
-msgstr "%1 – немає диска"
+msgstr "%1 – %2"
 
 #. i18n: a cover image without a type
 #: dialogs/coverchooserdialog.cpp:223
@@ -327,74 +332,75 @@ msgstr "Зображення"
 #: dialogs/coverchooserdialog.cpp:225
 #, kde-format
 msgid "(other release)"
-msgstr ""
+msgstr "(інший випуск)"
 
 #: dialogs/coverchooserdialog.cpp:231
 #, kde-format
 msgid "From the release chosen for all releases of this album."
-msgstr ""
+msgstr "З вибраного випуску для всіх випусків цього альбому."
 
 #: dialogs/coverchooserdialog.cpp:231
 #, kde-format
 msgid "From this release."
-msgstr ""
+msgstr "З цього випуску."
 
 #: dialogs/coverchooserdialog.cpp:248
 #, kde-format
 msgid "The image is no longer available."
-msgstr ""
+msgstr "Доступ до зображення втрачено."
 
 #: dialogs/coverchooserdialog.cpp:290
 #, kde-format
 msgid "Downloading the cover..."
-msgstr ""
+msgstr "Отримання обкладинки…"
 
 #: dialogs/coverchooserdialog.cpp:292
 #, kde-format
 msgid "Looking up the covers at the Cover Art Archive..."
-msgstr ""
+msgstr "Шукаємо обкладинки на Cover Art Archive…"
 
 #: dialogs/coverchooserdialog.cpp:294
 #, kde-format
 msgid "The Cover Art Archive has no covers for this album."
-msgstr ""
+msgstr "На Cover Art Archive немає обкладинок для цього альбому."
 
 #: dialogs/coverchooserdialog.cpp:296
 #, kde-format
 msgid "One image. Pick it to use it as the cover."
 msgid_plural "%1 images. Pick one to use it as the cover."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 зображення. Виберіть зображення для використання як обкладинки."
+msgstr[1] "%1 зображення. Виберіть зображення для використання як обкладинки."
+msgstr[2] "%1 зображень. Виберіть зображення для використання як обкладинки."
 msgstr[3] ""
+"Одне зображення. Виберіть зображення для використання як обкладинки."
 
 #: dialogs/coverchooserdialog.cpp:306
 #, kde-format
 msgid "Cover Art Archive: image of another release of “%1”."
-msgstr ""
+msgstr "Cover Art Archive: зображення для іншого випуску «%1»."
 
 #: dialogs/coverchooserdialog.cpp:307
 #, kde-format
 msgid "Cover Art Archive: image of the release “%1”."
-msgstr ""
+msgstr "Cover Art Archive: зображення випуску «%1»."
 
 #. i18n: %2 is the list of image types, e.g. "Front, Booklet"
 #: dialogs/coverchooserdialog.cpp:311
 #, kde-format
 msgid "Cover Art Archive: image of another release of “%1” (%2)."
-msgstr ""
+msgstr "Cover Art Archive: зображення для іншого випуску «%1» (%2)."
 
 #. i18n: %2 is the list of image types, e.g. "Front, Booklet"
 #: dialogs/coverchooserdialog.cpp:313
 #, kde-format
 msgid "Cover Art Archive: image of the release “%1” (%2)."
-msgstr ""
+msgstr "Cover Art Archive: зображення випуску «%1» (%2)."
 
 #. i18n: how many sectors the drive delivers per read command
 #: dialogs/driveassistantdialog.cpp:34
 #, kde-format
 msgid "Read command size"
-msgstr ""
+msgstr "Розмір для команди читання"
 
 #. i18n: a cache in the drive that holds audio it has read; secure re-reads have to bypass it
 #: dialogs/driveassistantdialog.cpp:37
@@ -406,25 +412,25 @@ msgstr "Кеш аудіо"
 #: dialogs/driveassistantdialog.cpp:40 widgets/devicewidget.cpp:166
 #, kde-format
 msgid "Accurate stream"
-msgstr ""
+msgstr "Точний потік даних"
 
 #. i18n: C2 error pointers: CD drive term, flags the drive sets for bytes it could not correct
 #: dialogs/driveassistantdialog.cpp:43
 #, kde-format
 msgid "C2 error pointers"
-msgstr ""
+msgstr "Вказівники помилок C2"
 
 #. i18n: reading into the lead-in or lead-out, the areas before the first and after the last track
 #: dialogs/driveassistantdialog.cpp:46
 #, kde-format
 msgid "Overread"
-msgstr ""
+msgstr "Надмірне читання"
 
 #. i18n: CD term: the sub-channel that carries positions, pregaps and ISRCs
 #: dialogs/driveassistantdialog.cpp:49
 #, kde-format
 msgid "Q sub-channel"
-msgstr ""
+msgstr "Підканал Q"
 
 #. i18n: read offset: the shift, in samples, by which a drive model delivers the audio too early or too late
 #. i18n: read offset: the shift, in samples, by which a drive model delivers the audio too early or too late
@@ -438,7 +444,7 @@ msgstr "Зсув читання"
 #: dialogs/driveassistantdialog.cpp:55
 #, kde-format
 msgid "R-W sub-channel (CD+G)"
-msgstr ""
+msgstr "Підканал R-W (CD+G)"
 
 #: dialogs/driveassistantdialog.cpp:78
 #, kde-format
@@ -456,6 +462,8 @@ msgid ""
 "Stores the results for this drive and fills in the settings that follow from "
 "them."
 msgstr ""
+"Зберігає результати для цього пристрою і заповнює подальші параметри на "
+"їхній основі."
 
 #. i18n: %1 is the name of the drive
 #: dialogs/driveassistantdialog.cpp:100
@@ -481,7 +489,7 @@ msgstr "Припиняємо тестування..."
 #: dialogs/driveassistantdialog.cpp:181
 #, kde-format
 msgid "The disc in the drive has no audio tracks."
-msgstr ""
+msgstr "На диску у пристрої немає звукових доріжок."
 
 #: dialogs/driveassistantdialog.cpp:199
 #, kde-format
@@ -512,7 +520,7 @@ msgstr "не виміряно"
 #: dialogs/driveassistantdialog.cpp:232
 #, kde-format
 msgid "Measuring: %1..."
-msgstr ""
+msgstr "Вимірювання: %1..."
 
 #: dialogs/driveassistantdialog.cpp:236
 #, kde-format
@@ -524,12 +532,12 @@ msgstr "виконання…"
 #, kde-format
 msgctxt "drive check: result"
 msgid "%1: %2"
-msgstr ""
+msgstr "%1: %2"
 
 #: dialogs/driveassistantdialog.cpp:256
 #, kde-format
 msgid "Finishing the test and releasing the drive..."
-msgstr ""
+msgstr "Завершення перевірки і вивільнення пристрою..."
 
 #: dialogs/driveassistantdialog.cpp:262
 #, kde-format
@@ -539,17 +547,17 @@ msgstr "Зупинити"
 #: dialogs/driveassistantdialog.cpp:268
 #, kde-format
 msgid "Measuring..."
-msgstr ""
+msgstr "Вимірювання..."
 
 #: dialogs/driveassistantdialog.cpp:278
 #, kde-format
 msgid "The drive could not be tested: %1"
-msgstr ""
+msgstr "Не вдалося перевірити пристрій: %1"
 
 #: dialogs/driveassistantdialog.cpp:282
 #, kde-format
 msgid "Stopped. Nothing has been changed."
-msgstr ""
+msgstr "Зупинено. Нічого не змінено."
 
 #: dialogs/driveassistantdialog.cpp:290
 #, kde-format
@@ -558,6 +566,10 @@ msgid ""
 "again (a USB drive: unplug it) before using it. Apply stores what was "
 "measured."
 msgstr ""
+"Пристрій припинив відповідати після вичерпання часу очікування на дані. "
+"Вимкніть його (для пристрою USB від'єднайте пристрій від живлення) і "
+"увімкніть знову, перш ніж користуватися ним. Натискання кнопки «Застосувати» "
+"призведе до збереження виміряних даних."
 
 #: dialogs/driveassistantdialog.cpp:292
 #, kde-format
@@ -566,6 +578,10 @@ msgid ""
 "again (a USB drive: unplug it) before using it. Apply stores what was "
 "measured."
 msgstr ""
+"Пристрій припинив відповідати під час перевірки «%1». Вимкніть його (для "
+"пристрою USB від'єднайте пристрій від живлення) і увімкніть знову, перш ніж "
+"користуватися ним. Натискання кнопки «Застосувати» призведе до збереження "
+"виміряних даних."
 
 #. i18n: Apply is the button of this dialog; use its usual translation
 #: dialogs/driveassistantdialog.cpp:300
@@ -574,6 +590,9 @@ msgid ""
 "Done. Apply stores the results for this drive, fills in the settings that "
 "follow from them and enters the read offset %1."
 msgstr ""
+"Виконано. Натискання кнопки «Застосувати» призведе до збереження результатів "
+"для цього пристрою, заповнення пунктів наступних параметрів та входу зі "
+"зміщенням читання %1."
 
 #. i18n: Apply is the button of this dialog; use its usual translation
 #: dialogs/driveassistantdialog.cpp:302
@@ -582,6 +601,8 @@ msgid ""
 "Done. Apply stores the results for this drive and fills in the settings that "
 "follow from them."
 msgstr ""
+"Виконано. Натискання кнопки «Застосувати» призведе до збереження результатів "
+"для цього пристрою і заповнення подальших параметрів на їхній основі."
 
 #. i18n: ectx: property (text), widget (QLabel, label_intro)
 #: dialogs/driveassistantwidgetUI.ui:28
@@ -591,6 +612,10 @@ msgid ""
 "measures how the drive behaves. Nothing is written to the disc. Use a clean "
 "audio CD; it takes about two minutes."
 msgstr ""
+"Audex зчитує кілька коротких фрагментів із диска, що перебуває у пристрої "
+"для читання, і аналізує поведінку пристрою. На диск не буде записано нічого. "
+"Використовуйте чистий звуковий компакт-диск; процедура триває близько двох "
+"хвилин."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_offset)
 #: dialogs/driveassistantwidgetUI.ui:38
@@ -600,6 +625,9 @@ msgid ""
 "measure the read offset of the drive. Needs a disc that the database knows "
 "and an internet connection.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Порівнює диск із базою даних AccurateRip для "
+"визначення зміщення зчитування пристрою. Потрібен диск, який є у базі даних, "
+"а також з'єднання з інтернетом.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_offset)
 #: dialogs/driveassistantwidgetUI.ui:41
@@ -1858,12 +1886,10 @@ msgstr "Автозаповнення полів виконавців"
 
 #. i18n: %1 is the name of the drive, %2 its device; shown only when two drives of the same model are attached
 #: mainwindow.cpp:806
-#, fuzzy, kde-format
-#| msgctxt "@item name of a copied profile"
-#| msgid "%1 (Copy)"
+#, kde-format
 msgctxt "@item:inlistbox drive name (device)"
 msgid "%1 (%2)"
-msgstr "%1 (копія)"
+msgstr "%1 (%2)"
 
 #: mainwindow.cpp:809
 #, kde-format

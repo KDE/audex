@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: audex\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:04+0000\n"
-"PO-Revision-Date: 2026-12-10 10:23+0100\n"
+"PO-Revision-Date: 2026-12-11 06:18+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -306,12 +306,10 @@ msgstr "ყდის გამოყენება"
 
 #. i18n: %1 is the artist, %2 the album
 #: dialogs/coverchooserdialog.cpp:188 dialogs/extractingprogressdialog.cpp:76
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox drive and its disc"
-#| msgid "%1 – no disc"
+#, kde-format
 msgctxt "artist – album"
 msgid "%1 – %2"
-msgstr "%1 – დისკი არ დევს"
+msgstr "%1 – %2"
 
 #. i18n: a cover image without a type
 #: dialogs/coverchooserdialog.cpp:223
@@ -516,7 +514,7 @@ msgstr "გაშვებულია..."
 #, kde-format
 msgctxt "drive check: result"
 msgid "%1: %2"
-msgstr ""
+msgstr "%1: %2"
 
 #: dialogs/driveassistantdialog.cpp:256
 #, kde-format
@@ -1022,7 +1020,7 @@ msgstr "დეტალების დამალვა/ჩვენება"
 #: dialogs/extractingprogresswidgetUI.ui:117
 #, kde-format
 msgid "Time since the rip started"
-msgstr ""
+msgstr "დრო, რაც დარიპვა დაიწყო"
 
 #. i18n: ectx: property (text), widget (QLabel, stage_extraction_name)
 #: dialogs/extractingprogresswidgetUI.ui:171
@@ -1063,7 +1061,7 @@ msgstr "აირჩიეთ ალბომის ინფორმაცი�
 #, kde-format
 msgctxt "metadata source: candidate"
 msgid "%1: %2"
-msgstr ""
+msgstr "%1: %2"
 
 #. i18n: %1 is a number from 0 to 100; write the percent sign as usual in your language
 #: dialogs/metadatacandidatedialog.cpp:32
@@ -1145,7 +1143,7 @@ msgstr "ერთი ფაილი თითო ტრეკზე"
 #: dialogs/profiledatadialog.cpp:100
 #, kde-format
 msgid "Whole disc as one image file"
-msgstr ""
+msgstr "მთელი დისკის ერთი დისკის ასლის ფაილის სახით"
 
 #: dialogs/profiledatadialog.cpp:132
 #, kde-format
@@ -1558,7 +1556,7 @@ msgstr "მოხსნა"
 #: mainwindow.cpp:250
 #, kde-format
 msgid "Select the drive to rip from"
-msgstr ""
+msgstr "აირჩიეთ ამძრავი, რომლიდანაც დარიპვა გნებავთ"
 
 #. i18n: the drive selection in the toolbar
 #: mainwindow.cpp:255
@@ -1609,7 +1607,7 @@ msgstr "გასუფთავება"
 #: mainwindow.cpp:341
 #, kde-format
 msgid "Removes artist, titles and the cover of this disc"
-msgstr ""
+msgstr "წაშლის შემსრულებლებს, სახელებს და ყდას ამ დისკისთვის"
 
 #. i18n: rip: copy the audio of the CD into files
 #: mainwindow.cpp:347
@@ -1827,9 +1825,7 @@ msgstr "ხელოვანის ავტომატური ჩაწე�
 
 #. i18n: %1 is the name of the drive, %2 its device; shown only when two drives of the same model are attached
 #: mainwindow.cpp:806
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu placeholder name, the text it inserts"
-#| msgid "%1 (%2)"
+#, kde-format
 msgctxt "@item:inlistbox drive name (device)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
@@ -1907,12 +1903,12 @@ msgstr "მეტამონაცემების ძებნა"
 #: mainwindow.cpp:1053
 #, kde-format
 msgid "The metadata lookup failed."
-msgstr ""
+msgstr "მეტამონაცემების ძებნა ცავარდა."
 
 #: mainwindow.cpp:1055
 #, kde-format
 msgid "No metadata found for this disc."
-msgstr ""
+msgstr "ამ დისკისთვის მეტამონაცემები აღმოცენილი არაა."
 
 #: mainwindow.cpp:1103
 #, kde-format
@@ -1930,7 +1926,7 @@ msgstr ""
 #: mainwindow.cpp:1111
 #, kde-format
 msgid "%1 offers no cover for this album."
-msgstr ""
+msgstr "%1 ამ ალბომისთვის ყდას არ გთავაზობთ."
 
 #: mainwindow.cpp:1112
 #, kde-format
@@ -1942,7 +1938,7 @@ msgstr ""
 #: mainwindow.cpp:1188
 #, kde-format
 msgid "No cover was found for “%1”."
-msgstr ""
+msgstr "\"%1\"-ისთვის ყდა აღმოჩენილი არაა."
 
 #. i18n: %1 is one sentence or more naming the missing plugins
 #: mainwindow.cpp:1300
@@ -2110,7 +2106,7 @@ msgstr "პროფილების შენახვა შეუძლე�
 #: models/profilemodel.cpp:1038
 #, kde-format
 msgid "The file %1 cannot be written."
-msgstr ""
+msgstr "ფაილის %1 ჩაწერა შეუძლებელია."
 
 #: models/profilemodel.cpp:1053
 #, kde-format
@@ -2130,7 +2126,7 @@ msgstr "პროფილები ვერ მოიძებნა."
 #: models/profilemodel.cpp:1061
 #, kde-format
 msgid "The file %1 does not contain any profiles."
-msgstr ""
+msgstr "ფაილი %1 პროფილებს არ შეიცავს."
 
 #: models/profilemodel.cpp:1075
 #, kde-format

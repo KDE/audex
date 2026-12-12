@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: audex\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:04+0000\n"
-"PO-Revision-Date: 2026-12-10 16:14+0100\n"
+"PO-Revision-Date: 2026-12-11 15:08+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -317,12 +317,10 @@ msgstr "Uporabi naslovnico"
 
 #. i18n: %1 is the artist, %2 the album
 #: dialogs/coverchooserdialog.cpp:188 dialogs/extractingprogressdialog.cpp:76
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox drive and its disc"
-#| msgid "%1 – no disc"
+#, kde-format
 msgctxt "artist – album"
 msgid "%1 – %2"
-msgstr "%1 – ni diska"
+msgstr "%1 – %2"
 
 #. i18n: a cover image without a type
 #: dialogs/coverchooserdialog.cpp:223
@@ -532,7 +530,7 @@ msgstr "v teku..."
 #, kde-format
 msgctxt "drive check: result"
 msgid "%1: %2"
-msgstr ""
+msgstr "%1: %2"
 
 #: dialogs/driveassistantdialog.cpp:256
 #, kde-format
@@ -1175,7 +1173,7 @@ msgstr "Izberite podatke o albumu"
 #, kde-format
 msgctxt "metadata source: candidate"
 msgid "%1: %2"
-msgstr ""
+msgstr "%1: %2"
 
 #. i18n: %1 is a number from 0 to 100; write the percent sign as usual in your language
 #: dialogs/metadatacandidatedialog.cpp:32
@@ -1971,9 +1969,7 @@ msgstr "Samodejno izpolni izvajalce"
 
 #. i18n: %1 is the name of the drive, %2 its device; shown only when two drives of the same model are attached
 #: mainwindow.cpp:806
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu placeholder name, the text it inserts"
-#| msgid "%1 (%2)"
+#, kde-format
 msgctxt "@item:inlistbox drive name (device)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
@@ -3331,10 +3327,7 @@ msgstr ""
 
 #. i18n: %1 is a number of samples, possibly negative, %2 the drive model
 #: widgets/devicewidget.cpp:329
-#, fuzzy, kde-format
-#| msgid ""
-#| "The read offset of \"%1\" is %2 samples (AccurateRip drive database). The "
-#| "value has been entered."
+#, kde-format
 msgid ""
 "The read offset of \"%2\" is %1 sample (AccurateRip drive database). The "
 "value has been entered."
@@ -3345,13 +3338,13 @@ msgstr[0] ""
 "Zamik branja za \"%1\" znaša %2 vzorcev (podatkovna zbirka pogonov "
 "AccurateRip). Vrednost je bila vnesena."
 msgstr[1] ""
-"Zamik branja za \"%1\" znaša %2 vzorcev (podatkovna zbirka pogonov "
+"Zamik branja za \"%1\" znaša %2 vzorec (podatkovna zbirka pogonov "
 "AccurateRip). Vrednost je bila vnesena."
 msgstr[2] ""
-"Zamik branja za \"%1\" znaša %2 vzorcev (podatkovna zbirka pogonov "
+"Zamik branja za \"%1\" znaša %2 vzorca (podatkovna zbirka pogonov "
 "AccurateRip). Vrednost je bila vnesena."
 msgstr[3] ""
-"Zamik branja za \"%1\" znaša %2 vzorcev (podatkovna zbirka pogonov "
+"Zamik branja za \"%1\" znaša %2 vzorce (podatkovna zbirka pogonov "
 "AccurateRip). Vrednost je bila vnesena."
 
 #: widgets/devicewidget.cpp:343
@@ -3941,7 +3934,7 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:281
 #, kde-format
 msgid "Use the release group's cover if the release has none"
-msgstr "Uporabite naslovnico skupine izdaj, če je sama izdaja nima."
+msgstr "Uporabite naslovnico skupine izdaj, če je sama izdaja nima"
 
 #. i18n: ectx: property (text), widget (QLabel, label_coverSource)
 #: widgets/generalsettingswidgetUI.ui:288
@@ -4069,9 +4062,10 @@ msgid ""
 "mode, a track the database confirms after the first read is not read a "
 "second time.</p></body></html>"
 msgstr ""
-"Primerja zajete sledi s podatkovno zbirko AccurateRip (accuraterip.com) in "
-"rezultat zapiše v dnevnik zajema. V varnem načinu se sled, ki jo podatkovna "
-"zbirka potrdi že po prvem branju, ne prebere še enkrat."
+"<html><head/><body><p>Primerja zajete sledi s podatkovno zbirko AccurateRip "
+"(accuraterip.com) in rezultat zapiše v dnevnik zajema. V varnem načinu se "
+"sled, ki jo podatkovna zbirka potrdi že po prvem branju, ne prebere še "
+"enkrat.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_accurateRipVerify)
 #: widgets/generalsettingswidgetUI.ui:426

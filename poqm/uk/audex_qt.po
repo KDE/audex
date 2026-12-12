@@ -2,9 +2,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-10 21:05+0200\n"
+"PO-Revision-Date: 2026-12-11 12:56+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
-"Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
+"Language-Team: Ukrainian <kde-i18n-uk@kde.org>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -16,14 +16,12 @@ msgstr ""
 
 #. %1 is a read offset with its sign, e.g. +6 or -1164
 #: cli/common.cpp:68
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cli|"
-#| msgid "%1 samples"
+#, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 sample(s)"
 msgid_plural "%1 sample(s)"
-msgstr[0] "%1 фрагментів"
-msgstr[1] "%1 фрагментів"
+msgstr[0] "%1 фрагмент"
+msgstr[1] "%1 фрагменти"
 msgstr[2] "%1 фрагментів"
 msgstr[3] "%1 фрагментів"
 
@@ -62,17 +60,14 @@ msgstr "немає (визначити за допомогою «audex-cli offse
 
 #. %1 is the read offset with its unit, e.g. "+6 samples"
 #: cli/disc.cpp:40
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cli|"
-#| msgid "%1 samples, measured with %n disc(s)"
-#| msgid_plural "%1 samples, measured with %n disc(s)"
+#, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1, measured with %n disc(s)"
 msgid_plural "%1, measured with %n disc(s)"
-msgstr[0] "%1 зразків, виміряно на основі %n диска"
-msgstr[1] "%1 зразків, виміряно на основі %n дисків"
-msgstr[2] "%1 зразків, виміряно на основі %n дисків"
-msgstr[3] "%1 зразків, виміряно на основі %n диска"
+msgstr[0] "%1, виміряно на основі %n диска"
+msgstr[1] "%1, виміряно на основі %n дисків"
+msgstr[2] "%1, виміряно на основі %n дисків"
+msgstr[3] "%1, виміряно на основі %n диска"
 
 #: cli/disc.cpp:45
 msgctxt "Audex::Cli|HDCD flag"
@@ -333,17 +328,14 @@ msgstr "Збережено"
 
 #. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
 #: cli/disc.cpp:226
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cli|"
-#| msgid "%1 samples, measured with %n disc(s)"
-#| msgid_plural "%1 samples, measured with %n disc(s)"
+#, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\", measured with %n disc(s)"
 msgid_plural "%1 for \"%2\", measured with %n disc(s)"
-msgstr[0] "%1 зразків, виміряно на основі %n диска"
-msgstr[1] "%1 зразків, виміряно на основі %n дисків"
-msgstr[2] "%1 зразків, виміряно на основі %n дисків"
-msgstr[3] "%1 зразків, виміряно на основі %n диска"
+msgstr[0] "%1 для «%2», виміряно на основі %n диска"
+msgstr[1] "%1 для «%2», виміряно на основі %n дисків"
+msgstr[2] "%1 для «%2», виміряно на основі %n дисків"
+msgstr[3] "%1 для «%2», виміряно на основі %n диска"
 
 #: cli/disc.cpp:227
 #, qt-format
