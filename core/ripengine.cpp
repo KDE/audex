@@ -432,7 +432,8 @@ void RipEngine::segmentComplete(int index)
     }
     const int track = r.segment.trackNumber;
     const bool forced = m_forceRetry.contains(index);
-    if (!forced && m_callbacks.verify(index, r)) {
+    const bool verified = m_callbacks.verify(index, r);
+    if (!forced && verified) {
         r.acceptedAfterOnePass = true;
         log(LogLevel::Info, Tr::tr("Track %1 confirmed after one read.").arg(track));
         reportStatus(index, SegmentStatus::Confirmed);
@@ -449,6 +450,9 @@ void RipEngine::segmentComplete(int index)
     else
         log(LogLevel::Info, Tr::tr("Track %1 not confirmed after one read; it is extracted again in secure mode.").arg(track));
     scheduleRetry(index);
+    // read again only for its pre-gap: its own checksum range is confirmed
+    if (verified)
+        return;
 
     // Other files holding part of this checksum range (a pre-gap kept with
     // its own track) are not confirmed either: read them again as well

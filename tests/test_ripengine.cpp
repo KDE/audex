@@ -1058,6 +1058,56 @@ AUDEX_TEST("pregaps with their own track: a file with an unconfirmed pregap is r
         AUDEX_EQUAL_DATA(t, capture.segments.at(i), expected(reader, segments.at(i), options, area));
 }
 
+AUDEX_TEST("pregaps with their own track: a track read again for its pregap alone keeps the next one")
+{
+    // every track has a pregap; only track 2 is not confirmed. Track 3 is read
+    // again for its pregap, but its own checksums confirm the pregap of
+    // track 4, so track 4 is kept
+    const auto disc = SimulatedDisc::generate({1000, 1000, 1000, 1000}, 0, 44);
+    DriveModel model;
+    model.cacheSectors = 0;
+    SimulatedSectorReader reader(disc, model);
+    RipOptions options;
+    options.mode = ReadMode::Secure;
+    options.verifyFirst = true;
+    options.cacheDefeat = false;
+    const ReadableArea area{0, 4000};
+    QList<Segment> segments{makeSegment(1, 0, 999), makeSegment(2, 1000, 1999), makeSegment(3, 2000, 2999), makeSegment(4, 3000, 3999)};
+    segments[0].accurateRipFirst = true;
+    segments[3].accurateRipLast = true;
+    keepPregapsWithTrack(segments, {{2, 850}, {3, 1900}, {4, 2925}}, 1);
+
+    RipCapture capture;
+    capture.segments.resize(4);
+    QList<int> discarded;
+    RipCallbacks callbacks;
+    callbacks.write = [&capture](int index, QByteArrayView data) {
+        capture.segments[index].append(data.data(), data.size());
+        return true;
+    };
+    callbacks.verify = [](int index, const SegmentResult &) {
+        return index != 1;
+    };
+    callbacks.discard = [&](int index) {
+        discarded << index;
+        capture.segments[index].clear();
+        return true;
+    };
+    callbacks.isCanceled = [] {
+        return false;
+    };
+    RipEngine engine(reader, area, options, std::move(callbacks));
+    const RipResult result = engine.run(segments);
+
+    AUDEX_CHECK_MSG(t, result.completed, result.error.toEnglish());
+    AUDEX_CHECK_MSG(t, discarded == QList<int>({1, 2}), QString::number(discarded.size()));
+    AUDEX_CHECK(t, result.segments.at(0).acceptedAfterOnePass);
+    AUDEX_CHECK(t, !result.segments.at(2).acceptedAfterOnePass);
+    AUDEX_CHECK(t, result.segments.at(3).acceptedAfterOnePass);
+    for (qsizetype i = 0; i < segments.size(); ++i)
+        AUDEX_EQUAL_DATA(t, capture.segments.at(i), expected(reader, segments.at(i), options, area));
+}
+
 AUDEX_TEST("an unplugged drive ends the rip at once")
 {
     // every command fails at once after the unplug; without noticing it the
