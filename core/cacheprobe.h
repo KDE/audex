@@ -12,6 +12,8 @@
 
 #include <QStringList>
 
+#include <functional>
+
 namespace Audex::Rip
 {
 
@@ -20,6 +22,7 @@ struct CacheDefeatCalibration {
     bool defeated = true; // false: even maxReads far reads did not reach the disc
     int reads = 1; // value for RipOptions::cacheDefeatReads
     bool timedOut = false; // the drive did not answer a read in time: measurement stopped
+    bool canceled = false; // stopped by isCanceled: nothing was measured
     QStringList details;
 };
 
@@ -28,6 +31,11 @@ struct CacheDefeatCalibration {
 // reads at different positions (as the engine does them) are needed before a
 // re-read reaches the disc again. Takes a few seconds on a real drive, so the
 // result should be stored per drive.
-CacheDefeatCalibration calibrateCacheDefeat(SectorReader &reader, ReadableArea area, int distance, int sectors = 1, int maxReads = 16, int repetitions = 5);
-
+CacheDefeatCalibration calibrateCacheDefeat(SectorReader &reader,
+                                            ReadableArea area,
+                                            int distance,
+                                            int sectors = 1,
+                                            const std::function<bool()> &isCanceled = {},
+                                            int maxReads = 16,
+                                            int repetitions = 5);
 }

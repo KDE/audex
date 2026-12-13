@@ -67,3 +67,18 @@ AUDEX_TEST("cache probe: a slow first read does not fake a cache")
     AUDEX_CHECK_MSG(t, !cal.cachingDetected, cal.details.join(u'\n'));
     AUDEX_CHECK_MSG(t, cal.details.join(u'\n').contains(QStringLiteral("(cached)")), cal.details.join(u'\n'));
 }
+
+AUDEX_TEST("cache probe: canceling stops the measurement at once")
+{
+    const auto disc = SimulatedDisc::generate({6000, 6000}, 0, 5);
+    DriveModel model;
+    model.cacheSectors = 256;
+    SimulatedSectorReader reader(disc, model);
+    const CacheDefeatCalibration cal = calibrateCacheDefeat(reader, ReadableArea{disc.toc.audioStartLba(), disc.toc.audioEndLba()}, 1000, 1, [&reader] {
+        return reader.statistics().commands >= 10;
+    });
+    AUDEX_CHECK(t, cal.canceled);
+    AUDEX_CHECK(t, !cal.timedOut);
+    AUDEX_CHECK(t, !cal.cachingDetected);
+    AUDEX_EQUAL(t, reader.statistics().commands, qint64(10));
+}

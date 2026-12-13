@@ -288,9 +288,11 @@ void RipJob::run()
     if (options.cacheDefeat && options.cacheDefeatReads <= 0) {
         say(Rip::LogLevel::Info, tr("Measuring the drive cache..."));
         const Rip::CacheDefeatCalibration calibration =
-            Rip::calibrateCacheDefeat(*opened.reader, area, options.cacheDefeatDistance, options.cacheDefeatSectors);
+            Rip::calibrateCacheDefeat(*opened.reader, area, options.cacheDefeatDistance, options.cacheDefeatSectors, cb.isCanceled);
         options.cacheDefeatReads = calibration.reads;
-        if (calibration.timedOut) {
+        if (calibration.canceled) {
+            // nothing measured to keep; the extraction stops at once
+        } else if (calibration.timedOut) {
             extractionWarning = true;
             say(Rip::LogLevel::Warning, tr("The drive did not answer while its cache was measured."));
         } else if (calibration.defeated) {

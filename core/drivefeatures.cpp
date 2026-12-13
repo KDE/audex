@@ -255,8 +255,12 @@ FeatureCheck checkBurst(Context &ctx, DriveFeatures &f)
 FeatureCheck checkCache(Context &ctx, DriveFeatures &f)
 {
     FeatureCheck c;
-    const CacheDefeatCalibration cal = calibrateCacheDefeat(ctx.reader, ctx.area, DefeatDistance);
+    const CacheDefeatCalibration cal = calibrateCacheDefeat(ctx.reader, ctx.area, DefeatDistance, 1, ctx.isCanceled);
     c.details = cal.details;
+    if (cal.canceled) {
+        c.summary = Tr::tr("not tested: stopped");
+        return c;
+    }
     if (cal.timedOut) {
         c.summary = Tr::tr("not tested: the drive did not answer in time");
         return c;

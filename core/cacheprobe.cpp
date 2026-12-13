@@ -36,7 +36,8 @@ qint64 median(QList<qint64> values)
 
 }
 
-CacheDefeatCalibration calibrateCacheDefeat(SectorReader &reader, ReadableArea area, int distance, int sectors, int maxReads, int repetitions)
+CacheDefeatCalibration
+calibrateCacheDefeat(SectorReader &reader, ReadableArea area, int distance, int sectors, const std::function<bool()> &isCanceled, int maxReads, int repetitions)
 {
     CacheDefeatCalibration result;
     const int block = std::min(27, std::max(1, reader.maxSectorsPerRead()));
@@ -48,25 +49,32 @@ CacheDefeatCalibration calibrateCacheDefeat(SectorReader &reader, ReadableArea a
     const auto timedOut = [&] {
         return reader.commandTimeouts() > timeoutsBefore;
     };
+    const auto stopped = [&] {
+        return timedOut() || (isCanceled && isCanceled());
+    };
     auto timedRead = [&](int lba, int count) {
-        return timedOut() ? 0 : reader.read(lba, count).elapsedUs;
+        return stopped() ? 0 : reader.read(lba, count).elapsedUs;
     };
     auto farReads = [&](int base, int n) {
-        for (int i = 0; i < n && !timedOut(); ++i)
+        for (int i = 0; i < n && !stopped(); ++i)
             reader.read(cacheDefeatTarget(area, base, block, i, n, distance, sectors), sectors);
     };
     const auto stop = [&] {
-        result.timedOut = true;
         result.cachingDetected = false;
+        if (!timedOut()) {
+            result.canceled = true;
+            return result;
+        }
+        result.timedOut = true;
         result.details << Tr::tr("The drive did not answer a read in time; measurement stopped.");
         return result;
     };
 
     // A drive that has just spun up, or slows down to save power, needs a few
     // reads to settle at its speed; timings taken before would be off.
-    for (int i = 0; i < WarmUpReads && !timedOut(); ++i)
+    for (int i = 0; i < WarmUpReads && !stopped(); ++i)
         reader.read(area.firstLba + std::min(span, span * 9 / 10 + i * block), block);
-    if (timedOut())
+    if (stopped())
         return stop();
 
     // Several positions: one timing can be disturbed by a speed change of the
@@ -95,7 +103,7 @@ CacheDefeatCalibration calibrateCacheDefeat(SectorReader &reader, ReadableArea a
                               .arg(base)
                               .arg(coldUs)
                               .arg(hotUs);
-        if (timedOut())
+        if (stopped())
             return stop();
     }
     result.cachingDetected = cached * 2 > Positions;
@@ -111,7 +119,7 @@ CacheDefeatCalibration calibrateCacheDefeat(SectorReader &reader, ReadableArea a
             farReads(base, n);
             times << timedRead(base, block);
         }
-        if (timedOut())
+        if (stopped())
             return stop();
         const qint64 t = median(times);
         result.details << Tr::tr("Re-read after %n far read(s): %1 us", nullptr, n).arg(t);
