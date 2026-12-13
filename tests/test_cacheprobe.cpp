@@ -15,6 +15,47 @@ using namespace Audex::Sim;
 namespace
 {
 
+// lets one read command of the simulated drive go unanswered
+class UnansweredRead : public SectorReader
+{
+public:
+    UnansweredRead(SectorReader &reader, int command)
+        : m_reader(reader)
+        , m_command(command)
+    {
+    }
+    SectorReadResult read(int lba, int count) override
+    {
+        if (m_commands++ != m_command)
+            return m_reader.read(lba, count);
+        ++m_timeouts;
+        SectorReadResult r;
+        r.audio = QByteArray(qsizetype(count) * Cdda::SectorBytes, '\0');
+        r.sectors.resize(count);
+        r.error = QStringLiteral("timed out");
+        r.elapsedUs = 30000000;
+        return r;
+    }
+    int maxSectorsPerRead() const override
+    {
+        return m_reader.maxSectorsPerRead();
+    }
+    int commandTimeouts() const override
+    {
+        return m_timeouts;
+    }
+    QString description() const override
+    {
+        return m_reader.description();
+    }
+
+private:
+    SectorReader &m_reader;
+    int m_command;
+    int m_commands = 0;
+    int m_timeouts = 0;
+};
+
 CacheDefeatCalibration calibrate(const DriveModel &model)
 {
     const auto disc = SimulatedDisc::generate({6000, 6000}, 0, 5);
@@ -81,4 +122,18 @@ AUDEX_TEST("cache probe: canceling stops the measurement at once")
     AUDEX_CHECK(t, !cal.timedOut);
     AUDEX_CHECK(t, !cal.cachingDetected);
     AUDEX_EQUAL(t, reader.statistics().commands, qint64(10));
+}
+
+AUDEX_TEST("cache probe: a read without an answer leaves no timing behind")
+{
+    // 4 warm-up reads, then at the first position: far read, first read,
+    // re-reads; the second re-read is not answered
+    const auto disc = SimulatedDisc::generate({6000, 6000}, 0, 5);
+    SimulatedSectorReader sim(disc, DriveModel{});
+    UnansweredRead reader(sim, 7);
+    const CacheDefeatCalibration cal = calibrateCacheDefeat(reader, ReadableArea{disc.toc.audioStartLba(), disc.toc.audioEndLba()}, 1000);
+    AUDEX_CHECK(t, cal.timedOut);
+    AUDEX_CHECK(t, !cal.cachingDetected);
+    AUDEX_EQUAL(t, cal.details.size(), qsizetype(1));
+    AUDEX_CHECK_MSG(t, !cal.details.join(u'\n').contains(QStringLiteral("(cached)")), cal.details.join(u'\n'));
 }

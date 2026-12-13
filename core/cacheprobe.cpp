@@ -89,6 +89,9 @@ calibrateCacheDefeat(SectorReader &reader, ReadableArea area, int distance, int 
         QList<qint64> hot;
         for (int i = 0; i < repetitions; ++i)
             hot << timedRead(base, block);
+        // a read without an answer leaves no timing to compare
+        if (stopped())
+            return stop();
         const qint64 hotUs = median(hot);
         const bool hit = hotUs * 4 < coldUs;
         colds << coldUs;
@@ -103,8 +106,6 @@ calibrateCacheDefeat(SectorReader &reader, ReadableArea area, int distance, int 
                               .arg(base)
                               .arg(coldUs)
                               .arg(hotUs);
-        if (stopped())
-            return stop();
     }
     result.cachingDetected = cached * 2 > Positions;
     if (!result.cachingDetected)
