@@ -38,6 +38,7 @@ Audex is an audio CD ripper featuring a dedicated secure extraction engine, Accu
 - **Verification:** Integrated AccurateRip (v1/v2) and CUETools Database (CTDB) verification.
 - **Hardware Integration:** Per-device read offset correction, overread into lead-in/lead-out and optional C2 error pointer support.
 - **Disc Layout Support:** Supports Hidden Track One Audio (HTOA / Track 0), Enhanced CD / CD-Extra, Mixed Mode CDs, CD-Text, CD-G and Q sub-channel scanning.
+- **Sub-channel Extraction:** Dual-pass sub-channel reading with error-matching recovery, automatic de-interleaving and Q-channel offset correction.
 - **Pregap Handling:** Pregaps can be placed at the end of the preceding track or at the start of their own track.
 
 ### Encoding & Tagging
@@ -147,6 +148,8 @@ Two primary settings control disc extraction:
 | **Secure Mode Off** | Fast single pass.                      | Fast single pass, verified post-rip.                                                           |
 | **Secure Mode On**  | Secure dual pass with byte comparison. | Single pass per track if confirmed by database; falls back to secure dual pass if unconfirmed. |
 
+AccurateRip (v1/v2) and CTDB checksums are computed on-the-fly during extraction without requiring extra disc passes.
+
 ### Secure Mode Off
 
 Each sector is read once. Re-reads are only initiated on hardware read errors or C2 error flags up to *Max. read retries*.
@@ -200,15 +203,9 @@ Tracks are initially read once and checked against AccurateRip and CTDB checksum
 
 **Full-Disc Images:** Single-pass audio is written directly to the image while unconfirmed tracks are securely extracted to temporary files. Post-rip, Audex rewrites the image, replacing unconfirmed sections with secure extractions.
 
-### Verification Details
+### Sub-channel Extraction
 
-AccurateRip (v1/v2) and CTDB checksums are computed on-the-fly during extraction without requiring extra disc passes.
-
-```text
-  before rip ──► query AccurateRip and CTDB
-  during rip ──► compute AccurateRip v1/v2 and CTDB CRCs during extraction
-  after rip  ──► compare checksums, generate rip log, trigger CTDB repair if enabled
-```
+Because CD sub-channels (Q for track/pregap indexing and R–W for CD+G graphics) lack hardware Reed-Solomon error correction on the disc, Audex reads sub-channels twice with error-matching recovery, automatic de-interleaving and Q-channel offset correction to compensate for drive-specific timing shifts and media defects.
 
 ---
 
@@ -226,8 +223,6 @@ ffmpeg -i track01.flac -af hdcd -sample_fmt s32 -c:a flac track01_hdcd.flac
 ### CD+G Graphics
 
 Karaoke CD+G graphic sub-channels (300 pack commands/sec) can be detected (*Detect CD+G graphics*) and saved as `.cdg` files alongside the audio tracks (*Save CD+G graphics as .cdg files*). Both settings are under *General settings* and off by default. With `audex-cli rip`, use `--cdg`.
-
-- **Sub-channel Recovery:** Sub-channels are read twice with error-matching recovery, auto-deinterleaving and Q-channel offset correction.
 
 To render `.cdg` graphics with audio into a video via FFmpeg:
 ```sh
@@ -337,7 +332,7 @@ Verify existing lossless rips (FLAC, WAV, AIFF) at any time via **Audex -> Check
 ## Known Limitations
 
 - Operating system limited to Linux (SG_IO interface).
-- Drives lacking "accurate stream" support (pre-2000 CD-ROMs) experience sample jitter after seeks.
+- Drives lacking "accurate stream" support (pre-2000 CD-ROM devices) experience sample jitter after seeks.
 - SCSI drives requiring vendor-specific non-MMC commands are unsupported.
 - CTDB repair is currently restricted to full-disc image profiles.
 
