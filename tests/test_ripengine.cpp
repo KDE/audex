@@ -959,6 +959,72 @@ AUDEX_TEST("an overread that fails only in the second pass is no pass mismatch")
     AUDEX_EQUAL(t, result.statistics.passMismatches, qint64(0));
 }
 
+AUDEX_TEST("a rip stopped before the lead-out has no overread warning")
+{
+    // C2 secure mode, one sector of overread into the lead-out: the rip is
+    // canceled after the read just before it, so the lead-out is never read
+    struct Reader : SectorReader {
+        SimulatedSectorReader &sim;
+        bool beforeLeadOut = false;
+        explicit Reader(SimulatedSectorReader &s)
+            : sim(s)
+        {
+        }
+        SectorReadResult read(int lba, int count) override
+        {
+            beforeLeadOut = beforeLeadOut || (lba < 100 && lba + count == 100);
+            return sim.read(lba, count);
+        }
+        int maxSectorsPerRead() const override
+        {
+            return sim.maxSectorsPerRead();
+        }
+        bool supportsC2() const override
+        {
+            return sim.supportsC2();
+        }
+        void setC2Enabled(bool enabled) override
+        {
+            sim.setC2Enabled(enabled);
+        }
+        QString description() const override
+        {
+            return sim.description();
+        }
+    };
+    const auto disc = SimulatedDisc::generate({100}, 0, 17);
+    DriveModel model;
+    model.readOffset = Cdda::SamplesPerSector;
+    model.leadOutReadable = true;
+    model.c2Capable = true;
+    SimulatedSectorReader sim(disc, model);
+    Reader reader(sim);
+
+    RipOptions options;
+    options.mode = ReadMode::Secure;
+    options.readOffset = model.readOffset;
+    options.overread = true;
+    options.useC2 = true;
+    options.secureWindow = 32;
+    options.cacheDefeat = false;
+    QStringList log;
+    RipCallbacks callbacks;
+    callbacks.write = [](int, QByteArrayView) {
+        return true;
+    };
+    callbacks.log = [&log](LogLevel, const QString &message) {
+        log << message;
+    };
+    callbacks.isCanceled = [&reader] {
+        return reader.beforeLeadOut;
+    };
+    RipEngine engine(reader, {0, 100}, options, std::move(callbacks));
+    const RipResult result = engine.run({makeSegment(1, 0, 99)});
+
+    AUDEX_CHECK(t, result.canceled);
+    AUDEX_CHECK_MSG(t, !log.join(u'\n').contains(QStringLiteral("lead-out")), log.join(u'\n'));
+}
+
 namespace
 {
 

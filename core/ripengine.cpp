@@ -760,6 +760,9 @@ bool RipEngine::extractSecure(const ReadPlan &plan, Stream &stream)
         const int n = std::min(m_options.secureWindow, plan.lastSector - w + 1);
 
         Copy a = acquire(w, n);
+        // the rest of the window was not read: no verdict on it
+        if (canceled())
+            return false;
         QList<bool> accepted(n, false);
 
         if (m_c2) {
