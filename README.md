@@ -376,16 +376,20 @@ Direct test execution:
 
 ### Translations and Localization Tests
 
-Audex has two translation catalogs, as usual in KDE for code that depends on Qt only:
+Audex uses two translation catalogs:
 
-`audex` (gettext): the KDE GUI, marked with `i18n()` and `i18nc()` from KLocalizedString. Installed from `po/` with `ki18n_install()`.
-`audex_qt` (Qt): the extraction engine, the native encoder plugins and `audex-cli`, marked with `tr()` and `QCoreApplication::translate()` so that they do not depend on KDE Frameworks. Installed as `.qm` files from `poqm/` with `ecm_install_po_files_as_qm()` and loaded at startup by the loader of `ecm_create_qm_loader()` in `audex` and `audex-cli`.
+* **`audex` (gettext):** Covers the KDE GUI via `i18n()` / `i18nc()` (`KLocalizedString`). Installed from `po/` with `ki18n_install()`.
+* **`audex_qt` (Qt):** Covers the extraction engine, native encoder plugins, and `audex-cli` via `tr()` / `QCoreApplication::translate()` to avoid KDE Frameworks dependencies. Installed as `.qm` files from `poqm/` via `ecm_install_po_files_as_qm()` and loaded at startup via `ecm_create_qm_loader()` in `audex` and `audex-cli`.
 
-Explanations for translators, such as what a CD term means or what a placeholder stands for, go into a `// i18n:` comment on the line right before the one with the text (xgettext attaches it there), in `.ui` files into the attribute `extracomment`. A comment never makes an existing translation fuzzy.
+**Extraction & Translator Context**
+* **Translator comments:** Place `// i18n:` on the line directly preceding the string (for `xgettext`), or use the `extracomment` attribute in `.ui` files. Adding comments never marks existing translations as fuzzy.
+* **Qt context requirement:** `Messages.sh` extracts both catalogs (`$XGETTEXT` and `$EXTRACT_TR_STRINGS`). Because Qt lookups require a context resolvable by `lupdate`, every `tr()` needs a `Q_OBJECT` class, `Q_DECLARE_TR_FUNCTIONS()`, or a literal context in `QCoreApplication::translate()`.
+* **Build dependency:** Building from a release tarball containing `poqm/` requires Qt Linguist tools (`lconvert`, `lrelease`).
 
-`Messages.sh` extracts both (`$XGETTEXT` and `$EXTRACT_TR_STRINGS`). The text of a Qt message is looked up together with its context, so every `tr()` must have a context lupdate can determine: a `Q_OBJECT` class, `Q_DECLARE_TR_FUNCTIONS()` or a literal context in `QCoreApplication::translate()`. Building from a release tarball with `poqm/` needs the Qt Linguist tools (`lconvert`, `lrelease`).
-
-The rip log is always English. It is read back by `audex-cli verify` and shared with others. A text that is shown to the user and also goes into the log is an `Audex::Text` (`core/text.h`): `Text::translate()` is extracted like `QCoreApplication::translate()` and keeps the English source text next to the translation (`toString()` for the user interface, `toEnglish()` for the log). Messages of the system (`strerror()`, `QIODevice::errorString()` and the like) are passed on as they are.
+**Logs & Dual-Language Strings**
+* The rip log is always English because `audex-cli verify` parses it and users share it.
+* Strings shown in both the UI and the log use `Audex::Text` (`core/text.h`): `Text::translate()` is extracted like `QCoreApplication::translate()` and stores both versions (`toString()` for UI, `toEnglish()` for logs).
+* System errors (e.g., `strerror()`, `QIODevice::errorString()`) are passed through untranslated.
 
 #### Integration Testing
 
