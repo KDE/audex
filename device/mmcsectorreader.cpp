@@ -196,6 +196,7 @@ Rip::SectorReadResult MmcSectorReader::read(int lba, int count)
     for (int i = 0; i < count; ++i) {
         if (result.sectors.at(i).ok)
             continue;
+        const int timeouts = m_timeouts;
         const Rip::SectorReadResult one = readCommand(lba + i, 1, nullptr);
         result.elapsedUs += one.elapsedUs;
         if (one.sectors.value(0).ok) {
@@ -204,6 +205,10 @@ Rip::SectorReadResult MmcSectorReader::read(int lba, int count)
         } else if (!one.error.isEmpty()) {
             result.error = u"LBA %1: %2"_s.arg(lba + i).arg(one.error);
         }
+        // a drive that is not answering would let each further sector wait
+        // for the timeout; the caller reads the missing ones again anyway
+        if (m_timeouts > timeouts)
+            break;
     }
     return result;
 }
