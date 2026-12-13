@@ -779,6 +779,8 @@ bool RipEngine::extractSecure(const ReadPlan &plan, Stream &stream)
             for (int i = 0; i < n; ++i) {
                 if (a.padded.at(i)) {
                     accepted[i] = true;
+                } else if (b.padded.at(i)) {
+                    // the overread failed in the second pass: nothing to compare
                 } else if (a.status.at(i).ok && b.status.at(i).ok) {
                     accepted[i] = a.sector(i) == b.sector(i);
                     if (!accepted.at(i)) {

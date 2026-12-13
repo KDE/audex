@@ -924,6 +924,41 @@ AUDEX_TEST("unstable overread data falls back to silence")
     AUDEX_EQUAL(t, result.segments.at(0).rereadSectors, 0);
 }
 
+AUDEX_TEST("an overread that fails only in the second pass is no pass mismatch")
+{
+    // the lead-out sector is read in the first pass, but not in the second:
+    // the copies are not compared, the overread side falls back to silence
+    const auto disc = SimulatedDisc::generate({100}, 0, 16);
+    DriveModel model;
+    model.readOffset = Cdda::SamplesPerSector;
+    model.leadOutReadable = true;
+    model.cacheSectors = 0;
+    SimulatedSectorReader reader(disc, model);
+    QList<bool> pattern(64, true);
+    pattern[0] = false;
+    reader.addDefect(100, Defect{DefectKind::Unreadable, 1.0, 0, pattern});
+
+    RipOptions options;
+    options.mode = ReadMode::Secure;
+    options.readOffset = model.readOffset;
+    options.overread = true;
+    options.secureWindow = 32;
+    options.cacheDefeat = false;
+
+    const Segment segment = makeSegment(1, 0, 99);
+    const ReadableArea area{0, 100};
+    RipCapture capture;
+    const RipResult result = runRip(reader, area, options, {segment}, capture);
+
+    RipOptions withoutOverread = options;
+    withoutOverread.overread = false;
+    AUDEX_CHECK_MSG(t, result.completed, result.error.toEnglish());
+    AUDEX_EQUAL_DATA(t, capture.segments.at(0), expected(reader, segment, withoutOverread, area));
+    AUDEX_EQUAL(t, result.segments.at(0).paddedSectors, 1);
+    AUDEX_EQUAL(t, result.segments.at(0).passMismatches, 0);
+    AUDEX_EQUAL(t, result.statistics.passMismatches, qint64(0));
+}
+
 namespace
 {
 
