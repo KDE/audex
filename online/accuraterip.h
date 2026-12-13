@@ -111,8 +111,14 @@ QList<PressingOffset> matchFrame450(const QList<Response> &responses, const QMap
 
 // Reads the surroundings of sector 450 of up to maxTracks audio tracks with
 // the given read offset; result keyed by audio index (see matchFrame450()).
-QMap<int, QList<quint32>>
-probeFrame450(Rip::SectorReader &reader, const Cdda::Toc &toc, int readOffset, int maxTracks = 3, const std::function<bool()> &isCanceled = {});
+// available, if set, tells whether the reader holds the sectors firstLba to
+// lastLba; tracks it does not hold are left out.
+QMap<int, QList<quint32>> probeFrame450(Rip::SectorReader &reader,
+                                        const Cdda::Toc &toc,
+                                        int readOffset,
+                                        int maxTracks = 3,
+                                        const std::function<bool()> &isCanceled = {},
+                                        const std::function<bool(int firstLba, int lastLba)> &available = {});
 
 struct OffsetDetection {
     bool found = false;

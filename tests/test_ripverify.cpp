@@ -5,7 +5,9 @@
 
 #include "test_framework.h"
 
+#include "core/checksums.h"
 #include "core/ripreport.h"
+#include "online/accuraterip.h"
 #include "online/ctdb.h"
 #include "utils/imagerepair.h"
 #include "utils/ripverify.h"
@@ -225,4 +227,51 @@ AUDEX_TEST("verify: a moved rip, an image and pregaps with their own track")
     const QList<Layout> layout{{1, 0, 279}, {2, 280, 589}, {3, 590, 899}};
     const Verify::Result result = check(rip(QDir(own.path()), layout));
     AUDEX_EQUAL(t, Verify::verdictName(result.verdict), u"ok"_s);
+}
+
+AUDEX_TEST("verify: another pressing is looked for on the ripped tracks only")
+{
+    // three tracks of 1000 sectors, only track 2 was ripped; AccurateRip
+    // knows the disc from a pressing 30 samples off
+    Cdda::Toc toc;
+    toc.tracks = {Cdda::Track{1, 1, 0, 999}, Cdda::Track{2, 1, 1000, 1999}, Cdda::Track{3, 1, 2000, 2999}};
+    toc.leadOutLba = 3000;
+    QByteArray audio(qsizetype(3000) * Cdda::SectorBytes, '\0');
+    quint32 s = 815;
+    for (qsizetype i = 0; i < audio.size() / 2; ++i) {
+        s ^= s << 13;
+        s ^= s >> 17;
+        s ^= s << 5;
+        qToLittleEndian<quint16>(quint16(s >> 8), audio.data() + 2 * i);
+    }
+    QTemporaryDir dir;
+    const QString path = dir.filePath(u"02.wav"_s);
+    AUDEX_CHECK(t, writeWav(path, audio.mid(qsizetype(1000) * Cdda::SectorBytes, qsizetype(1000) * Cdda::SectorBytes)));
+    static const Encoding::WavEncoderFactory factory;
+    DiscAudioReader reader({DiscAudioFile{path, &factory, 1000, 1999}});
+    Text error;
+    AUDEX_CHECK(t, reader.open(&error));
+    AUDEX_CHECK(t, reader.holds(1445, 1455));
+    AUDEX_CHECK(t, !reader.holds(445, 455));
+
+    const QMap<int, QList<quint32>> probe = AccurateRip::probeFrame450(reader, toc, 0, 3, {}, [&reader](int firstLba, int lastLba) {
+        return reader.holds(firstLba, lastLba);
+    });
+    AUDEX_CHECK(t, probe.keys() == QList<int>({1}));
+
+    constexpr int shift = 30;
+    AccurateRip::Response response;
+    response.trackCount = 3;
+    for (int k = 0; k < 3; ++k) {
+        const QByteArray around = audio.mid(qsizetype(k * 1000 + 445) * Cdda::SectorBytes, qsizetype(11) * Cdda::SectorBytes);
+        const QList<quint32> crcs = Rip::frame450Checksums(QByteArrayView(around).sliced(Cdda::BytesPerSample));
+        response.tracks << AccurateRip::TrackEntry{5, 1, crcs.at(Rip::AccurateRipShiftRange + shift)};
+    }
+    // found on every probed track: enough for verifyRip() to use the shift
+    const QList<AccurateRip::PressingOffset> found = AccurateRip::matchFrame450({response}, probe);
+    AUDEX_CHECK(t, !found.isEmpty());
+    if (!found.isEmpty()) {
+        AUDEX_EQUAL(t, found.first().shift, shift);
+        AUDEX_EQUAL(t, found.first().tracks, int(probe.size()));
+    }
 }

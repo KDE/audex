@@ -296,7 +296,11 @@ Result verifyRip(const Request &rq, const std::function<void(const QString &)> &
             DiscAudioReader probeReader(files);
             Text probeError;
             if (probeReader.open(&probeError)) {
-                const QMap<int, QList<quint32>> probe = AccurateRip::probeFrame450(probeReader, toc, 0, 3, isCanceled);
+                // only tracks with a file: a missing one would read as silence
+                const QMap<int, QList<quint32>> probe =
+                    AccurateRip::probeFrame450(probeReader, toc, 0, 3, isCanceled, [&probeReader](int firstLba, int lastLba) {
+                        return probeReader.holds(firstLba, lastLba);
+                    });
                 const int required = std::min<int>(2, int(probe.size()));
                 for (const AccurateRip::PressingOffset &p : AccurateRip::matchFrame450(arResponses, probe)) {
                     if (p.tracks < required)

@@ -107,6 +107,7 @@ public:
     ~DiscAudioReader() override;
 
     bool open(Text *error); // all decoders
+    bool holds(int firstLba, int lastLba) const; // the sectors lie in one of the files
     Rip::SectorReadResult read(int lba, int count) override;
     int maxSectorsPerRead() const override;
     QString description() const override;

@@ -236,7 +236,12 @@ QList<PressingOffset> matchFrame450(const QList<Response> &responses, const QMap
     return result;
 }
 
-QMap<int, QList<quint32>> probeFrame450(Rip::SectorReader &reader, const Cdda::Toc &toc, int readOffset, int maxTracks, const std::function<bool()> &isCanceled)
+QMap<int, QList<quint32>> probeFrame450(Rip::SectorReader &reader,
+                                        const Cdda::Toc &toc,
+                                        int readOffset,
+                                        int maxTracks,
+                                        const std::function<bool()> &isCanceled,
+                                        const std::function<bool(int firstLba, int lastLba)> &available)
 {
     constexpr int range = Rip::AccurateRipShiftRange;
     constexpr int firstSector = 445; // sectors 445..455 hold frame 450 +- range
@@ -244,9 +249,11 @@ QMap<int, QList<quint32>> probeFrame450(Rip::SectorReader &reader, const Cdda::T
 
     const QList<int> audio = toc.audioTrackNumbers();
     QList<int> candidates; // audio indices of tracks long enough
-    for (int i = 0; i < audio.size(); ++i)
-        if (const Cdda::Track *t = toc.track(audio.at(i)); t && t->sectorCount() > firstSector + sectors)
+    for (int i = 0; i < audio.size(); ++i) {
+        const Cdda::Track *t = toc.track(audio.at(i));
+        if (t && t->sectorCount() > firstSector + sectors && (!available || available(t->firstLba + firstSector, t->firstLba + firstSector + sectors - 1)))
             candidates.append(i);
+    }
     QList<int> chosen;
     for (int k = 0; k < std::min<int>(maxTracks, candidates.size()); ++k)
         chosen.append(candidates.at(int(qint64(k) * candidates.size() / std::min<int>(maxTracks, candidates.size()))));

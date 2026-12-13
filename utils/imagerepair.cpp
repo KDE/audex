@@ -529,6 +529,13 @@ Rip::SectorReadResult DiscAudioReader::read(int lba, int count)
     return r;
 }
 
+bool DiscAudioReader::holds(int firstLba, int lastLba) const
+{
+    return std::any_of(m_files.cbegin(), m_files.cend(), [&](const DiscAudioFile &f) {
+        return f.firstLba <= firstLba && lastLba <= f.lastLba;
+    });
+}
+
 int DiscAudioReader::maxSectorsPerRead() const
 {
     return 64;
