@@ -29,8 +29,7 @@ msgstr "&Metadáta"
 
 #. i18n: ectx: Menu (fetch)
 #: audexui.rc:17
-#, fuzzy, kde-format
-#| msgid "Fetch"
+#, kde-format
 msgctxt "@title:menu"
 msgid "Fetch"
 msgstr "Získať"
@@ -59,11 +58,13 @@ msgid ""
 "No genre list found: genres.json is not installed, or not where Audex looks "
 "for its data. Type the genre."
 msgstr ""
+"Zoznam žánrov sa nenašiel: genres.json nie je nainštalovaný alebo nie je "
+"tam, kde Audex hľadá svoje údaje. Napíšte žáner."
 
 #: dialogs/cddaheaderdatadialog.cpp:69
 #, kde-format
 msgid "Not checked: the HDCD detection is turned off or has not finished yet."
-msgstr ""
+msgstr "Neskontrolované: zisťovanie HDCD je vypnuté alebo ešte neskončilo."
 
 #: dialogs/cddaheaderdatadialog.cpp:71 widgets/cddaheaderwidget.cpp:739
 #, kde-format
@@ -71,16 +72,18 @@ msgid ""
 "HDCD encoded disc. The bit-perfect rip preserves all HDCD information; see "
 "the README for decoding with FFmpeg."
 msgstr ""
+"Disk kódovaný v HDCD. Bitovo presné ripovanie zachová všetky informácie "
+"HDCD; dekódovanie pomocou FFmpeg je popísané v README."
 
 #: dialogs/cddaheaderdatadialog.cpp:73
 #, kde-format
 msgid "No HDCD encoding found on this disc."
-msgstr ""
+msgstr "Na tomto disku sa nenašlo kódovanie HDCD."
 
 #: dialogs/cddaheaderdatadialog.cpp:84
 #, kde-format
 msgid "No track is flagged with pre-emphasis."
-msgstr ""
+msgstr "Žiadna stopa nemá príznak predzdôraznenia."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_various)
 #: dialogs/cddaheaderdatawidgetUI.ui:21
@@ -99,14 +102,14 @@ msgstr "Multi CD"
 #: dialogs/cddaheaderdatawidgetUI.ui:37
 #, kde-format
 msgid "HDCD"
-msgstr ""
+msgstr "HDCD"
 
 #. i18n: CD term: the treble was raised at mastering and has to be lowered for playback
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_preemphasis)
 #: dialogs/cddaheaderdatawidgetUI.ui:44
 #, kde-format
 msgid "Pre-emphasis"
-msgstr ""
+msgstr "Predzdôraznenie"
 
 #. i18n: ectx: property (text), widget (QLabel, label_artist)
 #: dialogs/cddaheaderdatawidgetUI.ui:59
@@ -166,52 +169,51 @@ msgstr "ID disku:"
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Front"
-msgstr ""
+msgstr "Predná strana"
 
 #: dialogs/coverchooserdialog.cpp:38
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Back"
-msgstr ""
+msgstr "Späť"
 
 #: dialogs/coverchooserdialog.cpp:40
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Booklet"
-msgstr ""
+msgstr "Booklet"
 
 #. i18n: the disc itself
 #: dialogs/coverchooserdialog.cpp:43
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Medium"
-msgstr ""
+msgstr "Stredná"
 
 #. i18n: the inlay behind the disc in a jewel case
 #: dialogs/coverchooserdialog.cpp:46
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Tray"
-msgstr ""
+msgstr "Zadný inlay"
 
 #. i18n: the paper strip around Japanese releases
 #: dialogs/coverchooserdialog.cpp:49
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Obi"
-msgstr ""
+msgstr "Obi"
 
 #. i18n: the narrow side of the case
 #: dialogs/coverchooserdialog.cpp:52
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Spine"
-msgstr ""
+msgstr "Chrbát"
 
 #. i18n: the image for a single track
 #: dialogs/coverchooserdialog.cpp:55
-#, fuzzy, kde-format
-#| msgid "Track"
+#, kde-format
 msgctxt "@item cover art type"
 msgid "Track"
 msgstr "Stopa"
@@ -221,77 +223,76 @@ msgstr "Stopa"
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Liner"
-msgstr ""
+msgstr "Vnútorný obal"
 
 #: dialogs/coverchooserdialog.cpp:60
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Sticker"
-msgstr ""
+msgstr "Nálepka"
 
 #: dialogs/coverchooserdialog.cpp:62
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Poster"
-msgstr ""
+msgstr "Plagát"
 
 #. i18n: the inscription in the inner ring of the disc
 #: dialogs/coverchooserdialog.cpp:65
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Matrix/Runout"
-msgstr ""
+msgstr "Matrica/runout"
 
 #: dialogs/coverchooserdialog.cpp:67
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Top"
-msgstr ""
+msgstr "Vrch"
 
 #: dialogs/coverchooserdialog.cpp:69
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Bottom"
-msgstr ""
+msgstr "Spodok"
 
 #. i18n: a panel of a fold-out package such as a digipak
 #: dialogs/coverchooserdialog.cpp:72
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Panel"
-msgstr ""
+msgstr "Panel"
 
 #. i18n: a scan with a watermark
 #: dialogs/coverchooserdialog.cpp:75
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Watermark"
-msgstr ""
+msgstr "Vodoznak"
 
 #. i18n: a scan that has not been edited
 #: dialogs/coverchooserdialog.cpp:78
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Raw/Unedited"
-msgstr ""
+msgstr "Neupravený sken"
 
 #: dialogs/coverchooserdialog.cpp:80
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Other"
-msgstr ""
+msgstr "Iné"
 
 #: dialogs/coverchooserdialog.cpp:89
 #, kde-format
 msgctxt "@item separator in a list of cover art types"
 msgid ", "
-msgstr ""
+msgstr ", "
 
 #: dialogs/coverchooserdialog.cpp:141
-#, fuzzy, kde-format
-#| msgid "Remove Cover"
+#, kde-format
 msgid "Choose Cover"
-msgstr "Odstrániť obal"
+msgstr "Vybrať obal"
 
 #: dialogs/coverchooserdialog.cpp:162
 #, kde-format
@@ -300,152 +301,153 @@ msgid ""
 "a>, for this release and, marked as such, for the release chosen for all "
 "releases of the album."
 msgstr ""
+"Obrázky z <a href=\"https://coverartarchive.org/\">Cover Art Archive</a> pre "
+"toto vydanie a, s príslušným označením, pre vydanie vybrané pre všetky "
+"vydania albumu."
 
 #: dialogs/coverchooserdialog.cpp:169
-#, fuzzy, kde-format
-#| msgid "Save Cover"
+#, kde-format
 msgid "Use Cover"
-msgstr "Uložiť obal"
+msgstr "Použiť obal"
 
 #. i18n: %1 is the artist, %2 the album
 #: dialogs/coverchooserdialog.cpp:188 dialogs/extractingprogressdialog.cpp:76
 #, kde-format
 msgctxt "artist – album"
 msgid "%1 – %2"
-msgstr ""
+msgstr "%1 – %2"
 
 #. i18n: a cover image without a type
 #: dialogs/coverchooserdialog.cpp:223
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Image"
-msgstr ""
+msgstr "Obrázok"
 
 #: dialogs/coverchooserdialog.cpp:225
 #, kde-format
 msgid "(other release)"
-msgstr ""
+msgstr "(iné vydanie)"
 
 #: dialogs/coverchooserdialog.cpp:231
 #, kde-format
 msgid "From the release chosen for all releases of this album."
-msgstr ""
+msgstr "Z vydania vybraného pre všetky vydania tohto albumu."
 
 #: dialogs/coverchooserdialog.cpp:231
 #, kde-format
 msgid "From this release."
-msgstr ""
+msgstr "Z tohto vydania."
 
 #: dialogs/coverchooserdialog.cpp:248
 #, kde-format
 msgid "The image is no longer available."
-msgstr ""
+msgstr "Obrázok už nie je k dispozícii."
 
 #: dialogs/coverchooserdialog.cpp:290
 #, kde-format
 msgid "Downloading the cover..."
-msgstr ""
+msgstr "Sťahuje sa obal..."
 
 #: dialogs/coverchooserdialog.cpp:292
 #, kde-format
 msgid "Looking up the covers at the Cover Art Archive..."
-msgstr ""
+msgstr "Vyhľadávajú sa obaly v Cover Art Archive..."
 
 #: dialogs/coverchooserdialog.cpp:294
 #, kde-format
 msgid "The Cover Art Archive has no covers for this album."
-msgstr ""
+msgstr "Cover Art Archive nemá pre tento album žiadne obaly."
 
 #: dialogs/coverchooserdialog.cpp:296
 #, kde-format
 msgid "One image. Pick it to use it as the cover."
 msgid_plural "%1 images. Pick one to use it as the cover."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 obrázok. Vyberte ho, ak ho chcete použiť ako obal."
+msgstr[1] "%1 obrázky. Vyberte jeden, ktorý chcete použiť ako obal."
+msgstr[2] "%1 obrázkov. Vyberte jeden, ktorý chcete použiť ako obal."
 
 #: dialogs/coverchooserdialog.cpp:306
 #, kde-format
 msgid "Cover Art Archive: image of another release of “%1”."
-msgstr ""
+msgstr "Cover Art Archive: obrázok iného vydania „%1“."
 
 #: dialogs/coverchooserdialog.cpp:307
 #, kde-format
 msgid "Cover Art Archive: image of the release “%1”."
-msgstr ""
+msgstr "Cover Art Archive: obrázok vydania „%1“."
 
 #. i18n: %2 is the list of image types, e.g. "Front, Booklet"
 #: dialogs/coverchooserdialog.cpp:311
 #, kde-format
 msgid "Cover Art Archive: image of another release of “%1” (%2)."
-msgstr ""
+msgstr "Cover Art Archive: obrázok iného vydania „%1“ (%2)."
 
 #. i18n: %2 is the list of image types, e.g. "Front, Booklet"
 #: dialogs/coverchooserdialog.cpp:313
 #, kde-format
 msgid "Cover Art Archive: image of the release “%1” (%2)."
-msgstr ""
+msgstr "Cover Art Archive: obrázok vydania „%1“ (%2)."
 
 #. i18n: how many sectors the drive delivers per read command
 #: dialogs/driveassistantdialog.cpp:34
 #, kde-format
 msgid "Read command size"
-msgstr ""
+msgstr "Veľkosť príkazu čítania"
 
 #. i18n: a cache in the drive that holds audio it has read; secure re-reads have to bypass it
 #: dialogs/driveassistantdialog.cpp:37
-#, fuzzy, kde-format
-#| msgid "Audio Disc"
+#, kde-format
 msgid "Audio cache"
-msgstr "Zvukový disk"
+msgstr "Vyrovnávacia pamäť zvuku"
 
 #. i18n: accurate stream: CD drive term, the drive delivers the same audio at the same position after a seek
 #: dialogs/driveassistantdialog.cpp:40 widgets/devicewidget.cpp:166
 #, kde-format
 msgid "Accurate stream"
-msgstr ""
+msgstr "Presný tok"
 
 #. i18n: C2 error pointers: CD drive term, flags the drive sets for bytes it could not correct
 #: dialogs/driveassistantdialog.cpp:43
 #, kde-format
 msgid "C2 error pointers"
-msgstr ""
+msgstr "Ukazovatele chýb C2"
 
 #. i18n: reading into the lead-in or lead-out, the areas before the first and after the last track
 #: dialogs/driveassistantdialog.cpp:46
 #, kde-format
 msgid "Overread"
-msgstr ""
+msgstr "Čítanie za hranice"
 
 #. i18n: CD term: the sub-channel that carries positions, pregaps and ISRCs
 #: dialogs/driveassistantdialog.cpp:49
 #, kde-format
 msgid "Q sub-channel"
-msgstr ""
+msgstr "Podkanál Q"
 
 #. i18n: read offset: the shift, in samples, by which a drive model delivers the audio too early or too late
 #. i18n: read offset: the shift, in samples, by which a drive model delivers the audio too early or too late
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_offset)
 #: dialogs/driveassistantdialog.cpp:52 widgets/devicewidgetUI.ui:199
-#, fuzzy, kde-format
+#, kde-format
 msgid "Read offset"
-msgstr "Poznámkový blok (príklad)"
+msgstr "Posun čítania"
 
 #. i18n: CD term: the sub-channels R to W, which carry the CD+G graphics
 #: dialogs/driveassistantdialog.cpp:55
 #, kde-format
 msgid "R-W sub-channel (CD+G)"
-msgstr ""
+msgstr "Podkanál R-W (CD+G)"
 
 #: dialogs/driveassistantdialog.cpp:78
 #, kde-format
 msgid "Drive Assistant"
-msgstr ""
+msgstr "Asistent mechaniky"
 
 #: dialogs/driveassistantdialog.cpp:87 dialogs/driveassistantdialog.cpp:262
 #, kde-format
 msgid "Start Test"
-msgstr ""
+msgstr "Spustiť test"
 
 #: dialogs/driveassistantdialog.cpp:90
 #, kde-format
@@ -453,100 +455,101 @@ msgid ""
 "Stores the results for this drive and fills in the settings that follow from "
 "them."
 msgstr ""
+"Uloží výsledky pre túto mechaniku a vyplní nastavenia, ktoré z nich "
+"vyplývajú."
 
 #. i18n: %1 is the name of the drive
 #: dialogs/driveassistantdialog.cpp:100
 #, kde-format
 msgid "Drive: %1"
-msgstr ""
+msgstr "Mechanika: %1"
 
 #: dialogs/driveassistantdialog.cpp:101
 #, kde-format
 msgid "Check"
-msgstr ""
+msgstr "Skontrolovať"
 
 #: dialogs/driveassistantdialog.cpp:101
 #, kde-format
 msgid "Result"
-msgstr ""
+msgstr "Výsledok"
 
 #: dialogs/driveassistantdialog.cpp:135
-#, fuzzy, kde-format
-#| msgid "Start ripping whole cd..."
+#, kde-format
 msgid "Stopping the test..."
-msgstr "Začína sa ripovanie celého CD..."
+msgstr "Zastavuje sa test..."
 
 #: dialogs/driveassistantdialog.cpp:181
 #, kde-format
 msgid "The disc in the drive has no audio tracks."
-msgstr ""
+msgstr "Disk v mechanike nemá žiadne zvukové stopy."
 
 #: dialogs/driveassistantdialog.cpp:199
 #, kde-format
 msgid "not measured: this disc is not in the AccurateRip database"
-msgstr ""
+msgstr "nezmerané: tento disk nie je v databáze AccurateRip"
 
 #: dialogs/driveassistantdialog.cpp:200
 #, kde-format
 msgctxt "@info %1 is the reason"
 msgid "not measured: %1"
-msgstr ""
+msgstr "nezmerané: %1"
 
 #: dialogs/driveassistantdialog.cpp:208
 #, kde-format
 msgid "%1 sample"
 msgid_plural "%1 samples"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 vzorka"
+msgstr[1] "%1 vzorky"
+msgstr[2] "%1 vzoriek"
 
 #: dialogs/driveassistantdialog.cpp:208
 #, kde-format
 msgid "not measured"
-msgstr ""
+msgstr "nezmerané"
 
 #. i18n: %1 is the name of a check, e.g. Audio cache
 #: dialogs/driveassistantdialog.cpp:232
 #, kde-format
 msgid "Measuring: %1..."
-msgstr ""
+msgstr "Meria sa: %1..."
 
 #: dialogs/driveassistantdialog.cpp:236
 #, kde-format
 msgid "running..."
-msgstr ""
+msgstr "prebieha..."
 
 #. i18n: %1 is the name of a drive check, %2 its result
 #: dialogs/driveassistantdialog.cpp:249
 #, kde-format
 msgctxt "drive check: result"
 msgid "%1: %2"
-msgstr ""
+msgstr "%1: %2"
 
 #: dialogs/driveassistantdialog.cpp:256
 #, kde-format
 msgid "Finishing the test and releasing the drive..."
-msgstr ""
+msgstr "Dokončuje sa test a uvoľňuje sa mechanika..."
 
 #: dialogs/driveassistantdialog.cpp:262
 #, kde-format
 msgid "Stop"
-msgstr ""
+msgstr "Zastaviť"
 
 #: dialogs/driveassistantdialog.cpp:268
 #, kde-format
 msgid "Measuring..."
-msgstr ""
+msgstr "Meria sa..."
 
 #: dialogs/driveassistantdialog.cpp:278
 #, kde-format
 msgid "The drive could not be tested: %1"
-msgstr ""
+msgstr "Mechaniku sa nepodarilo otestovať: %1"
 
 #: dialogs/driveassistantdialog.cpp:282
 #, kde-format
 msgid "Stopped. Nothing has been changed."
-msgstr ""
+msgstr "Zastavené. Nič sa nezmenilo."
 
 #: dialogs/driveassistantdialog.cpp:290
 #, kde-format
@@ -555,6 +558,9 @@ msgid ""
 "again (a USB drive: unplug it) before using it. Apply stores what was "
 "measured."
 msgstr ""
+"Mechanika prestala odpovedať po vypršaní časového limitu príkazu. Pred "
+"ďalším použitím ju vypnite a znova zapnite (mechaniku USB odpojte). Tlačidlo "
+"Použiť uloží, čo sa nameralo."
 
 #: dialogs/driveassistantdialog.cpp:292
 #, kde-format
@@ -563,6 +569,9 @@ msgid ""
 "again (a USB drive: unplug it) before using it. Apply stores what was "
 "measured."
 msgstr ""
+"Mechanika prestala odpovedať počas kontroly „%1“. Pred ďalším použitím ju "
+"vypnite a znova zapnite (mechaniku USB odpojte). Tlačidlo Použiť uloží, čo "
+"sa nameralo."
 
 #. i18n: Apply is the button of this dialog; use its usual translation
 #: dialogs/driveassistantdialog.cpp:300
@@ -571,6 +580,8 @@ msgid ""
 "Done. Apply stores the results for this drive, fills in the settings that "
 "follow from them and enters the read offset %1."
 msgstr ""
+"Hotovo. Tlačidlo Použiť uloží výsledky pre túto mechaniku, vyplní "
+"nastavenia, ktoré z nich vyplývajú, a zadá posun čítania %1."
 
 #. i18n: Apply is the button of this dialog; use its usual translation
 #: dialogs/driveassistantdialog.cpp:302
@@ -579,6 +590,8 @@ msgid ""
 "Done. Apply stores the results for this drive and fills in the settings that "
 "follow from them."
 msgstr ""
+"Hotovo. Tlačidlo Použiť uloží výsledky pre túto mechaniku a vyplní "
+"nastavenia, ktoré z nich vyplývajú."
 
 #. i18n: ectx: property (text), widget (QLabel, label_intro)
 #: dialogs/driveassistantwidgetUI.ui:28
@@ -588,6 +601,9 @@ msgid ""
 "measures how the drive behaves. Nothing is written to the disc. Use a clean "
 "audio CD; it takes about two minutes."
 msgstr ""
+"Audex prečíta niekoľko krátkych úsekov disku v mechanike a zmeria, ako sa "
+"mechanika správa. Na disk sa nič nezapisuje. Použite čisté zvukové CD; trvá "
+"to asi dve minúty."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_offset)
 #: dialogs/driveassistantwidgetUI.ui:38
@@ -597,40 +613,43 @@ msgid ""
 "measure the read offset of the drive. Needs a disc that the database knows "
 "and an internet connection.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Porovná disk s databázou AccurateRip a zmeria posun "
+"čítania mechaniky. Vyžaduje disk, ktorý databáza pozná, a pripojenie k "
+"internetu.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_offset)
 #: dialogs/driveassistantwidgetUI.ui:41
 #, kde-format
 msgid "Also measure the read offset (needs the AccurateRip database)"
-msgstr ""
+msgstr "Zmerať aj posun čítania (vyžaduje databázu AccurateRip)"
 
 #. i18n: ectx: property (toolTip), widget (KBusyIndicatorWidget, busyIndicator)
 #: dialogs/driveassistantwidgetUI.ui:81
 #, kde-format
 msgid "The test is running."
-msgstr ""
+msgstr "Test prebieha."
 
 #. i18n: ectx: property (text), widget (QLabel, label_status)
 #: dialogs/driveassistantwidgetUI.ui:94
 #, kde-format
 msgid "Insert an audio CD and start the test."
-msgstr ""
+msgstr "Vložte zvukové CD a spustite test."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_details)
 #: dialogs/driveassistantwidgetUI.ui:106 widgets/discplaceholder.cpp:27
 #, kde-format
 msgid "Details"
-msgstr ""
+msgstr "Detaily"
 
 #: dialogs/errordialog.cpp:33 dialogs/errordialog.cpp:100
 #, kde-format
 msgid "Warning"
-msgstr ""
+msgstr "Upozornenie"
 
 #: dialogs/errordialog.cpp:33 dialogs/errordialog.cpp:100
 #, kde-format
 msgid "Error"
-msgstr ""
+msgstr "Chyba"
 
 #. i18n: ectx: property (text), widget (QPushButton, kpushbutton_copy)
 #: dialogs/errordialog.cpp:71 dialogs/errordialog.cpp:84
@@ -642,17 +661,17 @@ msgstr "Kopírovať"
 #: dialogs/errordialog.cpp:73
 #, kde-format
 msgid "Copy to clipboard"
-msgstr ""
+msgstr "Kopírovať do schránky"
 
 #: dialogs/errordialog.cpp:81
 #, kde-format
 msgid "Copied"
-msgstr ""
+msgstr "Skopírované"
 
 #: dialogs/errordialog.cpp:97
 #, kde-format
 msgid "Unknown error."
-msgstr ""
+msgstr "Neznáma chyba."
 
 #: dialogs/extractingprogressdialog.cpp:45
 #, kde-format
@@ -660,22 +679,20 @@ msgid "Rip And Encode"
 msgstr "Ripovať a kódovať"
 
 #: dialogs/extractingprogressdialog.cpp:80
-#, fuzzy, kde-format
-#| msgid "Ripping OK."
+#, kde-format
 msgid "Ripping..."
-msgstr "Ripovanie OK."
+msgstr "Ripuje sa..."
 
 #: dialogs/extractingprogressdialog.cpp:82
 #: dialogs/extractingprogressdialog.cpp:205
-#, fuzzy, kde-format
-#| msgid "Settings.."
+#, kde-format
 msgid "Starting..."
-msgstr "Nastavenia..."
+msgstr "Spúšťanie..."
 
 #: dialogs/extractingprogressdialog.cpp:139
 #, kde-format
 msgid "Cannot Start Ripping"
-msgstr ""
+msgstr "Ripovanie nemožno spustiť"
 
 #: dialogs/extractingprogressdialog.cpp:148
 #, kde-format
@@ -702,8 +719,35 @@ msgid_plural ""
 "\n"
 "Please use another drive."
 msgstr[0] ""
+"Test mechaniky zistil, že táto mechanika nečíta presne: po každom skoku na "
+"iné miesto disku je čítanie posunuté až o %1 vzorku (žiadny „presný tok“).\n"
+"\n"
+"Audex to nedokáže vyrovnať. V bezpečnom režime bude takmer každý sektor "
+"nahlásený ako podozrivý a ripovanie potrvá mnoho hodín; v rýchlom režime "
+"bude zvuk posunutý a AccurateRip ho nepotvrdí. Ani jedno nedá použiteľnú "
+"kópiu.\n"
+"\n"
+"Použite inú mechaniku."
 msgstr[1] ""
+"Test mechaniky zistil, že táto mechanika nečíta presne: po každom skoku na "
+"iné miesto disku je čítanie posunuté až o %1 vzorky (žiadny „presný tok“).\n"
+"\n"
+"Audex to nedokáže vyrovnať. V bezpečnom režime bude takmer každý sektor "
+"nahlásený ako podozrivý a ripovanie potrvá mnoho hodín; v rýchlom režime "
+"bude zvuk posunutý a AccurateRip ho nepotvrdí. Ani jedno nedá použiteľnú "
+"kópiu.\n"
+"\n"
+"Použite inú mechaniku."
 msgstr[2] ""
+"Test mechaniky zistil, že táto mechanika nečíta presne: po každom skoku na "
+"iné miesto disku je čítanie posunuté až o %1 vzoriek (žiadny „presný tok“).\n"
+"\n"
+"Audex to nedokáže vyrovnať. V bezpečnom režime bude takmer každý sektor "
+"nahlásený ako podozrivý a ripovanie potrvá mnoho hodín; v rýchlom režime "
+"bude zvuk posunutý a AccurateRip ho nepotvrdí. Ani jedno nedá použiteľnú "
+"kópiu.\n"
+"\n"
+"Použite inú mechaniku."
 
 #: dialogs/extractingprogressdialog.cpp:160
 #, kde-format
@@ -715,27 +759,32 @@ msgid ""
 "The drive has not been tested yet. The drive test in the device settings "
 "measures it in about two minutes."
 msgstr ""
+"Táto mechanika hlási, že nečíta presne (žiadny „presný tok“). Ak je to "
+"pravda, bezpečný režim nahlási takmer každý sektor ako podozrivý a rýchly "
+"režim dodá posunutý zvuk.\n"
+"\n"
+"Mechanika ešte nebola otestovaná. Test mechaniky v nastaveniach zariadenia "
+"ju zmeria asi za dve minúty."
 
 #: dialogs/extractingprogressdialog.cpp:165
 #, kde-format
 msgid "Drive Does Not Read Accurately"
-msgstr ""
+msgstr "Mechanika nečíta presne"
 
 #: dialogs/extractingprogressdialog.cpp:166
 #, kde-format
 msgid "Rip Anyway"
-msgstr ""
+msgstr "Napriek tomu ripovať"
 
 #: dialogs/extractingprogressdialog.cpp:176
 #, kde-format
 msgid "The following files already exist. Do you want to overwrite them?"
-msgstr ""
+msgstr "Nasledujúce súbory už existujú. Chcete ich prepísať?"
 
 #: dialogs/extractingprogressdialog.cpp:178
-#, fuzzy, kde-format
-#| msgid "Folder \"%1\" already exists."
+#, kde-format
 msgid "Files Already Exist"
-msgstr "Priečinok \"%1\" už existuje."
+msgstr "Súbory už existujú"
 
 #. i18n: %1 is a folder, %2 and %3 are data sizes such as 1.2 GB
 #: dialogs/extractingprogressdialog.cpp:191
@@ -744,113 +793,109 @@ msgid ""
 "The output folder %1 has %2 free, but the rip needs about %3. Start it "
 "anyway?"
 msgstr ""
+"Vo výstupnom priečinku %1 je voľných %2, ale ripovanie potrebuje približne "
+"%3. Napriek tomu ho spustiť?"
 
 #: dialogs/extractingprogressdialog.cpp:195
 #, kde-format
 msgid "Not Enough Disk Space"
-msgstr ""
+msgstr "Nedostatok miesta na disku"
 
 #: dialogs/extractingprogressdialog.cpp:196
 #, kde-format
 msgid "Start Anyway"
-msgstr ""
+msgstr "Napriek tomu spustiť"
 
 #: dialogs/extractingprogressdialog.cpp:279
-#, fuzzy, kde-format
-#| msgid "Do you really want to cancel extraction?"
+#, kde-format
 msgid "Do you really want to cancel the extraction?"
-msgstr "Naozaj chcete zrušiť?"
+msgstr "Naozaj chcete zrušiť extrakciu?"
 
 #: dialogs/extractingprogressdialog.cpp:280
 #: dialogs/extractingprogressdialog.cpp:281
-#, fuzzy, kde-format
-#| msgid "Cancel extraction"
+#, kde-format
 msgid "Cancel Extraction"
 msgstr "Zrušiť extrakciu"
 
 #: dialogs/extractingprogressdialog.cpp:290
 #: dialogs/extractingprogressdialog.cpp:291
-#, fuzzy, kde-format
-#| msgid "Cancel"
+#, kde-format
 msgid "Canceling..."
-msgstr "Zrušiť"
+msgstr "Ruší sa..."
 
 #: dialogs/extractingprogressdialog.cpp:306
-#, fuzzy, kde-format
-#| msgid "Write single file"
+#, kde-format
 msgid "Whole CD as image file"
-msgstr "Zapísať do jedného súboru"
+msgstr "Celé CD ako súbor obrazu"
 
 #: dialogs/extractingprogressdialog.cpp:308
 #, kde-format
 msgid "Track %1 again in secure mode"
-msgstr ""
+msgstr "Stopa %1 znova v bezpečnom režime"
 
 #: dialogs/extractingprogressdialog.cpp:310
-#, fuzzy, kde-format
-#| msgid "Track %1"
+#, kde-format
 msgid "Track %1 of %2"
-msgstr "Stopa %1"
+msgstr "Stopa %1 z %2"
 
 #: dialogs/extractingprogressdialog.cpp:321
 #: dialogs/extractingprogressdialog.cpp:416
 #, kde-format
 msgid "Sector %1 of %2"
-msgstr ""
+msgstr "Sektor %1 z %2"
 
 #: dialogs/extractingprogressdialog.cpp:322
 #: dialogs/extractingprogressdialog.cpp:417
-#, fuzzy, kde-format
-#| msgid "Skip read errors"
+#, kde-format
 msgid "%1 read error"
 msgid_plural "%1 read errors"
-msgstr[0] "Preskočiť chyby čítania"
-msgstr[1] "Preskočiť chyby čítania"
-msgstr[2] "Preskočiť chyby čítania"
+msgstr[0] "%1 chyba čítania"
+msgstr[1] "%1 chyby čítania"
+msgstr[2] "%1 chýb čítania"
 
 #: dialogs/extractingprogressdialog.cpp:324
 #, kde-format
 msgctxt "sector, re-read, read errors"
 msgid "%1 · re-read %2 of %3 · %4"
-msgstr ""
+msgstr "%1 · opätovné čítanie %2 z %3 · %4"
 
 #: dialogs/extractingprogressdialog.cpp:326
 #: dialogs/extractingprogressdialog.cpp:418
 #, kde-format
 msgctxt "sector, read errors"
 msgid "%1 · %2"
-msgstr ""
+msgstr "%1 · %2"
 
 #: dialogs/extractingprogressdialog.cpp:395
 #, kde-format
 msgid "Finishing..."
-msgstr ""
+msgstr "Dokončuje sa..."
 
 #: dialogs/extractingprogressdialog.cpp:402
 #, kde-format
 msgctxt "caption before the percentage on the disc map"
 msgid "CD+G"
-msgstr ""
+msgstr "CD+G"
 
 #: dialogs/extractingprogressdialog.cpp:404
 #, kde-format
 msgid "Differing sectors of the CD+G graphics again"
-msgstr ""
+msgstr "Znova odlišné sektory grafiky CD+G"
 
 #: dialogs/extractingprogressdialog.cpp:406
 #, kde-format
 msgid "CD+G graphics, pass %1 of 2"
-msgstr ""
+msgstr "Grafika CD+G, prechod %1 z 2"
 
 #: dialogs/extractingprogressdialog.cpp:461
-#, fuzzy, kde-format
+#, kde-format
 msgid "Ripping canceled."
-msgstr "Čítanie ukončené"
+msgstr "Ripovanie bolo zrušené."
 
 #: dialogs/extractingprogressdialog.cpp:463
-#, fuzzy, kde-format
+#, kde-format
 msgid "Ripping failed."
-msgstr "Čítanie ukončené"
+msgstr "Ripovanie zlyhalo."
 
 #: dialogs/extractingprogressdialog.cpp:466
 #, kde-format
@@ -858,186 +903,184 @@ msgid "%1 position could not be read reliably; the audio may contain errors."
 msgid_plural ""
 "%1 positions could not be read reliably; the audio may contain errors."
 msgstr[0] ""
+"%1 pozíciu sa nepodarilo spoľahlivo prečítať; zvuk môže obsahovať chyby."
 msgstr[1] ""
+"%1 pozície sa nepodarilo spoľahlivo prečítať; zvuk môže obsahovať chyby."
 msgstr[2] ""
+"%1 pozícií sa nepodarilo spoľahlivo prečítať; zvuk môže obsahovať chyby."
 
 #: dialogs/extractingprogressdialog.cpp:471
 #, kde-format
 msgid "%1 track does not match the AccurateRip database."
 msgid_plural "%1 tracks do not match the AccurateRip database."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 stopa nezodpovedá databáze AccurateRip."
+msgstr[1] "%1 stopy nezodpovedajú databáze AccurateRip."
+msgstr[2] "%1 stôp nezodpovedá databáze AccurateRip."
 
 #: dialogs/extractingprogressdialog.cpp:473
 #, kde-format
 msgid "%1 track does not match the CUETools database."
 msgid_plural "%1 tracks do not match the CUETools database."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 stopa nezodpovedá databáze CUETools."
+msgstr[1] "%1 stopy nezodpovedajú databáze CUETools."
+msgstr[2] "%1 stôp nezodpovedá databáze CUETools."
 
 #: dialogs/extractingprogressdialog.cpp:494
 #: dialogs/extractingprogressdialog.cpp:582
-#, fuzzy, kde-format
-#| msgid "Cancel"
+#, kde-format
 msgid "Canceled"
-msgstr "Zrušiť"
+msgstr "Zrušené"
 
 #: dialogs/extractingprogressdialog.cpp:496
 #: dialogs/extractingprogressdialog.cpp:510
 #, kde-format
 msgid "Not performed"
-msgstr ""
+msgstr "Nevykonané"
 
 #: dialogs/extractingprogressdialog.cpp:502
 #, kde-format
 msgid "%1 track extracted without read errors"
 msgid_plural "%1 tracks extracted without read errors"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 stopa extrahovaná bez chýb čítania"
+msgstr[1] "%1 stopy extrahované bez chýb čítania"
+msgstr[2] "%1 stôp extrahovaných bez chýb čítania"
 
 #: dialogs/extractingprogressdialog.cpp:504
 #, kde-format
 msgid "Extracted with %1 unreliable position"
 msgid_plural "Extracted with %1 unreliable positions"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Extrahované s %1 nespoľahlivou pozíciou"
+msgstr[1] "Extrahované s %1 nespoľahlivými pozíciami"
+msgstr[2] "Extrahované s %1 nespoľahlivými pozíciami"
 
 #: dialogs/extractingprogressdialog.cpp:505
 #, kde-format
 msgid "Extracted with warnings, see rip log"
-msgstr ""
+msgstr "Extrahované s varovaniami, pozri záznam ripovania"
 
 #: dialogs/extractingprogressdialog.cpp:506
-#, fuzzy, kde-format
+#, kde-format
 msgid "Extraction failed"
-msgstr "Sťahovanie bolo dokončené"
+msgstr "Extrakcia zlyhala"
 
 #: dialogs/extractingprogressdialog.cpp:510
 #: dialogs/extractingprogressdialog.cpp:686
 #, kde-format
 msgid "Not requested"
-msgstr ""
+msgstr "Nevyžiadané"
 
 #: dialogs/extractingprogressdialog.cpp:512
 #, kde-format
 msgid "The repaired image could not be verified"
-msgstr ""
+msgstr "Opravený obraz sa nepodarilo overiť"
 
 #. i18n: AccurateRip and CTDB (CUETools database) are names of online databases
 #: dialogs/extractingprogressdialog.cpp:515
 #, kde-format
 msgid "%1 track confirmed by AccurateRip or CTDB"
 msgid_plural "%1 tracks confirmed by AccurateRip or CTDB"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 stopa potvrdená v AccurateRip alebo CTDB"
+msgstr[1] "%1 stopy potvrdené v AccurateRip alebo CTDB"
+msgstr[2] "%1 stôp potvrdených v AccurateRip alebo CTDB"
 
 #: dialogs/extractingprogressdialog.cpp:519
 #, kde-format
 msgid "%2 of %1 track confirmed"
 msgid_plural "%2 of %1 tracks confirmed"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Potvrdené %2 z %1 stopy"
+msgstr[1] "Potvrdené %2 z %1 stôp"
+msgstr[2] "Potvrdené %2 z %1 stôp"
 
 #: dialogs/extractingprogressdialog.cpp:521
 #, kde-format
 msgid "Database mismatches detected"
-msgstr ""
+msgstr "Zistené nezhody s databázou"
 
 #: dialogs/extractingprogressdialog.cpp:523
-#, fuzzy, kde-format
-#| msgid "CDD Lookup Failure"
+#, kde-format
 msgid "Database lookup failed"
-msgstr "Zlyhanie vyhľadávania CDDB"
+msgstr "Vyhľadávanie v databáze zlyhalo"
 
 #: dialogs/extractingprogressdialog.cpp:525
 #, kde-format
 msgid "Verification incomplete, see rip log"
-msgstr ""
+msgstr "Overenie je neúplné, pozri záznam ripovania"
 
 #: dialogs/extractingprogressdialog.cpp:532
 #, kde-format
 msgid "%1 optional output task failed"
 msgid_plural "%1 optional output tasks failed"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 voliteľná výstupná úloha zlyhala"
+msgstr[1] "%1 voliteľné výstupné úlohy zlyhali"
+msgstr[2] "%1 voliteľných výstupných úloh zlyhalo"
 
 #. i18n: %1 is the folder the audio files were written to
 #: dialogs/extractingprogressdialog.cpp:536
-#, fuzzy, kde-format
-#| msgid "Save %1"
+#, kde-format
 msgid "Saved to %1"
-msgstr "Uložiť %1"
+msgstr "Uložené do %1"
 
 #: dialogs/extractingprogressdialog.cpp:537
 #, kde-format
 msgid "Audio saved, but some output operations failed, see rip log"
 msgstr ""
+"Zvuk bol uložený, ale niektoré výstupné operácie zlyhali, pozri záznam "
+"ripovania"
 
 #: dialogs/extractingprogressdialog.cpp:538
-#, fuzzy, kde-format
-#| msgid "Output File"
+#, kde-format
 msgid "Audio output failed"
-msgstr "Výstupný súbor"
+msgstr "Výstup zvuku zlyhal"
 
 #: dialogs/extractingprogressdialog.cpp:541
 #, kde-format
 msgid "External command running separately, result pending"
-msgstr ""
+msgstr "Externý príkaz beží samostatne, výsledok čaká"
 
 #: dialogs/extractingprogressdialog.cpp:555
-#, fuzzy, kde-format
-#| msgid "Show Rip Log…"
+#, kde-format
 msgid "Show Rip Log..."
-msgstr "Zobraziť záznam ripovania…"
+msgstr "Zobraziť záznam ripovania..."
 
 #: dialogs/extractingprogressdialog.cpp:560
 #, kde-format
 msgid "Open Folder"
-msgstr ""
+msgstr "Otvoriť priečinok"
 
 #: dialogs/extractingprogressdialog.cpp:574
-#, fuzzy, kde-format
-#| msgid "Finished!"
+#, kde-format
 msgid "Finished"
-msgstr "Ukončené!"
+msgstr "Dokončené"
 
 #: dialogs/extractingprogressdialog.cpp:578
 #, kde-format
 msgid "Finished with warnings"
-msgstr ""
+msgstr "Dokončené s varovaniami"
 
 #: dialogs/extractingprogressdialog.cpp:586
-#, fuzzy, kde-format
-#| msgid "Failed!"
+#, kde-format
 msgid "Failed"
-msgstr "Zlyhalo!"
+msgstr "Zlyhalo"
 
 #. i18n: %1 is what is being read, %2 the read speed as a multiple of the normal playback speed of a CD
 #: dialogs/extractingprogressdialog.cpp:679
 #, kde-format
 msgctxt "what is read, read speed"
 msgid "%1 · %2×"
-msgstr ""
+msgstr "%1 · %2×"
 
 #: dialogs/extractingprogressdialog.cpp:690
 #, kde-format
 msgid "Waiting for the first track"
-msgstr ""
+msgstr "Čaká sa na prvú stopu"
 
 #: dialogs/extractingprogressdialog.cpp:695
 #, kde-format
 msgid "%2 of %1 track confirmed so far"
 msgid_plural "%2 of %1 tracks confirmed so far"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Zatiaľ potvrdené %2 z %1 stopy"
+msgstr[1] "Zatiaľ potvrdené %2 z %1 stôp"
+msgstr[2] "Zatiaľ potvrdené %2 z %1 stôp"
 
 #: dialogs/extractingprogressdialog.cpp:747
 #, kde-format
@@ -1054,57 +1097,54 @@ msgstr "Zobraziť/skryť podrobnosti"
 #: dialogs/extractingprogresswidgetUI.ui:117
 #, kde-format
 msgid "Time since the rip started"
-msgstr ""
+msgstr "Čas od začiatku ripovania"
 
 #. i18n: ectx: property (text), widget (QLabel, stage_extraction_name)
 #: dialogs/extractingprogresswidgetUI.ui:171
-#, fuzzy, kde-format
-#| msgid "Cancel extraction"
+#, kde-format
 msgid "Extraction"
-msgstr "Zrušiť extrakciu"
+msgstr "Extrakcia"
 
 #. i18n: ectx: property (text), widget (QLabel, stage_verification_name)
 #: dialogs/extractingprogresswidgetUI.ui:209
 #, kde-format
 msgid "Verification"
-msgstr ""
+msgstr "Upozornenia"
 
 #. i18n: ectx: property (text), widget (QLabel, stage_output_name)
 #: dialogs/extractingprogresswidgetUI.ui:247
-#, fuzzy, kde-format
-#| msgid "Output File"
+#, kde-format
 msgid "Output"
-msgstr "Výstupný súbor"
+msgstr "Výstup"
 
 #: dialogs/logviewdialog.cpp:56 dialogs/logviewdialog.cpp:69
-#, fuzzy, kde-format
-#| msgid "Save %1"
+#, kde-format
 msgctxt "@title:window"
 msgid "Save Log"
-msgstr "Uložiť %1"
+msgstr "Uložiť záznam"
 
 #: dialogs/logviewdialog.cpp:69
 #, kde-format
 msgid "The log could not be saved to %1."
-msgstr ""
+msgstr "Záznam sa nepodarilo uložiť do %1."
 
 #: dialogs/metadatacandidatedialog.cpp:21
-#, fuzzy, kde-format
+#, kde-format
 msgid "Select Album Information"
-msgstr "Kanál nebol nájdený na %1."
+msgstr "Vybrať informácie o albume"
 
 #. i18n: %1 is where the candidate comes from (MusicBrainz, gnudb, CD-Text), %2 describes the candidate
 #: dialogs/metadatacandidatedialog.cpp:29
 #, kde-format
 msgctxt "metadata source: candidate"
 msgid "%1: %2"
-msgstr ""
+msgstr "%1: %2"
 
 #. i18n: %1 is a number from 0 to 100; write the percent sign as usual in your language
 #: dialogs/metadatacandidatedialog.cpp:32
 #, kde-format
 msgid "Match quality: %1%"
-msgstr ""
+msgstr "Kvalita zhody: %1 %"
 
 #: dialogs/profiledatacoverdialog.cpp:11
 #, kde-format
@@ -1128,7 +1168,7 @@ msgstr "×"
 #: dialogs/profiledatacoverwidgetUI.ui:73
 #, kde-format
 msgid "Store as PNG instead of JPEG"
-msgstr ""
+msgstr "Uložiť ako PNG namiesto JPEG"
 
 #. i18n: ectx: property (text), widget (QLabel, label_scheme)
 #: dialogs/profiledatacoverwidgetUI.ui:86
@@ -1152,24 +1192,17 @@ msgstr "Názov/Schéma:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_mcn_isrc)
 #: dialogs/profiledatacuewidgetUI.ui:41
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>Write Media Catalog Number (MCN) and International "
-#| "Standard Recording Codes (ISRC, ISO 3901) of the tracks into the cue "
-#| "sheet (if your drive have the capability).</p><p>Depending in your drive "
-#| "it could take a few seconds at the end of your ripping process to fetch "
-#| "those numbers and codes.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>Write Media Catalog Number (MCN) and International "
 "Standard Recording Codes (ISRC, ISO 3901) of the tracks into the cue sheet "
 "(if your drive have the capability).</p><p>Depending on your drive it could "
 "take a few seconds at the end of your ripping process.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Write Media Catalog Number (MCN) and International "
-"Standard Recording Codes (ISRC, ISO 3901) of the tracks into the cue sheet "
-"(if your drive have the capability).</p><p>Depending in your drive it could "
-"take a few seconds at the end of your ripping process to fetch those numbers "
-"and codes.</p></body></html>"
+"<html><head/><body><p>Zapíše do cue sheetu číslo katalógu média (MCN) a "
+"medzinárodné štandardné kódy nahrávok (ISRC, ISO 3901) stôp (ak to vaša "
+"mechanika dokáže).</p><p>Podľa mechaniky to môže na konci ripovania trvať "
+"niekoľko sekúnd.</p></body></html>"
 
 #. i18n: MCN: media catalog number (the barcode of the disc); ISRC: International Standard Recording Code
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_mcn_isrc)
@@ -1181,12 +1214,12 @@ msgstr "Pridať hodnoty MCN a ISRC (ak sú dostupné)"
 #: dialogs/profiledatadialog.cpp:99
 #, kde-format
 msgid "One file per track"
-msgstr ""
+msgstr "Jeden súbor na stopu"
 
 #: dialogs/profiledatadialog.cpp:100
 #, kde-format
 msgid "Whole disc as one image file"
-msgstr ""
+msgstr "Celý disk ako jeden súbor obrazu"
 
 #: dialogs/profiledatadialog.cpp:132
 #, kde-format
@@ -1206,23 +1239,23 @@ msgstr "Nový profil"
 #: dialogs/profiledatadialog.cpp:314
 #, kde-format
 msgid "Only used when ripping one file per track"
-msgstr ""
+msgstr "Používa sa len pri ripovaní jedného súboru na stopu"
 
 #: dialogs/profiledatadialog.cpp:316
 #, kde-format
 msgid "Only used when ripping the whole disc as one image file"
-msgstr ""
+msgstr "Používa sa len pri ripovaní celého disku ako jedného súboru obrazu"
 
 #: dialogs/profiledatadialog.cpp:333
 #, kde-format
 msgctxt "@item encoder"
 msgid "%1 (not installed)"
-msgstr ""
+msgstr "%1 (nenainštalovaný)"
 
 #: dialogs/profiledatadialog.cpp:334 models/profilemodel.cpp:521
 #, kde-format
 msgid "An image requires a lossless encoder."
-msgstr ""
+msgstr "Obraz vyžaduje bezstratový kódovač."
 
 #. i18n: %1 is a sentence naming the missing plugin
 #: dialogs/profiledatadialog.cpp:347
@@ -1231,26 +1264,25 @@ msgid ""
 "%1 The settings are kept, but the profile cannot be used until the plugin is "
 "installed."
 msgstr ""
+"%1 Nastavenia sa zachovajú, ale profil nemožno použiť, kým sa modul "
+"nenainštaluje."
 
 #: dialogs/profiledatahookdialog.cpp:11
-#, fuzzy, kde-format
-#| msgid "Cover Settings"
+#, kde-format
 msgid "Command Settings"
-msgstr "Nastavenia obalu"
+msgstr "Nastavenia príkazu"
 
 #. i18n: ectx: property (text), widget (QLabel, label_command)
 #: dialogs/profiledatahookwidgetUI.ui:27
-#, fuzzy, kde-format
-#| msgid "Command Scheme:"
+#, kde-format
 msgid "Command:"
-msgstr "Schéma príkazov:"
+msgstr "Príkaz:"
 
 #. i18n: ectx: property (placeholderText), widget (SchemeEdit, schemeedit_command)
 #: dialogs/profiledatahookwidgetUI.ui:37 widgets/schemeedit.cpp:113
-#, fuzzy, kde-format
-#| msgid "Please set a command scheme"
+#, kde-format
 msgid "Please set a command"
-msgstr "Nastavte schému príkazov"
+msgstr "Nastavte príkaz"
 
 #: dialogs/profiledatalogfiledialog.cpp:11
 #, kde-format
@@ -1282,10 +1314,9 @@ msgstr "Kódovač"
 
 #. i18n: ectx: property (text), widget (QLabel, label_output)
 #: dialogs/profiledatawidgetUI.ui:50
-#, fuzzy, kde-format
-#| msgid "Output File"
+#, kde-format
 msgid "Output:"
-msgstr "Výstupný súbor"
+msgstr "Výstup:"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, kcombobox_output)
 #: dialogs/profiledatawidgetUI.ui:60
@@ -1294,13 +1325,14 @@ msgid ""
 "Rip one file per track, or the whole disc as one image file (lossless "
 "encoders only)"
 msgstr ""
+"Ripovať jeden súbor na stopu alebo celý disk ako jeden súbor obrazu (len "
+"bezstratové kódovače)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_encoder)
 #: dialogs/profiledatawidgetUI.ui:67
-#, fuzzy, kde-format
-#| msgid "Encoder"
+#, kde-format
 msgid "Encoder:"
-msgstr "Kódovač"
+msgstr "Kódovač:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_3)
 #: dialogs/profiledatawidgetUI.ui:107
@@ -1333,14 +1365,13 @@ msgstr "Nahradiť medzery podčiarkovníkmi"
 #, kde-format
 msgid ""
 "A length parameter in the scheme, e.g. ${trackno length=3}, takes precedence."
-msgstr ""
+msgstr "Parameter dĺžky v schéme, napr. ${trackno length=3}, má prednosť."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_2digitstracknum)
 #: dialogs/profiledatawidgetUI.ui:181
-#, fuzzy, kde-format
-#| msgid "Set 2 digits track number (e.g. 01, 02, 03)…"
+#, kde-format
 msgid "Set 2 digits track number (e.g. 01, 02, 03)..."
-msgstr "Nastaviť dvojciferné číslo stopy (napr. 01, 02, 03)…"
+msgstr "Nastaviť dvojciferné číslo stopy (napr. 01, 02, 03)..."
 
 #. i18n: the tab for ripping the whole disc into one image file, not a picture
 #. i18n: ectx: attribute (title), widget (QWidget, tab_image)
@@ -1348,15 +1379,14 @@ msgstr "Nastaviť dvojciferné číslo stopy (napr. 01, 02, 03)…"
 #, kde-format
 msgctxt "@title:tab"
 msgid "Image"
-msgstr ""
+msgstr "&Obrázok"
 
 #. i18n: a scheme is a file name pattern with placeholders such as $artist
 #. i18n: ectx: property (text), widget (QLabel, label_image_scheme)
 #: dialogs/profiledatawidgetUI.ui:217
-#, fuzzy, kde-format
-#| msgid "Cover scheme:"
+#, kde-format
 msgid "Image scheme:"
-msgstr "Schéma obalu:"
+msgstr "Schéma obrazu:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_ctdb_repair)
 #: dialogs/profiledatawidgetUI.ui:231
@@ -1368,12 +1398,17 @@ msgid ""
 "the CTDB verification for image rips. Without differences nothing is "
 "downloaded or changed.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Ak databáza CUETools (CTDB) po ripovaní hlási "
+"rozdiely, Audex stiahne jej údaje na obnovu a obraz opraví. Obraz sa "
+"nahradí, len ak potom zodpovedá databáze.</p><p>Zapne overovanie CTDB pre "
+"ripovanie obrazov. Bez rozdielov sa nič nesťahuje ani nemení.</p></body></"
+"html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_ctdb_repair)
 #: dialogs/profiledatawidgetUI.ui:234
 #, kde-format
 msgid "Repair with the CUETools database if differences are found"
-msgstr ""
+msgstr "Opraviť pomocou databázy CUETools, ak sa nájdu rozdiely"
 
 #. i18n: keep &lt;name&gt;.unrepaired.&lt;suffix&gt; as it is
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_ctdb_repair_keep_original)
@@ -1383,12 +1418,14 @@ msgid ""
 "Keep the image as it was read next to the repaired one, as \"<name>."
 "unrepaired.<suffix>\"."
 msgstr ""
+"Ponechať obraz tak, ako bol prečítaný, vedľa opraveného ako „<name>."
+"unrepaired.<suffix>“."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_ctdb_repair_keep_original)
 #: dialogs/profiledatawidgetUI.ui:262
 #, kde-format
 msgid "Keep the unrepaired image file"
-msgstr ""
+msgstr "Ponechať neopravený súbor obrazu"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_2)
 #: dialogs/profiledatawidgetUI.ui:288
@@ -1410,8 +1447,7 @@ msgstr "Uložiť súbor obalu"
 #: dialogs/profiledatawidgetUI.ui:332 dialogs/profiledatawidgetUI.ui:358
 #: dialogs/profiledatawidgetUI.ui:375 dialogs/profiledatawidgetUI.ui:382
 #: dialogs/profiledatawidgetUI.ui:403
-#, fuzzy, kde-format
-#| msgid "Settings.."
+#, kde-format
 msgid "Settings..."
 msgstr "Nastavenia..."
 
@@ -1433,6 +1469,13 @@ msgid ""
 "Read pregaps and indexes from the Q sub-channel&quot; the cue sheet has no "
 "pregaps.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Cue sheet popisuje disk: kde v ripovaných súboroch "
+"ležia jeho stopy, medzery pred stopami a indexy. Vďaka nemu sa dá ripovanie "
+"neskôr znova overiť v AccurateRip a databáze CUETools alebo napáliť ako "
+"originál.</p><p>Pri jednom súbore na stopu sú medzery pred stopami tam, kam "
+"ich umiestni voľba &quot;Medzery pred stopami v súboroch stôp&quot; "
+"(Všeobecné nastavenia). Bez voľby &quot;Čítať medzery pred stopami a indexy "
+"z podkanála Q&quot; cue sheet medzery pred stopami nemá.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_cue)
 #: dialogs/profiledatawidgetUI.ui:368
@@ -1450,7 +1493,7 @@ msgstr "Uložiť súbor záznamu"
 #: dialogs/profiledatawidgetUI.ui:396
 #, kde-format
 msgid "Run command after rip"
-msgstr ""
+msgstr "Po ripovaní spustiť príkaz"
 
 #: main.cpp:27
 #, kde-format
@@ -1464,10 +1507,9 @@ msgid "Audio ripping application"
 msgstr "Aplikácia na ripovanie audia"
 
 #: main.cpp:31
-#, fuzzy, kde-format
-#| msgid "Copyright © 2007-2025 Marco Nelles"
+#, kde-format
 msgid "Copyright © 2007-2026 Marco Nelles"
-msgstr "Copyright © 2007-2025 Marco Nelles"
+msgstr "Copyright © 2007-2026 Marco Nelles"
 
 #: main.cpp:34
 #, kde-format
@@ -1503,72 +1545,72 @@ msgstr "vývoj"
 #: main.cpp:37 mainwindow.cpp:296 widgets/generalsettingswidgetUI.ui:79
 #, kde-format
 msgid "MusicBrainz"
-msgstr ""
+msgstr "MusicBrainz"
 
 #: main.cpp:37
 #, kde-format
 msgid "Provides online disc lookup database"
-msgstr ""
+msgstr "Poskytuje online databázu na vyhľadávanie diskov"
 
 #: main.cpp:38
 #, kde-format
 msgid "AccurateRip"
-msgstr ""
+msgstr "AccurateRip"
 
 #: main.cpp:38
 #, kde-format
 msgid "Provides CD ripping accuracy verification"
-msgstr ""
+msgstr "Poskytuje overenie presnosti ripovania CD"
 
 #: main.cpp:39
 #, kde-format
 msgid "CUETools database"
-msgstr ""
+msgstr "Databáza CUETools"
 
 #: main.cpp:40
 #, kde-format
 msgid "Provides rip verification and recovery data"
-msgstr ""
+msgstr "Poskytuje overenie ripovania a údaje na obnovu"
 
 #: main.cpp:43
 #, kde-format
 msgid "Gregory S. Chudov"
-msgstr ""
+msgstr "Gregory S. Chudov"
 
 #: main.cpp:44
 #, kde-format
 msgid "CUETools; the CTDB verification and repair follow its implementation"
-msgstr ""
+msgstr "CUETools; overovanie a oprava cez CTDB sa riadia jeho implementáciou"
 
 #: main.cpp:47
 #, kde-format
 msgid "René Mogensen"
-msgstr ""
+msgstr "René Mogensen"
 
 #: main.cpp:47
 #, kde-format
 msgid "gnudb.org; Provides online disc lookup database"
-msgstr ""
+msgstr "gnudb.org; poskytuje online databázu na vyhľadávanie diskov"
 
 #: main.cpp:48
 #, kde-format
 msgid "Thomas Schmitt"
-msgstr ""
+msgstr "Thomas Schmitt"
 
 #: main.cpp:49
 #, kde-format
 msgid "libburn; the CD-R/RW manufacturer codes follow its table"
-msgstr ""
+msgstr "libburn; kódy výrobcov CD-R/RW sa riadia jeho tabuľkou"
 
 #: main.cpp:52
 #, kde-format
 msgid "Chris Moeller"
-msgstr ""
+msgstr "Chris Moeller"
 
 #: main.cpp:53
 #, kde-format
 msgid "FFmpeg's HDCD filter; the HDCD detection is ported from it"
-msgstr ""
+msgstr "Filter HDCD z FFmpeg; zisťovanie HDCD je z neho prenesené"
 
 #: main.cpp:56
 #, kde-format
@@ -1576,10 +1618,9 @@ msgid "credativ GmbH"
 msgstr "credativ GmbH"
 
 #: main.cpp:56
-#, fuzzy, kde-format
-#| msgid "Special thanks to credativ GmbH (Germany) for support"
+#, kde-format
 msgid "Special thanks to credativ GmbH (Germany)"
-msgstr "Špeciálne poďakovanie spoločnosti credativ GmbH (Nemecko) za podporu"
+msgstr "Špeciálne poďakovanie spoločnosti credativ GmbH (Nemecko)"
 
 #: main.cpp:57
 #, kde-format
@@ -1599,7 +1640,7 @@ msgstr "wizzardsk@gmail.com"
 #: mainwindow.cpp:159 mainwindow.cpp:291 widgets/generalsettingswidgetUI.ui:84
 #, kde-format
 msgid "CD-Text"
-msgstr ""
+msgstr "CD-Text"
 
 #: mainwindow.cpp:239 widgets/discplaceholder.cpp:25
 #, kde-format
@@ -1609,13 +1650,13 @@ msgstr "Vysunúť"
 #: mainwindow.cpp:250
 #, kde-format
 msgid "Select the drive to rip from"
-msgstr ""
+msgstr "Vyberte mechaniku, z ktorej sa má ripovať"
 
 #. i18n: the drive selection in the toolbar
 #: mainwindow.cpp:255
 #, kde-format
 msgid "Drive"
-msgstr ""
+msgstr "Budenie"
 
 #: mainwindow.cpp:261
 #, kde-format
@@ -1637,7 +1678,7 @@ msgstr "Profil"
 #: mainwindow.cpp:301 widgets/generalsettingswidgetUI.ui:89
 #, kde-format
 msgid "gnudb (CDDB)"
-msgstr ""
+msgstr "gnudb (CDDB)"
 
 #. i18n: look up the album information online
 #: mainwindow.cpp:311 mainwindow.cpp:323
@@ -1655,12 +1696,12 @@ msgstr "Upraviť"
 #: mainwindow.cpp:339
 #, kde-format
 msgid "Clear"
-msgstr ""
+msgstr "Vyčistiť"
 
 #: mainwindow.cpp:341
 #, kde-format
 msgid "Removes artist, titles and the cover of this disc"
-msgstr ""
+msgstr "Odstráni interpreta, názvy a obal tohto disku"
 
 #. i18n: rip: copy the audio of the CD into files
 #: mainwindow.cpp:347
@@ -1669,10 +1710,9 @@ msgid "Rip..."
 msgstr "Ripovať..."
 
 #: mainwindow.cpp:354
-#, fuzzy, kde-format
-#| msgid "Rip..."
+#, kde-format
 msgid "Check Rip..."
-msgstr "Ripovať..."
+msgstr "Skontrolovať ripovanie..."
 
 #: mainwindow.cpp:356
 #, kde-format
@@ -1680,6 +1720,8 @@ msgid ""
 "Reads a finished rip back and checks it against its rip log, AccurateRip and "
 "the CUETools database"
 msgstr ""
+"Znova prečíta dokončené ripovanie a porovná ho s jeho záznamom, AccurateRip "
+"a databázou CUETools"
 
 #: mainwindow.cpp:363
 #, kde-format
@@ -1725,28 +1767,30 @@ msgid ""
 "\n"
 "The environment variable AUDEX_ENCODER_PLUGIN_PATH adds further folders."
 msgstr ""
+"Moduly kódovačov sa hľadajú v:\n"
+"%1\n"
+"\n"
+"Premenná prostredia AUDEX_ENCODER_PLUGIN_PATH pridáva ďalšie priečinky."
 
 #: mainwindow.cpp:505
-#, fuzzy, kde-format
-#| msgid "Do you really want to swap all artists and titles?"
+#, kde-format
 msgid "Do you really want to remove artist, titles and the cover of this disc?"
-msgstr "Naozaj chcete zameniť všetkých interpretov a tituly?"
+msgstr "Naozaj chcete odstrániť interpreta, názvy a obal tohto disku?"
 
 #: mainwindow.cpp:506
-#, fuzzy, kde-format
-#| msgid "&Metadata"
+#, kde-format
 msgid "Clear Metadata"
-msgstr "&Metadáta"
+msgstr "Vymazať metadáta"
 
 #: mainwindow.cpp:530
 #, kde-format
 msgid "No usable profile is selected."
-msgstr ""
+msgstr "Nie je vybraný žiadny použiteľný profil."
 
 #: mainwindow.cpp:530
 #, kde-format
 msgid "Profile not available"
-msgstr ""
+msgstr "Profil nie je k dispozícii"
 
 #: mainwindow.cpp:536
 #, kde-format
@@ -1754,12 +1798,14 @@ msgid ""
 "The profile creates an image, which requires a lossless encoder (FLAC, WAVE "
 "or AIFF). Please change the profile."
 msgstr ""
+"Profil vytvára obraz, ktorý vyžaduje bezstratový kódovač (FLAC, WAVE alebo "
+"AIFF). Zmeňte profil."
 
 #. i18n: a rip of the whole disc into one image file
 #: mainwindow.cpp:538
 #, kde-format
 msgid "Image rip"
-msgstr ""
+msgstr "Ripovanie obrazu"
 
 #: mainwindow.cpp:548
 #, kde-format
@@ -1774,17 +1820,17 @@ msgstr "Obal je prázdny"
 #: mainwindow.cpp:589 mainwindow.cpp:595 mainwindow.cpp:629
 #, kde-format
 msgid "Check Rip"
-msgstr ""
+msgstr "Skontrolovať ripovanie"
 
 #: mainwindow.cpp:589
 #, kde-format
 msgid "Rip logs (*.log);;All files (*)"
-msgstr ""
+msgstr "Záznamy ripovania (*.log);;Všetky súbory (*)"
 
 #: mainwindow.cpp:594
 #, kde-format
 msgid "Checking the rip..."
-msgstr ""
+msgstr "Kontroluje sa ripovanie..."
 
 #: mainwindow.cpp:594
 #, kde-format
@@ -1794,27 +1840,27 @@ msgstr "Zrušiť"
 #: mainwindow.cpp:629
 #, kde-format
 msgid "The rip cannot be checked."
-msgstr ""
+msgstr "Ripovanie nemožno skontrolovať."
 
 #: mainwindow.cpp:635
 #, kde-format
 msgid "Check Rip: Everything Is Fine"
-msgstr ""
+msgstr "Kontrola ripovania: všetko je v poriadku"
 
 #: mainwindow.cpp:638
 #, kde-format
 msgid "Check Rip: Not Confirmed"
-msgstr ""
+msgstr "Kontrola ripovania: nepotvrdené"
 
 #: mainwindow.cpp:641
 #, kde-format
 msgid "Check Rip: Not Correct"
-msgstr ""
+msgstr "Kontrola ripovania: nesprávne"
 
 #: mainwindow.cpp:644
 #, kde-format
 msgid "Check Rip: Not Checked Completely"
-msgstr ""
+msgstr "Kontrola ripovania: neskontrolované úplne"
 
 #: mainwindow.cpp:655
 #, kde-format
@@ -1881,71 +1927,68 @@ msgstr "Automaticky vyplniť interpretov"
 
 #. i18n: %1 is the name of the drive, %2 its device; shown only when two drives of the same model are attached
 #: mainwindow.cpp:806
-#, fuzzy, kde-format
-#| msgid "Copy"
+#, kde-format
 msgctxt "@item:inlistbox drive name (device)"
 msgid "%1 (%2)"
-msgstr "Kopírovať"
+msgstr "%1 (%2)"
 
 #: mainwindow.cpp:809
 #, kde-format
 msgctxt "@item:inlistbox drive and its disc"
 msgid "%1 – audio CD"
-msgstr ""
+msgstr "%1 – zvukové CD"
 
 #: mainwindow.cpp:812
 #, kde-format
 msgctxt "@item:inlistbox drive and its disc"
 msgid "%1 – no audio CD"
-msgstr ""
+msgstr "%1 – žiadne zvukové CD"
 
 #: mainwindow.cpp:815
 #, kde-format
 msgctxt "@item:inlistbox drive and its disc"
 msgid "%1 – no disc"
-msgstr ""
+msgstr "%1 – žiadny disk"
 
 #: mainwindow.cpp:821 mainwindow.cpp:927 widgets/devicewidget.cpp:418
-#, fuzzy, kde-format
-#| msgid "No cover found."
+#, kde-format
 msgid "No optical drive found"
-msgstr "Nenašiel sa obal."
+msgstr "Nenašla sa žiadna optická mechanika"
 
 #: mainwindow.cpp:927
 #, kde-format
 msgid "Connect a CD drive or switch it on."
-msgstr ""
+msgstr "Pripojte mechaniku CD alebo ju zapnite."
 
 #: mainwindow.cpp:930
 #, kde-format
 msgid "No disc in %1"
-msgstr ""
+msgstr "V %1 nie je žiadny disk"
 
 #: mainwindow.cpp:930
 #, kde-format
 msgid "Insert an audio CD to rip it."
-msgstr ""
+msgstr "Ak chcete ripovať, vložte zvukové CD."
 
 #: mainwindow.cpp:934
-#, fuzzy, kde-format
-#| msgid "No audio CD detected"
+#, kde-format
 msgid "No audio CD in %1"
-msgstr "Žiadne audio CD nebolo zistené"
+msgstr "V %1 nie je žiadne zvukové CD"
 
 #: mainwindow.cpp:935
 #, kde-format
 msgid "The disc in this drive has no audio tracks."
-msgstr ""
+msgstr "Disk v tejto mechanike nemá žiadne zvukové stopy."
 
 #: mainwindow.cpp:939
 #, kde-format
 msgid "Reading the CD…"
-msgstr ""
+msgstr "Číta sa CD…"
 
 #: mainwindow.cpp:945
 #, kde-format
 msgid "The CD in %1 cannot be read"
-msgstr ""
+msgstr "CD v %1 nemožno prečítať"
 
 #: mainwindow.cpp:1032
 #, kde-format
@@ -1953,22 +1996,23 @@ msgid ""
 "gnudb requires an email address with every request. Please enter one in the "
 "settings."
 msgstr ""
+"gnudb vyžaduje pri každej požiadavke e-mailovú adresu. Zadajte ju v "
+"nastaveniach."
 
 #: mainwindow.cpp:1033 mainwindow.cpp:1053 mainwindow.cpp:1055
-#, fuzzy, kde-format
-#| msgid "&Metadata"
+#, kde-format
 msgid "Metadata Lookup"
-msgstr "&Metadáta"
+msgstr "Vyhľadávanie metadát"
 
 #: mainwindow.cpp:1053
 #, kde-format
 msgid "The metadata lookup failed."
-msgstr ""
+msgstr "Vyhľadávanie metadát zlyhalo."
 
 #: mainwindow.cpp:1055
 #, kde-format
 msgid "No metadata found for this disc."
-msgstr ""
+msgstr "Pre tento disk sa nenašli žiadne metadáta."
 
 #: mainwindow.cpp:1103
 #, kde-format
@@ -1976,46 +2020,47 @@ msgid ""
 "Cover Art Archive: the cover chosen for all releases of “%1”; this release "
 "has none of its own."
 msgstr ""
+"Cover Art Archive: obal vybraný pre všetky vydania „%1“; toto vydanie "
+"vlastný nemá."
 
 #: mainwindow.cpp:1104
 #, kde-format
 msgid "Cover Art Archive: front cover of the release “%1”."
-msgstr ""
+msgstr "Cover Art Archive: predný obal vydania „%1“."
 
 #. i18n: %1 is the name of a metadata service, e.g. MusicBrainz
 #: mainwindow.cpp:1111
 #, kde-format
 msgid "%1 offers no cover for this album."
-msgstr ""
+msgstr "%1 neponúka pre tento album žiadny obal."
 
 #: mainwindow.cpp:1112
 #, kde-format
 msgid ""
 "Only the release group has a cover, and its use is turned off in the "
 "settings."
-msgstr ""
+msgstr "Obal má len skupina vydaní a jej použitie je v nastaveniach vypnuté."
 
 #: mainwindow.cpp:1188
-#, fuzzy, kde-format
-#| msgid "No cover found."
+#, kde-format
 msgid "No cover was found for “%1”."
-msgstr "Nenašiel sa obal."
+msgstr "Pre „%1“ sa nenašiel žiadny obal."
 
 #. i18n: %1 is one sentence or more naming the missing plugins
 #: mainwindow.cpp:1300
 #, kde-format
 msgid "Profiles that need a missing encoder plugin are disabled. %1"
-msgstr ""
+msgstr "Profily, ktoré potrebujú chýbajúci modul kódovača, sú vypnuté. %1"
 
 #: models/profilemodel.cpp:133
 #, kde-format
 msgid "%1: the whole disc as one image file"
-msgstr ""
+msgstr "%1: celý disk ako jeden súbor obrazu"
 
 #: models/profilemodel.cpp:134
 #, kde-format
 msgid "%1: one file per track"
-msgstr ""
+msgstr "%1: jeden súbor na stopu"
 
 #: models/profilemodel.cpp:301
 #, kde-format
@@ -2077,16 +2122,13 @@ msgid "The image file format is unknown."
 msgstr "Formát obrazového súboru je neznámy."
 
 #: models/profilemodel.cpp:448
-#, fuzzy, kde-format
-#| msgid ""
-#| "Your given image file format is unknown. Please choose on of these "
-#| "formats: JPEG, PNG, TIFF or BMP."
+#, kde-format
 msgid ""
 "Your given image file format is unknown. Please choose one of these formats: "
 "JPEG or PNG."
 msgstr ""
 "Zadaný formát obrazového súboru je neznámy. Vyberte si jeden z formátov: "
-"JPEG, PNG, TIFF alebo BMP."
+"JPEG alebo PNG."
 
 #: models/profilemodel.cpp:457
 #, kde-format
@@ -2121,30 +2163,29 @@ msgstr "Nezadali ste žiadny názov pre súbor záznamu. Nastavte ho."
 #: models/profilemodel.cpp:515
 #, kde-format
 msgid "Unknown output type."
-msgstr ""
+msgstr "Neznámy typ výstupu."
 
 #: models/profilemodel.cpp:522
 #, kde-format
 msgid "Please choose FLAC, WAVE or AIFF as encoder, or rip one file per track."
 msgstr ""
+"Ako kódovač vyberte FLAC, WAVE alebo AIFF, alebo ripujte jeden súbor na "
+"stopu."
 
 #: models/profilemodel.cpp:531
-#, fuzzy, kde-format
-#| msgid "Profile filename scheme is not defined."
+#, kde-format
 msgid "Image filename scheme is not defined."
-msgstr "Schéma názvov súborov profilu nie je definovaná."
+msgstr "Schéma názvu súboru obrazu nie je definovaná."
 
 #: models/profilemodel.cpp:532
-#, fuzzy, kde-format
-#| msgid "You have given no filename scheme for the profile. Please set one."
+#, kde-format
 msgid "You have given no filename scheme for the image file. Please set one."
-msgstr "Pre profil ste nezadali žiadnu schému názvu súboru. Nastavte ju."
+msgstr "Pre súbor obrazu ste nezadali žiadnu schému názvu súboru. Nastavte ju."
 
 #: models/profilemodel.cpp:544
-#, fuzzy, kde-format
-#| msgid "Cue filename name must not be empty."
+#, kde-format
 msgid "Cue sheet name must not be empty."
-msgstr "Názov súboru cue nesmie byť prázdny."
+msgstr "Názov cue sheetu nesmie byť prázdny."
 
 #: models/profilemodel.cpp:544
 #, kde-format
@@ -2155,90 +2196,83 @@ msgstr "Nezadali ste žiadny názov pre cue sheet. Nastavte ho."
 #, kde-format
 msgctxt "%1 is the encoder, e.g. FLAC"
 msgid "%1 Image (CUE)"
-msgstr ""
+msgstr "Obraz %1 (CUE)"
 
 #: models/profilemodel.cpp:982
-#, fuzzy, kde-format
-#| msgid "Copy"
+#, kde-format
 msgctxt "@item name of a copied profile"
 msgid "%1 (Copy)"
-msgstr "Kopírovať"
+msgstr "%1 (kopírovať)"
 
 #: models/profilemodel.cpp:1038
-#, fuzzy, kde-format
-#| msgid "Cannot save file"
+#, kde-format
 msgid "Cannot save the profiles."
-msgstr "Nedá sa uložiť súbor"
+msgstr "Profily nemožno uložiť."
 
 #: models/profilemodel.cpp:1038
 #, kde-format
 msgid "The file %1 cannot be written."
-msgstr ""
+msgstr "Do súboru %1 nemožno zapisovať."
 
 #: models/profilemodel.cpp:1053
-#, fuzzy, kde-format
-#| msgid "Profile filename scheme is not defined."
+#, kde-format
 msgid "Profile file not found."
-msgstr "Schéma názvov súborov profilu nie je definovaná."
+msgstr "Súbor profilov sa nenašiel."
 
 #: models/profilemodel.cpp:1053
-#, fuzzy, kde-format
-#| msgid "File does not exist."
+#, kde-format
 msgid "The file %1 does not exist."
-msgstr "Súbor neexistuje."
+msgstr "Súbor %1 neexistuje."
 
 #: models/profilemodel.cpp:1061
-#, fuzzy, kde-format
-#| msgid "No cover found."
+#, kde-format
 msgid "No profiles found."
-msgstr "Nenašiel sa obal."
+msgstr "Nenašli sa žiadne profily."
 
 #: models/profilemodel.cpp:1061
 #, kde-format
 msgid "The file %1 does not contain any profiles."
-msgstr ""
+msgstr "Súbor %1 neobsahuje žiadne profily."
 
 #: models/profilemodel.cpp:1075
 #, kde-format
 msgid "These profiles used a custom encoder and rip to WAVE now: %1"
-msgstr ""
+msgstr "Tieto profily používali vlastný kódovač a teraz ripujú do WAVE: %1"
 
 #: models/profilemodel.cpp:1077
 #, kde-format
 msgid "The command after the rip of these profiles is ignored: %1"
-msgstr ""
+msgstr "Príkaz po ripovaní týchto profilov sa ignoruje: %1"
 
 #: models/profilemodel.cpp:1078
 #, kde-format
 msgid "This version of Audex cannot start other programs."
-msgstr ""
+msgstr "Táto verzia Audex nedokáže spúšťať iné programy."
 
 #: utils/encoderassistant.cpp:130
 #, kde-format
 msgid "The MP3 encoder plugin is not installed (it requires %1)."
-msgstr ""
+msgstr "Modul kódovača MP3 nie je nainštalovaný (vyžaduje %1)."
 
 #: utils/encoderassistant.cpp:132
 #, kde-format
 msgid "The Opus encoder plugin is not installed (it requires %1)."
-msgstr ""
+msgstr "Modul kódovača Opus nie je nainštalovaný (vyžaduje %1)."
 
 #: utils/encoderassistant.cpp:134
 #, kde-format
 msgid "The FLAC encoder plugin is not installed (it requires %1)."
-msgstr ""
+msgstr "Modul kódovača FLAC nie je nainštalovaný (vyžaduje %1)."
 
 #: utils/encoderassistant.cpp:136
-#, fuzzy, kde-format
-#| msgid "Profile encoder is not defined."
+#, kde-format
 msgid "The AIFF encoder plugin is not installed."
-msgstr "Kodér profilu nie je definovaný."
+msgstr "Modul kódovača AIFF nie je nainštalovaný."
 
 #: utils/encoderassistant.cpp:138
-#, fuzzy, kde-format
-#| msgid "Profile encoder is not defined."
+#, kde-format
 msgid "The encoder is not available."
-msgstr "Kodér profilu nie je definovaný."
+msgstr "Kódovač nie je k dispozícii."
 
 #: utils/encoderassistant.h:49
 #, kde-format
@@ -2261,15 +2295,14 @@ msgid "WAVE (Raw Uncompressed)"
 msgstr "WAVE (nekomprimovaný formát)"
 
 #: utils/encoderassistant.h:82
-#, fuzzy, kde-format
-#| msgid "WAVE (Raw Uncompressed)"
+#, kde-format
 msgid "AIFF (Raw Uncompressed)"
-msgstr "WAVE (nekomprimovaný formát)"
+msgstr "AIFF (nekomprimovaný formát)"
 
 #: utils/encoderassistant.h:88
 #, kde-format
 msgid "Custom (External Encoder)"
-msgstr ""
+msgstr "Vlastný (externý kódovač)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButton_custom)
 #: utils/encoderassistant.h:89 widgets/lamewidgetUI.ui:134
@@ -2280,18 +2313,18 @@ msgstr "Vlastné"
 #: utils/parameters.cpp:52
 #, kde-format
 msgid "Invalid parameters at position %1."
-msgstr ""
+msgstr "Neplatné parametre na pozícii %1."
 
 #: utils/riprequestbuilder.cpp:278
 #, kde-format
 msgid "The name scheme results in an empty file name."
-msgstr ""
+msgstr "Schéma názvu vedie k prázdnemu názvu súboru."
 
 #. i18n: title of audio hidden before track 1 (in its pregap), used when the disc names none
 #: utils/riprequestbuilder.cpp:358
 #, kde-format
 msgid "Hidden Track"
-msgstr ""
+msgstr "Skrytá stopa"
 
 #. i18n: title of a track the disc names none for; %1 is its number
 #: utils/riprequestbuilder.cpp:360
@@ -2302,45 +2335,44 @@ msgstr "Stopa %1"
 #: utils/riprequestbuilder.cpp:379
 #, kde-format
 msgid "No disc in drive."
-msgstr ""
+msgstr "V mechanike nie je disk."
 
 #: utils/riprequestbuilder.cpp:383
 #, kde-format
 msgid "No tracks selected."
-msgstr ""
+msgstr "Nie sú vybrané žiadne stopy."
 
 #: utils/riprequestbuilder.cpp:391
 #, kde-format
 msgid "The output format \"%1\" is not available."
-msgstr ""
+msgstr "Výstupný formát „%1“ nie je k dispozícii."
 
 #: utils/riprequestbuilder.cpp:401
 #, kde-format
 msgid ""
 "The encoder command cannot be used. Please edit the command in the profile."
-msgstr ""
+msgstr "Príkaz kódovača nemožno použiť. Upravte príkaz v profile."
 
 #: utils/riprequestbuilder.cpp:405
 #, kde-format
 msgid "No encoder command configured."
-msgstr ""
+msgstr "Nie je nastavený žiadny príkaz kódovača."
 
 #: utils/riprequestbuilder.cpp:415
 #, kde-format
 msgid "Please set a file suffix for the custom encoder in the profile."
-msgstr ""
+msgstr "Nastavte v profile príponu súboru pre vlastný kódovač."
 
 #: utils/riprequestbuilder.cpp:423
-#, fuzzy, kde-format
-#| msgid "Profile filename scheme is not defined."
+#, kde-format
 msgid "The file name scheme is invalid: %1"
-msgstr "Schéma názvov súborov profilu nie je definovaná."
+msgstr "Schéma názvu súboru je neplatná: %1"
 
 #. i18n: %1 is the scheme, %2 the error in it
 #: utils/riprequestbuilder.cpp:441
 #, kde-format
 msgid "The name scheme \"%1\" is invalid: %2"
-msgstr ""
+msgstr "Schéma názvu „%1“ je neplatná: %2"
 
 #: utils/riprequestbuilder.cpp:450
 #, kde-format
@@ -2348,117 +2380,112 @@ msgid ""
 "Several tracks would be written to the same file. Use a file name scheme "
 "that contains the track number."
 msgstr ""
+"Viacero stôp by sa zapísalo do toho istého súboru. Použite schému názvu "
+"súboru, ktorá obsahuje číslo stopy."
 
 #: utils/riprequestbuilder.cpp:456
-#, fuzzy, kde-format
-#| msgid "Unable to create folder \"%1\"."
+#, kde-format
 msgid "Cannot create the output folder %1."
-msgstr "Nepodarilo sa vytvoriť priečinok \"%1\"."
+msgstr "Výstupný priečinok %1 nemožno vytvoriť."
 
 #: utils/riprequestbuilder.cpp:463
 #, kde-format
 msgid "Cannot write to the output folder %1."
-msgstr ""
+msgstr "Do výstupného priečinka %1 nemožno zapisovať."
 
 #. i18n: %1 is a file, %2 the reason the system gives
 #: utils/riprequestbuilder.cpp:668 utils/riprequestbuilder.cpp:725
-#, fuzzy, kde-format
+#, kde-format
 msgid "Cannot write %1: %2"
-msgstr "DMA vypnuté na zariadení %1 - %2"
+msgstr "%1 nemožno zapísať: %2"
 
 #: utils/riprequestbuilder.cpp:679
 #, kde-format
 msgid "The cover cannot be decoded and is not saved."
-msgstr ""
+msgstr "Obal nemožno dekódovať a neuloží sa."
 
 #: utils/riprequestbuilder.cpp:685
 #, kde-format
 msgid "Cover saved to %1."
-msgstr ""
+msgstr "Obal bol uložený do %1."
 
 #: utils/riprequestbuilder.cpp:688
-#, fuzzy, kde-format
-#| msgid "Unable to save cover \"%1\"."
+#, kde-format
 msgid "Cannot save the cover to %1."
-msgstr "Nedá sa uložiť obal „%1\"."
+msgstr "Obal nemožno uložiť do %1."
 
 #: utils/riprequestbuilder.cpp:722
-#, fuzzy, kde-format
-#| msgid "Playlist name must not be empty."
+#, kde-format
 msgid "Playlist saved to %1."
-msgstr "Názov playlistu nesmie byť prázdny."
+msgstr "Zoznam skladieb bol uložený do %1."
 
 #: utils/riprequestbuilder.cpp:731
 #, kde-format
 msgid "Cannot write the playlist: no audio files were saved."
-msgstr ""
+msgstr "Zoznam skladieb nemožno zapísať: neuložili sa žiadne zvukové súbory."
 
 #: utils/riprequestbuilder.cpp:761
 #, kde-format
 msgid "Cannot write the CUE sheet: no audio files were saved."
-msgstr ""
+msgstr "Cue sheet nemožno zapísať: neuložili sa žiadne zvukové súbory."
 
 #: utils/riprequestbuilder.cpp:773 utils/riprequestbuilder.cpp:795
 #, kde-format
 msgid "Cannot start command: %1"
-msgstr ""
+msgstr "Príkaz nemožno spustiť: %1"
 
 #: utils/riprequestbuilder.cpp:789
 #, kde-format
 msgid "Command started: %1"
-msgstr ""
+msgstr "Príkaz spustený: %1"
 
 #: utils/riprequestbuilder.cpp:803
-#, fuzzy, kde-format
-#| msgid "Command Scheme:"
+#, kde-format
 msgid "Command finished: %1"
-msgstr "Schéma príkazov:"
+msgstr "Príkaz dokončený: %1"
 
 #: utils/riprequestbuilder.cpp:805
 #, kde-format
 msgid "The command failed (exit code %1): %2"
-msgstr ""
+msgstr "Príkaz zlyhal (návratový kód %1): %2"
 
 #. i18n: %2 is the command line, %3 what the command wrote as error output
 #: utils/riprequestbuilder.cpp:808
 #, kde-format
 msgid "The command failed (exit code %1): %2 — %3"
-msgstr ""
+msgstr "Príkaz zlyhal (návratový kód %1): %2 — %3"
 
 #. i18n: %1 is the name of a placeholder
 #: utils/schemeparser.cpp:24
 #, kde-format
 msgid "%1 is not available in this scheme and is left out."
-msgstr ""
+msgstr "%1 nie je v tejto schéme k dispozícii a vynechá sa."
 
 #. i18n: %1 is a placeholder as written in the scheme, %2 the name of the parameter
 #: utils/schemeparser.cpp:27
 #, kde-format
 msgid "%1: the parameter %2 is unknown and ignored."
-msgstr ""
+msgstr "%1: parameter %2 je neznámy a ignoruje sa."
 
 #: utils/schemeparser.cpp:37
-#, fuzzy, kde-format
-#| msgid "Unclosed brace."
+#, kde-format
 msgid "Unclosed brace at position %1."
-msgstr "Neuzavretá zložená zátvorka."
+msgstr "Neuzavretá zložená zátvorka na pozícii %1."
 
 #: utils/schemeparser.cpp:39
-#, fuzzy, kde-format
-#| msgid "Illegal character found at index %1: %2"
+#, kde-format
 msgid "Illegal character \"%1\" at position %2."
-msgstr "Nepovolený znak na indexe %1: %2"
+msgstr "Nepovolený znak „%1“ na pozícii %2."
 
 #: utils/schemeparser.cpp:41
-#, fuzzy, kde-format
-#| msgid "Unclosed quote found"
+#, kde-format
 msgid "Unclosed quote at position %1."
-msgstr "Neuzavretá úvodzovka"
+msgstr "Neuzavretá úvodzovka na pozícii %1."
 
 #: utils/schemeparser.cpp:43
 #, kde-format
 msgid "Parameter without a value at position %1."
-msgstr ""
+msgstr "Parameter bez hodnoty na pozícii %1."
 
 #. i18n: replace_char_list_from and replace_char_list_to are parameter names, do not translate them
 #: utils/schemeparser.cpp:46
@@ -2467,18 +2494,20 @@ msgid ""
 "Position %1: replace_char_list_from and replace_char_list_to must have the "
 "same number of characters."
 msgstr ""
+"Pozícia %1: replace_char_list_from a replace_char_list_to musia mať rovnaký "
+"počet znakov."
 
 #. i18n: %1 is a program, e.g. opusenc
 #: utils/schemeparser.cpp:56
 #, kde-format
 msgid "%1 was not found. Is it installed?"
-msgstr ""
+msgstr "%1 sa nenašiel. Je nainštalovaný?"
 
 #. i18n: %1 is a placeholder as written, e.g. ${title lowercase=true}
 #: utils/schemeparser.cpp:64
 #, kde-format
 msgid "%1: parameters are not supported in a command."
-msgstr ""
+msgstr "%1: parametre nie sú v príkaze podporované."
 
 #. i18n: %1 is a placeholder as written in the command, e.g. $cover
 #: utils/schemeparser.cpp:67
@@ -2486,33 +2515,17 @@ msgstr ""
 msgid ""
 "%1 cannot be filled in: Audex embeds the cover itself and does not write a "
 "cover file."
-msgstr ""
+msgstr "%1 nemožno vyplniť: Audex vkladá obal sám a súbor obalu nezapisuje."
 
 #. i18n: %1 is a placeholder as written, e.g. $tittle
 #: utils/schemeparser.cpp:74
 #, kde-format
 msgid "%1 is not a known placeholder."
-msgstr ""
+msgstr "%1 nie je známy zástupný znak."
 
 #. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
 #: utils/schemeparser.cpp:93
-#, fuzzy, kde-format
-#| msgid ""
-#| "<p>The following placeholders will be replaced with their particular "
-#| "meaning:</p><table><tr><th>Placeholder</th><th>Description</th></"
-#| "tr><tr><td><tt>$artist</tt></td><td>The artist of the CD. If your CD is a "
-#| "compilation then this tag represents the title in most cases.</td></"
-#| "tr><tr><td><tt>$title</tt></td><td>The title of the CD. If your CD is a "
-#| "compilation then this tag represents the subtitle in most cases.</td></"
-#| "tr><tr><td><tt>$date</tt></td><td>The release date of the CD. In almost "
-#| "all cases this is the year.</td></tr><tr><td><tt>$genre</tt></td><td>The "
-#| "genre of the CD.</td></tr><tr><td><tt>$cdno</tt></td><td>The CD number of "
-#| "a multi-CD album. Often compilations consist of several CDs. <i>Note:</i> "
-#| "If the multi-CD flag is <b>not</b> set for the current CD then this value "
-#| "will be empty.</td></tr><tr><td><tt>$nooftracks</tt></td><td>The total "
-#| "number of audio tracks of the CD.</td></tr><tr><td><tt>$encoder</tt></"
-#| "td><td>Encoder name and version.</td></tr><tr><td><tt>$audex</tt></"
-#| "td><td>Audex name and version.</td></tr></table>"
+#, kde-format
 msgid ""
 "<p>The following placeholders will be replaced with their particular meaning:"
 "</p><table><tr><th>Placeholder</th><th>Description</th></tr><tr><td><tt>"
@@ -2535,9 +2548,9 @@ msgid ""
 msgstr ""
 "<p>Nasledujúce zástupné znaky budú nahradené ich príslušným významom:</"
 "p><table><tr><th>Zástupný znak</th><th>Popis</th></tr><tr><td><tt>$artist</"
-"tt></td><td>Interpret CD. Ak je vaše CD kompilácia, tento príznak v väčšine "
+"tt></td><td>Interpret CD. Ak je vaše CD kompilácia, tento príznak vo väčšine "
 "prípadov predstavuje názov.</td></tr><tr><td><tt>$title</tt></td><td>Názov "
-"CD. Ak je vaše CD kompilácia, tento príznak v väčšine prípadov predstavuje "
+"CD. Ak je vaše CD kompilácia, tento príznak vo väčšine prípadov predstavuje "
 "podnázov.</td></tr><tr><td><tt>$date</tt></td><td>Dátum vydania CD. Takmer "
 "vždy ide o rok.</td></tr><tr><td><tt>$genre</tt></td><td>Žáner CD.</td></"
 "tr><tr><td><tt>$cdno</tt></td><td>Číslo CD v albume s viacerými CD. "
@@ -2545,40 +2558,14 @@ msgstr ""
 "viacerých CD <b>nie je</b> nastavený pre aktuálne CD, táto hodnota bude "
 "prázdna.</td></tr><tr><td><tt>$nooftracks</tt></td><td>Celkový počet "
 "zvukových stôp na CD.</td></tr><tr><td><tt>$encoder</tt></td><td>Názov a "
-"verzia kodéra.</td></tr><tr><td><tt>$audex</tt></td><td>Názov a verzia Audex."
-"</td></tr></table>"
+"verzia kódovača.</td></tr><tr><td><tt>$audex</tt></td><td>Názov a verzia "
+"Audex.</td></tr><tr><td><tt>$discid</tt>, <tt>$mcn</tt></td><td>ID disku "
+"CDDB a číslo katalógu média CD.</td></tr><tr><td><tt>$today</tt>, <tt>$now</"
+"tt></td><td>Aktuálny dátum (RRRR-MM-DD) a čas (hh-mm-ss).</td></tr></table>"
 
 #. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
 #: utils/schemeparser.cpp:115
-#, fuzzy, kde-format
-#| msgid ""
-#| "<p>Placeholders in Audex can have parameters in the form key=value. E.g. "
-#| "<tt>${title lowercase=true}</tt>. In this example the title will be "
-#| "lowercased. The following general parameters can be used with "
-#| "placeholders:</p><table><tr><th>Key</th><th>Value</th><th>Description</"
-#| "th></tr><tr><td><tt>lowercase</tt></td><td>true/false</td><td>The "
-#| "placeholder value will be lowercased.</td></tr><tr><td><tt>uppercase</"
-#| "tt></td><td>true/false</td><td>The placeholder value will be uppercased.</"
-#| "td></tr><tr><td><tt>underscores</tt></td><td>true/false</td><td>Replace "
-#| "the spaces of the placeholder value with underscores.</td></"
-#| "tr><tr><td><tt>fat32compatible</tt></td><td>true/false</td><td>Replace "
-#| "illegal filename characters of a FAT32 filesystem with underscores.</td></"
-#| "tr><tr><td><tt>replace_chars</tt></td><td>true/false</td><td>Replace "
-#| "characters. This parameter needs two additional keys of the same value "
-#| "size:<tt>replace_char_list_from</tt>, <tt>replace_char_list_to</tt>. "
-#| "These are lists of characters. The first character "
-#| "of<tt>replace_char_list_from</tt> will be replaced by the first character "
-#| "of <tt>replace_char_list_to</tt> and so on.</td></tr><tr><td><tt>left</"
-#| "tt></td><td>Number</td><td>Take nth characters from the left of the "
-#| "placeholder value.</td></tr><tr><td><tt>length</tt></td><td>Number</"
-#| "td><td>If the placeholder value is a number expand it to the given "
-#| "length. Furthermore you can define a fill character with the additional "
-#| "key <tt>fillchar</tt>. Default fillchar is '0'.</td></tr><tr><td><tt>pre</"
-#| "tt></td><td>String</td><td>A string which will be placed <b>before</b> "
-#| "the value. Especially useful for command line parameters which should not "
-#| "be set at all if the value is empty.</td></tr><tr><td><tt>post</tt></"
-#| "td><td>String</td><td>A string which will be placed <b>after</b> the "
-#| "value.</td></tr></table>"
+#, kde-format
 msgid ""
 "<p>Placeholders in Audex can have parameters in the form key=value. E.g. <tt>"
 "${title lowercase=true}</tt>. In this example the title will be lowercased. "
@@ -2614,42 +2601,40 @@ msgid ""
 msgstr ""
 "<p>Zástupné znaky v Audex môžu mať parametre vo forme kľúč=hodnota. Napr. "
 "<tt>${title lowercase=true}</tt>. V tomto príklade bude názov malými "
-"písmenami. Nasledujúce všeobecné parametre je možné použiť so zástupnými "
-"znakmi:</p><table><tr><th>Kľúč</th><th>Hodnota</th><th>Popis</th></"
-"tr><tr><td><tt>lowercase</tt></td><td>true/false</td><td>Hodnota zástupného "
-"znaku bude prevedená na malé písmená.</td></tr><tr><td><tt>uppercase</tt></"
-"td><td>true/false</td><td>Hodnota zástupného znaku bude prevedená na veľké "
-"písmená.</td></tr><tr><td><tt>underscores</tt></td><td>true/false</"
-"td><td>Nahradí medzery v hodnote zástupného znaku podčiarkovníkmi.</td></"
-"tr><tr><td><tt>fat32compatible</tt></td><td>true/false</td><td>Nahradí "
-"nepovolené znaky názvov súborov v systéme súborov FAT32 podčiarkovníkmi.</"
-"td></tr><tr><td><tt>replace_chars</tt></td><td>true/false</td><td>Nahradí "
-"znaky. Tento parameter vyžaduje dva ďalšie kľúče rovnakej veľkosti:"
-"<tt>replace_char_list_from</tt>, <tt>replace_char_list_to</tt>. Ide o "
-"zoznamy znakov. Prvý znak z<tt>replace_char_list_from</tt> bude nahradený "
-"prvým znakom z <tt>replace_char_list_to</tt> atď.</td></tr><tr><td><tt>left</"
-"tt></td><td>Číslo</td><td>Vezme n znakov zľava od hodnoty zástupného znaku.</"
-"td></tr><tr><td><tt>length</tt></td><td>Číslo</td><td>Ak je hodnota "
-"zástupného znaku číslo, rozšíri ho na zadanú dĺžku. Navyše je možné "
-"definovať výplňový znak pomocou kľúča <tt>fillchar</tt>. Predvolený výplňový "
-"znak je '0'.</td></tr><tr><td><tt>pre</tt></td><td>Reťazec</td><td>Reťazec, "
-"ktorý bude umiestnený <b>pred</b> hodnotou. Obzvlášť užitočné pre parametre "
-"príkazového riadku, ktoré by sa vôbec nemali nastavovať, ak je hodnota "
-"prázdna.</td></tr><tr><td><tt>post</tt></td><td>Reťazec</td><td>Reťazec, "
-"ktorý bude umiestnený <b>za</b> hodnotou.</td></tr></table>"
+"písmenami. Parametre sa použijú v poradí, v akom sú zapísané, <tt>pre</tt> a "
+"<tt>post</tt> sa pridajú nakoniec. Nasledujúce všeobecné parametre je možné "
+"použiť so zástupnými znakmi:</p><table><tr><th>Kľúč</th><th>Hodnota</"
+"th><th>Popis</th></tr><tr><td><tt>lowercase</tt></td><td>true/false</"
+"td><td>Hodnota zástupného znaku bude prevedená na malé písmená.</td></"
+"tr><tr><td><tt>uppercase</tt></td><td>true/false</td><td>Hodnota zástupného "
+"znaku bude prevedená na veľké písmená.</td></tr><tr><td><tt>underscores</"
+"tt></td><td>true/false</td><td>Nahradí medzery v hodnote zástupného znaku "
+"podčiarkovníkmi.</td></tr><tr><td><tt>fat32compatible</tt></td><td>true/"
+"false</td><td>Nahradí nepovolené znaky názvov súborov v systéme súborov "
+"FAT32 podčiarkovníkmi.</td></tr><tr><td><tt>replace_chars</tt></td><td>true/"
+"false</td><td>Nahradí znaky. Tento parameter vyžaduje dva ďalšie kľúče "
+"rovnakej veľkosti: <tt>replace_char_list_from</tt>, "
+"<tt>replace_char_list_to</tt>. Ide o zoznamy znakov. Prvý znak z "
+"<tt>replace_char_list_from</tt> bude nahradený prvým znakom z "
+"<tt>replace_char_list_to</tt> atď.</td></tr><tr><td><tt>left</tt></"
+"td><td>Číslo</td><td>Vezme n znakov zľava od hodnoty zástupného znaku.</td></"
+"tr><tr><td><tt>length</tt></td><td>Číslo</td><td>Ak je hodnota zástupného "
+"znaku číslo, rozšíri ho na zadanú dĺžku (napr. <tt>${trackno length=3}</"
+"tt>). Navyše je možné definovať výplňový znak pomocou kľúča <tt>fillchar</"
+"tt>. Predvolený výplňový znak je '0'.</td></tr><tr><td><tt>pre</tt></"
+"td><td>Reťazec</td><td>Reťazec, ktorý bude umiestnený <b>pred</b> hodnotou.</"
+"td></tr><tr><td><tt>post</tt></td><td>Reťazec</td><td>Reťazec, ktorý bude "
+"umiestnený <b>za</b> hodnotou.</td></tr><tr><td><tt>omit_if_empty</tt></"
+"td><td>true/false</td><td>Ak je hodnota zástupného znaku prázdna, vynechá sa "
+"úplne vrátane <tt>pre</tt> a <tt>post</tt>. Napr. <tt>${cdno "
+"omit_if_empty=true pre=\"CD \" post=\"/\"}</tt> pridá priečinok CD, len ak "
+"je nastavené číslo CD.</td></tr></table><p>Znak dolára zapíšte ako <tt>$$</"
+"tt>. Úvodzovka vnútri hodnoty v úvodzovkách sa zapisuje dvakrát, napr. "
+"<tt>pre='it''s '</tt>.</p>"
 
 #. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
 #: utils/schemeparser.cpp:142
-#, fuzzy, kde-format
-#| msgid ""
-#| "<table><tr><th>Placeholder</th><th>Description</th></tr><tr><td>$tartist</"
-#| "td><td>This is the artist of every track. It is especially useful on "
-#| "compilation CDs.</td></tr><tr><td>$ttitle</td><td>The track title. "
-#| "Normally each track on a CD has its own title, which is the name of the "
-#| "song.</td></tr><tr><td>$trackno</td><td>The track number. First track is "
-#| "1.</td></tr><tr><td><tt>$isrc</tt></td><td>The International Standard "
-#| "Recording Code (ISRC) of the track (only available if supported by your "
-#| "device).</td></tr></table>"
+#, kde-format
 msgid ""
 "<table><tr><th>Placeholder</th><th>Description</th></tr><tr><td><tt>"
 "$tartist</tt></td><td>This is the artist of every track. It is especially "
@@ -2660,13 +2645,13 @@ msgid ""
 "International Standard Recording Code (ISRC) of the track (only available if "
 "supported by your device).</td></tr></table>"
 msgstr ""
-"<table><tr><th>Zástupný znak</th><th>Popis</th></tr><tr><td>$tartist</"
-"td><td>Interpret každej stopy. Obzvlášť užitočné pri kompilačných CD.</td></"
-"tr><tr><td>$ttitle</td><td>Názov stopy. Každá stopa na CD má zvyčajne "
-"vlastný názov, čo je názov piesne.</td></tr><tr><td>$trackno</td><td>Číslo "
-"stopy. Prvá stopa je 1.</td></tr><tr><td><tt>$isrc</tt></td><td>Medzinárodný "
-"štandardný kód nahrávky (ISRC) stopy (dostupné iba ak to vaše zariadenie "
-"podporuje).</td></tr></table>"
+"<table><tr><th>Zástupný znak</th><th>Popis</th></tr><tr><td><tt>$tartist</"
+"tt></td><td>Interpret každej stopy. Obzvlášť užitočné pri kompilačných CD.</"
+"td></tr><tr><td><tt>$ttitle</tt></td><td>Názov stopy. Každá stopa na CD má "
+"zvyčajne vlastný názov, čo je názov piesne.</td></tr><tr><td><tt>$trackno</"
+"tt></td><td>Číslo stopy. Prvá stopa je 1.</td></tr><tr><td><tt>$isrc</tt></"
+"td><td>Medzinárodný štandardný kód nahrávky (ISRC) stopy (dostupné iba ak to "
+"vaše zariadenie podporuje).</td></tr></table>"
 
 #. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
 #: utils/schemeparser.cpp:155
@@ -2687,6 +2672,20 @@ msgid ""
 "Audex embeds the cover itself instead of writing a file. A command that uses "
 "them is refused before the rip starts.</p>"
 msgstr ""
+"<table><tr><th>Zástupný znak</th><th>Popis</th></tr><tr><td><tt>$o</tt></"
+"td><td>Súbor, ktorý má príkaz zapísať.</td></tr><tr><td><tt>$tartist</tt>, "
+"<tt>$ttitle</tt>, <tt>$trackno</tt>, <tt>$isrc</tt></td><td>Údaje stopy. "
+"Vyplnia sa pri otvorení súboru danej stopy. Ripovanie do jedného súboru "
+"(obraz disku) nemá vlastnú stopu a používa údaje albumu.</td></tr></"
+"table><p>Príkaz dostane zvuk ako WAVE na štandardnom vstupe: väčšina "
+"kódovačov ho číta cez <tt>-</tt>, niektoré cez <tt>-i -</tt> alebo "
+"<tt>pipe:0</tt>.</p><p>Príkaz sa nespúšťa v shelli: raz sa rozdelí na "
+"argumenty a hodnoty sa do týchto argumentov vložia až potom. Úvodzovka alebo "
+"medzera v názve stopy preto nemôže zmeniť príkazový riadok a <tt>$$</tt> je "
+"obyčajný znak dolára. Parametre v zástupných znakoch (<tt>${title "
+"lowercase=true}</tt>) tu nie sú podporované a <tt>$cover</tt> nemožno "
+"vyplniť, pretože Audex vkladá obal sám a súbor nezapisuje. Príkaz, ktorý ich "
+"používa, sa odmietne ešte pred začiatkom ripovania.</p>"
 
 #. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
 #: utils/schemeparser.cpp:172
@@ -2705,6 +2704,18 @@ msgid ""
 "lowercase=true}</tt>) are not supported, and a name Audex does not know is "
 "left in the command as it is.</p>"
 msgstr ""
+"<table><tr><th>Zástupný znak</th><th>Popis</th></tr><tr><td><tt>$files</tt></"
+"td><td>Zoznam zapísaných zvukových súborov. Ako samostatný argument sa z "
+"neho stane jeden argument na súbor, vnútri dlhšieho argumentu sa názvy "
+"súborov spoja medzerami.</td></tr><tr><td><tt>$dir</tt></td><td>Výstupný "
+"adresár, do ktorého sa súbory zapísali.</td></tr><tr><td><tt>$$</tt></"
+"td><td>Obyčajný znak dolára.</td></tr></table><p>Príkaz sa spustí po úspešne "
+"dokončenom ripovaní. Nespúšťa sa v shelli: raz sa rozdelí na argumenty a "
+"hodnoty sa do týchto argumentov vložia až potom, takže ich netreba dávať do "
+"úvodzoviek. K dispozícii sú tu len hodnoty albumu uvedené vyššie — nie je tu "
+"jednotlivá stopa ani <tt>$o</tt> —, parametre v zástupných znakoch (<tt>"
+"${title lowercase=true}</tt>) nie sú podporované a názov, ktorý Audex "
+"nepozná, ostane v príkaze tak, ako je.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_suffix)
 #: widgets/aiffwidgetUI.ui:35 widgets/customwidgetUI.ui:103
@@ -2721,6 +2732,8 @@ msgid ""
 "The tags and the cover are written as ID3v2, as music players and DJ "
 "software read them from AIFF files."
 msgstr ""
+"Značky a obal sa zapisujú ako ID3v2, pretože tak ich zo súborov AIFF čítajú "
+"hudobné prehrávače a DJ softvér."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_embedcover)
 #: widgets/aiffwidgetUI.ui:76 widgets/customwidgetUI.ui:86
@@ -2733,13 +2746,12 @@ msgstr "Vložiť obal do hudobného súboru"
 #: widgets/cddaheaderwidget.cpp:202 widgets/cddaheaderwidget.cpp:282
 #, kde-format
 msgid "Unknown Album"
-msgstr ""
+msgstr "Neznámy album"
 
 #: widgets/cddaheaderwidget.cpp:205 widgets/cddaheaderwidget.cpp:283
-#, fuzzy, kde-format
-#| msgid "Track Artist"
+#, kde-format
 msgid "Unknown Artist"
-msgstr "Interpret stopy"
+msgstr "Neznámy interpret"
 
 #: widgets/cddaheaderwidget.cpp:251 widgets/cddaheaderwidget.cpp:278
 #, kde-format
@@ -2751,50 +2763,48 @@ msgstr "Žiadne audio CD nebolo zistené"
 #, kde-format
 msgctxt "badge in the disc header"
 msgid "PRE-EMPHASIS"
-msgstr ""
+msgstr "PREDZDÔRAZNENIE"
 
 #: widgets/cddaheaderwidget.cpp:284
 #, kde-format
 msgctxt "accessible name of the disc header: album, artist"
 msgid "%1 by %2"
-msgstr ""
+msgstr "%1 od %2"
 
 #: widgets/cddaheaderwidget.cpp:292
-#, fuzzy, kde-format
-#| msgid "No cover found."
+#, kde-format
 msgid "No cover"
-msgstr "Nenašiel sa obal."
+msgstr "Bez obalu"
 
 #: widgets/cddaheaderwidget.cpp:292
 #, kde-format
 msgid "With cover"
-msgstr ""
+msgstr "S obalom"
 
 #: widgets/cddaheaderwidget.cpp:305
 #, kde-format
 msgctxt "disc number in the disc header"
 msgid "Disc %1 of %2"
-msgstr ""
+msgstr "Disk %1 z %2"
 
 #: widgets/cddaheaderwidget.cpp:307
 #, kde-format
 msgctxt "disc number in the disc header"
 msgid "Disc %1"
-msgstr ""
+msgstr "Disk %1"
 
 #: widgets/cddaheaderwidget.cpp:319
-#, fuzzy, kde-format
-#| msgid "Track"
+#, kde-format
 msgid "%1 track"
 msgid_plural "%1 tracks"
-msgstr[0] "Stopa"
-msgstr[1] "Stopa"
-msgstr[2] "Stopa"
+msgstr[0] "%1 skladba"
+msgstr[1] "%1 skladby"
+msgstr[2] "%1 skladieb"
 
 #: widgets/cddaheaderwidget.cpp:372
-#, fuzzy, kde-format
+#, kde-format
 msgid "Looking for a cover..."
-msgstr "Hľadám súbory..."
+msgstr "Hľadá sa obal..."
 
 #: widgets/cddaheaderwidget.cpp:375
 #, kde-format
@@ -2802,54 +2812,55 @@ msgid "No cover found."
 msgstr "Nenašiel sa obal."
 
 #: widgets/cddaheaderwidget.cpp:376
-#, fuzzy, kde-format
-#| msgid "At least one job failed."
+#, kde-format
 msgid "Click to set one from a file."
-msgstr "Aspoň jedna úloha zlyhala."
+msgstr "Kliknutím ho nastavíte zo súboru."
 
 #: widgets/cddaheaderwidget.cpp:379
 #, kde-format
 msgid "The cover could not be loaded: %1"
-msgstr ""
+msgstr "Obal sa nepodarilo načítať: %1"
 
 #: widgets/cddaheaderwidget.cpp:380
 #, kde-format
 msgid ""
 "Click to set one from a file, or use “Fetch Cover Again” in the context menu."
 msgstr ""
+"Kliknutím ho nastavíte zo súboru alebo použite „Znova získať obal“ v "
+"kontextovej ponuke."
 
 #: widgets/cddaheaderwidget.cpp:382
 #, kde-format
 msgid "No cover. Click to set one from a file."
-msgstr ""
+msgstr "Žiadny obal. Kliknutím ho nastavíte zo súboru."
 
 #: widgets/cddaheaderwidget.cpp:386
 #, kde-format
 msgid "From the file %1."
-msgstr ""
+msgstr "Zo súboru %1."
 
 #. i18n: %1 is where the cover comes from, e.g. a web address
 #: widgets/cddaheaderwidget.cpp:389
 #, kde-format
 msgid "From %1."
-msgstr ""
+msgstr "Z %1."
 
 #: widgets/cddaheaderwidget.cpp:391
 #, kde-format
 msgid "Origin unknown."
-msgstr ""
+msgstr "Pôvod neznámy."
 
 #. i18n: image format and file size of the cover, e.g. JPEG, 120 KB
 #: widgets/cddaheaderwidget.cpp:398
 #, kde-format
 msgid "%1, %2"
-msgstr ""
+msgstr "%1, %2"
 
 #. i18n: width, height, image format and file size of the cover
 #: widgets/cddaheaderwidget.cpp:400
 #, kde-format
 msgid "%1 × %2 pixels, %3, %4"
-msgstr ""
+msgstr "%1 × %2 pixelov, %3, %4"
 
 #: widgets/cddaheaderwidget.cpp:488
 #, kde-format
@@ -2859,13 +2870,12 @@ msgstr "Načítať obal"
 #: widgets/cddaheaderwidget.cpp:488
 #, kde-format
 msgid "Images (*.jpg *.jpeg *.png *.gif *.webp *.bmp)"
-msgstr ""
+msgstr "Obrázky (*.jpg *.jpeg *.png *.gif *.webp *.bmp)"
 
 #: widgets/cddaheaderwidget.cpp:492
-#, fuzzy, kde-format
-#| msgid "Cannot open file."
+#, kde-format
 msgid "Cannot load the cover."
-msgstr "Nie je možné otvoriť súbor."
+msgstr "Obal nemožno načítať."
 
 #: widgets/cddaheaderwidget.cpp:507
 #, kde-format
@@ -2873,10 +2883,9 @@ msgid "Save Cover"
 msgstr "Uložiť obal"
 
 #: widgets/cddaheaderwidget.cpp:511
-#, fuzzy, kde-format
-#| msgid "Cannot save file"
+#, kde-format
 msgid "Cannot save the cover."
-msgstr "Nedá sa uložiť súbor"
+msgstr "Obal nemožno uložiť."
 
 #: widgets/cddaheaderwidget.cpp:559
 #, kde-format
@@ -2885,36 +2894,37 @@ msgid ""
 "playback. The rip keeps it unchanged; see the README for de-emphasis with "
 "FFmpeg."
 msgstr ""
+"Zvuk bol pri masteringu nahratý so zdvihnutými výškami a pri prehrávaní ho "
+"treba odzdôrazniť. Ripovanie ho ponechá nezmenený; odzdôraznenie pomocou "
+"FFmpeg je popísané v README."
 
 #: widgets/cddaheaderwidget.cpp:562
 #, kde-format
 msgid "Pre-emphasis on all tracks."
-msgstr ""
+msgstr "Predzdôraznenie na všetkých stopách."
 
 #: widgets/cddaheaderwidget.cpp:566
 #, kde-format
 msgid "Pre-emphasis on track %2."
 msgid_plural "Pre-emphasis on tracks %2."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Predzdôraznenie na stope %2."
+msgstr[1] "Predzdôraznenie na stopách %2."
+msgstr[2] "Predzdôraznenie na stopách %2."
 
 #: widgets/cddaheaderwidget.cpp:661
-#, fuzzy, kde-format
-#| msgid "No cover found."
+#, kde-format
 msgid "No cover found"
-msgstr "Nenašiel sa obal."
+msgstr "Nenašiel sa obal"
 
 #: widgets/cddaheaderwidget.cpp:661
 #, kde-format
 msgid "Cover could not be loaded"
-msgstr ""
+msgstr "Obal sa nepodarilo načítať"
 
 #: widgets/cddaheaderwidget.cpp:690
-#, fuzzy, kde-format
-#| msgid "Set Custom Cover..."
+#, kde-format
 msgid "Choose Cover..."
-msgstr "Nastaviť vlastný obal..."
+msgstr "Vybrať obal..."
 
 #: widgets/cddaheaderwidget.cpp:691
 #, kde-format
@@ -2922,11 +2932,13 @@ msgid ""
 "Shows all images the Cover Art Archive has for this album (needs MusicBrainz "
 "metadata)."
 msgstr ""
+"Zobrazí všetky obrázky, ktoré má Cover Art Archive pre tento album (vyžaduje "
+"metadáta MusicBrainz)."
 
 #: widgets/cddaheaderwidget.cpp:696
-#, fuzzy, kde-format
+#, kde-format
 msgid "Fetch Cover Again"
-msgstr "Získať obal zo &súboru..."
+msgstr "Znova získať obal"
 
 #: widgets/cddaheaderwidget.cpp:702
 #, kde-format
@@ -2944,9 +2956,9 @@ msgid "Show Full Size Cover..."
 msgstr "Zobraziť obal v plnej veľkosti..."
 
 #: widgets/cddaheaderwidget.cpp:717
-#, fuzzy, kde-format
+#, kde-format
 msgid "Show Cover Source"
-msgstr "Neboli nájdené žiadne položky."
+msgstr "Zobraziť zdroj obalu"
 
 #: widgets/cddaheaderwidget.cpp:718
 #, kde-format
@@ -2954,6 +2966,7 @@ msgid ""
 "Opens the page the cover comes from, e.g. the cover art of the release at "
 "MusicBrainz."
 msgstr ""
+"Otvorí stránku, z ktorej obal pochádza, napr. obal vydania na MusicBrainz."
 
 #: widgets/cddaheaderwidget.cpp:723
 #, kde-format
@@ -2966,17 +2979,19 @@ msgid ""
 "CD+G disc: graphics in the sub-channel. Turn on \"Save CD+G graphics as .cdg "
 "files\" in the general settings to keep them."
 msgstr ""
+"Disk CD+G: grafika v podkanáli. Ak ju chcete zachovať, zapnite vo "
+"všeobecných nastaveniach „Uložiť grafiku CD+G ako súbory .cdg“."
 
 #: widgets/cddaheaderwidget.cpp:745
-#, fuzzy, kde-format
+#, kde-format
 msgid "Recordable disc (%1)."
-msgstr "Ripuje sa stopa %1 (%2:%3)..."
+msgstr "Zapisovateľný disk (%1)."
 
 #. i18n: %1 is CD-R or CD-RW, %2 details of the disc such as its manufacturer
 #: widgets/cddaheaderwidget.cpp:747
-#, fuzzy, kde-format
+#, kde-format
 msgid "Recordable disc (%1, %2)."
-msgstr "Ripuje sa stopa %1 (%2:%3)..."
+msgstr "Zapisovateľný disk (%1, %2)."
 
 #: widgets/cddaheaderwidget.cpp:749
 #, kde-format
@@ -2984,6 +2999,8 @@ msgid ""
 "Usually a copy: AccurateRip confirms it only if it was burned bit-exact from "
 "a pressing. Burned discs age and can be harder to read."
 msgstr ""
+"Zvyčajne ide o kópiu: AccurateRip ju potvrdí, len ak bola napálená bitovo "
+"presne z lisovaného disku. Napálené disky starnú a môžu sa horšie čítať."
 
 #: widgets/customwidget.cpp:38
 #, kde-format
@@ -2992,6 +3009,9 @@ msgid ""
 "a separate image file.</p><p>This works for all formats listed under \"Write "
 "tags to music file\" that can hold a picture.</p>"
 msgstr ""
+"<p>Vloží obrázok obalu do hudobného súboru, aby ho prehrávače zobrazili bez "
+"samostatného obrázkového súboru.</p><p>Funguje to pre všetky formáty uvedené "
+"pri „Zapísať značky do hudobného súboru“, ktoré dokážu uchovať obrázok.</p>"
 
 #: widgets/customwidget.cpp:42
 #, kde-format
@@ -3002,6 +3022,12 @@ msgid ""
 "Audex is built with an older version of TagLib, the library it uses for "
 "tags. With TagLib 2 or newer, the cover goes into these files as well.</p>"
 msgstr ""
+"<p>Vloží obrázok obalu do hudobného súboru, aby ho prehrávače zobrazili bez "
+"samostatného obrázkového súboru.</p><p>Funguje to pre MP3, FLAC, Ogg Vorbis, "
+"Opus a M4A. Ostatné formáty (napr. WavPack alebo APE) dostanú značky, ale "
+"nie obal: tento Audex je zostavený so staršou verziou TagLib, knižnice, "
+"ktorú používa na značky. S TagLib 2 alebo novšou sa obal dostane aj do "
+"týchto súborov.</p>"
 
 #: widgets/customwidget.cpp:64
 #, kde-format
@@ -3009,6 +3035,8 @@ msgid ""
 "No encoder presets found: encoderpresets.json is not installed, or not where "
 "Audex looks for its data."
 msgstr ""
+"Nenašli sa žiadne predvoľby kódovačov: encoderpresets.json nie je "
+"nainštalovaný alebo nie je tam, kde Audex hľadá svoje údaje."
 
 #. i18n: the encoder command, with placeholders such as $o
 #. i18n: ectx: property (text), widget (QLabel, label)
@@ -3019,10 +3047,9 @@ msgstr "Schéma príkazov:"
 
 #. i18n: ectx: property (text), widget (QPushButton, qpushbutton_preset)
 #: widgets/customwidgetUI.ui:62
-#, fuzzy, kde-format
-#| msgid "Load..."
+#, kde-format
 msgid "Load preset..."
-msgstr "Načítať..."
+msgstr "Načítať predvoľbu..."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_tags)
 #: widgets/customwidgetUI.ui:71
@@ -3039,13 +3066,22 @@ msgid ""
 "General settings. Players need the pre-emphasis marker to play such "
 "recordings correctly.</p>"
 msgstr ""
+"<p>Keď kódovač skončí, Audex zapíše do súboru názov, interpreta, album a "
+"ďalšie údaje CD. Používa na to TagLib, knižnicu na značky, ktorú zdieľa "
+"mnoho hudobných programov.</p><p>TagLib pozná MP3, FLAC, Ogg Vorbis, Opus, "
+"M4A (AAC, ALAC), WavPack, Monkey's Audio (APE), Musepack, TTA, WMA, AIFF a "
+"WAV. Formát rozpoznáva hlavne podľa prípony, takže prípona musí formátu "
+"zodpovedať. Značky, ktoré zapísal sám kódovač, sa nahradia. Súbory iných "
+"formátov ostanú bez značiek, čo uvádza záznam ripovania.</p><p>Bez značiek "
+"súbory prídu aj o značky predzdôraznenia a HDCD nastavené vo Všeobecných "
+"nastaveniach. Prehrávače potrebujú značku predzdôraznenia, aby takéto "
+"nahrávky prehrali správne.</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_tags)
 #: widgets/customwidgetUI.ui:74
-#, fuzzy, kde-format
-#| msgid "Write single file"
+#, kde-format
 msgid "Write tags to music file"
-msgstr "Zapísať do jedného súboru"
+msgstr "Zapísať značky do hudobného súboru"
 
 #: widgets/devicewidget.cpp:148
 #, kde-format
@@ -3055,6 +3091,10 @@ msgid ""
 "with it are not usable: secure mode reports almost every sector as "
 "suspicious, fast mode delivers shifted audio. Please use another drive."
 msgstr ""
+"Táto mechanika nečíta presne (žiadny presný tok): po každom skoku na disku "
+"je jej čítanie posunuté a Audex to nedokáže vyrovnať. Ripovanie s ňou nie je "
+"použiteľné: bezpečný režim hlási takmer každý sektor ako podozrivý, rýchly "
+"režim dodáva posunutý zvuk. Použite inú mechaniku."
 
 #: widgets/devicewidget.cpp:157
 #, kde-format
@@ -3062,105 +3102,103 @@ msgid ""
 "This drive has not been tested yet. The test needs an audio CD and takes "
 "about two minutes."
 msgstr ""
+"Táto mechanika ešte nebola otestovaná. Test vyžaduje zvukové CD a trvá asi "
+"dve minúty."
 
 #: widgets/devicewidget.cpp:164
 #, kde-format
 msgid "%1 sector per read command"
 msgid_plural "%1 sectors per read command"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 sektor na príkaz čítania"
+msgstr[1] "%1 sektory na príkaz čítania"
+msgstr[2] "%1 sektorov na príkaz čítania"
 
 #. i18n: %1 is how many samples the reads of the drive are off
 #: widgets/devicewidget.cpp:168
 #, kde-format
 msgid "No accurate stream, %1 sample off"
 msgid_plural "No accurate stream, %1 samples off"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Žiadny presný tok, posun o %1 vzorku"
+msgstr[1] "Žiadny presný tok, posun o %1 vzorky"
+msgstr[2] "Žiadny presný tok, posun o %1 vzoriek"
 
 #. i18n: %1 is how many reads far away on the disc empty the audio cache of the drive
 #: widgets/devicewidget.cpp:171
 #, kde-format
 msgid "Audio cache, %1 far read flushes it"
 msgid_plural "Audio cache, %1 far reads flush it"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Vyrovnávacia pamäť zvuku, vyprázdni ju %1 vzdialené čítanie"
+msgstr[1] "Vyrovnávacia pamäť zvuku, vyprázdnia ju %1 vzdialené čítania"
+msgstr[2] "Vyrovnávacia pamäť zvuku, vyprázdni ju %1 vzdialených čítaní"
 
 #: widgets/devicewidget.cpp:173
-#, fuzzy, kde-format
-#| msgid "No audio CD detected"
+#, kde-format
 msgid "No audio cache"
-msgstr "Žiadne audio CD nebolo zistené"
+msgstr "Žiadna vyrovnávacia pamäť zvuku"
 
 #: widgets/devicewidget.cpp:175
 #, kde-format
 msgid "No C2 error pointers"
-msgstr ""
+msgstr "Žiadne ukazovatele chýb C2"
 
 #: widgets/devicewidget.cpp:177
 #, kde-format
 msgid "Reliable C2 error pointers"
-msgstr ""
+msgstr "Spoľahlivé ukazovatele chýb C2"
 
 #: widgets/devicewidget.cpp:179
 #, kde-format
 msgid "Unreliable C2 error pointers"
-msgstr ""
+msgstr "Nespoľahlivé ukazovatele chýb C2"
 
 #. i18n: lead-in, lead-out: CD terms for the areas before the first and after the last track
 #: widgets/devicewidget.cpp:182
 #, kde-format
 msgid "Reads the lead-in and the lead-out"
-msgstr ""
+msgstr "Číta lead-in aj lead-out"
 
 #: widgets/devicewidget.cpp:184
 #, kde-format
 msgid "Reads the lead-out"
-msgstr ""
+msgstr "Číta lead-out"
 
 #: widgets/devicewidget.cpp:186
 #, kde-format
 msgid "Reads the lead-in"
-msgstr ""
+msgstr "Číta lead-in"
 
 #. i18n: the drive cannot read into the lead-in or the lead-out
 #: widgets/devicewidget.cpp:189
-#, fuzzy, kde-format
-#| msgid "Cannot open file"
+#, kde-format
 msgid "Cannot overread"
-msgstr "Nie je možné otvoriť súbor"
+msgstr "Nedokáže čítať za hranice"
 
 #: widgets/devicewidget.cpp:191
 #, kde-format
 msgid "No Q sub-channel"
-msgstr ""
+msgstr "Žiadny podkanál Q"
 
 #: widgets/devicewidget.cpp:193
 #, kde-format
 msgid "No CD+G graphics (raw sub-channel)"
-msgstr ""
+msgstr "Žiadna grafika CD+G (surový podkanál)"
 
 #. i18n: %1 is the date and time of the drive test; the features of the drive follow, one per line
 #: widgets/devicewidget.cpp:196
-#, fuzzy, kde-format
-#| msgid "created on "
+#, kde-format
 msgid "Tested on %1:"
-msgstr "vytvorené dňa "
+msgstr "Otestované %1:"
 
 #: widgets/devicewidget.cpp:212
-#, fuzzy, kde-format
-#| msgid "Settings.."
+#, kde-format
 msgid "Detecting..."
-msgstr "Nastavenia..."
+msgstr "Zisťuje sa..."
 
 #. i18n: ectx: property (text), widget (QPushButton, pushButton_detectOffset)
 #: widgets/devicewidget.cpp:244 widgets/devicewidgetUI.ui:265
 #, kde-format
 msgid "Detect with inserted CD"
-msgstr ""
+msgstr "Zistiť s vloženým CD"
 
 #. i18n: %1 is a number of samples, %2 a sentence with details of the measurement
 #: widgets/devicewidget.cpp:253
@@ -3169,40 +3207,43 @@ msgid ""
 "Read offset %1 detected and entered. %2 Confirm it with a second CD: a disc "
 "from another pressing can shift the result."
 msgstr ""
+"Posun čítania %1 bol zistený a zadaný. %2 Potvrďte ho druhým CD: disk z "
+"iného lisovania môže výsledok posunúť."
 
 #: widgets/devicewidget.cpp:258
 #, kde-format
 msgid "This disc is not in the AccurateRip database; try another one."
-msgstr ""
+msgstr "Tento disk nie je v databáze AccurateRip; skúste iný."
 
 #: widgets/devicewidget.cpp:259
 #, kde-format
 msgid "The read offset could not be detected: %1"
-msgstr ""
+msgstr "Posun čítania sa nepodarilo zistiť: %1"
 
 #: widgets/devicewidget.cpp:278
-#, fuzzy, kde-format
+#, kde-format
 msgid "No drive is selected."
-msgstr "Žiadne audio disk"
+msgstr "Nie je vybraná žiadna mechanika."
 
 #: widgets/devicewidget.cpp:293
-#, fuzzy, kde-format
-#| msgid "Fetch"
+#, kde-format
 msgid "Fetching..."
-msgstr "Získať"
+msgstr "Získava sa..."
 
 #: widgets/devicewidget.cpp:303
 #, kde-format
 msgid ""
 "This drive does not support C2 error pointers; the setting has no effect."
 msgstr ""
+"Táto mechanika nepodporuje ukazovatele chýb C2; nastavenie nemá žiadny "
+"účinok."
 
 #. i18n: ectx: property (text), widget (QPushButton, pushButton_fetchOffset)
 #: widgets/devicewidget.cpp:311 widgets/devicewidget.cpp:339
 #: widgets/devicewidgetUI.ui:249
 #, kde-format
 msgid "Fetch from AccurateRip"
-msgstr ""
+msgstr "Získať z AccurateRip"
 
 #. i18n: %1 is the model name of the drive
 #: widgets/devicewidget.cpp:320
@@ -3211,6 +3252,8 @@ msgid ""
 "The drive \"%1\" was not found in the AccurateRip drive database. Look up a "
 "similar model name via the link below and enter the offset manually."
 msgstr ""
+"Mechanika „%1“ sa v databáze mechaník AccurateRip nenašla. Cez odkaz nižšie "
+"vyhľadajte podobný názov modelu a posun zadajte ručne."
 
 #. i18n: %1 is a number of samples, possibly negative, %2 the drive model
 #: widgets/devicewidget.cpp:329
@@ -3222,30 +3265,36 @@ msgid_plural ""
 "The read offset of \"%2\" is %1 samples (AccurateRip drive database). The "
 "value has been entered."
 msgstr[0] ""
+"Posun čítania mechaniky „%2“ je %1 vzorka (databáza mechaník AccurateRip). "
+"Hodnota bola zadaná."
 msgstr[1] ""
+"Posun čítania mechaniky „%2“ je %1 vzorky (databáza mechaník AccurateRip). "
+"Hodnota bola zadaná."
 msgstr[2] ""
+"Posun čítania mechaniky „%2“ je %1 vzoriek (databáza mechaník AccurateRip). "
+"Hodnota bola zadaná."
 
 #: widgets/devicewidget.cpp:343
 #, kde-format
 msgid "Could not fetch the AccurateRip drive database: %1"
-msgstr ""
+msgstr "Databázu mechaník AccurateRip sa nepodarilo získať: %1"
 
 #: widgets/devicewidget.cpp:452
 #, kde-format
 msgid "Insert an audio CD into this drive first."
-msgstr ""
+msgstr "Najprv vložte do tejto mechaniky zvukové CD."
 
 #. i18n: ectx: property (text), widget (QLabel, label_device)
 #: widgets/devicewidgetUI.ui:23
 #, kde-format
 msgid "Settings for drive:"
-msgstr ""
+msgstr "Nastavenia pre mechaniku:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_features)
 #: widgets/devicewidgetUI.ui:42
 #, kde-format
 msgid "Drive features"
-msgstr ""
+msgstr "Funkcie mechaniky"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, pushButton_assistant)
 #: widgets/devicewidgetUI.ui:66
@@ -3256,18 +3305,23 @@ msgid ""
 "cache, C2 error pointers, overread, Q sub-channel and, on request, the read "
 "offset. The settings below are filled in from the result.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Prečíta niekoľko krátkych úsekov CD v mechanike a "
+"zmeria, ako sa mechanika správa: veľkosť príkazu čítania, presný tok, "
+"vyrovnávaciu pamäť zvuku, ukazovatele chýb C2, čítanie za hranice, podkanál "
+"Q a na požiadanie posun čítania. Nastavenia nižšie sa vyplnia podľa výsledku."
+"</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QPushButton, pushButton_assistant)
 #: widgets/devicewidgetUI.ui:69
 #, kde-format
 msgid "Test this drive..."
-msgstr ""
+msgstr "Otestovať túto mechaniku..."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_accuracy)
 #: widgets/devicewidgetUI.ui:94
 #, kde-format
 msgid "Reading accuracy"
-msgstr ""
+msgstr "Presnosť čítania"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_secureMode)
 #: widgets/devicewidgetUI.ui:100
@@ -3279,13 +3333,18 @@ msgid ""
 "after the first read is not read a second time (not for image profiles).</"
 "p></body></html>"
 msgstr ""
+"<html><head/><body><p>Každý sektor prečíta dvakrát a to, čo sa líši, číta "
+"znova, kým sa kópie nezhodujú. Pomalšie, ale chyby čítania neostanú "
+"nepovšimnuté. Ak je zapnuté overovanie AccurateRip alebo CTDB, stopa, ktorú "
+"databáza potvrdí po prvom čítaní, sa druhýkrát nečíta (neplatí pre profily "
+"obrazu).</p></body></html>"
 
 #. i18n: the reading mode that reads every sector at least twice; not a security feature
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_secureMode)
 #: widgets/devicewidgetUI.ui:103
 #, kde-format
 msgid "Secure mode"
-msgstr ""
+msgstr "Bezpečný režim"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_useC2)
 #: widgets/devicewidgetUI.ui:128
@@ -3295,13 +3354,17 @@ msgid ""
 "trusted if the drive reports no C2 errors. In secure mode this replaces the "
 "second pass. Not all drives support C2 pointers.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Použiť ukazovatele chýb C2 mechaniky: kópii sa "
+"dôveruje, len ak mechanika nehlási žiadne chyby C2. V bezpečnom režime to "
+"nahrádza druhý prechod. Nie všetky mechaniky podporujú ukazovatele C2.</p></"
+"body></html>"
 
 #. i18n: C2 error pointers: CD drive term, flags the drive sets for bytes it could not correct
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_useC2)
 #: widgets/devicewidgetUI.ui:131
 #, kde-format
 msgid "Use C2 error pointers"
-msgstr ""
+msgstr "Použiť ukazovatele chýb C2"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_cacheDefeat)
 #: widgets/devicewidgetUI.ui:138
@@ -3311,34 +3374,36 @@ msgid ""
 "serving them from its cache: before every re-read a sector far away is read. "
 "Recommended for secure mode.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Prinúti mechaniku sektory skutočne znova prečítať "
+"namiesto toho, aby ich vrátila z vyrovnávacej pamäte: pred každým opätovným "
+"čítaním sa prečíta vzdialený sektor. Odporúča sa pre bezpečný režim.</p></"
+"body></html>"
 
 #. i18n: make the drive read again instead of answering from its cache
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_cacheDefeat)
 #: widgets/devicewidgetUI.ui:141
 #, kde-format
 msgid "Defeat drive cache"
-msgstr ""
+msgstr "Obísť vyrovnávaciu pamäť mechaniky"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_overread)
 #: widgets/devicewidgetUI.ui:150
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>Specify the maximum number of retry attempts when a "
-#| "faulty sector is encountered.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>Try to read into the lead-in and lead-out areas. Only "
 "useful with a matching sample shift; most drives cannot overread.</p></"
 "body></html>"
 msgstr ""
-"<html><head/><body><p>Určte maximálny počet pokusov o opakovanie, keď sa "
-"narazí na chybný sektor.</p></body></html>"
+"<html><head/><body><p>Skúsiť čítať do oblastí lead-in a lead-out. Užitočné "
+"len so zodpovedajúcim posunom vzoriek; väčšina mechaník za hranice čítať "
+"nedokáže.</p></body></html>"
 
 #. i18n: lead-in, lead-out: CD terms for the areas before the first and after the last track
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_overread)
 #: widgets/devicewidgetUI.ui:153
 #, kde-format
 msgid "Overread into lead-in and lead-out"
-msgstr ""
+msgstr "Čítať za hranice do lead-in a lead-out"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_retries)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, spinBox_retriesOnReadError)
@@ -3351,6 +3416,11 @@ msgid ""
 "data are decided by the comparison rounds. Every attempt on a damaged sector "
 "can take seconds.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Koľkokrát sa sektor, ktorý mechanika vôbec nedodá, "
+"prečíta znova, kým to Audex s ním vzdá. V bezpečnom režime to ukončuje len "
+"opätovné čítanie sektorov, ktoré nikdy nevrátia žiadne údaje; o sektoroch, "
+"ktoré údaje vrátia, rozhodujú kolá porovnávania. Každý pokus o poškodený "
+"sektor môže trvať sekundy.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_retries)
 #: widgets/devicewidgetUI.ui:165
@@ -3390,6 +3460,9 @@ msgid ""
 "AccurateRip drive database (accuraterip.com) and enters it into the spin box."
 "</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Vyhľadá posun čítania tohto modelu mechaniky v "
+"databáze mechaník AccurateRip (accuraterip.com) a zadá ho do číselného poľa."
+"</p></body></html>"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, pushButton_detectOffset)
 #: widgets/devicewidgetUI.ui:262
@@ -3399,16 +3472,13 @@ msgid ""
 "Works with any disc that is in the AccurateRip database and takes about a "
 "minute.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Zmeria posun čítania s CD v mechanike. Funguje s "
+"každým diskom, ktorý je v databáze AccurateRip, a trvá asi minútu.</p></"
+"body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_offsetHint)
 #: widgets/devicewidgetUI.ui:287
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>Some drives have a sample offset when reading audio "
-#| "CDs. To determine the correct offset for your drive model, you can check "
-#| "the <a href=\"https://www.accuraterip.com/driveoffsets.htm\"><span style="
-#| "\" text-decoration: underline; color:#2980b9;\">Accuraterip</span></a> "
-#| "database.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p><small>If the drive is not found automatically, detect "
 "the offset with a CD that is in the AccurateRip database, or look up the "
@@ -3416,18 +3486,16 @@ msgid ""
 "\">AccurateRip drive offset list</a> and enter the value manually.</small></"
 "p></body></html>"
 msgstr ""
-"<html><head/><body><p>Some drives have a sample offset when reading audio "
-"CDs. To determine the correct offset for your drive model, you can check the "
-"<a href=\"https://www.accuraterip.com/driveoffsets.htm\"><span style=\" text-"
-"decoration: underline; color:#2980b9;\">Accuraterip</span></a> database.</"
-"p></body></html>"
+"<html><head/><body><p><small>Ak sa mechanika nenájde automaticky, zistite "
+"posun pomocou CD, ktoré je v databáze AccurateRip, alebo vyhľadajte model v "
+"<a href=\"https://www.accuraterip.com/driveoffsets.htm\">zozname posunov "
+"mechaník AccurateRip</a> a hodnotu zadajte ručne.</small></p></body></html>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_speed)
 #: widgets/devicewidgetUI.ui:303
-#, fuzzy, kde-format
-#| msgid "Speed: 0x"
+#, kde-format
 msgid "Speed"
-msgstr "Rýchlosť: 0x"
+msgstr "Rýchlosť"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_readSpeed)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, spinBox_readSpeed)
@@ -3437,32 +3505,32 @@ msgid ""
 "<html><head/><body><p>Read speed in x (1x = 176.4 kB/s, 75 audio sectors per "
 "second). 0 lets the drive run at its maximum speed.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Rýchlosť čítania v x (1x = 176,4 kB/s, 75 zvukových "
+"sektorov za sekundu). 0 nechá mechaniku bežať maximálnou rýchlosťou.</p></"
+"body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_readSpeed)
 #: widgets/devicewidgetUI.ui:312
 #, kde-format
 msgid "Read speed (0 = maximum):"
-msgstr ""
+msgstr "Rýchlosť čítania (0 = maximum):"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_errorReadSpeed)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, spinBox_errorReadSpeed)
 #: widgets/devicewidgetUI.ui:338 widgets/devicewidgetUI.ui:354
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>Specify the maximum number of retry attempts when a "
-#| "faulty sector is encountered.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>Read speed in x while recovering errors. 0 keeps the "
 "normal read speed.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Určte maximálny počet pokusov o opakovanie, keď sa "
-"narazí na chybný sektor.</p></body></html>"
+"<html><head/><body><p>Rýchlosť čítania v x pri obnove chýb. 0 ponechá bežnú "
+"rýchlosť čítania.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_errorReadSpeed)
 #: widgets/devicewidgetUI.ui:341
 #, kde-format
 msgid "Read speed on errors (0 = unchanged):"
-msgstr ""
+msgstr "Rýchlosť čítania pri chybách (0 = nezmenená):"
 
 #: widgets/discmapwidget.cpp:30
 #, kde-format
@@ -3471,23 +3539,25 @@ msgid ""
 "Yellow: not confirmed, read again in secure mode · Red: could not be read "
 "reliably"
 msgstr ""
+"Modrá: prečítané · Zelená: potvrdené v AccurateRip alebo databáze CUETools · "
+"Žltá: nepotvrdené, znova čítané v bezpečnom režime · Červená: nepodarilo sa "
+"spoľahlivo prečítať"
 
 #: widgets/discmapwidget.cpp:255
-#, fuzzy, kde-format
-#| msgid "%1x%2"
+#, kde-format
 msgctxt "Percent value"
 msgid "%1%"
-msgstr "%1x%2"
+msgstr "%1%"
 
 #: widgets/discplaceholder.cpp:24
 #, kde-format
 msgid "Open Tray"
-msgstr ""
+msgstr "Otvoriť zásuvku"
 
 #: widgets/discplaceholder.cpp:26
 #, kde-format
 msgid "Try Again"
-msgstr ""
+msgstr "Skúsiť znova"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: widgets/flacwidgetUI.ui:33
@@ -3513,19 +3583,19 @@ msgstr "Najvyššia"
 #: widgets/generalsettingswidget.cpp:52 widgets/generalsettingswidgetUI.ui:196
 #, kde-format
 msgid "Clear Cache"
-msgstr ""
+msgstr "Vymazať vyrovnávaciu pamäť"
 
 #. i18n: %1 is the size of the cache, e.g. 2.4 MB
 #: widgets/generalsettingswidget.cpp:52
 #, kde-format
 msgid "Clear Cache (%1)"
-msgstr ""
+msgstr "Vymazať vyrovnávaciu pamäť (%1)"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_reading)
 #: widgets/generalsettingswidgetUI.ui:21
 #, kde-format
 msgid "Reading the CD"
-msgstr ""
+msgstr "Čítanie CD"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_hdcdDetect)
 #: widgets/generalsettingswidgetUI.ui:27
@@ -3535,13 +3605,16 @@ msgid ""
 "information when a disc is detected and mark HDCD discs in the header.</p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>Pri zistení disku prehľadá niekoľko sekúnd zvuku, či "
+"obsahuje riadiace informácie HDCD, a disky HDCD označí v hlavičke.</p></"
+"body></html>"
 
 #. i18n: HDCD (High Definition Compatible Digital): an encoding hidden in the audio of some CDs
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_hdcdDetect)
 #: widgets/generalsettingswidgetUI.ui:30
 #, kde-format
 msgid "Detect HDCD encoded discs"
-msgstr ""
+msgstr "Zisťovať disky kódované v HDCD"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cdgDetect)
 #: widgets/generalsettingswidgetUI.ui:37
@@ -3552,20 +3625,23 @@ msgid ""
 "for drives on which the drive test found no raw sub-channel.</p></body></"
 "html>"
 msgstr ""
+"<html><head/><body><p>Pri zistení disku prečíta niekoľko sekúnd podkanála a "
+"disky s grafikou CD+G (karaoke) označí v hlavičke. Vynechá sa pri "
+"mechanikách, pri ktorých test mechaniky nenašiel surový podkanál.</p></"
+"body></html>"
 
 #. i18n: CD+G: karaoke graphics stored in the sub-channel of a CD
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_cdgDetect)
 #: widgets/generalsettingswidgetUI.ui:40
 #, kde-format
 msgid "Detect CD+G graphics"
-msgstr ""
+msgstr "Zisťovať grafiku CD+G"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_metadata)
 #: widgets/generalsettingswidgetUI.ui:50
-#, fuzzy, kde-format
-#| msgid "&Metadata"
+#, kde-format
 msgid "Metadata"
-msgstr "&Metadáta"
+msgstr "Metadáta"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cddbLookupAuto)
 #: widgets/generalsettingswidgetUI.ui:56
@@ -3575,12 +3651,15 @@ msgid ""
 "read: inserted, in the drive when Audex starts, or after switching the "
 "drive. Metadata that was cleared is not looked up again.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Vyhľadá interpreta, album a názvy stôp pri čítaní "
+"disku: po vložení, keď je v mechanike pri spustení Audex alebo po prepnutí "
+"mechaniky. Vymazané metadáta sa znova nevyhľadávajú.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_cddbLookupAuto)
 #: widgets/generalsettingswidgetUI.ui:59
 #, kde-format
 msgid "Fetch metadata automatically"
-msgstr ""
+msgstr "Automaticky získať metadáta"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_metadataProvider)
 #: widgets/generalsettingswidgetUI.ui:68
@@ -3592,18 +3671,23 @@ msgid ""
 "entries are less consistent than MusicBrainz and it requires a contact "
 "address.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Zdroj, ktorého sa Audex pýta pri vyhľadávaní disku. CD-"
+"Text pochádza zo samotného disku a nepotrebuje sieť. gnudb pokračuje v "
+"databáze freedb: pozná mnoho starých kompilácií a regionálnych vydaní, ale "
+"jej záznamy sú menej konzistentné ako v MusicBrainz a vyžaduje kontaktnú "
+"adresu.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_metadataProvider)
 #: widgets/generalsettingswidgetUI.ui:71
 #, kde-format
 msgid "Preferred metadata provider:"
-msgstr ""
+msgstr "Uprednostňovaný poskytovateľ metadát:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_gnudbEmail)
 #: widgets/generalsettingswidgetUI.ui:114
 #, kde-format
 msgid "Email address for gnudb:"
-msgstr ""
+msgstr "E-mailová adresa pre gnudb:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_gnudbEmail)
 #: widgets/generalsettingswidgetUI.ui:124
@@ -3613,12 +3697,15 @@ msgid ""
 "blocks requests without one. The address is only sent to gnudb when fetching "
 "data.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>gnudb vyžaduje pri dopytoch kontaktnú adresu a "
+"požiadavky bez nej blokuje. Adresa sa posiela na gnudb len pri získavaní "
+"údajov.</p></body></html>"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_gnudbEmail)
 #: widgets/generalsettingswidgetUI.ui:127
 #, kde-format
 msgid "you@example.org"
-msgstr ""
+msgstr "vy@example.org"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_onlineCache)
 #: widgets/generalsettingswidgetUI.ui:138
@@ -3628,12 +3715,16 @@ msgid ""
 "Archive are cached locally for faster re-lookups. Using the Fetch menu "
 "forces a fresh online lookup.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Odpovede z MusicBrainz, gnudb a Cover Art Archive sa "
+"ukladajú do lokálnej vyrovnávacej pamäte pre rýchlejšie opätovné "
+"vyhľadávanie. Ponuka Získať vynúti nové online vyhľadávanie.</p></body></"
+"html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_onlineCache)
 #: widgets/generalsettingswidgetUI.ui:141
 #, kde-format
 msgid "Keep metadata in cache"
-msgstr ""
+msgstr "Uchovávať metadáta vo vyrovnávacej pamäti"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:148
@@ -3644,54 +3735,55 @@ msgid ""
 "</p><p><b>Never delete</b> keeps entries until the cache is cleared, without "
 "a size limit.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Ako dlho sa záznam vo vyrovnávacej pamäti uchováva. "
+"Staršie záznamy sa obnovia. Okrem toho sa najstaršie záznamy odstránia, keď "
+"vyrovnávacia pamäť prekročí 200 MiB.</p><p><b>Nikdy nemazať</b> uchováva "
+"záznamy, kým sa vyrovnávacia pamäť nevymaže, bez obmedzenia veľkosti.</p></"
+"body></html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:152
 #, kde-format
 msgid "1 week"
-msgstr ""
+msgstr "1 týždeň"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:157
 #, kde-format
 msgid "1 month"
-msgstr ""
+msgstr "1 mesiac"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:162
 #, kde-format
 msgid "3 months"
-msgstr ""
+msgstr "3 mesiace"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:167
 #, kde-format
 msgid "1 year"
-msgstr ""
+msgstr "1 rok"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:172
 #, kde-format
 msgid "Never delete"
-msgstr ""
+msgstr "Nikdy nemazať"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, pushButton_clearCache)
 #: widgets/generalsettingswidgetUI.ui:193
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p><span style=\" font-style:italic;\">Speed: 0×</"
-#| "span></p></body></html>"
+#, kde-format
 msgid "<html><head/><body><p>Clear metadata cache now.</p></body></html>"
 msgstr ""
-"<html><head/><body><p><span style=\" font-style:italic;\">Rýchlosť: 0×</"
-"span></p></body></html>"
+"<html><head/><body><p>Vymazať vyrovnávaciu pamäť metadát teraz.</p></body></"
+"html>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_cover)
 #: widgets/generalsettingswidgetUI.ui:208
-#, fuzzy, kde-format
-#| msgid "Cover File"
+#, kde-format
 msgid "Cover"
-msgstr "Súbor obalu"
+msgstr "Obal"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_coverLookupAuto)
 #: widgets/generalsettingswidgetUI.ui:214
@@ -3701,18 +3793,20 @@ msgid ""
 "automatically. After a manual lookup the cover is always fetched.</p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>Pri automatickom vyhľadávaní metadát získa aj obal. Po "
+"ručnom vyhľadávaní sa obal získa vždy.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_coverLookupAuto)
 #: widgets/generalsettingswidgetUI.ui:217
 #, kde-format
 msgid "Fetch the cover with the automatic lookup"
-msgstr ""
+msgstr "Získať obal pri automatickom vyhľadávaní"
 
 #. i18n: ectx: property (text), widget (QLabel, label_coverSize)
 #: widgets/generalsettingswidgetUI.ui:226
 #, kde-format
 msgid "Size:"
-msgstr ""
+msgstr "Veľkosť:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:236
@@ -3721,30 +3815,33 @@ msgid ""
 "<html><head/><body><p>The Cover Art Archive offers every cover in these "
 "sizes. Originals are often scans of several megabytes.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Cover Art Archive ponúka každý obal v týchto "
+"veľkostiach. Originály sú často skeny s veľkosťou niekoľkých megabajtov.</"
+"p></body></html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:240
 #, kde-format
 msgid "250 × 250 pixels"
-msgstr ""
+msgstr "250 × 250 pixelov"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:245
 #, kde-format
 msgid "500 × 500 pixels"
-msgstr ""
+msgstr "500 × 500 pixelov"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:250
 #, kde-format
 msgid "1200 × 1200 pixels"
-msgstr ""
+msgstr "1200 × 1200 pixelov"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:255
 #, kde-format
 msgid "Original size"
-msgstr ""
+msgstr "Pôvodná veľkosť"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_coverReleaseGroupFallback)
 #: widgets/generalsettingswidgetUI.ui:278
@@ -3754,12 +3851,15 @@ msgid ""
 "issues, have no cover of their own at MusicBrainz. Then the cover chosen for "
 "all releases of the album is used.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Mnohé vydania, napríklad iné lisovania alebo reedície, "
+"nemajú v MusicBrainz vlastný obal. Vtedy sa použije obal vybraný pre všetky "
+"vydania albumu.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_coverReleaseGroupFallback)
 #: widgets/generalsettingswidgetUI.ui:281
 #, kde-format
 msgid "Use the release group's cover if the release has none"
-msgstr ""
+msgstr "Použiť obal skupiny vydaní, ak vydanie žiadny nemá"
 
 #. i18n: ectx: property (text), widget (QLabel, label_coverSource)
 #: widgets/generalsettingswidgetUI.ui:288
@@ -3768,14 +3868,14 @@ msgid ""
 "Covers come from the <a href=\"https://coverartarchive.org/\">Cover Art "
 "Archive</a> and are fetched for albums found at MusicBrainz."
 msgstr ""
+"Obaly pochádzajú z <a href=\"https://coverartarchive.org/\">Cover Art "
+"Archive</a> a získavajú sa pre albumy nájdené v MusicBrainz."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_ripping)
 #: widgets/generalsettingswidgetUI.ui:307
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Audio ripping application"
+#, kde-format
 msgid "Ripping and verification"
-msgstr "Aplikácia na ripovanie audia"
+msgstr "Ripovanie a overovanie"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_detectGaps)
 #: widgets/generalsettingswidgetUI.ui:313
@@ -3786,12 +3886,17 @@ msgid ""
 "rip log. Takes a few seconds per track. Left out for drives on which the "
 "drive test found no usable Q sub-channel.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Pred ripovaním sa prečíta podkanál Q, aby sa našli "
+"medzery pred stopami (INDEX 00) a ďalšie indexy. Zapíšu sa do cue sheetu a "
+"záznamu ripovania. Trvá to niekoľko sekúnd na stopu. Vynechá sa pri "
+"mechanikách, pri ktorých test mechaniky nenašiel použiteľný podkanál Q.</p></"
+"body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_detectGaps)
 #: widgets/generalsettingswidgetUI.ui:316
 #, kde-format
 msgid "Read pregaps and indexes from the Q sub-channel"
-msgstr ""
+msgstr "Čítať medzery pred stopami a indexy z podkanála Q"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_readIsrcMcn)
 #: widgets/generalsettingswidgetUI.ui:341
@@ -3801,20 +3906,23 @@ msgid ""
 "Needed only for tags and cue sheets; reading takes a few extra seconds per "
 "track.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Prečíta kódy ISRC jednotlivých stôp a číslo katalógu "
+"média. Potrebné len pre značky a cue sheety; čítanie trvá niekoľko sekúnd "
+"navyše na stopu.</p></body></html>"
 
 #. i18n: ISRC: International Standard Recording Code; media catalog number: the barcode of the disc
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_readIsrcMcn)
 #: widgets/generalsettingswidgetUI.ui:344
 #, kde-format
 msgid "Read ISRCs and the media catalog number"
-msgstr ""
+msgstr "Čítať kódy ISRC a číslo katalógu média"
 
 #. i18n: pregap: CD term for the part before index 1 of a track, often silence
 #. i18n: ectx: property (text), widget (QLabel, label_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:371
 #, kde-format
 msgid "Pregaps in track files:"
-msgstr ""
+msgstr "Medzery pred stopami v súboroch stôp:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:381
@@ -3827,18 +3935,24 @@ msgid ""
 "database check the tracks as the TOC defines them either way. Images always "
 "contain the whole disc.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Kam patrí medzera pred stopou (INDEX 00), keď každá "
+"stopa dostane vlastný súbor. Na koniec predchádzajúcej stopy ju dáva väčšina "
+"ripovacích programov; pri vlastnej stope začína súbor pauzou (alebo "
+"hovoreným úvodom, potleskom) pred hudbou. AccurateRip a databáza CUETools "
+"kontrolujú stopy v oboch prípadoch tak, ako ich definuje TOC. Obrazy vždy "
+"obsahujú celý disk.</p></body></html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:385
 #, kde-format
 msgid "At the end of the previous track"
-msgstr ""
+msgstr "Na koniec predchádzajúcej stopy"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:390
 #, kde-format
 msgid "At the start of their own track"
-msgstr ""
+msgstr "Na začiatok vlastnej stopy"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cdgRead)
 #: widgets/generalsettingswidgetUI.ui:413
@@ -3850,12 +3964,17 @@ msgid ""
 "image. Players such as VLC, mpv or karaoke software show them with the audio "
 "file of the same name.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Pre disky, na ktorých &quot;Zisťovať grafiku CD"
+"+G&quot; našlo grafiku: po zvuku dvakrát prečíta podkanál a uloží grafiku CD"
+"+G vedľa zvukových súborov, jeden súbor .cdg na stopu alebo jeden pre obraz. "
+"Prehrávače ako VLC, mpv alebo karaoke softvér ju zobrazia so zvukovým "
+"súborom rovnakého názvu.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_cdgRead)
 #: widgets/generalsettingswidgetUI.ui:416
 #, kde-format
 msgid "Save CD+G graphics as .cdg files"
-msgstr ""
+msgstr "Uložiť grafiku CD+G ako súbory .cdg"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_accurateRipVerify)
 #: widgets/generalsettingswidgetUI.ui:423
@@ -3866,12 +3985,16 @@ msgid ""
 "mode, a track the database confirms after the first read is not read a "
 "second time.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Porovná ripované stopy s databázou AccurateRip "
+"(accuraterip.com) a výsledok zapíše do záznamu ripovania. V bezpečnom režime "
+"sa stopa, ktorú databáza potvrdí po prvom čítaní, druhýkrát nečíta.</p></"
+"body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_accurateRipVerify)
 #: widgets/generalsettingswidgetUI.ui:426
 #, kde-format
 msgid "Verify ripped tracks with AccurateRip"
-msgstr ""
+msgstr "Overiť ripované stopy v AccurateRip"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_ctdbVerify)
 #: widgets/generalsettingswidgetUI.ui:433
@@ -3882,24 +4005,28 @@ msgid ""
 "and writes the result to the rip log. In secure mode, a track the database "
 "confirms after the first read is not read a second time.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Porovná ripované stopy s databázou CUETools (db."
+"cuetools.net), ktorá pozná aj disky chýbajúce v AccurateRip, a výsledok "
+"zapíše do záznamu ripovania. V bezpečnom režime sa stopa, ktorú databáza "
+"potvrdí po prvom čítaní, druhýkrát nečíta.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ctdbVerify)
 #: widgets/generalsettingswidgetUI.ui:436
 #, kde-format
 msgid "Verify ripped tracks with the CUETools database"
-msgstr ""
+msgstr "Overiť ripované stopy v databáze CUETools"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_tagging)
 #: widgets/generalsettingswidgetUI.ui:446
 #, kde-format
 msgid "Tagging"
-msgstr ""
+msgstr "Označovanie"
 
 #. i18n: ectx: property (text), widget (QLabel, label_preEmphasisTag)
 #: widgets/generalsettingswidgetUI.ui:452
 #, kde-format
 msgid "Tag for tracks with pre-emphasis:"
-msgstr ""
+msgstr "Značka pre stopy s predzdôraznením:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_preEmphasisTag)
 #: widgets/generalsettingswidgetUI.ui:462
@@ -3910,6 +4037,11 @@ msgid ""
 "processing can de-emphasize them. An image gets it only if all tracks are "
 "flagged. Leave empty to write no tag.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Názov značky (hodnota &quot;1&quot;), ktorá sa zapíše "
+"do stôp, ktoré disk označuje predzdôraznením, aby ich prehrávače alebo "
+"neskoršie spracovanie mohli odzdôrazniť. Obraz ju dostane, len ak sú "
+"označené všetky stopy. Ak nechcete zapisovať žiadnu značku, nechajte prázdne."
+"</p></body></html>"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_preEmphasisTag)
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_hdcdTag)
@@ -3917,13 +4049,13 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:485
 #, kde-format
 msgid "No tag"
-msgstr ""
+msgstr "Bez značky"
 
 #. i18n: ectx: property (text), widget (QLabel, label_hdcdTag)
 #: widgets/generalsettingswidgetUI.ui:472
 #, kde-format
 msgid "Tag for HDCD encoded tracks:"
-msgstr ""
+msgstr "Značka pre stopy kódované v HDCD:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_hdcdTag)
 #: widgets/generalsettingswidgetUI.ui:482
@@ -3936,6 +4068,12 @@ msgid ""
 "encoded. Needs &quot;Detect HDCD encoded discs&quot;. Leave empty to write "
 "no tag.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Názov značky (hodnota &quot;1&quot;), ktorá sa zapíše "
+"do stôp s riadiacimi informáciami HDCD, aby sa dali neskôr nájsť a dekódovať "
+"(zvuk sa uloží tak, ako je na disku). Audex kontroluje každú stopu počas "
+"ripovania; obraz dostane značku, ak je niektorá z jeho stôp kódovaná v HDCD. "
+"Vyžaduje &quot;Zisťovať disky kódované v HDCD&quot;. Ak nechcete zapisovať "
+"žiadnu značku, nechajte prázdne.</p></body></html>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_embedCoverScale)
 #: widgets/generalsettingswidgetUI.ui:492
@@ -3946,25 +4084,29 @@ msgid ""
 "and every file carries its own copy. The cover file of a profile is not "
 "affected.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Väčšie obaly sa pred vložením do hudobných súborov "
+"zmenšia. Mnohé prehrávače a autorádiá nedokážu zobraziť veľké obaly a každý "
+"súbor nesie vlastnú kópiu. Súbor obalu profilu to neovplyvní.</p></body></"
+"html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_embedCoverScale)
 #: widgets/generalsettingswidgetUI.ui:495
 #, kde-format
 msgid "Scale embedded covers down to at most:"
-msgstr ""
+msgstr "Zmenšiť vložené obaly najviac na:"
 
 #. i18n: unit after the number of a spin box; keep the leading space if your language puts one there
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_embedCoverMaxSize)
 #: widgets/generalsettingswidgetUI.ui:504
 #, kde-format
 msgid " px"
-msgstr ""
+msgstr " px"
 
 #. i18n: ectx: property (text), widget (QLabel, label_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:535
 #, kde-format
 msgid "Format of embedded covers:"
-msgstr ""
+msgstr "Formát vložených obalov:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:547
@@ -3975,30 +4117,34 @@ msgid ""
 "it has; other formats become JPEG, or PNG if they are transparent.</p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>JPEG udrží fotky malé, PNG je bezstratový, ale pri "
+"fotkách oveľa väčší. &quot;Ponechať JPEG alebo PNG&quot; nechá obal vo "
+"formáte, aký má; ostatné formáty sa zmenia na JPEG, alebo na PNG, ak sú "
+"priehľadné.</p></body></html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:551
 #, kde-format
 msgid "Keep JPEG or PNG"
-msgstr ""
+msgstr "Ponechať JPEG alebo PNG"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:556
 #, kde-format
 msgid "JPEG"
-msgstr ""
+msgstr "JPEG"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:561
 #, kde-format
 msgid "PNG"
-msgstr ""
+msgstr "PNG"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_after)
 #: widgets/generalsettingswidgetUI.ui:587
 #, kde-format
 msgid "After ripping"
-msgstr ""
+msgstr "Po ripovaní"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_overwriteExistingFiles)
 #: widgets/generalsettingswidgetUI.ui:593
@@ -4007,6 +4153,8 @@ msgid ""
 "<html><head/><body><p>Replace existing files without asking. Off: Audex "
 "lists the files and asks before the rip starts.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Nahradí existujúce súbory bez opýtania. Vypnuté: Audex "
+"súbory vypíše a pred začiatkom ripovania sa opýta.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_overwriteExistingFiles)
 #: widgets/generalsettingswidgetUI.ui:596
@@ -4016,10 +4164,9 @@ msgstr "Prepísať existujúce súbory"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ejectCDTray)
 #: widgets/generalsettingswidgetUI.ui:603
-#, fuzzy, kde-format
-#| msgid "Eject CD tray after finished extraction"
+#, kde-format
 msgid "Eject CD tray after finish"
-msgstr "Vysunúť CD po ukončení extrakcie"
+msgstr "Po dokončení vysunúť zásuvku CD"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: widgets/generalsettingswidgetUI.ui:613
@@ -4067,10 +4214,9 @@ msgstr ""
 #. i18n: name of a preset of the LAME MP3 encoder
 #. i18n: ectx: property (text), widget (QRadioButton, radioButton_extreme)
 #: widgets/lamewidgetUI.ui:76
-#, fuzzy, kde-format
-#| msgid "Extreme (220...260 kbits/s)"
+#, kde-format
 msgid "Extreme (220...260 kbit/s)"
-msgstr "Extrémne (220...260 kbits/s)"
+msgstr "Extrémne (220...260 kbit/s)"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, radioButton_standard)
 #: widgets/lamewidgetUI.ui:102
@@ -4109,6 +4255,8 @@ msgid ""
 "Every frame gets the same bitrate. Otherwise the bitrate varies around the "
 "target (ABR)."
 msgstr ""
+"Každý rámec dostane rovnakú bitovú rýchlosť. Inak sa bitová rýchlosť mení "
+"okolo cieľovej (ABR)."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_cbr)
 #: widgets/lamewidgetUI.ui:147
@@ -4141,10 +4289,9 @@ msgid "Delete profile"
 msgstr "Odstrániť profil"
 
 #: widgets/profilewidget.cpp:121
-#, fuzzy, kde-format
-#| msgid "Load Profiles"
+#, kde-format
 msgid "Save Profiles"
-msgstr "Načítať profily"
+msgstr "Uložiť profily"
 
 #: widgets/profilewidget.cpp:128
 #, kde-format
@@ -4184,7 +4331,7 @@ msgstr "Uložiť..."
 #: widgets/schemeedit.cpp:64
 #, kde-format
 msgid "Insert placeholder"
-msgstr ""
+msgstr "Vložiť zástupný znak"
 
 #: widgets/schemeedit.cpp:74
 #, kde-format
@@ -4197,7 +4344,7 @@ msgstr "Pomocník"
 msgctxt ""
 "example of an encoder command: - is standard input, $o the output file"
 msgid "e.g. opusenc --quiet - $o"
-msgstr ""
+msgstr "napr. opusenc --quiet - $o"
 
 #. i18n: a scheme is a file name pattern with placeholders such as $artist
 #: widgets/schemeedit.cpp:115
@@ -4209,13 +4356,12 @@ msgstr "Nastavte schému"
 #, kde-format
 msgctxt "@action:inmenu placeholder name, the text it inserts"
 msgid "%1 (%2)"
-msgstr ""
+msgstr "%1 (%2)"
 
 #: widgets/schemeedit.cpp:143
-#, fuzzy, kde-format
-#| msgid "Album Title"
+#, kde-format
 msgid "Album"
-msgstr "Názov albumu"
+msgstr "Album"
 
 #: widgets/schemeedit.cpp:144
 #, kde-format
@@ -4252,7 +4398,7 @@ msgstr "# stôp"
 #: widgets/schemeedit.cpp:152
 #, kde-format
 msgid "Today"
-msgstr ""
+msgstr "Dnes"
 
 #: widgets/schemeedit.cpp:155
 #, kde-format
@@ -4277,10 +4423,9 @@ msgstr "Stopa #"
 
 #. i18n: the placeholders of the encoder command
 #: widgets/schemeedit.cpp:164
-#, fuzzy, kde-format
-#| msgid "Command Scheme:"
+#, kde-format
 msgid "Command"
-msgstr "Schéma príkazov:"
+msgstr "Príkaz"
 
 #: widgets/schemeedit.cpp:165
 #, kde-format
@@ -4291,25 +4436,22 @@ msgstr "Výstupný súbor"
 #: widgets/schemeedit.cpp:168
 #, kde-format
 msgid "Hook"
-msgstr ""
+msgstr "Hook"
 
 #: widgets/schemeedit.cpp:169
-#, fuzzy, kde-format
-#| msgid "Write single file"
+#, kde-format
 msgid "Written Files"
-msgstr "Zapísať do jedného súboru"
+msgstr "Zapísané súbory"
 
 #: widgets/schemeedit.cpp:170
-#, fuzzy, kde-format
-#| msgid "Output File"
+#, kde-format
 msgid "Output Directory"
-msgstr "Výstupný súbor"
+msgstr "Výstupný adresár"
 
 #: widgets/schemeedit.cpp:172
-#, fuzzy, kde-format
-#| msgid "Filenames"
+#, kde-format
 msgid "File"
-msgstr "Názvy súborov"
+msgstr "Súbor"
 
 #: widgets/schemeedit.cpp:173
 #, kde-format

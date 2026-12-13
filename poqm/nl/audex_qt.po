@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-10 14:16+0100\n"
-"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
+"PO-Revision-Date: 2026-12-12 19:02+0100\n"
+"Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
@@ -11,17 +11,15 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.04.1\n"
 
 #. %1 is a read offset with its sign, e.g. +6 or -1164
 #: cli/common.cpp:68
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cli|"
-#| msgid "%1 samples"
+#, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 sample(s)"
 msgid_plural "%1 sample(s)"
-msgstr[0] "%1 samples"
+msgstr[0] "%1 sample"
 msgstr[1] "%1 samples"
 
 #: cli/common.cpp:110
@@ -53,7 +51,7 @@ msgstr "onbekend stationsmodel"
 #: cli/disc.cpp:38
 msgctxt "Audex::Cli|"
 msgid "none (measure it with \"audex-cli offset\")"
-msgstr ""
+msgstr "Geen (meet het met \"audex-cli offset\")"
 
 #. %1 is the read offset with its unit, e.g. "+6 samples"
 #: cli/disc.cpp:40
@@ -61,8 +59,8 @@ msgstr ""
 msgctxt "Audex::Cli|"
 msgid "%1, measured with %n disc(s)"
 msgid_plural "%1, measured with %n disc(s)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1, gemeten met %n schijf"
+msgstr[1] "%1, gemeten met %n schijven"
 
 #: cli/disc.cpp:45
 msgctxt "Audex::Cli|HDCD flag"
@@ -99,7 +97,7 @@ msgstr "Station"
 #: cli/disc.cpp:73 cli/disc.cpp:182
 msgctxt "Audex::Cli|"
 msgid "Read offset"
-msgstr ""
+msgstr "Lees-offset"
 
 #: cli/disc.cpp:74
 msgctxt "Audex::Cli|"
@@ -1248,7 +1246,7 @@ msgstr ""
 #: core/drivefeatures.cpp:616
 msgctxt "Audex::DriveFeatures|"
 msgid "Audio cache"
-msgstr ""
+msgstr "Audio-cache"
 
 #: core/drivefeatures.cpp:617
 msgctxt "Audex::DriveFeatures|"
@@ -1263,7 +1261,7 @@ msgstr ""
 #: core/drivefeatures.cpp:620
 msgctxt "Audex::DriveFeatures|"
 msgid "Read offset"
-msgstr ""
+msgstr "Lees-offset"
 
 #: core/drivefeatures.cpp:623
 msgctxt "Audex::DriveFeatures|"
@@ -2468,7 +2466,7 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "The output format \"%1\" is not available."
-msgstr ""
+msgstr "Het uitvoerformaat \"%1\" is niet beschikbaar."
 
 #: utils/ripjob.cpp:131
 #, qt-format
@@ -2499,7 +2497,7 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot create the output folder %1."
-msgstr ""
+msgstr "Kan uitvoermap %1 niet aanmaken."
 
 #: utils/ripjob.cpp:185
 #, qt-format
@@ -2755,7 +2753,7 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write %1: %2"
-msgstr ""
+msgstr "Kan %1 niet schrijven: %2"
 
 #: utils/ripjob.cpp:585
 #, qt-format

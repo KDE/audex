@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: audex\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:04+0000\n"
-"PO-Revision-Date: 2026-12-11 22:28+0100\n"
+"PO-Revision-Date: 2026-12-12 17:09+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -69,7 +69,8 @@ msgstr ""
 #: dialogs/cddaheaderdatadialog.cpp:69
 #, kde-format
 msgid "Not checked: the HDCD detection is turned off or has not finished yet."
-msgstr "No comprovat: la detecció HDCD està desactivada o encara no ha acabat."
+msgstr ""
+"No comprovat: la detecció de HDCD està desactivada o encara no ha acabat."
 
 #: dialogs/cddaheaderdatadialog.cpp:71 widgets/cddaheaderwidget.cpp:739
 #, kde-format
@@ -77,13 +78,13 @@ msgid ""
 "HDCD encoded disc. The bit-perfect rip preserves all HDCD information; see "
 "the README for decoding with FFmpeg."
 msgstr ""
-"Disc codificat HDCD. L'extracció perfecte de bits conserva tota la "
-"informació HDCD; vegeu el README per a descodificar amb FFmpeg."
+"Disc codificat amb HDCD. L'extracció perfecte de bits conserva tota la "
+"informació de HDCD; vegeu el README per a descodificar amb FFmpeg."
 
 #: dialogs/cddaheaderdatadialog.cpp:73
 #, kde-format
 msgid "No HDCD encoding found on this disc."
-msgstr "No s'ha trobat cap codificació HDCD en aquest disc."
+msgstr "No s'ha trobat cap codificació amb HDCD en aquest disc."
 
 #: dialogs/cddaheaderdatadialog.cpp:84
 #, kde-format
@@ -876,12 +877,12 @@ msgstr "CD+G"
 #: dialogs/extractingprogressdialog.cpp:404
 #, kde-format
 msgid "Differing sectors of the CD+G graphics again"
-msgstr "S'estan canviant els sectors dels gràfics CD+G de nou"
+msgstr "S'estan canviant els sectors dels gràfics de CD+G de nou"
 
 #: dialogs/extractingprogressdialog.cpp:406
 #, kde-format
 msgid "CD+G graphics, pass %1 of 2"
-msgstr "Gràfics CD+G, passada %1 de 2"
+msgstr "Gràfics de CD+G, passada %1 de 2"
 
 #: dialogs/extractingprogressdialog.cpp:461
 #, kde-format
@@ -1603,7 +1604,7 @@ msgstr "Chris Moeller"
 #: main.cpp:53
 #, kde-format
 msgid "FFmpeg's HDCD filter; the HDCD detection is ported from it"
-msgstr "Filtre HDCD de l'FFmpeg; la detecció HDCD s'ha adaptat d'allí"
+msgstr "Filtre HDCD de l'FFmpeg; la detecció de HDCD s'ha adaptat d'allí"
 
 #: main.cpp:56
 #, kde-format
@@ -2997,7 +2998,7 @@ msgid ""
 "CD+G disc: graphics in the sub-channel. Turn on \"Save CD+G graphics as .cdg "
 "files\" in the general settings to keep them."
 msgstr ""
-"Disc CD+G: gràfics en el subcanal. Activeu «Desa els gràfics CD+G com a "
+"Disc CD+G: gràfics en el subcanal. Activeu «Desa els gràfics de CD+G com a "
 "fitxers .cdg» a la configuració general per a mantenir-los."
 
 #: widgets/cddaheaderwidget.cpp:745
@@ -3201,7 +3202,7 @@ msgstr "Sense subcanal Q"
 #: widgets/devicewidget.cpp:193
 #, kde-format
 msgid "No CD+G graphics (raw sub-channel)"
-msgstr "Sense gràfics CD+G (subcanal en brut)"
+msgstr "Sense gràfics de CD+G (subcanal en brut)"
 
 #. i18n: %1 is the date and time of the drive test; the features of the drive follow, one per line
 #: widgets/devicewidget.cpp:196
@@ -3574,9 +3575,9 @@ msgid "Open Tray"
 msgstr "Obre la safata"
 
 #: widgets/discplaceholder.cpp:26
-#, fuzzy, kde-format
+#, kde-format
 msgid "Try Again"
-msgstr "Torna-ho a provar"
+msgstr "Torneu-ho a intentar"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: widgets/flacwidgetUI.ui:33
@@ -3600,61 +3601,61 @@ msgstr "Més alta"
 
 #. i18n: ectx: property (text), widget (QPushButton, pushButton_clearCache)
 #: widgets/generalsettingswidget.cpp:52 widgets/generalsettingswidgetUI.ui:196
-#, fuzzy, kde-format
+#, kde-format
 msgid "Clear Cache"
 msgstr "Neteja la memòria cau"
 
 #. i18n: %1 is the size of the cache, e.g. 2.4 MB
 #: widgets/generalsettingswidget.cpp:52
-#, fuzzy, kde-format
+#, kde-format
 msgid "Clear Cache (%1)"
 msgstr "Neteja la memòria cau (%1)"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_reading)
 #: widgets/generalsettingswidgetUI.ui:21
-#, fuzzy, kde-format
+#, kde-format
 msgid "Reading the CD"
-msgstr "Lectura del CD"
+msgstr "S'està llegint el CD"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_hdcdDetect)
 #: widgets/generalsettingswidgetUI.ui:27
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "<html><head/><body><p>Scan a few seconds of audio for HDCD control "
 "information when a disc is detected and mark HDCD discs in the header.</p></"
 "body></html>"
 msgstr ""
-"<html><head/><body><p>Escaneja uns segons d'àudio per a la informació de "
+"<html><head/><body><p>Escaneja alguns segons d'àudio per a la informació de "
 "control HDCD quan es detecta un disc i marca els discs HDCD a la capçalera.</"
 "p></body></html>"
 
 #. i18n: HDCD (High Definition Compatible Digital): an encoding hidden in the audio of some CDs
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_hdcdDetect)
 #: widgets/generalsettingswidgetUI.ui:30
-#, fuzzy, kde-format
+#, kde-format
 msgid "Detect HDCD encoded discs"
-msgstr "Detecta els discs codificats en HDCD"
+msgstr "Detecta els discs codificats amb HDCD"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cdgDetect)
 #: widgets/generalsettingswidgetUI.ui:37
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "<html><head/><body><p>Read a few seconds of the sub-channel when a disc is "
 "detected and mark discs with CD+G graphics (karaoke) in the header. Skipped "
 "for drives on which the drive test found no raw sub-channel.</p></body></"
 "html>"
 msgstr ""
-"<html><head/><body><p>Llegeix uns segons del subcanal quan es detecta un "
-"disc i marca els discos amb gràfics CD+G (karaoke) a la capçalera. S'ha omès "
+"<html><head/><body><p>Llegeix alguns segons del subcanal quan es detecta un "
+"disc i marca els discos amb gràfics de CD+G (karaoke) a la capçalera. S'omet "
 "per a les unitats en les quals la prova de la unitat no ha trobat cap "
 "subcanal en brut.</p></body></html>"
 
 #. i18n: CD+G: karaoke graphics stored in the sub-channel of a CD
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_cdgDetect)
 #: widgets/generalsettingswidgetUI.ui:40
-#, fuzzy, kde-format
+#, kde-format
 msgid "Detect CD+G graphics"
-msgstr "Detecta els gràfics CD+G"
+msgstr "Detecta els gràfics de CD+G"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_metadata)
 #: widgets/generalsettingswidgetUI.ui:50
@@ -3664,26 +3665,26 @@ msgstr "Metadades"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cddbLookupAuto)
 #: widgets/generalsettingswidgetUI.ui:56
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "<html><head/><body><p>Look up artist, album and track titles when a disc is "
 "read: inserted, in the drive when Audex starts, or after switching the "
 "drive. Metadata that was cleared is not looked up again.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Cerca els títols d'artista, àlbum i pista quan es "
+"<html><head/><body><p>Cerca l'artista, l'àlbum i els títols de pista quan es "
 "llegeix un disc: inserit, a la unitat quan s'inicia Audex, o després de "
 "canviar la unitat. Les metadades que s'han netejat no es tornen a cercar.</"
 "p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_cddbLookupAuto)
 #: widgets/generalsettingswidgetUI.ui:59
-#, fuzzy, kde-format
+#, kde-format
 msgid "Fetch metadata automatically"
 msgstr "Recupera les metadades automàticament"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_metadataProvider)
 #: widgets/generalsettingswidgetUI.ui:68
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "<html><head/><body><p>The source Audex asks when a disc is looked up. CD-"
 "Text comes from the disc itself and needs no network. gnudb carries on the "
@@ -3691,11 +3692,11 @@ msgid ""
 "entries are less consistent than MusicBrainz and it requires a contact "
 "address.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>La font Audex pregunta quan es mira un disc. El CD-"
-"Text prové del propi disc i no necessita xarxa. El gnudb segueix a la base "
-"de dades freedb: coneix molts reproductors de mostres antics i llançaments "
-"regionals, però les seves entrades són menys consistents que el MusicBrainz "
-"i requereix una adreça de contacte.</p></body></html>"
+"<html><head/><body><p>L'origen al qual l'Audex pregunta quan cerca un disc. "
+"El CD-Text prové del propi disc i no necessita xarxa. El «gnudb» segueix la "
+"base de dades «freedb»: coneix molts mostrejadors antics i llançaments "
+"regionals, però les seves entrades són menys coherents que el MusicBrainz i "
+"requereix una adreça de contacte.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_metadataProvider)
 #: widgets/generalsettingswidgetUI.ui:71
@@ -3711,15 +3712,15 @@ msgstr "Adreça electrònica per al gnudb:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_gnudbEmail)
 #: widgets/generalsettingswidgetUI.ui:124
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "<html><head/><body><p>gnudb requires a contact address for queries and "
 "blocks requests without one. The address is only sent to gnudb when fetching "
 "data.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>gnudb requereix una adreça de contacte per a consultes "
-"i blocs de sol·licituds sense un. L'adreça només s'envia a gnudb quan "
-"s'obtenen dades.</p></body></html>"
+"<html><head/><body><p>El «gnudb» requereix una adreça de contacte per a "
+"consultes i bloqueja les sol·licituds sense un. L'adreça només s'envia a "
+"«gnudb» quan s'obtenen dades.</p></body></html>"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_gnudbEmail)
 #: widgets/generalsettingswidgetUI.ui:127
@@ -3747,7 +3748,7 @@ msgstr "Mantén les metadades a la memòria cau"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:148
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "<html><head/><body><p>How long a cache entry is kept. Older entries are "
 "renewed. Besides, the oldest entries go once the cache grows beyond 200 MiB."
@@ -3806,37 +3807,37 @@ msgstr "Caràtula"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_coverLookupAuto)
 #: widgets/generalsettingswidgetUI.ui:214
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "<html><head/><body><p>Also fetch the cover when the metadata is looked up "
 "automatically. After a manual lookup the cover is always fetched.</p></"
 "body></html>"
 msgstr ""
-"<html><head/><body><p>També recupera la caràtula quan es cerquen les "
+"<html><head/><body><p>També recupera la caràtula quan se cerquen les "
 "metadades automàticament. Després d'una cerca manual, la caràtula sempre es "
 "recupera.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_coverLookupAuto)
 #: widgets/generalsettingswidgetUI.ui:217
-#, fuzzy, kde-format
+#, kde-format
 msgid "Fetch the cover with the automatic lookup"
 msgstr "Recupera la caràtula amb la cerca automàtica"
 
 #. i18n: ectx: property (text), widget (QLabel, label_coverSize)
 #: widgets/generalsettingswidgetUI.ui:226
-#, fuzzy, kde-format
+#, kde-format
 msgid "Size:"
 msgstr "Mida:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:236
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "<html><head/><body><p>The Cover Art Archive offers every cover in these "
 "sizes. Originals are often scans of several megabytes.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>The Cover Art Archive ofereix totes les cobertes "
-"d'aquestes mides. Els originals són sovint escàners de diversos megabytes.</"
+"<html><head/><body><p>El Cover Art Archive ofereix totes les caràtules "
+"d'aquestes mides. Els originals sovint són escanejos de diversos megabytes.</"
 "p></body></html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
@@ -3865,31 +3866,31 @@ msgstr "Mida original"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_coverReleaseGroupFallback)
 #: widgets/generalsettingswidgetUI.ui:278
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "<html><head/><body><p>Many releases, for example other pressings or re-"
 "issues, have no cover of their own at MusicBrainz. Then the cover chosen for "
 "all releases of the album is used.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Molts llançaments, per exemple altres edicions o "
+"<html><head/><body><p>Molts llançaments, per exemple altres premsades o "
 "reedicions, no tenen cap caràtula pròpia a MusicBrainz. Després s'utilitza "
 "la caràtula escollida per a tots els llançaments de l'àlbum.</p></body></"
 "html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_coverReleaseGroupFallback)
 #: widgets/generalsettingswidgetUI.ui:281
-#, fuzzy, kde-format
+#, kde-format
 msgid "Use the release group's cover if the release has none"
-msgstr "Usa la caràtula del grup de llançament si la versió no en té"
+msgstr "Usa la caràtula de llançament del grup si la versió no en té"
 
 #. i18n: ectx: property (text), widget (QLabel, label_coverSource)
 #: widgets/generalsettingswidgetUI.ui:288
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "Covers come from the <a href=\"https://coverartarchive.org/\">Cover Art "
 "Archive</a> and are fetched for albums found at MusicBrainz."
 msgstr ""
-"Les gravacions provenen del <a href=\"https://coverartarchive.org/\">Cover "
+"Les caràtules provenen del <a href=\"https://coverartarchive.org/\">Cover "
 "Art Archive</a> i es recullen per als àlbums trobats a MusicBrainz."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_ripping)
@@ -3900,7 +3901,7 @@ msgstr "Extracció i verificació"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_detectGaps)
 #: widgets/generalsettingswidgetUI.ui:313
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "<html><head/><body><p>Before ripping, the Q sub-channel is read to find "
 "pregaps (INDEX 00) and further indexes. They go into the cue sheet and the "
@@ -3909,9 +3910,9 @@ msgid ""
 msgstr ""
 "<html><head/><body><p>Abans de l'extracció, es llegeix el subcanal Q per "
 "trobar «pregaps» (ÍNDEX 00) i índexs addicionals. Van al full de cue i al "
-"registre de rip. Pren uns segons per pista. Es deixa fora per a les unitats "
-"en què la prova de la unitat no ha trobat cap subcanal Q usable.</p></body></"
-"html>"
+"registre d'extracció. Triga alguns segons per pista. Es deixa fora en les "
+"unitats en què la prova de la unitat no ha trobat cap subcanal Q usable.</"
+"p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_detectGaps)
 #: widgets/generalsettingswidgetUI.ui:316
@@ -3921,7 +3922,7 @@ msgstr "Llegeix els «pregaps» i els índexs del subcanal Q"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_readIsrcMcn)
 #: widgets/generalsettingswidgetUI.ui:341
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "<html><head/><body><p>Read the per-track ISRCs and the media catalog number. "
 "Needed only for tags and cue sheets; reading takes a few extra seconds per "
@@ -3929,25 +3930,25 @@ msgid ""
 msgstr ""
 "<html><head/><body><p>Llegeix els ISRC per pista i el número de catàleg "
 "multimèdia. Només es necessita per a les etiquetes i els fulls cue; la "
-"lectura triga uns segons addicionals per pista.</p></body></html>"
+"lectura triga alguns segons addicionals per pista.</p></body></html>"
 
 #. i18n: ISRC: International Standard Recording Code; media catalog number: the barcode of the disc
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_readIsrcMcn)
 #: widgets/generalsettingswidgetUI.ui:344
-#, fuzzy, kde-format
+#, kde-format
 msgid "Read ISRCs and the media catalog number"
-msgstr "Llegeix ISRCs i el número de catàleg multimèdia"
+msgstr "Llegeix els ISRC i el número de catàleg multimèdia"
 
 #. i18n: pregap: CD term for the part before index 1 of a track, often silence
 #. i18n: ectx: property (text), widget (QLabel, label_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:371
-#, fuzzy, kde-format
+#, kde-format
 msgid "Pregaps in track files:"
-msgstr "Preintervals en els fitxers de seguiment:"
+msgstr "«Pregaps» en els fitxers de pista:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:381
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "<html><head/><body><p>Where the pregap (INDEX 00) of a track goes when every "
 "track gets a file of its own. At the end of the previous track is how most "
@@ -3956,28 +3957,29 @@ msgid ""
 "database check the tracks as the TOC defines them either way. Images always "
 "contain the whole disc.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>On el pregap (INDEX 00) d'una pista va quan cada pista "
-"obté un fitxer propi. Al final de la pista anterior és com ho fan la majoria "
-"dels rippers; amb la seva pròpia pista, un fitxer comença amb la pausa (o la "
-"introducció parlada, els aplaudiments) abans de la seva música. AccurateRip "
-"i la base de dades CUETools revisen les pistes com el TOC les defineix de "
-"qualsevol manera. Les imatges sempre contenen tot el disc.</p></body></html>"
+"<html><head/><body><p>On va el «pregap» (INDEX 00) d'una pista quan cada "
+"pista té un fitxer propi. Al final de la pista anterior és com ho fan la "
+"majoria dels extractors; amb la seva pròpia pista, un fitxer comença amb la "
+"pausa (o la introducció parlada, els aplaudiments) abans de la seva música. "
+"Les bases de dades AccurateRip i CUETools comproven les pistes com el TOC "
+"les defineix igualment. Les imatges sempre contenen tot el disc.</p></body></"
+"html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:385
-#, fuzzy, kde-format
+#, kde-format
 msgid "At the end of the previous track"
 msgstr "Al final de la pista anterior"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:390
-#, fuzzy, kde-format
+#, kde-format
 msgid "At the start of their own track"
 msgstr "Al començament de la seva pròpia pista"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cdgRead)
 #: widgets/generalsettingswidgetUI.ui:413
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "<html><head/><body><p>For discs on which &quot;Detect CD+G graphics&quot; "
 "found graphics: after the audio, read the sub-channel twice and save the CD"
@@ -3985,103 +3987,103 @@ msgid ""
 "image. Players such as VLC, mpv or karaoke software show them with the audio "
 "file of the same name.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Per als discs en els quals s'han trobat gràfics: "
-"després de l'àudio, llegiu el subcanal dues vegades i deseu els gràfics CD+G "
-"al costat dels fitxers d'àudio, un fitxer .cdg per pista o un per a una "
-"imatge. Jugadors com VLC, mpv o karaoke els mostren amb el fitxer d'àudio "
-"del mateix nom.</p></body></html>"
+"<html><head/><body><p>Per als discs en els quals «Detecta els gràfics de CD"
+"+G» ha trobat gràfics: després de l'àudio, llegeix el subcanal dues vegades "
+"i desa els gràfics de CD+G al costat dels fitxers d'àudio, un fitxer .cdg "
+"per pista o un per a una imatge. Els reproductors com el VLC, mpv o karaoke "
+"els mostren amb el fitxer d'àudio del mateix nom.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_cdgRead)
 #: widgets/generalsettingswidgetUI.ui:416
-#, fuzzy, kde-format
+#, kde-format
 msgid "Save CD+G graphics as .cdg files"
-msgstr "Desa els gràfics CD+G com a fitxers .cdg"
+msgstr "Desa els gràfics de CD+G com a fitxers .cdg"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_accurateRipVerify)
 #: widgets/generalsettingswidgetUI.ui:423
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "<html><head/><body><p>Compares the ripped tracks with the AccurateRip "
 "database (accuraterip.com) and writes the result to the rip log. In secure "
 "mode, a track the database confirms after the first read is not read a "
 "second time.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Compara les pistes esquitxades amb la base de dades "
+"<html><head/><body><p>Compara les pistes extretes amb la base de dades "
 "AccurateRip (accuraterip.com) i escriu el resultat al registre d'extracció. "
-"En mode segur, una pista que la base de dades confirma després que la "
-"primera lectura no es llegeixi per segona vegada.</p></body></html>"
+"En el mode segur, una pista que la base de dades confirma després de la "
+"primera lectura no es llegeix per segona vegada.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_accurateRipVerify)
 #: widgets/generalsettingswidgetUI.ui:426
-#, fuzzy, kde-format
+#, kde-format
 msgid "Verify ripped tracks with AccurateRip"
-msgstr "Verifica les pistes esquitxades amb AccurateRip"
+msgstr "Verifica les pistes extretes amb AccurateRip"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_ctdbVerify)
 #: widgets/generalsettingswidgetUI.ui:433
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "<html><head/><body><p>Compares the ripped tracks with the CUETools database "
 "(db.cuetools.net), which also knows discs that are missing in AccurateRip, "
 "and writes the result to the rip log. In secure mode, a track the database "
 "confirms after the first read is not read a second time.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Compara les pistes esquitxades amb la base de dades "
-"CUETools (db.cuetools.net), que també coneix els discs que falten a "
-"AccurateRip, i escriu el resultat al registre d'extracció. En mode segur, "
-"una pista que la base de dades confirma després que la primera lectura no es "
-"llegeixi per segona vegada.</p></body></html>"
+"<html><head/><body><p>Compara les pistes extretes amb la base de dades "
+"CUETools (db.cuetools.net), que també coneix discs que falten a AccurateRip, "
+"i escriu el resultat al registre d'extracció. En mode segur, una pista que "
+"la base de dades confirma després de la primera lectura no es llegeix per "
+"segona vegada.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ctdbVerify)
 #: widgets/generalsettingswidgetUI.ui:436
-#, fuzzy, kde-format
+#, kde-format
 msgid "Verify ripped tracks with the CUETools database"
-msgstr "Verifica les pistes esquitxades amb la base de dades CUETools"
+msgstr "Verifica les pistes extretes amb la base de dades CUETools"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_tagging)
 #: widgets/generalsettingswidgetUI.ui:446
-#, fuzzy, kde-format
+#, kde-format
 msgid "Tagging"
-msgstr "Etiqueta"
+msgstr "Etiquetatge"
 
 #. i18n: ectx: property (text), widget (QLabel, label_preEmphasisTag)
 #: widgets/generalsettingswidgetUI.ui:452
-#, fuzzy, kde-format
+#, kde-format
 msgid "Tag for tracks with pre-emphasis:"
-msgstr "Etiqueta per a les pistes amb pre-èmfasi:"
+msgstr "Etiqueta per a les pistes amb preèmfasi:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_preEmphasisTag)
 #: widgets/generalsettingswidgetUI.ui:462
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "<html><head/><body><p>Name of the tag (value &quot;1&quot;) written into "
 "tracks that the disc flags with pre-emphasis, so that players or later "
 "processing can de-emphasize them. An image gets it only if all tracks are "
 "flagged. Leave empty to write no tag.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Nom de l'etiqueta (valor quot;1quot;) escrit en pistes "
-"que el disc marca amb preèmfasi, de manera que els reproductors o el "
-"processament posterior els poden destapar. Una imatge només l'obté si totes "
-"les pistes estan assenyalades. Deixeu-ho buit per a escriure cap etiqueta.</"
+"<html><head/><body><p>Nom de l'etiqueta (valor «1») escrit en pistes que el "
+"disc marca amb preèmfasi, de manera que els reproductors o el processament "
+"posterior els poden reduir l'èmfasi. Una imatge només l'obté si totes les "
+"pistes estan assenyalades. Deixeu-ho buit per a no escriure cap etiqueta.</"
 "p></body></html>"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_preEmphasisTag)
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_hdcdTag)
 #: widgets/generalsettingswidgetUI.ui:465
 #: widgets/generalsettingswidgetUI.ui:485
-#, fuzzy, kde-format
+#, kde-format
 msgid "No tag"
 msgstr "Sense etiqueta"
 
 #. i18n: ectx: property (text), widget (QLabel, label_hdcdTag)
 #: widgets/generalsettingswidgetUI.ui:472
-#, fuzzy, kde-format
+#, kde-format
 msgid "Tag for HDCD encoded tracks:"
-msgstr "Etiqueta per a les pistes codificades en HDCD:"
+msgstr "Etiqueta per a les pistes codificades amb HDCD:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_hdcdTag)
 #: widgets/generalsettingswidgetUI.ui:482
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "<html><head/><body><p>Name of the tag (value &quot;1&quot;) written into "
 "tracks that carry HDCD control information, so that they can be found and "
@@ -4090,49 +4092,50 @@ msgid ""
 "encoded. Needs &quot;Detect HDCD encoded discs&quot;. Leave empty to write "
 "no tag.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Nom de l'etiqueta (valor quot;1quot;) escrit en pistes "
-"que porten informació de control HDCD, de manera que es poden trobar i "
-"descodificar més tard (l'àudio es desa com està en el disc). Audex comprova "
-"cada pista mentre s'està esquinçant; una imatge obté l'etiqueta si una de "
-"les seves pistes està codificada en HDCD. Necessita quot;Detect HDCD encoded "
-"discsquot;. Deixeu-ho buit per a escriure cap etiqueta.</p></body></html>"
+"<html><head/><body><p>Nom de l'etiqueta (valor «1») escrit en pistes que "
+"porten informació de control HDCD, de manera que es poden trobar i "
+"descodificar més tard (l'àudio es desa com està en el disc). L'Audex "
+"comprova cada pista mentre s'està extraient; una imatge obté l'etiqueta si "
+"una de les seves pistes està codificada amb HDCD. Necessita «Detecta els "
+"discs codificats amb HDCD». Deixeu-ho buit per a no escriure cap etiqueta.</"
+"p></body></html>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_embedCoverScale)
 #: widgets/generalsettingswidgetUI.ui:492
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "<html><head/><body><p>Larger covers are scaled down before they are embedded "
 "into the music files. Many players and car radios cannot show large covers, "
 "and every file carries its own copy. The cover file of a profile is not "
 "affected.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Les caràtules més grans s'escalen abans que estiguin "
-"incrustades als fitxers de música. Molts reproductors i ràdios d'automòbils "
-"no poden mostrar grans caràtules, i cada arxiu porta la seva pròpia còpia. "
+"<html><head/><body><p>Les caràtules més grans s'escalen abans que "
+"s'incrustin als fitxers de música. Molts reproductors i ràdios d'automòbils "
+"no poden mostrar caràtules grans, i cada fitxer porta la seva pròpia còpia. "
 "El fitxer de caràtula d'un perfil no es veu afectat.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_embedCoverScale)
 #: widgets/generalsettingswidgetUI.ui:495
-#, fuzzy, kde-format
+#, kde-format
 msgid "Scale embedded covers down to at most:"
-msgstr "Escala les caràtules incrustades com a màxim:"
+msgstr "Redueix les caràtules incrustades com a màxim:"
 
 #. i18n: unit after the number of a spin box; keep the leading space if your language puts one there
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_embedCoverMaxSize)
 #: widgets/generalsettingswidgetUI.ui:504
-#, fuzzy, kde-format
+#, kde-format
 msgid " px"
-msgstr "px"
+msgstr " px"
 
 #. i18n: ectx: property (text), widget (QLabel, label_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:535
-#, fuzzy, kde-format
+#, kde-format
 msgid "Format of embedded covers:"
 msgstr "Format de les caràtules incrustades:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:547
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "<html><head/><body><p>JPEG keeps photos small, PNG is lossless but much "
 "larger for photos. &quot;Keep JPEG or PNG&quot; leaves a cover in the format "
@@ -4140,44 +4143,44 @@ msgid ""
 "body></html>"
 msgstr ""
 "<html><head/><body><p>JPEG manté les fotos petites, PNG no té pèrdua però és "
-"molt més gran per a les fotos. quot;Keep JPEG o PNGquot; deixa una caràtula "
-"en el format que té; altres formats es converteixen en JPEG, o PNG si són "
+"molt més gran per a les fotos. «Mantén JPEG o PNG» deixa una caràtula en el "
+"format que té; altres formats es converteixen a JPEG, o PNG si són "
 "transparents.</p></body></html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:551
-#, fuzzy, kde-format
+#, kde-format
 msgid "Keep JPEG or PNG"
 msgstr "Mantén JPEG o PNG"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:556
-#, fuzzy, kde-format
+#, kde-format
 msgid "JPEG"
 msgstr "JPEG"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:561
-#, fuzzy, kde-format
+#, kde-format
 msgid "PNG"
 msgstr "PNG"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_after)
 #: widgets/generalsettingswidgetUI.ui:587
-#, fuzzy, kde-format
+#, kde-format
 msgid "After ripping"
 msgstr "Després de l'extracció"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_overwriteExistingFiles)
 #: widgets/generalsettingswidgetUI.ui:593
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "<html><head/><body><p>Replace existing files without asking. Off: Audex "
 "lists the files and asks before the rip starts.</p></body></html>"
 msgstr ""
 "<html><head/><body><p>Substitueix els fitxers existents sense preguntar. "
-"Off: Audex llista els fitxers i pregunta abans d'iniciar l'extracció.</p></"
-"body></html>"
+"Inactiu: l'Audex llista els fitxers i pregunta abans d'iniciar l'extracció.</"
+"p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_overwriteExistingFiles)
 #: widgets/generalsettingswidgetUI.ui:596
@@ -4276,13 +4279,13 @@ msgstr "Insana (320 kbit/s)"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_cbr)
 #: widgets/lamewidgetUI.ui:144
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "Every frame gets the same bitrate. Otherwise the bitrate varies around the "
 "target (ABR)."
 msgstr ""
 "Cada fotograma té la mateixa taxa de bits. En cas contrari, la taxa de bits "
-"varia al voltant de l'objectiu (ABR)."
+"varia propera a l'objectiu (ABR)."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_cbr)
 #: widgets/lamewidgetUI.ui:147

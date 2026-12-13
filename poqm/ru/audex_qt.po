@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: audex_qt\n"
-"PO-Revision-Date: 2026-12-10 07:59+0200\n"
+"PO-Revision-Date: 2026-12-12 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -16,15 +16,13 @@ msgstr ""
 
 #. %1 is a read offset with its sign, e.g. +6 or -1164
 #: cli/common.cpp:68
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cli|"
-#| msgid "%1 samples"
+#, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 sample(s)"
 msgid_plural "%1 sample(s)"
-msgstr[0] "%1 сэмпл."
-msgstr[1] "%1 сэмпл."
-msgstr[2] "%1 сэмпл."
+msgstr[0] "%1 сэмпл"
+msgstr[1] "%1 сэмпла"
+msgstr[2] "%1 сэмплов"
 
 #: cli/common.cpp:110
 msgctxt "Audex::Cli|"
@@ -59,16 +57,13 @@ msgstr "нет (измерьте его командой «audex-cli offset»)"
 
 #. %1 is the read offset with its unit, e.g. "+6 samples"
 #: cli/disc.cpp:40
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cli|"
-#| msgid "%1 samples, measured with %n disc(s)"
-#| msgid_plural "%1 samples, measured with %n disc(s)"
+#, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1, measured with %n disc(s)"
 msgid_plural "%1, measured with %n disc(s)"
-msgstr[0] "%1 сэмпл., измерено по %n диску"
-msgstr[1] "%1 сэмпл., измерено по %n дискам"
-msgstr[2] "%1 сэмпл., измерено по %n дискам"
+msgstr[0] "%1, измерено по %n диску"
+msgstr[1] "%1, измерено по %n дискам"
+msgstr[2] "%1, измерено по %n дискам"
 
 #: cli/disc.cpp:45
 msgctxt "Audex::Cli|HDCD flag"
@@ -139,14 +134,14 @@ msgstr "Идентификаторы диска"
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "CDDB %1, MusicBrainz %2"
-msgstr ""
+msgstr "CDDB %1, MusicBrainz %2"
 
 #. %1 is the artist, %2 the album, as the CD-Text gives them
 #: cli/disc.cpp:82
 #, qt-format
 msgctxt "Audex::Cli|artist / album"
 msgid "%1 / %2"
-msgstr ""
+msgstr "%1 / %2"
 
 #: cli/disc.cpp:84
 msgctxt "Audex::Cli|CD-Text"
@@ -289,34 +284,26 @@ msgstr "этой модели нет в списке AccurateRip"
 
 #. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
 #: cli/disc.cpp:197
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cli|"
-#| msgid "%1 samples for \"%2\" (agrees)"
+#, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\" (agrees)"
-msgstr "%1 сэмпл. для «%2» (совпадает)"
+msgstr "%1 для «%2» (совпадает)"
 
 #. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
 #: cli/disc.cpp:199
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cli|"
-#| msgid "%1 samples for \"%2\" (differs)"
+#, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\" (differs)"
-msgstr "%1 сэмпл. для «%2» (отличается)"
+msgstr "%1 для «%2» (отличается)"
 
 #. %1 is the read offset with its unit, e.g. "+6 samples"
 #: cli/disc.cpp:203
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cli|"
-#| msgid ""
-#| "AccurateRip lists %1 samples for this model. Measure again with another "
-#| "disc."
+#, qt-format
 msgctxt "Audex::Cli|"
 msgid "AccurateRip lists %1 for this model. Measure again with another disc."
 msgstr ""
-"По данным AccurateRip, смещение для этой модели — %1 сэмпл. Повторите "
-"измерение на другом диске."
+"По данным AccurateRip, смещение для этой модели — %1. Повторите измерение на "
+"другом диске."
 
 #: cli/disc.cpp:207
 msgctxt "Audex::Cli|"
@@ -340,16 +327,13 @@ msgstr "Сохранено"
 
 #. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
 #: cli/disc.cpp:226
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cli|"
-#| msgid "%1 samples for \"%2\", measured with %n disc(s)"
-#| msgid_plural "%1 samples for \"%2\", measured with %n disc(s)"
+#, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\", measured with %n disc(s)"
 msgid_plural "%1 for \"%2\", measured with %n disc(s)"
-msgstr[0] "%1 сэмпл. для «%2», измерено по %n диску"
-msgstr[1] "%1 сэмпл. для «%2», измерено по %n дискам"
-msgstr[2] "%1 сэмпл. для «%2», измерено по %n дискам"
+msgstr[0] "%1 для «%2», измерено по %n диску"
+msgstr[1] "%1 для «%2», измерено по %n дискам"
+msgstr[2] "%1 для «%2», измерено по %n дискам"
 
 #: cli/disc.cpp:227
 #, qt-format
@@ -359,16 +343,7 @@ msgstr "в %1"
 
 #. %1 is the read offset saved before, with its unit, e.g. "+6 samples"
 #: cli/disc.cpp:230
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cli|"
-#| msgid ""
-#| "Before, %1 samples were saved (measured with %n disc(s)). A disc whose "
-#| "database entries come from another pressing gives a different result; "
-#| "measure again with another disc."
-#| msgid_plural ""
-#| "Before, %1 samples were saved (measured with %n disc(s)). A disc whose "
-#| "database entries come from another pressing gives a different result; "
-#| "measure again with another disc."
+#, qt-format
 msgctxt "Audex::Cli|"
 msgid ""
 "Before, %1 were saved (measured with %n disc(s)). A disc whose database "
@@ -379,17 +354,17 @@ msgid_plural ""
 "entries come from another pressing gives a different result; measure again "
 "with another disc."
 msgstr[0] ""
-"Ранее было сохранено смещение %1 сэмпл. (измерено по %n диску). Диск, записи "
+"Ранее было сохранено смещение %1 (измерено по %n диску). Диск, записи "
 "которого в базе данных относятся к другому тиражу, даёт другой результат; "
 "повторите измерение на другом диске."
 msgstr[1] ""
-"Ранее было сохранено смещение %1 сэмпл. (измерено по %n дискам). Диск, "
-"записи которого в базе данных относятся к другому тиражу, даёт другой "
-"результат; повторите измерение на другом диске."
+"Ранее было сохранено смещение %1 (измерено по %n дискам). Диск, записи "
+"которого в базе данных относятся к другому тиражу, даёт другой результат; "
+"повторите измерение на другом диске."
 msgstr[2] ""
-"Ранее было сохранено смещение %1 сэмпл. (измерено по %n дискам). Диск, "
-"записи которого в базе данных относятся к другому тиражу, даёт другой "
-"результат; повторите измерение на другом диске."
+"Ранее было сохранено смещение %1 (измерено по %n дискам). Диск, записи "
+"которого в базе данных относятся к другому тиражу, даёт другой результат; "
+"повторите измерение на другом диске."
 
 #: cli/disc.cpp:237
 msgctxt "Audex::Cli|"
@@ -659,12 +634,10 @@ msgstr "Для --offset требуется число сэмплов, напри
 
 #. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
 #: cli/rip.cpp:189
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cli|"
-#| msgid "Read offset %1 samples, saved for \"%2\"."
+#, qt-format
 msgctxt "Audex::Cli|"
 msgid "Read offset %1, saved for \"%2\"."
-msgstr "Смещение чтения %1 сэмпл., сохранено для «%2»."
+msgstr "Смещение чтения %1 сохранено для «%2»."
 
 #: cli/rip.cpp:194
 msgctxt "Audex::Cli|"
@@ -1082,22 +1055,16 @@ msgstr "LBA %1: оба чтения дают одинаковые сэмплы"
 
 #. %1 is a sector address, %2 a number of samples, possibly negative
 #: core/drivefeatures.cpp:313
-#, fuzzy, qt-format
-#| msgctxt "Audex::DriveFeatures|"
-#| msgid "LBA %1: the second read is shifted by %2 samples"
+#, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: the second read is shifted by %2 sample(s)"
 msgid_plural "LBA %1: the second read is shifted by %2 sample(s)"
-msgstr[0] "LBA %1: второе чтение сдвинуто на %2 сэмпл."
-msgstr[1] "LBA %1: второе чтение сдвинуто на %2 сэмпл."
-msgstr[2] "LBA %1: второе чтение сдвинуто на %2 сэмпл."
+msgstr[0] "LBA %1: второе чтение сдвинуто на %2 сэмпл"
+msgstr[1] "LBA %1: второе чтение сдвинуто на %2 сэмпла"
+msgstr[2] "LBA %1: второе чтение сдвинуто на %2 сэмплов"
 
 #: core/drivefeatures.cpp:319
-#, fuzzy, qt-format
-#| msgctxt "Audex::DriveFeatures|"
-#| msgid ""
-#| "no: reads are up to %1 samples off after a seek; Audex cannot compensate "
-#| "for this, rips with this drive are not reliable"
+#, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid ""
 "no: reads are up to %n sample(s) off after a seek; Audex cannot compensate "
@@ -1106,13 +1073,13 @@ msgid_plural ""
 "no: reads are up to %n sample(s) off after a seek; Audex cannot compensate "
 "for this, rips with this drive are not reliable"
 msgstr[0] ""
-"нет: после позиционирования чтение смещается до %1 сэмпл.; Audex не может "
+"нет: после позиционирования чтение смещается до %n сэмпла; Audex не может "
 "это компенсировать, копии с этим приводом ненадёжны"
 msgstr[1] ""
-"нет: после позиционирования чтение смещается до %1 сэмпл.; Audex не может "
+"нет: после позиционирования чтение смещается до %n сэмплов; Audex не может "
 "это компенсировать, копии с этим приводом ненадёжны"
 msgstr[2] ""
-"нет: после позиционирования чтение смещается до %1 сэмпл.; Audex не может "
+"нет: после позиционирования чтение смещается до %n сэмплов; Audex не может "
 "это компенсировать, копии с этим приводом ненадёжны"
 
 #: core/drivefeatures.cpp:324
@@ -1812,7 +1779,7 @@ msgstr "Некорректный ответ MusicBrainz: %1"
 #, qt-format
 msgctxt "Audex::CDInfoModel|track length"
 msgid "%1:%2"
-msgstr ""
+msgstr "%1:%2"
 
 #: models/cdinfomodel.cpp:115
 msgctxt "Audex::CDInfoModel|"
@@ -2720,13 +2687,7 @@ msgid "Cannot open the drive: %1"
 msgstr "Не удалось открыть привод: %1"
 
 #: utils/ripjob.cpp:197
-#, fuzzy, qt-format
-#| msgctxt "Audex::RipJob|"
-#| msgid ""
-#| "This drive does not read accurately: the drive test measured reads up to "
-#| "%1 samples off after a seek (no \"accurate stream\"). Audex cannot "
-#| "compensate for this: secure mode reports almost every sector as "
-#| "suspicious, fast mode delivers shifted audio."
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
 "This drive does not read accurately: the drive test measured reads up to %n "
@@ -2740,17 +2701,17 @@ msgid_plural ""
 "delivers shifted audio."
 msgstr[0] ""
 "Этот привод читает неточно: тест привода показал смещение чтения после "
-"позиционирования до %1 сэмплов (нет «точного потока»). Audex не может это "
+"позиционирования до %n сэмпла (нет «точного потока»). Audex не может это "
 "компенсировать: в надёжном режиме почти каждый сектор будет помечен как "
 "подозрительный, в быстром режиме звук окажется сдвинутым."
 msgstr[1] ""
 "Этот привод читает неточно: тест привода показал смещение чтения после "
-"позиционирования до %1 сэмплов (нет «точного потока»). Audex не может это "
+"позиционирования до %n сэмплов (нет «точного потока»). Audex не может это "
 "компенсировать: в надёжном режиме почти каждый сектор будет помечен как "
 "подозрительный, в быстром режиме звук окажется сдвинутым."
 msgstr[2] ""
 "Этот привод читает неточно: тест привода показал смещение чтения после "
-"позиционирования до %1 сэмплов (нет «точного потока»). Audex не может это "
+"позиционирования до %n сэмплов (нет «точного потока»). Audex не может это "
 "компенсировать: в надёжном режиме почти каждый сектор будет помечен как "
 "подозрительный, в быстром режиме звук окажется сдвинутым."
 
@@ -2831,11 +2792,7 @@ msgstr "Диск не найден в базе данных AccurateRip."
 
 #. %1 is a number of samples, possibly negative
 #: utils/ripjob.cpp:328
-#, fuzzy, qt-format
-#| msgctxt "Audex::RipJob|"
-#| msgid ""
-#| "The AccurateRip database knows another pressing of this disc (offset %1 "
-#| "samples); it is checked as well."
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
 "The AccurateRip database knows another pressing of this disc (offset %1 "
@@ -2844,11 +2801,11 @@ msgid_plural ""
 "The AccurateRip database knows another pressing of this disc (offset %1 "
 "sample(s)); it is checked as well."
 msgstr[0] ""
-"В базе данных AccurateRip есть другой тираж этого диска (смещение %1 "
-"сэмплов); проверка выполняется и по нему."
+"В базе данных AccurateRip есть другой тираж этого диска (смещение %1 сэмпл); "
+"проверка выполняется и по нему."
 msgstr[1] ""
 "В базе данных AccurateRip есть другой тираж этого диска (смещение %1 "
-"сэмплов); проверка выполняется и по нему."
+"сэмпла); проверка выполняется и по нему."
 msgstr[2] ""
 "В базе данных AccurateRip есть другой тираж этого диска (смещение %1 "
 "сэмплов); проверка выполняется и по нему."
