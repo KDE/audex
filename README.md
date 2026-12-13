@@ -1,6 +1,6 @@
 # Audex
 
-Audex is an audio CD ripper for Linux built with Qt 6 and KDE Frameworks 6. It features a direct Linux SG_IO/MMC extraction engine, AccurateRip and CUETools database (CTDB) verification and automatic image repair.
+Audex is an audio CD ripper featuring a dedicated secure extraction engine, AccurateRip and CUETools Database (CTDB) verification, and automatic image repair.
 
 | ![Audex main window with a loaded disc: metadata, track list and output profile](screenshots/main-window.png) | ![Time-lapse of a secure rip: reading, verification against AccurateRip and CTDB, encoding and the rip log](screenshots/rip-timelapse.gif) |
 |:---:|:---:|
@@ -100,6 +100,7 @@ sudo cmake --install build
 ```
 
 To uninstall:
+
 ```sh
 sudo xargs rm < build/install_manifest.txt
 ```
