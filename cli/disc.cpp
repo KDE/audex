@@ -229,7 +229,7 @@ int offset(const QStringList &arguments)
         if (before && before->offset != detection.offset)
             //: %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit, saved before; %n counts the discs
             warnings << Tr::tr(
-                            "Before, %1 were saved (measured with %n disc(s)). A disc whose database entries come from another "
+                            "Before, the saved offset was %1 (measured with %n disc(s)). A disc whose database entries come from another "
                             "pressing gives a different result; measure again with another disc.",
                             nullptr,
                             int(before->discs.size()))
