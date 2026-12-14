@@ -64,7 +64,8 @@ QString signedNumber(int v)
 QString samplesText(int offset)
 {
     // the plural follows the amount; the text keeps the sign
-    //: %1 is a read offset with its sign, e.g. +6 or -1164
+    //: %1 is a read offset with its sign, e.g. +6 or -1164; %n is its absolute value.
+    //: The result is put in for %1 in other strings, e.g. "%1, measured with %n disc(s)"
     return Tr::tr("%1 sample(s)", nullptr, std::abs(offset)).arg(signedNumber(offset));
 }
 

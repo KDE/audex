@@ -36,7 +36,7 @@ QString savedOffsetText(const QString &model)
     const std::optional<OffsetStore::Entry> saved = OffsetStore::load().find(model);
     if (!saved)
         return Tr::tr("none (measure it with \"audex-cli offset\")");
-    //: %1 is the read offset with its unit, e.g. "+6 samples"
+    //: %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %n counts the discs
     return Tr::tr("%1, measured with %n disc(s)", nullptr, int(saved->discs.size())).arg(samplesText(saved->offset));
 }
 
@@ -193,9 +193,9 @@ int offset(const QStringList &arguments)
         out << field(Tr::tr("Drive list"), Tr::tr("this model is not listed at AccurateRip"));
     } else {
         const bool agrees = listed->offset == detection.offset;
-        //: %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
+        //: %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model
         const QString agreeing = Tr::tr("%1 for \"%2\" (agrees)");
-        //: %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
+        //: %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model
         const QString differing = Tr::tr("%1 for \"%2\" (differs)");
         out << field(Tr::tr("Drive list"), (agrees ? agreeing : differing).arg(samplesText(listed->offset), listed->name));
         if (!agrees)
@@ -222,11 +222,12 @@ int offset(const QStringList &arguments)
             return ExitError;
         }
         out << field(Tr::tr("Saved"),
-                     //: %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
+                     //: %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit;
+                     //: %2 is the drive model; %n counts the discs
                      Tr::tr("%1 for \"%2\", measured with %n disc(s)", nullptr, int(entry.discs.size())).arg(samplesText(entry.offset), disc.driveModel));
         out << field(QString(), Tr::tr("in %1").arg(OffsetStore::path()));
         if (before && before->offset != detection.offset)
-            //: %1 is the read offset saved before, with its unit, e.g. "+6 samples"
+            //: %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit, saved before; %n counts the discs
             warnings << Tr::tr(
                             "Before, %1 were saved (measured with %n disc(s)). A disc whose database entries come from another "
                             "pressing gives a different result; measure again with another disc.",
