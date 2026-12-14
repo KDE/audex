@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:04+0000\n"
-"PO-Revision-Date: 2026-12-12 19:00+0100\n"
+"PO-Revision-Date: 2026-12-13 14:19+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -83,12 +83,12 @@ msgstr ""
 #: dialogs/cddaheaderdatadialog.cpp:73
 #, kde-format
 msgid "No HDCD encoding found on this disc."
-msgstr ""
+msgstr "Geen HDCD-encoding gevonden op deze schijf."
 
 #: dialogs/cddaheaderdatadialog.cpp:84
 #, kde-format
 msgid "No track is flagged with pre-emphasis."
-msgstr ""
+msgstr "Geen enkele track is gemarkeerd met pre-emphasis."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_various)
 #: dialogs/cddaheaderdatawidgetUI.ui:21
@@ -107,14 +107,14 @@ msgstr "Multi CD"
 #: dialogs/cddaheaderdatawidgetUI.ui:37
 #, kde-format
 msgid "HDCD"
-msgstr ""
+msgstr "HDCD"
 
 #. i18n: CD term: the treble was raised at mastering and has to be lowered for playback
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_preemphasis)
 #: dialogs/cddaheaderdatawidgetUI.ui:44
 #, kde-format
 msgid "Pre-emphasis"
-msgstr ""
+msgstr "Pre-emphasis"
 
 #. i18n: ectx: property (text), widget (QLabel, label_artist)
 #: dialogs/cddaheaderdatawidgetUI.ui:59
@@ -207,7 +207,7 @@ msgstr "Vak"
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Obi"
-msgstr ""
+msgstr "Obi"
 
 #. i18n: the narrow side of the case
 #: dialogs/coverchooserdialog.cpp:52
@@ -228,7 +228,7 @@ msgstr "Track"
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Liner"
-msgstr ""
+msgstr "Liner"
 
 #: dialogs/coverchooserdialog.cpp:60
 #, kde-format
@@ -240,14 +240,14 @@ msgstr "Sticker"
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Poster"
-msgstr ""
+msgstr "Poster"
 
 #. i18n: the inscription in the inner ring of the disc
 #: dialogs/coverchooserdialog.cpp:65
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Matrix/Runout"
-msgstr ""
+msgstr "Matrix/Runout"
 
 #: dialogs/coverchooserdialog.cpp:67
 #, kde-format
@@ -280,7 +280,7 @@ msgstr "Watermerk"
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Raw/Unedited"
-msgstr ""
+msgstr "Ruw/onbewerkt"
 
 #: dialogs/coverchooserdialog.cpp:80
 #, kde-format
@@ -292,7 +292,7 @@ msgstr "Overig"
 #, kde-format
 msgctxt "@item separator in a list of cover art types"
 msgid ", "
-msgstr ""
+msgstr ", "
 
 #: dialogs/coverchooserdialog.cpp:141
 #, kde-format
@@ -306,6 +306,10 @@ msgid ""
 "a>, for this release and, marked as such, for the release chosen for all "
 "releases of the album."
 msgstr ""
+"Afbeeldingen uit het <a href=\"https://coverartarchive.org/"
+"\">Hoeskunstarchief</a> voor deze uitgave, en — waar als zodanig aangeduid — "
+"voor de uitgave die is geselecteerd als representatief voor alle uitgaven "
+"van het album."
 
 #: dialogs/coverchooserdialog.cpp:169
 #, kde-format
@@ -317,7 +321,7 @@ msgstr "Albumhoes gebruiken"
 #, kde-format
 msgctxt "artist – album"
 msgid "%1 – %2"
-msgstr ""
+msgstr "%1 – %2"
 
 #. i18n: a cover image without a type
 #: dialogs/coverchooserdialog.cpp:223
@@ -329,72 +333,73 @@ msgstr "Afbeelding"
 #: dialogs/coverchooserdialog.cpp:225
 #, kde-format
 msgid "(other release)"
-msgstr ""
+msgstr "(andere uitgave)"
 
 #: dialogs/coverchooserdialog.cpp:231
 #, kde-format
 msgid "From the release chosen for all releases of this album."
 msgstr ""
+"Afkomstig van de uitgave die is gekozen voor alle uitgaven van dit album."
 
 #: dialogs/coverchooserdialog.cpp:231
 #, kde-format
 msgid "From this release."
-msgstr ""
+msgstr "Afkomstig van deze uitgave."
 
 #: dialogs/coverchooserdialog.cpp:248
 #, kde-format
 msgid "The image is no longer available."
-msgstr ""
+msgstr "De afbeelding is niet langer verkrijgbaar."
 
 #: dialogs/coverchooserdialog.cpp:290
 #, kde-format
 msgid "Downloading the cover..."
-msgstr ""
+msgstr "De hoes wordt gedownload..."
 
 #: dialogs/coverchooserdialog.cpp:292
 #, kde-format
 msgid "Looking up the covers at the Cover Art Archive..."
-msgstr ""
+msgstr "De hoezen opzoeken in het Hoeskunstarchief..."
 
 #: dialogs/coverchooserdialog.cpp:294
 #, kde-format
 msgid "The Cover Art Archive has no covers for this album."
-msgstr ""
+msgstr "Het Hoeskunstarchief bevat geen hoezen voor dit album."
 
 #: dialogs/coverchooserdialog.cpp:296
 #, kde-format
 msgid "One image. Pick it to use it as the cover."
 msgid_plural "%1 images. Pick one to use it as the cover."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Eén afbeelding. Kies deze om als hoes te gebruiken."
+msgstr[1] "%1 afbeeldingen. Kies er een om als hoes te gebruiken."
 
 #: dialogs/coverchooserdialog.cpp:306
 #, kde-format
 msgid "Cover Art Archive: image of another release of “%1”."
-msgstr ""
+msgstr "Hoeskunstarchief: afbeelding van een andere uitgave van “%1”."
 
 #: dialogs/coverchooserdialog.cpp:307
 #, kde-format
 msgid "Cover Art Archive: image of the release “%1”."
-msgstr ""
+msgstr "Hoeskunstarchief: afbeelding van de uitgave van “%1”"
 
 #. i18n: %2 is the list of image types, e.g. "Front, Booklet"
 #: dialogs/coverchooserdialog.cpp:311
 #, kde-format
 msgid "Cover Art Archive: image of another release of “%1” (%2)."
-msgstr ""
+msgstr "Hoeskunstarchief: afbeelding van een andere uitgave van “%1” (%2)."
 
 #. i18n: %2 is the list of image types, e.g. "Front, Booklet"
 #: dialogs/coverchooserdialog.cpp:313
 #, kde-format
 msgid "Cover Art Archive: image of the release “%1” (%2)."
-msgstr ""
+msgstr "Hoeskunstarchief: afbeelding van de uitgave van “%1” (%2)."
 
 #. i18n: how many sectors the drive delivers per read command
 #: dialogs/driveassistantdialog.cpp:34
 #, kde-format
 msgid "Read command size"
-msgstr ""
+msgstr "Opdrachtgrootte lezen"
 
 #. i18n: a cache in the drive that holds audio it has read; secure re-reads have to bypass it
 #: dialogs/driveassistantdialog.cpp:37
@@ -406,25 +411,25 @@ msgstr "Audio-cache"
 #: dialogs/driveassistantdialog.cpp:40 widgets/devicewidget.cpp:166
 #, kde-format
 msgid "Accurate stream"
-msgstr ""
+msgstr "Accurate stream"
 
 #. i18n: C2 error pointers: CD drive term, flags the drive sets for bytes it could not correct
 #: dialogs/driveassistantdialog.cpp:43
 #, kde-format
 msgid "C2 error pointers"
-msgstr ""
+msgstr "C2 foutaanwijzers"
 
 #. i18n: reading into the lead-in or lead-out, the areas before the first and after the last track
 #: dialogs/driveassistantdialog.cpp:46
 #, kde-format
 msgid "Overread"
-msgstr ""
+msgstr "Te vaak gelezen"
 
 #. i18n: CD term: the sub-channel that carries positions, pregaps and ISRCs
 #: dialogs/driveassistantdialog.cpp:49
 #, kde-format
 msgid "Q sub-channel"
-msgstr ""
+msgstr "Q sub-kanaal"
 
 #. i18n: read offset: the shift, in samples, by which a drive model delivers the audio too early or too late
 #. i18n: read offset: the shift, in samples, by which a drive model delivers the audio too early or too late
@@ -438,7 +443,7 @@ msgstr "Lees-offset"
 #: dialogs/driveassistantdialog.cpp:55
 #, kde-format
 msgid "R-W sub-channel (CD+G)"
-msgstr ""
+msgstr "R-W sub-kanaal (CD+G)"
 
 #: dialogs/driveassistantdialog.cpp:78
 #, kde-format
@@ -456,6 +461,8 @@ msgid ""
 "Stores the results for this drive and fills in the settings that follow from "
 "them."
 msgstr ""
+"Slaat de resultaten voor dit station op en vult de instellingen in die "
+"daaruit voortvloeien."
 
 #. i18n: %1 is the name of the drive
 #: dialogs/driveassistantdialog.cpp:100
@@ -481,18 +488,18 @@ msgstr "De test wordt gestopt..."
 #: dialogs/driveassistantdialog.cpp:181
 #, kde-format
 msgid "The disc in the drive has no audio tracks."
-msgstr ""
+msgstr "De schijf in het station bevat geen audiotracks."
 
 #: dialogs/driveassistantdialog.cpp:199
 #, kde-format
 msgid "not measured: this disc is not in the AccurateRip database"
-msgstr ""
+msgstr "niet gemeten: deze schijf staat niet in de AccurateRip-database"
 
 #: dialogs/driveassistantdialog.cpp:200
 #, kde-format
 msgctxt "@info %1 is the reason"
 msgid "not measured: %1"
-msgstr ""
+msgstr "niet gemeten: %1"
 
 #: dialogs/driveassistantdialog.cpp:208
 #, kde-format
@@ -1304,7 +1311,7 @@ msgstr "Een tracknummer met twee cijfers (bijv. 01, 02, 03)..."
 #. i18n: the tab for ripping the whole disc into one image file, not a picture
 #. i18n: ectx: attribute (title), widget (QWidget, tab_image)
 #: dialogs/profiledatawidgetUI.ui:205
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:tab"
 msgid "Image"
 msgstr "Afbeelding"
@@ -1608,7 +1615,7 @@ msgstr "Bewerken"
 
 #. i18n: remove artist, titles and cover of the disc
 #: mainwindow.cpp:339
-#, fuzzy, kde-format
+#, kde-format
 msgid "Clear"
 msgstr "Wissen"
 
@@ -1724,9 +1731,9 @@ msgid "Cover is empty"
 msgstr "Hoes is leeg"
 
 #: mainwindow.cpp:589 mainwindow.cpp:595 mainwindow.cpp:629
-#, fuzzy, kde-format
+#, kde-format
 msgid "Check Rip"
-msgstr "Rippen controleren..."
+msgstr "Rippen controleren"
 
 #: mainwindow.cpp:589
 #, kde-format
@@ -1833,30 +1840,28 @@ msgstr "Artiesten Auto-invullen"
 
 #. i18n: %1 is the name of the drive, %2 its device; shown only when two drives of the same model are attached
 #: mainwindow.cpp:806
-#, fuzzy, kde-format
-#| msgctxt "@item name of a copied profile"
-#| msgid "%1 (Copy)"
+#, kde-format
 msgctxt "@item:inlistbox drive name (device)"
 msgid "%1 (%2)"
-msgstr "%1 (Kopie)"
+msgstr "%1 (%2)"
 
 #: mainwindow.cpp:809
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@item:inlistbox drive and its disc"
 msgid "%1 – audio CD"
-msgstr "Audio-cd"
+msgstr "%1 - audio-cd"
 
 #: mainwindow.cpp:812
 #, kde-format
 msgctxt "@item:inlistbox drive and its disc"
 msgid "%1 – no audio CD"
-msgstr ""
+msgstr "%1 – geen audio-cd"
 
 #: mainwindow.cpp:815
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@item:inlistbox drive and its disc"
 msgid "%1 – no disc"
-msgstr "Geen schijf"
+msgstr "%1 - geen schijf"
 
 #: mainwindow.cpp:821 mainwindow.cpp:927 widgets/devicewidget.cpp:418
 #, kde-format
@@ -2247,9 +2252,9 @@ msgid "No disc in drive."
 msgstr "Geen schijf in station"
 
 #: utils/riprequestbuilder.cpp:383
-#, fuzzy, kde-format
+#, kde-format
 msgid "No tracks selected."
-msgstr "Geen track geselecteerd"
+msgstr "Geen tracks geselecteerd."
 
 #: utils/riprequestbuilder.cpp:391
 #, kde-format
@@ -2649,10 +2654,10 @@ msgid "PRE-EMPHASIS"
 msgstr ""
 
 #: widgets/cddaheaderwidget.cpp:284
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "accessible name of the disc header: album, artist"
 msgid "%1 by %2"
-msgstr "door %1"
+msgstr "%1 door %2"
 
 #: widgets/cddaheaderwidget.cpp:292
 #, kde-format
@@ -2721,9 +2726,9 @@ msgstr ""
 
 #. i18n: %1 is where the cover comes from, e.g. a web address
 #: widgets/cddaheaderwidget.cpp:389
-#, fuzzy, kde-format
+#, kde-format
 msgid "From %1."
-msgstr "Van"
+msgstr "Van %1."
 
 #: widgets/cddaheaderwidget.cpp:391
 #, kde-format
@@ -2738,9 +2743,9 @@ msgstr ""
 
 #. i18n: width, height, image format and file size of the cover
 #: widgets/cddaheaderwidget.cpp:400
-#, fuzzy, kde-format
+#, kde-format
 msgid "%1 × %2 pixels, %3, %4"
-msgstr "Pixels"
+msgstr "%1 × %2 pixels, %3, %4"
 
 #: widgets/cddaheaderwidget.cpp:488
 #, kde-format
@@ -3380,9 +3385,9 @@ msgstr "Cache wissen"
 
 #. i18n: %1 is the size of the cache, e.g. 2.4 MB
 #: widgets/generalsettingswidget.cpp:52
-#, fuzzy, kde-format
+#, kde-format
 msgid "Clear Cache (%1)"
-msgstr "Cache wissen"
+msgstr "Cache wissen (%1)"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_reading)
 #: widgets/generalsettingswidgetUI.ui:21
@@ -3521,9 +3526,9 @@ msgstr "1 maand"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:162
-#, fuzzy, kde-format
+#, kde-format
 msgid "3 months"
-msgstr "Maanden"
+msgstr "3 maanden"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:167
@@ -3566,7 +3571,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_coverSize)
 #: widgets/generalsettingswidgetUI.ui:226
-#, fuzzy, kde-format
+#, kde-format
 msgid "Size:"
 msgstr "Grootte:"
 
@@ -3580,21 +3585,21 @@ msgstr ""
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:240
-#, fuzzy, kde-format
+#, kde-format
 msgid "250 × 250 pixels"
-msgstr "Pixels"
+msgstr "250 × 250 pixels"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:245
-#, fuzzy, kde-format
+#, kde-format
 msgid "500 × 500 pixels"
-msgstr "Pixels"
+msgstr "500 × 500 pixels"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:250
-#, fuzzy, kde-format
+#, kde-format
 msgid "1200 × 1200 pixels"
-msgstr "Pixels"
+msgstr "1200 × 1200 pixels"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:255
@@ -3745,9 +3750,9 @@ msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_tagging)
 #: widgets/generalsettingswidgetUI.ui:446
-#, fuzzy, kde-format
+#, kde-format
 msgid "Tagging"
-msgstr "Taggen"
+msgstr "Tags toevoegen"
 
 #. i18n: ectx: property (text), widget (QLabel, label_preEmphasisTag)
 #: widgets/generalsettingswidgetUI.ui:452
@@ -3769,9 +3774,9 @@ msgstr ""
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_hdcdTag)
 #: widgets/generalsettingswidgetUI.ui:465
 #: widgets/generalsettingswidgetUI.ui:485
-#, fuzzy, kde-format
+#, kde-format
 msgid "No tag"
-msgstr "[Geen tag]"
+msgstr "Geen tag"
 
 #. i18n: ectx: property (text), widget (QLabel, label_hdcdTag)
 #: widgets/generalsettingswidgetUI.ui:472
@@ -4037,9 +4042,9 @@ msgid "Save..."
 msgstr "Opslaan..."
 
 #: widgets/schemeedit.cpp:64
-#, fuzzy, kde-format
+#, kde-format
 msgid "Insert placeholder"
-msgstr "Plaats&houder invoegen"
+msgstr "Plaatshouder invoegen"
 
 #: widgets/schemeedit.cpp:74
 #, kde-format
@@ -4142,9 +4147,9 @@ msgstr "Output Bestand"
 
 #. i18n: the placeholders of the command a profile runs after the rip
 #: widgets/schemeedit.cpp:168
-#, fuzzy, kde-format
+#, kde-format
 msgid "Hook"
-msgstr "haak"
+msgstr "Haak"
 
 #: widgets/schemeedit.cpp:169
 #, kde-format

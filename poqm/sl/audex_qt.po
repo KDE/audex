@@ -1,0 +1,3408 @@
+# SPDX-FileCopyrightText: 2026 Matjaž Jeran <matjaz.jeran@amis.net>
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-13 19:19+0100\n"
+"Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
+"Language-Team: Slovenian <lugos-slo@lugos.si>\n"
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
+"%100==4 ? 3 : 0);\n"
+"X-Generator: Lokalize 26.12.0\n"
+
+#. %1 is a read offset with its sign, e.g. +6 or -1164
+#: cli/common.cpp:68
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%1 sample(s)"
+msgid_plural "%1 sample(s)"
+msgstr[0] "%1 vzorcev"
+msgstr[1] "%1 vzorec"
+msgstr[2] "%1 vzorca"
+msgstr[3] "%1 vzorci"
+
+#: cli/common.cpp:110
+msgctxt "Audex::Cli|"
+msgid "No optical drive found; name one with --device."
+msgstr ""
+"Nobena optična enota ni bila najdena; določite jo z možnostjo --device."
+
+#: cli/common.cpp:111
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Several drives found (%1); choose one with --device."
+msgstr "Najdenih je bilo več enot (%1); izberite eno z možnostjo --device."
+
+#: cli/common.cpp:118
+msgctxt "Audex::Cli|"
+msgid "The drive, e.g. /dev/sr0 (default: the only one)."
+msgstr "Enota, npr. /dev/sr0 (privzeto: edina)."
+
+#: cli/common.cpp:118
+msgctxt "Audex::Cli|value of --device"
+msgid "node"
+msgstr "vozlišče"
+
+#: cli/disc.cpp:35
+msgctxt "Audex::Cli|"
+msgid "unknown drive model"
+msgstr "neznan model enote"
+
+#: cli/disc.cpp:38
+msgctxt "Audex::Cli|"
+msgid "none (measure it with \"audex-cli offset\")"
+msgstr "brez (izmerite z ukazom »audex-cli offset«)"
+
+#. %1 is the read offset with its unit, e.g. "+6 samples"
+#: cli/disc.cpp:40
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%1, measured with %n disc(s)"
+msgid_plural "%1, measured with %n disc(s)"
+msgstr[0] "%1, izmerjeno s %n ploščami"
+msgstr[1] "%1, izmerjeno z %n ploščo"
+msgstr[2] "%1, izmerjeno z %n ploščami"
+msgstr[3] "%1, izmerjeno z %n ploščami"
+
+#: cli/disc.cpp:45
+msgctxt "Audex::Cli|HDCD flag"
+msgid "on"
+msgstr "vključeno"
+
+#: cli/disc.cpp:45
+msgctxt "Audex::Cli|HDCD flag"
+msgid "off"
+msgstr "izključeno"
+
+#: cli/disc.cpp:53
+msgctxt "Audex::Cli|"
+msgid ""
+"Shows the drive and the disc in it: tracks, lengths, data tracks, hidden "
+"track, CD-Text, HDCD and CD+G graphics."
+msgstr ""
+"Prikaže enoto in ploščo v njej: sledi, dolžine, podatkovne sledi, skrito "
+"sled, CD-Text, HDCD in grafiko CD+G."
+
+#: cli/disc.cpp:55 cli/disc.cpp:133 cli/main.cpp:121 cli/rip.cpp:129
+msgctxt "Audex::Cli|"
+msgid "The command."
+msgstr "Ukaz."
+
+#: cli/disc.cpp:57
+msgctxt "Audex::Cli|"
+msgid "Skip the HDCD and CD+G checks (they read a few seconds of the disc)."
+msgstr ""
+"Preskoči preverjanje za HDCD in CD+G (pri tem se prebere nekaj sekund "
+"plošče)."
+
+#: cli/disc.cpp:72 cli/disc.cpp:181
+msgctxt "Audex::Cli|"
+msgid "Drive"
+msgstr "Enota"
+
+#: cli/disc.cpp:73 cli/disc.cpp:182
+msgctxt "Audex::Cli|"
+msgid "Read offset"
+msgstr "Odmik branja"
+
+#: cli/disc.cpp:74
+msgctxt "Audex::Cli|"
+msgid "Medium"
+msgstr "Medij"
+
+#: cli/disc.cpp:75
+msgctxt "Audex::Cli|"
+msgid "Audio"
+msgstr "Zvok"
+
+#: cli/disc.cpp:75
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%n track(s), %1"
+msgid_plural "%n track(s), %1"
+msgstr[0] "%n skladba(-e/e), %1"
+msgstr[1] "%n skladba(-e/e), %1"
+msgstr[2] "%n skladba(-e/e), %1"
+msgstr[3] "%n skladba(-e/e), %1"
+
+#: cli/disc.cpp:76
+msgctxt "Audex::Cli|"
+msgid "Disc IDs"
+msgstr "ID-ji plošče"
+
+#. %1 is the CDDB disc ID, %2 the MusicBrainz disc ID
+#: cli/disc.cpp:78
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "CDDB %1, MusicBrainz %2"
+msgstr "CDDB %1, MusicBrainz %2"
+
+#. %1 is the artist, %2 the album, as the CD-Text gives them
+#: cli/disc.cpp:82
+#, qt-format
+msgctxt "Audex::Cli|artist / album"
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
+#: cli/disc.cpp:84
+msgctxt "Audex::Cli|CD-Text"
+msgid "none"
+msgstr "brez"
+
+#: cli/disc.cpp:89
+msgctxt "Audex::Cli|"
+msgid "Checking for HDCD and CD+G graphics..."
+msgstr "Preverjanje za HDCD in grafiko CD+G..."
+
+#: cli/disc.cpp:92
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "not checked (%1)"
+msgstr "ni preverjeno (%1)"
+
+#: cli/disc.cpp:92
+msgctxt "Audex::Cli|"
+msgid "not checked"
+msgstr "ni preverjeno"
+
+#: cli/disc.cpp:100
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "yes (peak extend %1, transient filter %2)"
+msgstr "da (razširitev vršnih vrednosti %1, filter prehodnih pojavov %2)"
+
+#: cli/disc.cpp:101 cli/disc.cpp:102
+msgctxt "Audex::Cli|"
+msgid "no"
+msgstr "ne"
+
+#: cli/disc.cpp:102
+msgctxt "Audex::Cli|"
+msgid "yes (rip with --cdg for .cdg files)"
+msgstr "da (uporabite --cdg za pridobivanje datotek .cdg)"
+
+#: cli/disc.cpp:105
+msgctxt "Audex::Cli|"
+msgid "Track"
+msgstr "Sled"
+
+#: cli/disc.cpp:105
+msgctxt "Audex::Cli|"
+msgid "Start"
+msgstr "Začetek"
+
+#: cli/disc.cpp:105
+msgctxt "Audex::Cli|"
+msgid "Length"
+msgstr "Dolžina"
+
+#: cli/disc.cpp:110
+msgctxt "Audex::Cli|"
+msgid "hidden track one audio (digital silence)"
+msgstr "zvočna vsebina prve skrite sledi (digitalna tišina)"
+
+#: cli/disc.cpp:110
+msgctxt "Audex::Cli|"
+msgid "hidden track one audio"
+msgstr "zvočna vsebina prve skrite sledi"
+
+#: cli/disc.cpp:114
+msgctxt "Audex::Cli|"
+msgid "data"
+msgstr "podatki"
+
+#: cli/disc.cpp:116
+msgctxt "Audex::Cli|"
+msgid "pre-emphasis"
+msgstr "predpoudarek (pre-emphasis)"
+
+#: cli/disc.cpp:129
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid ""
+"Measures the read offset of the drive with the disc in it, which must be in "
+"the AccurateRip database, and saves it for the drive model in %1. Confirm it "
+"with one or two other discs."
+msgstr ""
+"Izmeri zamik branja (read offset) pogona z vstavljenim ploščkom, ki mora "
+"biti prisoten v zbirki podatkov AccurateRip, ter ga shrani za ta model "
+"pogona v %1. Potrdite ga z enim ali dvema drugima ploščkoma."
+
+#: cli/disc.cpp:145 cli/rip.cpp:179
+msgctxt "Audex::Cli|"
+msgid "The disc has no audio tracks."
+msgstr "Plošček nima zvočnih sledi."
+
+#: cli/disc.cpp:149
+msgctxt "Audex::Cli|"
+msgid "Looking up the disc in the AccurateRip database..."
+msgstr "Iskanje ploščka v zbirki podatkov AccurateRip..."
+
+#: cli/disc.cpp:157
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "AccurateRip lookup failed: %1"
+msgstr "Iskanje v zbirki AccurateRip ni uspelo: %1"
+
+#: cli/disc.cpp:160
+msgctxt "Audex::Cli|"
+msgid "This disc is not in the AccurateRip database. Try a more common one."
+msgstr ""
+"Ta plošča ni v zbirki podatkov AccurateRip. Poskusite z bolj razširjeno."
+
+#: cli/disc.cpp:164
+msgctxt "Audex::Cli|"
+msgid "Measuring the read offset..."
+msgstr "Merjenje zamika branja..."
+
+#: cli/disc.cpp:175
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "The read offset could not be measured with this disc. %1"
+msgstr "Zamika branja s tem ploščkom ni bilo mogoče izmeriti. %1"
+
+#: cli/disc.cpp:191 cli/disc.cpp:193 cli/disc.cpp:200
+msgctxt "Audex::Cli|"
+msgid "Drive list"
+msgstr "Seznam pogonov"
+
+#: cli/disc.cpp:191
+msgctxt "Audex::Cli|"
+msgid "not reachable"
+msgstr "ni dosegljiv"
+
+#: cli/disc.cpp:191
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "not reachable (%1)"
+msgstr "ni dosegljiv (%1)"
+
+#: cli/disc.cpp:193
+msgctxt "Audex::Cli|"
+msgid "this model is not listed at AccurateRip"
+msgstr "ta model ni naveden v zbirki AccurateRip"
+
+#. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
+#: cli/disc.cpp:197
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%1 for \"%2\" (agrees)"
+msgstr "%1 za \"%2\" (se ujema)"
+
+#. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
+#: cli/disc.cpp:199
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%1 for \"%2\" (differs)"
+msgstr "%1 za \"%2\" (se razlikuje)"
+
+#. %1 is the read offset with its unit, e.g. "+6 samples"
+#: cli/disc.cpp:203
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "AccurateRip lists %1 for this model. Measure again with another disc."
+msgstr ""
+"AccurateRip za ta model navaja %1. Ponovno opravite meritev z drugim "
+"ploščkom."
+
+#: cli/disc.cpp:207
+msgctxt "Audex::Cli|"
+msgid ""
+"The drive did not tell its model; the offset is not saved. Pass it to "
+"\"audex-cli rip\" with --offset."
+msgstr ""
+"Pogon ni sporočil svojega modela; zamik ni shranjen. Podajte ga orodju "
+"»audex-cli rip« z uporabo parametra --offset."
+
+#: cli/disc.cpp:221
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Cannot save %1: %2"
+msgstr "Ni mogoče shraniti %1: %2"
+
+#: cli/disc.cpp:224
+msgctxt "Audex::Cli|"
+msgid "Saved"
+msgstr "Shranjeno"
+
+#. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
+#: cli/disc.cpp:226
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%1 for \"%2\", measured with %n disc(s)"
+msgid_plural "%1 for \"%2\", measured with %n disc(s)"
+msgstr[0] "%1 za \"%2\", izmerjeno s %n ploščami"
+msgstr[1] "%1 za \"%2\", izmerjeno z %n ploščo"
+msgstr[2] "%1 za \"%2\", izmerjeno z %n ploščama"
+msgstr[3] "%1 za \"%2\", izmerjeno s %n ploščami"
+
+#: cli/disc.cpp:227
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "in %1"
+msgstr "v ​​%1"
+
+#. %1 is the read offset saved before, with its unit, e.g. "+6 samples"
+#: cli/disc.cpp:230
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid ""
+"Before, %1 were saved (measured with %n disc(s)). A disc whose database "
+"entries come from another pressing gives a different result; measure again "
+"with another disc."
+msgid_plural ""
+"Before, %1 were saved (measured with %n disc(s)). A disc whose database "
+"entries come from another pressing gives a different result; measure again "
+"with another disc."
+msgstr[0] ""
+"Prej je bilo shranjenih %1 (izmerjeno s %n ploščami). Plošča, katere vnosi v "
+"zbirki podatkov izhajajo iz druge izdaje, daje drugačen rezultat; opravite "
+"meritev znova z drugo ploščo."
+msgstr[1] ""
+"Prej je bilo shranjenih %1 (izmerjeno z %n ploščo). Plošča, katere vnosi v "
+"zbirki podatkov izhajajo iz druge izdaje, daje drugačen rezultat; opravite "
+"meritev znova z drugo ploščo."
+msgstr[2] ""
+"Prej je bilo shranjenih %1 (izmerjeno z %n ploščama). Plošča, katere vnosi v "
+"zbirki podatkov izhajajo iz druge izdaje, daje drugačen rezultat; opravite "
+"meritev znova z drugo ploščo."
+msgstr[3] ""
+"Prej je bilo shranjenih %1 (izmerjeno z %n ploščami). Plošča, katere vnosi v "
+"zbirki podatkov izhajajo iz druge izdaje, daje drugačen rezultat; opravite "
+"meritev znova z drugo ploščo."
+
+#: cli/disc.cpp:237
+msgctxt "Audex::Cli|"
+msgid "Measured with one disc so far. Confirm it with one or two other discs."
+msgstr ""
+"Do zdaj izmerjeno z eno ploščo. Potrdite rezultat z eno ali dvema drugima "
+"ploščama."
+
+#: cli/disc.cpp:242
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Note: %1"
+msgstr "Opomba: %1"
+
+#: cli/main.cpp:43
+msgctxt "Audex::Cli|"
+msgid "Usage: audex-cli <command> [options]"
+msgstr "Uporaba: audex-cli <ukaz> [možnosti]"
+
+#: cli/main.cpp:45
+msgctxt "Audex::Cli|"
+msgid "Commands:"
+msgstr "Ukazi:"
+
+#: cli/main.cpp:46
+msgctxt "Audex::Cli|"
+msgid "Show information about the drive and the inserted disc"
+msgstr "Prikaži podatke o pogonu in vstavljenem disku"
+
+#: cli/main.cpp:47
+msgctxt "Audex::Cli|"
+msgid "Measure the read offset of the drive with AccurateRip and save it"
+msgstr ""
+"Izmeri odmik branja (read offset) pogona s pomočjo AccurateRip in ga shrani"
+
+#: cli/main.cpp:48
+msgctxt "Audex::Cli|"
+msgid ""
+"Rip the disc as WAV files with cue sheet and log, verified with AccurateRip"
+msgstr ""
+"Zajemi disk v datoteke WAV, skupaj z datoteko CUE in dnevnikom zajema, ter "
+"preveri pravilnost s pomočjo AccurateRip"
+
+#: cli/main.cpp:49
+msgctxt "Audex::Cli|"
+msgid ""
+"Check finished rips against their rip log, AccurateRip and the CUETools "
+"database"
+msgstr ""
+"Preveri opravljene zajeme na podlagi dnevnika zajema, sistema AccurateRip in "
+"zbirke podatkov CUETools"
+
+#: cli/main.cpp:51
+msgctxt "Audex::Cli|"
+msgid ""
+"Use 'audex-cli <command> --help' to show options for a specific command."
+msgstr ""
+"Uporabite 'audex-cli <ukaz> --help' za prikaz možnosti za določen ukaz."
+
+#: cli/main.cpp:118
+msgctxt "Audex::Cli|"
+msgid ""
+"Checks finished rips: the files are read back and compared with the copy "
+"CRCs of the rip log. AccurateRip and the CUETools database are checked again."
+msgstr ""
+"Preveri opravljene zajeme: datoteke se ponovno preberejo in primerjajo z "
+"vrednostmi CRC, zabeleženimi v dnevniku zajema. Prav tako se ponovno "
+"preverijo podatki v sistemu AccurateRip in zbirki podatkov CUETools."
+
+#: cli/main.cpp:122
+msgctxt "Audex::Cli|"
+msgid "Rip log(s) of Audex."
+msgstr "Dnevnik(i) zajema programa Audex."
+
+#: cli/main.cpp:123
+msgctxt "Audex::Cli|"
+msgid "Only compare the files with the log without querying online databases."
+msgstr ""
+"Primerjaj datoteke le z dnevnikom, brez poizvedovanja v spletnih zbirkah "
+"podatkov."
+
+#: cli/main.cpp:124
+msgctxt "Audex::Cli|"
+msgid "Look for the files in <folder> (one log only)."
+msgstr "Poišči datoteke v mapi <mapa> (samo en dnevnik)."
+
+#: cli/main.cpp:125
+msgctxt "Audex::Cli|"
+msgid "Minimum database confidence required for a track (default: 2)."
+msgstr ""
+"Najnižja zahtevana stopnja zanesljivosti v zbirki podatkov za posamezno sled "
+"(privzeto: 2)."
+
+#: cli/main.cpp:126
+msgctxt "Audex::Cli|"
+msgid "Print the results as JSON."
+msgstr "Izpiši rezultate v formatu JSON."
+
+#: cli/main.cpp:127
+msgctxt "Audex::Cli|"
+msgid "Print only the result of each log."
+msgstr "Izpiši le rezultat za vsak dnevnik."
+
+#: cli/rip.cpp:39
+msgctxt "Audex::Cli|"
+msgid ""
+"AccurateRip is turned off (--no-accuraterip): nothing confirms that this rip "
+"is correct."
+msgstr ""
+"Sistem AccurateRip je izklopljen (--no-accuraterip): ni potrditve, da je "
+"zajem pravilen."
+
+#: cli/rip.cpp:71
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Empty entry in the track list \"%1\"."
+msgstr "Prazen vnos na seznamu skladb »%1«."
+
+#: cli/rip.cpp:79
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "\"%1\" is not a track number."
+msgstr "»%1« ni številka skladbe."
+
+#: cli/rip.cpp:83
+msgctxt "Audex::Cli|"
+msgid "The disc has no hidden track (0)."
+msgstr "Disk nima skrite sledi (0)."
+
+#: cli/rip.cpp:83
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "The disc has no track %1."
+msgstr "Disk nima skladbe »%1«."
+
+#: cli/rip.cpp:87
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Track %1 is a data track."
+msgstr "Sled %1 je podatkovna sled."
+
+#: cli/rip.cpp:95
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "\"%1\" is not a range of tracks."
+msgstr "\"%1\" ni obseg sledi."
+
+#: cli/rip.cpp:99
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "The range %1 goes beyond the tracks of the disc."
+msgstr "Obseg \"%1\" presega število sledi na disku."
+
+#: cli/rip.cpp:109
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "The track list \"%1\" contains no audio track."
+msgstr "Seznam sledi »%1« ne vsebuje nobene zvočne sledi."
+
+#: cli/rip.cpp:126
+msgctxt "Audex::Cli|"
+msgid ""
+"Rips the disc as WAVE files, one per track, with a cue sheet and a rip log, "
+"and verifies them with AccurateRip. Pregaps, indexes, ISRCs and the catalog "
+"number are read from the Q sub-channel."
+msgstr ""
+"Zajame disk v datoteke WAVE (ena datoteka na sled), skupaj z datoteko CUE in "
+"dnevnikom zajema, ter preveri pravilnost s pomočjo AccurateRip. Predrazmiki "
+"(pregaps), kazala (indexes), kode ISRC in kataloška številka se preberejo iz "
+"podkanala Q."
+
+#: cli/rip.cpp:132
+msgctxt "Audex::Cli|"
+msgid ""
+"Tracks to rip, e.g. 1,2,5-7,9 or 3- (default: all; 0 is the hidden track)."
+msgstr ""
+"Sledi za zajem, npr. 1,2,5-7,9 ali 3- (privzeto: vse; 0 označuje skrito "
+"sled)."
+
+#: cli/rip.cpp:133
+msgctxt "Audex::Cli|value of --tracks"
+msgid "list"
+msgstr "seznam"
+
+#: cli/rip.cpp:135
+msgctxt "Audex::Cli|"
+msgid "Folder for the files (default: the current one)."
+msgstr "Mapa za datoteke (privzeto: trenutna mapa)."
+
+#: cli/rip.cpp:136
+msgctxt "Audex::Cli|value of --output"
+msgid "folder"
+msgstr "mapa"
+
+#: cli/rip.cpp:139
+msgctxt "Audex::Cli|"
+msgid ""
+"Read offset of the drive in samples (default: the one \"audex-cli offset\" "
+"saved for the drive model)."
+msgstr ""
+"Odmik branja (read offset) pogona, izražen v vzorcih (privzeto: vrednost, ki "
+"jo je za ta model pogona shranil ukaz »audex-cli offset«)."
+
+#: cli/rip.cpp:140
+msgctxt "Audex::Cli|value of --offset"
+msgid "samples"
+msgstr "vzorci"
+
+#: cli/rip.cpp:141
+msgctxt "Audex::Cli|"
+msgid "Do not verify with AccurateRip (not recommended)."
+msgstr "Ne verificiraj z AccurateRip (ni priporočljivo)."
+
+#: cli/rip.cpp:142
+msgctxt "Audex::Cli|"
+msgid "Read every sector once instead of securely."
+msgstr "Preberi vsak sektor enkrat, namesto da bi ga prebral varno."
+
+#: cli/rip.cpp:143
+msgctxt "Audex::Cli|"
+msgid "Use the C2 error pointers of the drive (only if they are reliable)."
+msgstr "Uporabite kazalce napak C2 pogona (le če so zanesljivi)."
+
+#: cli/rip.cpp:144
+msgctxt "Audex::Cli|"
+msgid "Read into the lead-in and lead-out (if the drive can)."
+msgstr "Preberi uvod in izhod (če pogon lahko)."
+
+#: cli/rip.cpp:145
+msgctxt "Audex::Cli|"
+msgid "Read speed (default: the maximum)."
+msgstr "Hitrost branja (privzeto: največja)."
+
+#: cli/rip.cpp:147
+msgctxt "Audex::Cli|"
+msgid ""
+"Put each pregap at the start of its own track's file (default: at the end of "
+"the previous one)."
+msgstr ""
+"Vsak predrazmik (pregap) postavi na začetek datoteke ustrezne sledi "
+"(privzeto: na konec prejšnje)."
+
+#: cli/rip.cpp:148
+msgctxt "Audex::Cli|"
+msgid ""
+"Save CD+G graphics as .cdg files next to the tracks, if the disc has them."
+msgstr ""
+"Grafike CD+G shranite kot datoteke .cdg poleg sledi, če jih disk vsebuje."
+
+#: cli/rip.cpp:149
+msgctxt "Audex::Cli|"
+msgid "Overwrite existing files."
+msgstr "Prepiši obstoječe datoteke."
+
+#: cli/rip.cpp:150
+msgctxt "Audex::Cli|"
+msgid "No progress and no messages, only warnings and the result."
+msgstr "Brez napredka in brez sporočil, le opozorila in rezultat."
+
+#: cli/rip.cpp:157
+msgctxt "Audex::Cli|"
+msgid "--speed needs a number (0 = the maximum)."
+msgstr "--speed potrebuje številko (0 = največja)."
+
+#: cli/rip.cpp:164
+msgctxt "Audex::Cli|"
+msgid "--offset needs a number of samples, e.g. +6 or -1164."
+msgstr "--offset potrebuje več vzorcev, npr. +6 ali -1164."
+
+#. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
+#: cli/rip.cpp:189
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Read offset %1, saved for \"%2\"."
+msgstr "Odmik branja %1, shranjen za \"%2\"."
+
+#: cli/rip.cpp:194
+msgctxt "Audex::Cli|"
+msgid ""
+"The read offset of this drive is not known. Measure it with \"audex-cli "
+"offset\" (saved for the drive model) or pass it with --offset."
+msgstr ""
+"Odmik branja tega pogona ni znan. Izmerite ga z \"audex-cli offset"
+"\" (shranjeno za model pogona) ali ga posredujte z --offset."
+
+#: cli/rip.cpp:198
+msgctxt "Audex::Cli|"
+msgid "The drive reports no C2 error pointers; --c2 cannot be used."
+msgstr "Pogon ne poroča o kazalcih napak C2; --c2 ni mogoče uporabiti."
+
+#: cli/rip.cpp:222
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Cannot create the folder %1."
+msgstr "Ni mogoče ustvariti mape %1."
+
+#: cli/rip.cpp:240
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid ""
+"These files exist already (--overwrite replaces them):\n"
+"  %1"
+msgstr "Te datoteke že obstajajo (--prepis jih nadomesti): %1"
+
+#: cli/rip.cpp:268
+msgctxt "Audex::Cli|"
+msgid ""
+"turned off with --no-accuraterip; nothing confirms that this rip is correct"
+msgstr ""
+"izklopljeno z --no-accuraterip; nič ne potrjuje, da je ta zajem pravilen"
+
+#: cli/rip.cpp:280
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "WARNING: %1"
+msgstr "OPOZORILO: %1"
+
+#: cli/rip.cpp:283
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Ripping %n track(s) from %1 to %2 (secure)..."
+msgid_plural "Ripping %n track(s) from %1 to %2 (secure)..."
+msgstr[0] "Zajemanje %n sledi iz %1 v %2 (varno)..."
+msgstr[1] "Zajemanje %n sledi iz %1 v %2 (varno)..."
+msgstr[2] "Zajemanje %n sledi iz %1 v %2 (varno)..."
+msgstr[3] "Zajemanje %n sledi iz %1 v %2 (varno)..."
+
+#: cli/rip.cpp:284
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Ripping %n track(s) from %1 to %2 (fast)..."
+msgid_plural "Ripping %n track(s) from %1 to %2 (fast)..."
+msgstr[0] "Zajemanje %n sledi iz %1 v %2 (hitro)..."
+msgstr[1] "Zajemanje %n sledi iz %1 v %2 (hitro)..."
+msgstr[2] "Zajemanje %n sledi iz %1 v %2 (hitro)..."
+msgstr[3] "Zajemanje %n sledi iz %1 v %2 (hitro)..."
+
+#: cli/rip.cpp:303
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Track %1 of %2, %3 %"
+msgstr "Sled %1 od %2, %3 %"
+
+#: cli/rip.cpp:313
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "CD+G graphics, pass %1, %2 %"
+msgstr "CD+G grafika, prehod %1, %2 %"
+
+#: cli/rip.cpp:320
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Error: %1"
+msgstr "Napaka: %1"
+
+#: cli/rip.cpp:320
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Warning: %1"
+msgstr "Opozorilo: %1"
+
+#: cli/rip.cpp:341
+msgctxt "Audex::Cli|"
+msgid "Canceled. Finished tracks are kept; the log tells what was done."
+msgstr ""
+"Preklicano. Dokončane sledi se hranijo; dnevnik pove, kaj je bilo narejeno."
+
+#: cli/rip.cpp:345
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "The rip failed: %1"
+msgstr "Zajem ni uspel: %1"
+
+#: cli/rip.cpp:365
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Warning: cannot write %1: %2"
+msgstr "Opozorilo: ni mogoče zapisati %1: %2"
+
+#: cli/rip.cpp:372
+msgctxt "Audex::Cli|"
+msgid "Tracks"
+msgstr "Sledi"
+
+#: cli/rip.cpp:372
+#, qt-format
+msgctxt "Audex::Cli|tracks"
+msgid "%n written to %1"
+msgid_plural "%n written to %1"
+msgstr[0] "%n zapisano v %1"
+msgstr[1] "%n zapisano v %1"
+msgstr[2] "%n zapisano v %1"
+msgstr[3] "%n zapisano v %1"
+
+#: cli/rip.cpp:373
+msgctxt "Audex::Cli|"
+msgid "Cue sheet"
+msgstr "List za iztočnico"
+
+#: cli/rip.cpp:375
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%1 (no pregaps: the drive gave no Q sub-channel)"
+msgstr "%1 (brez predpraznil: pogon ni dal podkanala Q)"
+
+#: cli/rip.cpp:378
+msgctxt "Audex::Cli|"
+msgid "no graphics on the disc, no .cdg files"
+msgstr "na disku ni grafike, ni datotek .cdg"
+
+#: cli/rip.cpp:379
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%n .cdg file(s) next to the tracks"
+msgid_plural "%n .cdg file(s) next to the tracks"
+msgstr[0] "%n datotek .cdg poleg sledi"
+msgstr[1] "%n datoteka .cdg poleg sledi"
+msgstr[2] "%n datoteki .cdg poleg sledi"
+msgstr[3] "%n datoteke .cdg poleg sledi"
+
+#: cli/rip.cpp:380
+msgctxt "Audex::Cli|"
+msgid "Log"
+msgstr "Dnevnik"
+
+#: cli/rip.cpp:380
+msgctxt "Audex::Cli|"
+msgid "not written"
+msgstr "ni zapisano"
+
+#: cli/rip.cpp:381
+msgctxt "Audex::Cli|"
+msgid "Reading"
+msgstr "Branje"
+
+#: cli/rip.cpp:382
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%n suspicious position(s), see the log"
+msgid_plural "%n suspicious position(s), see the log"
+msgstr[0] "%n sumljivih položajev, glejte dnevnik"
+msgstr[1] "%n sumljiv položajev, glejte dnevnik"
+msgstr[2] "%n sumljiva položaja, glejte dnevnik"
+msgstr[3] "%n sumljivi položaji, glejte dnevnik"
+
+#: cli/rip.cpp:383
+msgctxt "Audex::Cli|"
+msgid "no errors"
+msgstr "brez napak"
+
+#: cli/rip.cpp:386
+msgctxt "Audex::Cli|"
+msgid "NOT CHECKED (--no-accuraterip)"
+msgstr "NI PREVERJENO (--no-accuraterip)"
+
+#: cli/rip.cpp:389
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "not checked, the lookup failed (%1)"
+msgstr "ni označeno, iskanje ni uspelo (%1)"
+
+#: cli/rip.cpp:392
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%n track(s) NOT accurate"
+msgid_plural "%n track(s) NOT accurate"
+msgstr[0] "%n sledi NI točnih"
+msgstr[1] "%n sled NI točna"
+msgstr[2] "%n sledi NISTA točni"
+msgstr[3] "%n sledi NISO točne"
+
+#: cli/rip.cpp:395
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "all %n track(s) accurately ripped"
+msgid_plural "all %n track(s) accurately ripped"
+msgstr[0] "vseh %n sledi je natančno zajetih"
+msgstr[1] "vseh %n sled je natančno zajetih"
+msgstr[2] "obe %n sledi sta natančno zajeti"
+msgstr[3] "vse %n sledi so natančno zajete"
+
+#: cli/rip.cpp:397
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid ""
+"all %n track(s) accurately ripped; the hidden track is not in the database "
+"(it never is)"
+msgid_plural ""
+"all %n track(s) accurately ripped; the hidden track is not in the database "
+"(it never is)"
+msgstr[0] ""
+"vseh %n sledi je natančno zajetih; skritih sledi ni v bazi podatkov (nikoli "
+"niso)"
+msgstr[1] ""
+"vse %n sled je natančno zajeta; skritih sledi ni v bazi podatkov (nikoli "
+"niso)"
+msgstr[2] ""
+"vse %n sledi sta natančno zajeti; skritih sledi ni v bazi podatkov (nikoli "
+"niso)"
+msgstr[3] ""
+"vse %n sledi so natančno zajete; skritih sledi ni v bazi podatkov (nikoli "
+"niso)"
+
+#: cli/rip.cpp:401
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%1 of %n track(s) confirmed, the others are not in the database"
+msgid_plural "%1 of %n track(s) confirmed, the others are not in the database"
+msgstr[0] "%1 od %n sledi potrjenih, ostalih ni v bazi podatkov"
+msgstr[1] "%1 od %n sledi potrjenih, ostalih ni v bazi podatkov"
+msgstr[2] "%1 od %n sledi potrjenih, ostalih ni v bazi podatkov"
+msgstr[3] "%1 od %n sledi potrjenih, ostalih ni v bazi podatkov"
+
+#: cli/rip.cpp:410
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "WARNING: %1 \"audex-cli verify %2\" can check it later."
+msgstr "OPOZORILO: %1 \"audex-cli verify %2\" lahko preveri pozneje."
+
+#: core/cacheprobe.cpp:69
+msgctxt "Audex::CacheProbe|"
+msgid "The drive did not answer a read in time; measurement stopped."
+msgstr "Pogon se ni pravočasno odzval na branje; merjenje ustavljeno."
+
+#: core/cacheprobe.cpp:103
+#, qt-format
+msgctxt "Audex::CacheProbe|"
+msgid "Block of %1 sectors at LBA %2: first read %3 us, re-read %4 us (cached)"
+msgstr ""
+"Blok %1 sektorjev na LBA %2: najprej preberi %3 us, ponovno preberi %4 us "
+"(predpomnjeno)"
+
+#: core/cacheprobe.cpp:104
+#, qt-format
+msgctxt "Audex::CacheProbe|"
+msgid "Block of %1 sectors at LBA %2: first read %3 us, re-read %4 us"
+msgstr ""
+"Blok %1 sektorjev pri LBA %2: najprej preberi %3 us, ponovno preberi %4 us"
+
+#: core/cacheprobe.cpp:126
+#, qt-format
+msgctxt "Audex::CacheProbe|"
+msgid "Re-read after %n far read(s): %1 us"
+msgid_plural "Re-read after %n far read(s): %1 us"
+msgstr[0] "Ponovno branje po %n oddaljenih branjih: %1 us"
+msgstr[1] "Ponovno branje po %n oddaljenih branjih: %1 us"
+msgstr[2] "Ponovno branje po %n oddaljenih branjih: %1 us"
+msgstr[3] "Ponovno branje po %n oddaljenih branjih: %1 us"
+
+#: core/cdg.cpp:219
+msgctxt "Audex::Cdg|"
+msgid "Reading the CD+G sub-channel (1 of 2)..."
+msgstr "Branje podkanala CD+G (1 od 2)..."
+
+#: core/cdg.cpp:225
+msgctxt "Audex::Cdg|"
+msgid "the drive did not answer a read of the raw sub-channel in time"
+msgstr "pogon se ni pravočasno odzval na branje neobdelanega podkanala"
+
+#: core/cdg.cpp:229
+msgctxt "Audex::Cdg|"
+msgid "the drive does not deliver the raw sub-channel"
+msgstr "pogon ne zagotavlja surovega podkanala"
+
+#: core/cdg.cpp:234
+msgctxt "Audex::Cdg|"
+msgid "Reading the CD+G sub-channel (2 of 2)..."
+msgstr "Branje podkanala CD+G (2 od 2)..."
+
+#: core/cdg.cpp:241
+#, qt-format
+msgctxt "Audex::Cdg|"
+msgid "the sub-channel could be read up to LBA %1 only"
+msgstr "podkanal je bilo mogoče brati le do LBA %1"
+
+#: core/cdg.cpp:263
+#, qt-format
+msgctxt "Audex::Cdg|"
+msgid ""
+"Reading %n sector(s) of the CD+G sub-channel again: the two reads differ..."
+msgid_plural ""
+"Reading %n sector(s) of the CD+G sub-channel again: the two reads differ..."
+msgstr[0] ""
+"Ponovno branje %n sektorjev podkanala CD+G: branji se razlikujeta..."
+msgstr[1] "Ponovno branje %n sektorja podkanala CD+G: branji se razlikujeta..."
+msgstr[2] ""
+"Ponovno branje %n sektorjev podkanala CD+G: branji se razlikujeta..."
+msgstr[3] ""
+"Ponovno branje %n sektorjev podkanala CD+G: branji se razlikujeta..."
+
+#: core/cdtext.cpp:55
+msgctxt "Audex::CdText|"
+msgid "MS-JIS (Shift_JIS) text cannot be decoded: no codec available"
+msgstr "Besedila MS-JIS (Shift_JIS) ni mogoče dekodirati: kodek ni na voljo"
+
+#: core/cdtext.cpp:57
+#, qt-format
+msgctxt "Audex::CdText|"
+msgid "Unsupported CD-Text character code 0x%1, text ignored"
+msgstr "Nepodprta koda znakov CD-Besedilo 0x%1, besedilo prezrto"
+
+#: core/cdtext.cpp:194
+msgctxt "Audex::CdText|"
+msgid "The drive delivered no valid CD-Text checksums; data used unchecked"
+msgstr ""
+"Pogon ni oddal veljavnih kontrolnih vsot CD-Text; uporabljeni nepreverjeni "
+"podatki"
+
+#: core/cdtext.cpp:205
+#, qt-format
+msgctxt "Audex::CdText|"
+msgid "%n CD-Text pack(s) dropped because of CRC errors"
+msgid_plural "%n CD-Text pack(s) dropped because of CRC errors"
+msgstr[0] "%n paketov CD-besedila je odpadlo zaradi napak CRC"
+msgstr[1] "%n paket CD-besedila je odpadel zaradi napak CRC"
+msgstr[2] "%n paketa CD-besedila sta odpadla zaradi napak CRC"
+msgstr[3] "%n paketi CD-besedila so odpadli zaradi napak CRC"
+
+#: core/drivefeatures.cpp:189 core/drivefeatures.cpp:265
+msgctxt "Audex::DriveFeatures|"
+msgid "not tested: the drive did not answer in time"
+msgstr "ni testirano: pogon se ni pravočasno odzval"
+
+#: core/drivefeatures.cpp:189
+msgctxt "Audex::DriveFeatures|"
+msgid "not tested: no usable position on this disc"
+msgstr "ni testirano: na tem disku ni uporabnega mesta"
+
+#: core/drivefeatures.cpp:240
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "%1 sectors per command: failed"
+msgstr "%1 sektor na ukaz: ni uspelo"
+
+#: core/drivefeatures.cpp:243
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "%1 sectors per command: ok"
+msgstr "%1 sektorjev na ukaz: ok"
+
+#: core/drivefeatures.cpp:247
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "up to %n sector(s) per command (no limit found)"
+msgid_plural "up to %n sector(s) per command (no limit found)"
+msgstr[0] "do %n sektorjev na ukaz (omejitev ni najdena)"
+msgstr[1] "do %n sektorj na ukaz (omejitev ni najdena)"
+msgstr[2] "do %n sektorjev na ukaz (omejitev ni najdena)"
+msgstr[3] "do %n sektorjev na ukaz (omejitev ni najdena)"
+
+#: core/drivefeatures.cpp:248
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "up to %n sector(s) per command"
+msgid_plural "up to %n sector(s) per command"
+msgstr[0] "do %n sektorjev na ukaz"
+msgstr[1] "do %n sektor na ukaz"
+msgstr[2] "do %n sektorja na ukaz"
+msgstr[3] "do %n sektorji na ukaz"
+
+#: core/drivefeatures.cpp:251
+msgctxt "Audex::DriveFeatures|"
+msgid "not tested"
+msgstr "ni testirano"
+
+#: core/drivefeatures.cpp:261 core/drivefeatures.cpp:400
+#: core/drivefeatures.cpp:654
+msgctxt "Audex::DriveFeatures|"
+msgid "not tested: stopped"
+msgstr "ni testirano: ustavljeno"
+
+#: core/drivefeatures.cpp:272
+msgctxt "Audex::DriveFeatures|"
+msgid "none: every read reaches the disc"
+msgstr "none: vsako branje doseže disk"
+
+#: core/drivefeatures.cpp:277
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "caches audio, %n far read(s) flush it"
+msgid_plural "caches audio, %n far read(s) flush it"
+msgstr[0] "predpomni zvok; %n oddaljenih branj izprazni predpomnilnik"
+msgstr[1] "predpomni zvok; %n oddaljeno branje izprazni predpomnilnik"
+msgstr[2] "predpomni zvok; %n oddaljena brana izpraznita predpomnilnik"
+msgstr[3] "predpomni zvok; %n oddaljenih branja izpraznijo predpomnilnik"
+
+#: core/drivefeatures.cpp:278
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "caches audio, %n far read(s) did not flush it"
+msgid_plural "caches audio, %n far read(s) did not flush it"
+msgstr[0] ""
+"predpomni zvok; %n branj na oddaljenih lokacijah ni povzročilo izpraznitve "
+"predpomnilnika"
+msgstr[1] ""
+"predpomni zvok; %n branje na oddaljenih lokacijah ni povzročilo izpraznitve "
+"predpomnilnika"
+msgstr[2] ""
+"predpomni zvok; %n branji na oddaljenih lokacijah ni povzročilo izpraznitve "
+"predpomnilnika"
+msgstr[3] ""
+"predpomni zvok; %n branja na oddaljenih lokacijah ni povzročilo izpraznitve "
+"predpomnilnika"
+
+#: core/drivefeatures.cpp:309
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "LBA %1: the two reads have no samples in common"
+msgstr "LBA %1: dve branji nimata skupnih vzorcev"
+
+#: core/drivefeatures.cpp:312
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "LBA %1: both reads deliver the same samples"
+msgstr "LBA %1: obe branji vsebujeta enaka vzorca"
+
+#. %1 is a sector address, %2 a number of samples, possibly negative
+#: core/drivefeatures.cpp:317
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "LBA %1: the second read is shifted by %2 sample(s)"
+msgid_plural "LBA %1: the second read is shifted by %2 sample(s)"
+msgstr[0] "LBA %1: drugo branje je zamaknjeno za %2 vzorcev"
+msgstr[1] "LBA %1: drugo branje je zamaknjeno za %2 vzorec"
+msgstr[2] "LBA %1: drugo branje je zamaknjeno za %2 vzorca"
+msgstr[3] "LBA %1: drugo branje je zamaknjeno za %2 vzorce"
+
+#: core/drivefeatures.cpp:323
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid ""
+"no: reads are up to %n sample(s) off after a seek; Audex cannot compensate "
+"for this, rips with this drive are not reliable"
+msgid_plural ""
+"no: reads are up to %n sample(s) off after a seek; Audex cannot compensate "
+"for this, rips with this drive are not reliable"
+msgstr[0] ""
+"ne: po premiku glave (seek) so branja zamaknjena za do %n vzorcev; Audex "
+"tega ne more popraviti, zato zajem podatkov s to enoto ni zanesljiv"
+msgstr[1] ""
+"ne: po premiku glave (seek) so branja zamaknjena za do %n vzorec; Audex tega "
+"ne more popraviti, zato zajem podatkov s to enoto ni zanesljiv"
+msgstr[2] ""
+"ne: po premiku glave (seek) so branja zamaknjena za do %n vzorca; Audex tega "
+"ne more popraviti, zato zajem podatkov s to enoto ni zanesljiv"
+msgstr[3] ""
+"ne: po premiku glave (seek) so branja zamaknjena za do %n vzorcev; Audex "
+"tega ne more popraviti, zato zajem podatkov s to enoto ni zanesljiv"
+
+#: core/drivefeatures.cpp:328
+msgctxt "Audex::DriveFeatures|"
+msgid "yes: repeated reads line up exactly"
+msgstr "da: ponovljena branja se popolnoma ujemajo"
+
+#: core/drivefeatures.cpp:330
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "not tested: %1 of %2 positions could not be compared"
+msgstr "ni testirano: %1 od %2 položajev ni bilo mogoče primerjati"
+
+#: core/drivefeatures.cpp:345
+msgctxt "Audex::DriveFeatures|"
+msgid "not supported by this drive"
+msgstr "ni podprto na tem pogonu"
+
+#: core/drivefeatures.cpp:380
+msgctxt "Audex::DriveFeatures|"
+msgid "advertised by the drive, but reads with C2 pointers get no answer"
+msgstr ""
+"enota sicer oglašuje to zmožnost, vendar branje z uporabo kazalcev C2 ne "
+"vrne odgovora"
+
+#: core/drivefeatures.cpp:381
+msgctxt "Audex::DriveFeatures|"
+msgid "advertised by the drive, but reads with C2 pointers fail"
+msgstr ""
+"enota sicer oglašuje to zmožnost, vendar branje z uporabo kazalcev C2 ne uspe"
+
+#: core/drivefeatures.cpp:382
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "LBA %1: read of %n sector(s) with C2 pointers: %2"
+msgid_plural "LBA %1: read of %n sector(s) with C2 pointers: %2"
+msgstr[0] "LBA %1: branj %n sektorjev s kazalci C2: %2"
+msgstr[1] "LBA %1: branje %n sektorjev s kazalci C2: %2"
+msgstr[2] "LBA %1: branji %n sektorjev s kazalci C2: %2"
+msgstr[3] "LBA %1: branja %n sektorjev s kazalci C2: %2"
+
+#: core/drivefeatures.cpp:384 core/drivefeatures.cpp:390
+msgctxt "Audex::DriveFeatures|"
+msgid "no data"
+msgstr "ni podatkov"
+
+#: core/drivefeatures.cpp:390
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "LBA %1: read with C2 pointers failed: %2"
+msgstr "LBA %1: branje s kazalci C2 ni uspelo: %2"
+
+#: core/drivefeatures.cpp:400
+msgctxt "Audex::DriveFeatures|"
+msgid "not tested: the block could not be read repeatedly"
+msgstr "ni testirano: bloka ni bilo mogoče večkrat prebrati"
+
+#: core/drivefeatures.cpp:425
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "%n read(s) of LBA %1: %2 faulty, %3 of them flagged by C2"
+msgid_plural "%n read(s) of LBA %1: %2 faulty, %3 of them flagged by C2"
+msgstr[0] ""
+"%n branj naslova LBA %1: %2 napak, od tega jih je %3 označenih s kazalci C2"
+msgstr[1] ""
+"%n branje naslova LBA %1: %2 napak, od tega jih je %3 označenih s kazalci C2"
+msgstr[2] ""
+"%n branji naslova LBA %1: %2 napak, od tega jih je %3 označenih s kazalci C2"
+msgstr[3] ""
+"%n branja naslova LBA %1: %2 napak, od tega jih je %3 označenih s kazalci C2"
+
+#: core/drivefeatures.cpp:427
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "%n read(s) carried C2 pointers although the data was correct"
+msgid_plural "%n read(s) carried C2 pointers although the data was correct"
+msgstr[0] "%n branj je vsebovalo kazalce C2, čeprav so bili podatki pravilni"
+msgstr[1] "%n branje je vsebovalo kazalce C2, čeprav so bili podatki pravilni"
+msgstr[2] "%n bran sta vsebovali kazalce C2, čeprav so bili podatki pravilni"
+msgstr[3] "%n branja so vsebovala kazalce C2, čeprav so bili podatki pravilni"
+
+#: core/drivefeatures.cpp:430
+msgctxt "Audex::DriveFeatures|"
+msgid "supported, but C2 errors are reported for correct data"
+msgstr "podprto, vendar so za pravilne podatke javljene napake C2"
+
+#: core/drivefeatures.cpp:431
+msgctxt "Audex::DriveFeatures|"
+msgid ""
+"supported; this disc produced no read errors, so nothing could be checked"
+msgstr ""
+"podprto; ta disk ni povzročil nobenih napak pri branju, zato ni bilo mogoče "
+"ničesar preveriti"
+
+#: core/drivefeatures.cpp:434
+msgctxt "Audex::DriveFeatures|"
+msgid "supported and reliable: every faulty read was flagged"
+msgstr "podprto in zanesljivo: vsako napačno branje je bilo označeno"
+
+#: core/drivefeatures.cpp:437
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "unreliable: %1 of %2 faulty reads were not flagged"
+msgstr "nezanesljivo: %1 od %2 napačnih branj ni bilo označenih"
+
+#: core/drivefeatures.cpp:454
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "lead-in (LBA %1): %2"
+msgstr "uvodno območje (lead-in) (LBA %1): %2"
+
+#: core/drivefeatures.cpp:454
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "lead-out (LBA %1): %2"
+msgstr "zaključno območje (lead-out) (LBA %1): %2"
+
+#: core/drivefeatures.cpp:456
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "lead-in (LBA %1): readable, digital silence"
+msgstr "uvodno območje (LBA %1): berljivo, digitalna tišina"
+
+#: core/drivefeatures.cpp:456
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "lead-out (LBA %1): readable, digital silence"
+msgstr "zaključno območje (LBA %1): berljivo, digitalna tišina"
+
+#: core/drivefeatures.cpp:458
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "lead-in (LBA %1): readable"
+msgstr "uvodno območje (LBA %1): berljivo"
+
+#: core/drivefeatures.cpp:458
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "lead-out (LBA %1): readable"
+msgstr "zaključno območje (LBA %1): berljivo"
+
+#: core/drivefeatures.cpp:465
+msgctxt "Audex::DriveFeatures|"
+msgid ""
+"lead-in not tested: the audio area does not start at the beginning of the "
+"disc"
+msgstr ""
+"uvodno območje ni testirano: zvočno območje se ne začne na začetku diska"
+
+#: core/drivefeatures.cpp:471
+msgctxt "Audex::DriveFeatures|"
+msgid "lead-out not tested: the drive stopped answering after the lead-in read"
+msgstr ""
+"zaključno območje ni testirano: pogon se je po branju uvodnega območja "
+"prenehal odzivati"
+
+#: core/drivefeatures.cpp:475
+msgctxt "Audex::DriveFeatures|"
+msgid "lead-in and lead-out can be read"
+msgstr "uvodno in zaključno območje sta berljiva"
+
+#: core/drivefeatures.cpp:478
+msgctxt "Audex::DriveFeatures|"
+msgid "only the lead-out can be read"
+msgstr "berljivo je samo zaključno območje"
+
+#: core/drivefeatures.cpp:481
+msgctxt "Audex::DriveFeatures|"
+msgid "only the lead-in can be read"
+msgstr "berljivo je samo uvodno območje"
+
+#: core/drivefeatures.cpp:484
+msgctxt "Audex::DriveFeatures|"
+msgid "not possible: the drive refuses to read outside the audio area"
+msgstr "ni mogoče: pogon zavrača branje zunaj zvočnega območja"
+
+#: core/drivefeatures.cpp:508
+msgctxt "Audex::DriveFeatures|"
+msgid "not delivered: the drive does not answer reads of the Q sub-channel"
+msgstr "ni na voljo: pogon se ne odziva na zahteve za branje podkanala Q"
+
+#: core/drivefeatures.cpp:509
+msgctxt "Audex::DriveFeatures|"
+msgid "READ CD with formatted Q sub-channel: no answer in time (timeout)"
+msgstr ""
+"Ukaz READ CD s formatiranim podkanalom Q: ni pravočasnega odziva (časovna "
+"prekoračitev)"
+
+#: core/drivefeatures.cpp:511
+msgctxt "Audex::DriveFeatures|"
+msgid "not delivered by this drive"
+msgstr "ta pogon tega ne omogoča"
+
+#: core/drivefeatures.cpp:512
+msgctxt "Audex::DriveFeatures|"
+msgid "READ CD with formatted Q sub-channel returned no data"
+msgstr "Ukaz READ CD s formatiranim podkanalom Q ni vrnil nobenih podatkov"
+
+#: core/drivefeatures.cpp:527
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "%1 of %2 frames valid, %3 with the requested position"
+msgstr ""
+"%1 od %2 sličic (frames) je veljavnih, %3 jih vsebuje zahtevani položaj"
+
+#: core/drivefeatures.cpp:530
+msgctxt "Audex::DriveFeatures|"
+msgid "delivered: pregaps, indexes and ISRCs can be read"
+msgstr "na voljo: predrazmiki (pregaps), kazala in kode ISRC so berljivi"
+
+#: core/drivefeatures.cpp:530
+msgctxt "Audex::DriveFeatures|"
+msgid "delivered, but the frames are unusable"
+msgstr "na voljo, vendar so sličice neuporabne"
+
+#: core/drivefeatures.cpp:555
+msgctxt "Audex::DriveFeatures|"
+msgid "not delivered: the drive does not answer reads of the raw sub-channel"
+msgstr ""
+"ni na voljo: pogon se ne odziva na zahteve za branje surovega (raw) podkanala"
+
+#: core/drivefeatures.cpp:556
+msgctxt "Audex::DriveFeatures|"
+msgid "READ CD with raw P-W sub-channel: no answer in time (timeout)"
+msgstr ""
+"Ukaz READ CD s surovim podkanalom P-W: ni pravočasnega odziva (časovna "
+"prekoračitev)"
+
+#: core/drivefeatures.cpp:558
+msgctxt "Audex::DriveFeatures|"
+msgid "not delivered by this drive: CD+G graphics cannot be read"
+msgstr "ta pogon tega ne omogoča: branje grafike CD+G ni mogoče"
+
+#: core/drivefeatures.cpp:559
+msgctxt "Audex::DriveFeatures|"
+msgid "READ CD with raw P-W sub-channel returned no data"
+msgstr "Ukaz READ CD s surovim podkanalom P-W ni vrnil nobenih podatkov"
+
+#: core/drivefeatures.cpp:577
+msgctxt "Audex::DriveFeatures|"
+msgid "delivered, but unusable: no valid Q frame in it"
+msgstr "na voljo, vendar neuporabno: ne vsebuje veljavne sličice Q"
+
+#: core/drivefeatures.cpp:587
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid ""
+"%1 of %2 blocks with a valid Q frame, the sub-channel is %3 sector(s) off"
+msgstr ""
+"%1 od %2 blokov vsebuje veljavno sličico Q; podkanal je zamaknjen za %3 "
+"sektorjev"
+
+#: core/drivefeatures.cpp:593
+msgctxt "Audex::DriveFeatures|"
+msgid "No CD+G graphics at this position of the disc."
+msgstr "Na tem delu diska ni grafike CD+G."
+
+#: core/drivefeatures.cpp:595
+msgctxt "Audex::DriveFeatures|"
+msgid "CD+G graphics on this disc, delivered already de-interleaved."
+msgstr ""
+"Na disku je grafika CD+G; podatki so ob pridobitvi že razpleteni (de-"
+"interleaved)."
+
+#: core/drivefeatures.cpp:597
+msgctxt "Audex::DriveFeatures|"
+msgid ""
+"CD+G graphics on this disc, delivered as on the disc (de-interleaved by "
+"Audex)."
+msgstr ""
+"Grafika CD+G na tem disku, podana v enaki obliki, kot je na disku (z "
+"ločenimi prepletenimi polji s pomočjo programa Audex)."
+
+#: core/drivefeatures.cpp:599
+msgctxt "Audex::DriveFeatures|"
+msgid "delivered: CD+G graphics can be read"
+msgstr "dostavljeno: grafiko CD+G je mogoče brati"
+
+#: core/drivefeatures.cpp:599
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "delivered, %1 sector(s) off (corrected): CD+G graphics can be read"
+msgstr ""
+"dostavljeno, odstopanje za %1 sektor(jev) (popravljeno): grafiko CD+G je "
+"mogoče prebrati"
+
+#: core/drivefeatures.cpp:619
+msgctxt "Audex::DriveFeatures|"
+msgid "Read command size"
+msgstr "Velikost ukaza za branje"
+
+#: core/drivefeatures.cpp:620
+msgctxt "Audex::DriveFeatures|"
+msgid "Audio cache"
+msgstr "Predpomnilnik zvoka"
+
+#: core/drivefeatures.cpp:621
+msgctxt "Audex::DriveFeatures|"
+msgid "Accurate stream"
+msgstr "Natančen tok"
+
+#: core/drivefeatures.cpp:622
+msgctxt "Audex::DriveFeatures|"
+msgid "Q sub-channel"
+msgstr "Podkanal Q"
+
+#: core/drivefeatures.cpp:624
+msgctxt "Audex::DriveFeatures|"
+msgid "Read offset"
+msgstr "Odmik branja"
+
+#: core/drivefeatures.cpp:627
+msgctxt "Audex::DriveFeatures|"
+msgid "R-W sub-channel"
+msgstr "R-W podkanal"
+
+#: core/drivefeatures.cpp:628
+msgctxt "Audex::DriveFeatures|"
+msgid "Overread"
+msgstr "Preveč prebrano"
+
+#: core/drivefeatures.cpp:629
+msgctxt "Audex::DriveFeatures|"
+msgid "C2 error pointers"
+msgstr "Kazalci napak C2"
+
+#: core/drivefeatures.cpp:654
+msgctxt "Audex::DriveFeatures|"
+msgid "not tested: the drive stopped answering after a timeout"
+msgstr "ni preizkušeno: pogon se po poteku časovne omejitve ni več odzival"
+
+#: core/ripengine.cpp:267
+msgctxt "Audex::RipEngine|"
+msgid "C2 error pointers requested, but not supported by the drive. Ignoring."
+msgstr "Kazalci napak C2 so zahtevani, vendar jih pogon ne podpira. Prezrto."
+
+#: core/ripengine.cpp:276
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "Unable to set read speed to %1x."
+msgstr "Hitrosti branja ni mogoče nastaviti na %1x."
+
+#: core/ripengine.cpp:438
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "Track %1 confirmed after one read."
+msgstr "Sled %1 potrjena po enem branju."
+
+#: core/ripengine.cpp:444 core/ripengine.cpp:472
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "Track %1 could not be discarded for a secure extraction"
+msgstr "Sledi %1 ni bilo mogoče zavreči za varno ekstrakcijo"
+
+#: core/ripengine.cpp:449
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid ""
+"Track %1 holds audio the checksums of another track did not confirm; it is "
+"extracted again in secure mode."
+msgstr ""
+"Sled %1 vsebuje zvok, ki ga kontrolne vsote druge sledi niso potrdile; zato "
+"se ponovno pridobiva v varnem načinu."
+
+#: core/ripengine.cpp:451
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid ""
+"Track %1 not confirmed after one read; it is extracted again in secure mode."
+msgstr ""
+"Sled %1 po enem branju ni potrjena; zato se ponovno pridobiva v varnem "
+"načinu."
+
+#: core/ripengine.cpp:477
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid ""
+"Track %1 holds audio the checksums of track %2 did not confirm; it is "
+"extracted again in secure mode."
+msgstr ""
+"Sled %1 vsebuje zvok, ki ga kontrolne vsote skladbe %2 niso potrdile; zato "
+"se ponovno pridobiva v varnem načinu."
+
+#: core/ripengine.cpp:530
+msgctxt "Audex::RipEngine|"
+msgid "The drive was disconnected while reading"
+msgstr "Pogon je bil med branjem odklopljen"
+
+#: core/ripengine.cpp:543
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "The drive stopped answering: %1 read commands in a row timed out"
+msgstr ""
+"Pogon se je prenehal odzivati: %1 zaporednih ukazov za branje je preseglo "
+"časovno omejitev"
+
+#: core/ripengine.cpp:607
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "Drive cannot read into the lead-in (%1). Using silence instead."
+msgstr ""
+"Pogon ne more brati v območje »lead-in« (%1). Namesto tega se uporabi tišina."
+
+#: core/ripengine.cpp:608
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "Drive cannot read into the lead-out (%1). Using silence instead."
+msgstr ""
+"Pogon ne more brati v območje »lead-out« (%1). Namesto tega se uporabi "
+"tišina."
+
+#: core/ripengine.cpp:630
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid ""
+"Audio area is too short for %1 cache defeat reads %2 sectors apart; re-reads "
+"may be served from the drive cache."
+msgstr ""
+"Zvočno območje je prekratko za %1 branj, namenjenih zaobidenju "
+"predpomnilnika, z razmikom %2 sektorjev; ponovna branja so morda pridobljena "
+"iz predpomnilnika pogona."
+
+#: core/ripengine.cpp:665
+msgctxt "Audex::RipEngine|"
+msgid "Writing the extracted audio failed"
+msgstr "Zapisovanje pridobljenega zvoka ni uspelo"
+
+#: core/ripengine.cpp:689 core/ripengine.cpp:801
+msgctxt "Audex::RipEngine|"
+msgid "C2 errors"
+msgstr "Napake C2"
+
+#: core/ripengine.cpp:716
+msgctxt "Audex::RipEngine|"
+msgid "read error"
+msgstr "napaka pri branju"
+
+#: core/ripengine.cpp:730
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "Sector %1 recovered after %n retry(s)."
+msgid_plural "Sector %1 recovered after %n retry(s)."
+msgstr[0] "Sektor %1 obnovljen po %n poskusih."
+msgstr[1] "Sektor %1 obnovljen po %n ponovnemposkusu."
+msgstr[2] "Sektor %1 obnovljen po %n ponovnih poskusih."
+msgstr[3] "Sektor %1 obnovljen po %n ponovnih poskusih."
+
+#: core/ripengine.cpp:742
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "C2 errors reported in every copy (best: %1 bytes)"
+msgstr "Napake C2 zaznane v vsaki kopiji (najboljša: %1 bajtov)"
+
+#: core/ripengine.cpp:746
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "unreadable after %1 retries (%2)"
+msgstr "neberljivo po %1 poskusih (%2)"
+
+#: core/ripengine.cpp:801
+msgctxt "Audex::RipEngine|"
+msgid "copies differ"
+msgstr "kopije se razlikujejo"
+
+#: core/ripengine.cpp:963
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "unreadable in %1 attempts"
+msgstr "neberljivo v %1 poskusih"
+
+#: core/ripengine.cpp:974
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid ""
+"no reliable copy: best copy seen %1 times in %2 reads, %3 different copies"
+msgstr ""
+"ni zanesljive kopije: najboljša kopija najdena %1-krat v %2 branjih, %3 "
+"različnih kopij"
+
+#: core/ripengine.cpp:980
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid ""
+"Error recovery for sectors %1..%2: %3 of %4 resolved after %5 reads, %6 "
+"given up (no data at all)"
+msgstr ""
+"Odpravljanje napak za sektorje %1..%2: %3 od %4 rešenih po %5 branjih, pri "
+"%6 je bil postopek opuščen (podatkov sploh ni)"
+
+#: core/ripengine.cpp:981
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "Error recovery for sectors %1..%2: %3 of %4 resolved after %5 reads"
+msgstr "Odpravljanje napak za sektorje %1..%2: %3 od %4 rešenih po %5 branjih"
+
+#: core/ripengine.cpp:1026
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "Suspicious position at LBA %1 (drive sector %2): %3"
+msgstr "Sumljiv položaj na LBA %1 (sektor pogona %2): %3"
+
+#: core/ripengine.cpp:1028
+msgctxt "Audex::RipEngine|"
+msgid ""
+"More suspicious positions follow; they are not logged one by one, the rip "
+"log lists them."
+msgstr ""
+"Sledi še več sumljivih položajev; niso zabeleženi posamično, navedeni so v "
+"dnevniku pridobivanja."
+
+#: device/drivelock.cpp:91
+#, qt-format
+msgctxt "Audex::DriveLock|"
+msgid "Cannot open %1: %2"
+msgstr "Datoteke %1 ni mogoče odpreti: %2"
+
+#: device/drivelock.cpp:98
+#, qt-format
+msgctxt "Audex::DriveLock|"
+msgid "%1 is in use by another Audex program (Audex or audex-cli)."
+msgstr "Datoteko %1 uporablja drug program Audex (Audex ali audex-cli)."
+
+#: device/drivelock.cpp:99
+#, qt-format
+msgctxt "Audex::DriveLock|"
+msgid "Cannot lock %1: %2"
+msgstr "Datoteke %1 ni mogoče zakleniti: %2"
+
+#: encoding/encodedoutputs.cpp:267
+#, qt-format
+msgctxt "Audex::EncodedOutputs|"
+msgid "the encoder did not create %1"
+msgstr "kodirnik ni ustvaril datoteke %1"
+
+#: encoding/encodedoutputs.cpp:278
+#, qt-format
+msgctxt "Audex::EncodedOutputs|"
+msgid "cannot rename %1"
+msgstr "datoteke %1 ni mogoče preimenovati"
+
+#: encoding/encodedoutputs.cpp:384 encoding/encodedoutputs.cpp:393
+msgctxt "Audex::EncodedOutputs|"
+msgid "Encoding was aborted."
+msgstr "Kodiranje je bilo prekinjeno."
+
+#: encoding/encodedoutputs.cpp:391
+#, qt-format
+msgctxt "Audex::EncodedOutputs|"
+msgid "%1 is already complete; segments of one file must be consecutive."
+msgstr "%1 je že dokončan; segmenti ene datoteke morajo biti zaporedni."
+
+#: encoding/registry.cpp:134
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "%1 is not a WAVE file."
+msgstr "%1 ni datoteka WAVE."
+
+#: encoding/registry.cpp:139
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "%1 contains no audio data."
+msgstr "%1 ne vsebuje zvočnih podatkov."
+
+#: encoding/registry.cpp:147
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "%1 is not 16 bit stereo PCM at 44.1 kHz."
+msgstr "%1 ni 16-bitni stereo PCM pri 44,1 kHz."
+
+#: encoding/registry.cpp:238
+msgctxt "Audex::Encoding|"
+msgid "No encoder command configured."
+msgstr "Ukaz za kodirnik ni konfiguriran."
+
+#: encoding/registry.cpp:240
+msgctxt "Audex::Encoding|"
+msgid "The encoder command must contain $o for the output file."
+msgstr "Ukaz za kodirnik mora vsebovati $o za izhodno datoteko."
+
+#: encoding/registry.cpp:249
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "Cannot start \"%1\": %2"
+msgstr "Ni mogoče zagnati \"%1\": %2"
+
+#: encoding/registry.cpp:261
+msgctxt "Audex::Encoding|"
+msgid "The encoder is not running."
+msgstr "Kodirnik ne deluje."
+
+#: encoding/registry.cpp:266 encoding/registry.cpp:300
+msgctxt "Audex::Encoding|"
+msgid "Encoding was aborted."
+msgstr "Kodiranje je bilo prekinjeno."
+
+#: encoding/registry.cpp:272
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "The encoder failed (exit code %1): %2"
+msgstr "Kodirnik ni uspel (izhodna koda %1): %2"
+
+#: encoding/registry.cpp:297
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "Cannot send data to the encoder: %1"
+msgstr "Podatkov ni mogoče poslati kodirniku: %1"
+
+#: encoding/registry.cpp:304
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "The encoder stopped accepting data: %1 %2"
+msgstr "Kodirnik je prenehal sprejemati podatke: %1 %2"
+
+#: encoding/registry.cpp:350
+msgctxt "Audex::Encoding|"
+msgid "File suffix"
+msgstr "Pripona datoteke"
+
+#: encoding/registry.cpp:413
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "%1: not an Audex encoder plugin"
+msgstr "%1: ni vtičnik kodirnika za Audex"
+
+#: encoding/registry.cpp:419
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "%1: cannot be loaded (%2)"
+msgstr "%1: ni mogoče naložiti (%2)"
+
+#: encoding/registry.cpp:423
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "%1: \"%2\" already loaded, skipped"
+msgstr "%1: »%2« je že naložen, preskočeno"
+
+#: encoding/registry.cpp:428
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "%1: %2 (%3)"
+msgstr "%1: %2 (%3)"
+
+#: encoding/tagwriter.cpp:250
+msgctxt "Audex::TagWriter|"
+msgid "The file has no Vorbis comment block."
+msgstr "Datoteka nima bloka komentarjev Vorbis."
+
+#: encoding/tagwriter.cpp:255 encoding/tagwriter.cpp:295
+#: encoding/tagwriter.cpp:324 encoding/tagwriter.cpp:347
+#: encoding/tagwriter.cpp:355 encoding/tagwriter.cpp:379
+msgctxt "Audex::TagWriter|"
+msgid "Cannot save the tags."
+msgstr "Oznak ni mogoče shraniti."
+
+#: encoding/tagwriter.cpp:279
+#, qt-format
+msgctxt "Audex::TagWriter|"
+msgid "TagLib does not know .%1 files, they stay untagged."
+msgstr "TagLib ne prepozna datotek .%1; te ostanejo brez oznak."
+
+#: encoding/tagwriter.cpp:318 encoding/tagwriter.cpp:330
+#: encoding/tagwriter.cpp:337 encoding/tagwriter.cpp:344
+#: encoding/tagwriter.cpp:353 encoding/tagwriter.cpp:364
+#, qt-format
+msgctxt "Audex::TagWriter|"
+msgid "Cannot read %1 for tagging."
+msgstr "Datoteke %1 ni mogoče prebrati za označevanje."
+
+#: metadata/cdinfo.cpp:75
+msgctxt "Audex::CDInfo|"
+msgid "pressed CD"
+msgstr "natisnjen CD"
+
+#: metadata/cdinfo.cpp:83
+msgctxt "Audex::CDInfo|medium"
+msgid "unknown"
+msgstr "neznano"
+
+#: metadata/gnudb.cpp:220 metadata/gnudb.cpp:435
+msgctxt "Audex::Gnudb|"
+msgid "gnudb: unexpected answer"
+msgstr "gnudb: nepričakovan odgovor"
+
+#: metadata/gnudb.cpp:331
+msgctxt "Audex::Gnudb|"
+msgid "gnudb: the entry contains no titles"
+msgstr "gnudb: vnos ne vsebuje naslovov"
+
+#: metadata/lookup.cpp:78
+msgctxt "Audex::MetadataLookup|"
+msgid "Provider was deleted"
+msgstr "Ponudnik je bil izbrisan"
+
+#: metadata/metadata.cpp:56
+#, qt-format
+msgctxt "Audex::CoverArt|"
+msgid "%1 is not an image."
+msgstr "%1 ni slika."
+
+#: metadata/metadata.cpp:64
+msgctxt "Audex::CoverArt|"
+msgid "There is no cover to save."
+msgstr "Ni naslovnice za shranjevanje."
+
+#: metadata/musicbrainz.cpp:99
+#, qt-format
+msgctxt "Audex::MusicBrainz|"
+msgid "Invalid MusicBrainz response: %1"
+msgstr "Neveljaven odziv MusicBrainz: %1"
+
+#. length of a track in the track list: %1 minutes, %2 seconds with two digits
+#: models/cdinfomodel.cpp:34
+#, qt-format
+msgctxt "Audex::CDInfoModel|track length"
+msgid "%1:%2"
+msgstr "%1:%2"
+
+#: models/cdinfomodel.cpp:115
+msgctxt "Audex::CDInfoModel|"
+msgid "Hidden track"
+msgstr "Skrita sled"
+
+#: models/cdinfomodel.cpp:117
+#, qt-format
+msgctxt "Audex::CDInfoModel|"
+msgid "Data track %1"
+msgstr "Podatkovna skladba %1"
+
+#: models/cdinfomodel.cpp:118
+#, qt-format
+msgctxt "Audex::CDInfoModel|"
+msgid "Track %1"
+msgstr "Skladba %1"
+
+#: models/cdinfomodel.cpp:174
+msgctxt "Audex::CDInfoModel|"
+msgid "Hidden track one audio (before track 1)"
+msgstr "Skrita zvočna sled (pred sledjo 1)"
+
+#: models/cdinfomodel.cpp:176
+#, qt-format
+msgctxt "Audex::CDInfoModel|"
+msgid "Data track (session %1), cannot be ripped"
+msgstr "Podatkovna skladba (seja %1), je ni mogoče zajeti"
+
+#: models/cdinfomodel.cpp:178
+#, qt-format
+msgctxt "Audex::CDInfoModel|"
+msgid "%n sector(s), LBA %1 – %2"
+msgid_plural "%n sector(s), LBA %1 – %2"
+msgstr[0] "%n sektorjev, LBA %1 – %2"
+msgstr[1] "%n sektorj, LBA %1 – %2"
+msgstr[2] "%n sektorja, LBA %1 – %2"
+msgstr[3] "%n sektorji, LBA %1 – %2"
+
+#: models/cdinfomodel.cpp:181
+msgctxt "Audex::CDInfoModel|"
+msgid "Composer"
+msgstr "Skladatelj"
+
+#: models/cdinfomodel.cpp:182
+msgctxt "Audex::CDInfoModel|"
+msgid "Songwriter"
+msgstr "Avtor besedila"
+
+#: models/cdinfomodel.cpp:183
+msgctxt "Audex::CDInfoModel|"
+msgid "ISRC"
+msgstr "ISRC"
+
+#: models/cdinfomodel.cpp:184
+msgctxt "Audex::CDInfoModel|"
+msgid "Comment"
+msgstr "Komentar"
+
+#: models/cdinfomodel.cpp:188
+#, qt-format
+msgctxt "Audex::CDInfoModel|"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: models/cdinfomodel.cpp:249
+msgctxt "Audex::CDInfoModel|"
+msgid "Rip"
+msgstr "Zajem"
+
+#: models/cdinfomodel.cpp:251
+msgctxt "Audex::CDInfoModel|"
+msgid "#"
+msgstr "#"
+
+#: models/cdinfomodel.cpp:253
+msgctxt "Audex::CDInfoModel|"
+msgid "Artist"
+msgstr "Izvajalec"
+
+#: models/cdinfomodel.cpp:255
+msgctxt "Audex::CDInfoModel|"
+msgid "Title"
+msgstr "Naslov"
+
+#: models/cdinfomodel.cpp:257
+msgctxt "Audex::CDInfoModel|"
+msgid "Length"
+msgstr "Dolžina"
+
+#: online/accuraterip.cpp:296
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid "No frame 450 match in %n probed track(s)."
+msgid_plural "No frame 450 match in %n probed track(s)."
+msgstr[0] "Pri okviru 450 ni ujemanja v %n preverjenih sledeh."
+msgstr[1] "Pri okviru 450 ni ujemanja v %n preverjenih sledeh."
+msgstr[2] "Pri okviru 450 ni ujemanja v %n preverjenih sledeh."
+msgstr[3] "Pri okviru 450 ni ujemanja v %n preverjenih sledeh."
+
+#: online/accuraterip.cpp:303
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid "Only %1 of %n probed track(s) match at offset %2."
+msgid_plural "Only %1 of %n probed track(s) match at offset %2."
+msgstr[0] "Samo %1 od %n preverjenih sledi se ujema pri zamiku %2."
+msgstr[1] "Samo %1 od %n preverjene sledi se ujema pri zamiku %2."
+msgstr[2] "Samo %1 od %n preverjenih sledi se ujemata pri zamiku %2."
+msgstr[3] "Samo %1 od %n preverjenih sledi se ujemajo pri zamiku %2."
+
+#: online/accuraterip.cpp:330
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid "Extracting track %1 failed: %2"
+msgstr "Izvlačenje skladbe %1 ni uspelo: %2"
+
+#: online/accuraterip.cpp:336
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid ""
+"Offset %1: %2 of %n probed track(s) match, track %3 accurately ripped "
+"(confidence %4)."
+msgid_plural ""
+"Offset %1: %2 of %n probed track(s) match, track %3 accurately ripped "
+"(confidence %4)."
+msgstr[0] ""
+"Zamik %1: %2 od %n preverjenih sledi se ujema; sled %3 je bila natančno "
+"zajeta (stopnja zaupanja %4)."
+msgstr[1] ""
+"Zamik %1: %2 od %n preverjenih sledi se ujema; sled %3 je bila natančno "
+"zajeta (stopnja zaupanja %4)."
+msgstr[2] ""
+"Zamik %1: %2 od %n preverjenih sledi se ujemata; sled %3 je bila natančno "
+"zajeta (stopnja zaupanja %4)."
+msgstr[3] ""
+"Zamik %1: %2 od %n preverjenih sledi se ujemajo; sled %3 je bila natančno "
+"zajeta (stopnja zaupanja %4)."
+
+#: online/accuraterip.cpp:341
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid ""
+"Offset %1 matched frame 450 in %n track(s), but track %2 does not match the "
+"database."
+msgid_plural ""
+"Offset %1 matched frame 450 in %n track(s), but track %2 does not match the "
+"database."
+msgstr[0] ""
+"Zamik %1 se ujema z okvirjem 450 v %n sledi, vendar se sled %2 ne ujema s "
+"podatkovno zbirko."
+msgstr[1] ""
+"Zamik %1 se ujema z okvirjem 450 v %n sledi, vendar se sled %2 ne ujema s "
+"podatkovno zbirko."
+msgstr[2] ""
+"Zamik %1 se ujema z okvirjem 450 v %n sledi, vendar se sled %2 ne ujema s "
+"podatkovno zbirko."
+msgstr[3] ""
+"Zamik %1 se ujema z okvirjem 450 v %n sledi, vendar se sled %2 ne ujema s "
+"podatkovno zbirko."
+
+#: online/accuraterip.cpp:364
+msgctxt "Audex::AccurateRip|"
+msgid "AccurateRip verification"
+msgstr "Preverjanje AccurateRip"
+
+#: online/accuraterip.cpp:368
+msgctxt "Audex::AccurateRip|"
+msgid "Disc not found in the AccurateRip database."
+msgstr "Disk ni najden v podatkovni zbirki AccurateRip."
+
+#: online/accuraterip.cpp:408
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid "Track %1"
+msgstr "Sled %1"
+
+#: online/accuraterip.cpp:415
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid "%1: accurately ripped (%2, confidence %3 of %4 submissions)"
+msgstr "%1: natančno zajeto (%2, stopnja zaupanja %3 od %4 prispevkov)"
+
+#: online/accuraterip.cpp:424
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid ""
+"%1: accurately ripped, other pressing with offset %2 (confidence %3 of %4 "
+"submissions)"
+msgstr ""
+"%1: natančno zajeto, druga izdaja z zamikom %2 (stopnja zaupanja %3 od %4 "
+"prispevkov)"
+
+#: online/accuraterip.cpp:431
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid "%1: NOT accurately ripped (database expects %2, confidence %3)"
+msgstr ""
+"%1: NI natančno zajeto (podatkovna zbirka pričakuje %2, stopnja zaupanja %3)"
+
+#: online/accuraterip.cpp:437
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid "%1: not in database"
+msgstr "%1: ni v podatkovni zbirki"
+
+#: online/accuraterip.cpp:448
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid "Warning: %n track(s) could NOT be verified as accurate."
+msgid_plural "Warning: %n track(s) could NOT be verified as accurate."
+msgstr[0] "Opozorilo: %n sledi ni bilo mogoče potrditi kot natančno zajetih."
+msgstr[1] "Opozorilo: %n sledi ni bilo mogoče potrditi kot natančno zajetih."
+msgstr[2] "Opozorilo: %n sledi ni bilo mogoče potrditi kot natančno zajetih."
+msgstr[3] "Opozorilo: %n sledi ni bilo mogoče potrditi kot natančno zajetih."
+
+#: online/accuraterip.cpp:450
+msgctxt "Audex::AccurateRip|"
+msgid "All tracks accurately ripped."
+msgstr "Vse sledi so bile natančno zajete."
+
+#: online/accuraterip.cpp:452
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid "%n track(s) accurately ripped, %1 not present in the database."
+msgid_plural "%n track(s) accurately ripped, %1 not present in the database."
+msgstr[0] "%n sledi je bilo natančno zajetih, %1 ni v podatkovni zbirki."
+msgstr[1] "%n sled je bila natančno zajeta, %1 ni v podatkovni zbirki."
+msgstr[2] "%n sledi sta bili natančno zajeti, %1 ni v podatkovni zbirki."
+msgstr[3] "%n sledi so bile natančno zajete, %1 ni v podatkovni zbirki."
+
+#: online/accuraterip.cpp:454
+msgctxt "Audex::AccurateRip|"
+msgid "No track is present in the AccurateRip database."
+msgstr "Nobena sled ni prisotna v podatkovni zbirki AccurateRip."
+
+#: online/accuraterip.cpp:523
+msgctxt "Audex::AccurateRip|"
+msgid "Not found on the server (404)."
+msgstr "Ni najdeno na strežniku (404)."
+
+#: online/blockingfetch.cpp:50 online/blockingfetch.cpp:84
+#, qt-format
+msgctxt "Audex::Online|"
+msgid "timeout after %1 s"
+msgstr "časovna omejitev po %1 s"
+
+#: online/blockingfetch.cpp:82
+msgctxt "Audex::Online|"
+msgid "canceled"
+msgstr "preklicano"
+
+#: online/blockingfetch.cpp:92
+msgctxt "Audex::Online|"
+msgid "redirect not allowed"
+msgstr "preusmeritev ni dovoljena"
+
+#: online/coverartarchive.cpp:54
+msgctxt "Audex::CoverArtArchive|"
+msgid "not a Cover Art Archive listing"
+msgstr "ni seznam Cover Art Archive"
+
+#: online/coverartfetcher.cpp:78 online/coverartfetcher.cpp:144
+msgctxt "Audex::CoverArtFetcher|"
+msgid "No network access manager"
+msgstr "Ni upravljalnika dostopa do omrežja"
+
+#: online/coverartfetcher.cpp:78
+msgctxt "Audex::CoverArtFetcher|"
+msgid "Invalid cover URL"
+msgstr "Neveljaven URL naslova naslovnice"
+
+#: online/coverartfetcher.cpp:107
+#, qt-format
+msgctxt "Audex::CoverArtFetcher|"
+msgid "Cover image exceeds %1 MiB"
+msgstr "Slika naslovnice presega %1 MiB"
+
+#: online/coverartfetcher.cpp:125
+#, qt-format
+msgctxt "Audex::CoverArtFetcher|"
+msgid "Cover download failed: %1"
+msgstr "Prenos naslovnice ni uspel: %1"
+
+#: online/coverartfetcher.cpp:131
+msgctxt "Audex::CoverArtFetcher|"
+msgid "The downloaded file is not an image"
+msgstr "Prenesena datoteka ni slika"
+
+#: online/coverartfetcher.cpp:144
+msgctxt "Audex::CoverArtFetcher|"
+msgid "Invalid listing URL"
+msgstr "Neveljaven seznam URL"
+
+#: online/coverartfetcher.cpp:167
+#, qt-format
+msgctxt "Audex::CoverArtFetcher|"
+msgid "Cover listing failed: %1"
+msgstr "Pridobivanje seznama ovitkov ni uspelo: %1"
+
+#: online/coverartfetcher.cpp:172
+#, qt-format
+msgctxt "Audex::CoverArtFetcher|"
+msgid "Cover listing unreadable: %1"
+msgstr "Seznam ovitkov je neberljiv: %1"
+
+#: online/ctdb.cpp:187
+msgctxt "Audex::Ctdb|"
+msgid "unexpected response"
+msgstr "nepričakovan odziv"
+
+#: online/ctdb.cpp:212
+msgctxt "Audex::Ctdb|"
+msgid "untrusted CTDB recovery URL"
+msgstr "nepreverjen URL za obnovitev CTDB"
+
+#: online/ctdb.cpp:220
+#, qt-format
+msgctxt "Audex::Ctdb|"
+msgid "incomplete recovery data (%1 of %2 bytes)"
+msgstr "nepopolni podatki za obnovitev (%1 od %2 bajtov)"
+
+#: online/ctdb.cpp:261
+msgctxt "Audex::Ctdb|"
+msgid "CUETools database (CTDB) verification"
+msgstr "Preverjanje v zbirki podatkov CUETools (CTDB)"
+
+#: online/ctdb.cpp:262
+#, qt-format
+msgctxt "Audex::Ctdb|"
+msgid "TOC ID %1"
+msgstr "TOC ID %1"
+
+#: online/ctdb.cpp:264
+msgctxt "Audex::Ctdb|"
+msgid "Disc not found in the CUETools database."
+msgstr "Diska ni v zbirki podatkov CUETools."
+
+#: online/ctdb.cpp:375
+msgctxt "Audex::Ctdb|"
+msgid "different audio length or format"
+msgstr "različna dolžina ali format zvoka"
+
+#: online/ctdb.cpp:377
+msgctxt "Audex::Ctdb|"
+msgid "not compared, not all tracks were ripped"
+msgstr "ni primerjano; niso bile zajete vse sledi"
+
+#: online/ctdb.cpp:387
+msgctxt "Audex::Ctdb|"
+msgid "no match"
+msgstr "ni ujemanja"
+
+#: online/ctdb.cpp:389
+msgctxt "Audex::Ctdb|"
+msgid "accurately ripped"
+msgstr "natančno zajeto"
+
+#: online/ctdb.cpp:391
+#, qt-format
+msgctxt "Audex::Ctdb|"
+msgid "accurately ripped, other pressing with offset %1"
+msgstr "natančno zajeto; druga izdaja z odmikom (offset) %1"
+
+#: online/ctdb.cpp:427
+#, qt-format
+msgctxt "Audex::Ctdb|"
+msgid "Track %1"
+msgstr "Sled %1"
+
+#: online/ctdb.cpp:432
+#, qt-format
+msgctxt "Audex::Ctdb|"
+msgid "%1: accurately ripped (confidence %2 of %3)"
+msgstr "%1: natančno zajeto (stopnja zaupanja %2 od %3)"
+
+#: online/ctdb.cpp:435
+#, qt-format
+msgctxt "Audex::Ctdb|"
+msgid "%1: NOT accurately ripped"
+msgstr "%1: NI natančno zajeto"
+
+#: online/ctdb.cpp:438
+#, qt-format
+msgctxt "Audex::Ctdb|"
+msgid "%1: cannot be verified (no track checksums in the database)"
+msgstr ""
+"%1: ni mogoče preveriti (v zbirki podatkov ni kontrolnih vsot za to skladbo)"
+
+#: online/ctdb.cpp:443
+msgctxt "Audex::Ctdb|"
+msgid "Other pressings are only recognized when AccurateRip knows the disc."
+msgstr "Druge izdaje so prepoznane le, če sistem AccurateRip pozna ta disk."
+
+#: online/ctdb.cpp:448
+#, qt-format
+msgctxt "Audex::Ctdb|"
+msgid "Warning: %n track(s) do not match the CUETools database."
+msgid_plural "Warning: %n track(s) do not match the CUETools database."
+msgstr[0] "Opozorilo: %n sledi se ne ujema z zbirko podatkov CUETools."
+msgstr[1] "Opozorilo: %n sled se ne ujema z zbirko podatkov CUETools."
+msgstr[2] "Opozorilo: %n sledi se ne ujemata z zbirko podatkov CUETools."
+msgstr[3] "Opozorilo: %n sledi se ne ujemajo z zbirko podatkov CUETools."
+
+#: online/ctdb.cpp:450
+msgctxt "Audex::Ctdb|"
+msgid "All tracks accurately ripped."
+msgstr "Vse sledi so bile natančno zajete."
+
+#: online/ctdb.cpp:452
+#, qt-format
+msgctxt "Audex::Ctdb|"
+msgid "%n track(s) accurately ripped, %1 cannot be verified."
+msgid_plural "%n track(s) accurately ripped, %1 cannot be verified."
+msgstr[0] "%n sledi natančno zajetih, %1 ni mogoče preveriti."
+msgstr[1] "%n sled natančno zajeta, %1 ni mogoče preveriti."
+msgstr[2] "%n sledi natančno zajeti, %1 ni mogoče preveriti."
+msgstr[3] "%n sledi natančno zajete, %1 ni mogoče preveriti."
+
+#: online/gnudbprovider.cpp:153
+msgctxt "Audex::GnudbProvider|"
+msgid "gnudb needs an email address; see the settings"
+msgstr "gnudb potrebuje e-poštni naslov; glejte nastavitve"
+
+#: online/gnudbprovider.cpp:157
+msgctxt "Audex::GnudbProvider|"
+msgid "No network access manager"
+msgstr "Ni upravljalnika omrežnega dostopa"
+
+#: online/musicbrainzprovider.cpp:106
+msgctxt "Audex::MusicBrainzProvider|"
+msgid "No network access manager"
+msgstr "Ni upravljalnika omrežnega dostopa"
+
+#: plugins/aiff/aiffencoder.cpp:128
+#, qt-format
+msgctxt "AiffEncoder|"
+msgid "%1 is not an AIFF file."
+msgstr "%1 ni datoteka AIFF."
+
+#: plugins/aiff/aiffencoder.cpp:133 plugins/aiff/aiffencoder.cpp:144
+#, qt-format
+msgctxt "AiffEncoder|"
+msgid "%1 contains no audio data."
+msgstr "%1 ni 16-bitni stereo PCM s frekvenco 44,1 kHz."
+
+#: plugins/aiff/aiffencoder.cpp:141
+#, qt-format
+msgctxt "AiffEncoder|"
+msgid "%1 is not 16 bit stereo PCM at 44.1 kHz."
+msgstr "%1 ni 16-bitni stereo PCM pri 44,1 kHz."
+
+#: plugins/flac/flacencoder.cpp:33
+msgctxt "FlacEncoder|"
+msgid "Compression level"
+msgstr "Stopnja stiskanja"
+
+#: plugins/flac/flacencoder.cpp:38
+msgctxt "FlacEncoder|"
+msgid ""
+"0 = fastest, 8 = smallest files. The audio data is identical for all levels."
+msgstr ""
+"0 = najhitreje, 8 = najmanjše datoteke. Zvočni podatki so pri vseh stopnjah "
+"enaki."
+
+#: plugins/flac/flacencoder.cpp:42
+msgctxt "FlacEncoder|"
+msgid "Verify while encoding"
+msgstr "Preverjanje med kodiranjem"
+
+#: plugins/flac/flacencoder.cpp:45
+msgctxt "FlacEncoder|"
+msgid "Decode the output in parallel and compare it with the input."
+msgstr ""
+"Vzporedno dekodiranje izhodnih podatkov in primerjava z vhodnimi podatki."
+
+#: plugins/flac/flacencoder.cpp:68
+msgctxt "FlacEncoder|"
+msgid "Cannot create the FLAC encoder."
+msgstr "Ni mogoče ustvariti kodirnika FLAC."
+
+#: plugins/flac/flacencoder.cpp:86
+msgctxt "FlacEncoder|"
+msgid "Cannot configure the FLAC encoder."
+msgstr "Ni mogoče konfigurirati kodirnika FLAC."
+
+#: plugins/flac/flacencoder.cpp:93
+#, qt-format
+msgctxt "FlacEncoder|"
+msgid "Cannot start the FLAC encoder: %1"
+msgstr "Ni mogoče zagnati kodirnika FLAC: %1"
+
+#: plugins/flac/flacencoder.cpp:112
+msgctxt "FlacEncoder|"
+msgid "The FLAC encoder is not open."
+msgstr "Kodirnik FLAC ni odprt."
+
+#: plugins/flac/flacencoder.cpp:142
+msgctxt "FlacEncoder|"
+msgid "FLAC verification failed: the encoded audio differs from the input."
+msgstr "Preverjanje FLAC ni uspelo: kodirani zvok se razlikuje od vhodnega."
+
+#: plugins/flac/flacencoder.cpp:143
+#, qt-format
+msgctxt "FlacEncoder|"
+msgid "FLAC encoder error: %1"
+msgstr "Napaka kodirnika FLAC: %1"
+
+#: plugins/flac/flacencoder.cpp:177
+msgctxt "FlacEncoder|"
+msgid "Cannot create the FLAC decoder."
+msgstr "Dekodirnika FLAC ni mogoče ustvariti."
+
+#: plugins/flac/flacencoder.cpp:182
+#, qt-format
+msgctxt "FlacEncoder|"
+msgid "Cannot open %1 for reading."
+msgstr "Datoteke %1 ni mogoče odpreti za branje."
+
+#: plugins/flac/flacencoder.cpp:186
+#, qt-format
+msgctxt "FlacEncoder|"
+msgid "%1 is not 16 bit stereo audio at 44.1 kHz."
+msgstr "%1 ni 16-bitni stereo zvok s frekvenco 44,1 kHz."
+
+#: plugins/flac/flacencoder.cpp:202
+msgctxt "FlacEncoder|"
+msgid "FLAC decoding failed: the MD5 checksum does not match."
+msgstr "Dekodiranje FLAC ni uspelo: kontrolna vsota MD5 se ne ujema."
+
+#: plugins/flac/flacencoder.cpp:222
+#, qt-format
+msgctxt "FlacEncoder|"
+msgid "FLAC decoder error: %1"
+msgstr "Napaka dekodirnika FLAC: %1"
+
+#: plugins/flac/flacencoder.cpp:230
+msgctxt "FlacEncoder|"
+msgid "Unexpected FLAC frame format."
+msgstr "Nepričakovan format okvirja FLAC."
+
+#: plugins/flac/flacencoder.cpp:256
+#, qt-format
+msgctxt "FlacEncoder|"
+msgid "FLAC decoding error: %1"
+msgstr "Napaka pri dekodiranju FLAC: %1"
+
+#: plugins/mp3/lameencoder.cpp:31
+msgctxt "LameEncoder|"
+msgid "Mode"
+msgstr "Način"
+
+#: plugins/mp3/lameencoder.cpp:34
+msgctxt "LameEncoder|"
+msgid "Variable bitrate"
+msgstr "Spremenljiva bitna hitrost"
+
+#: plugins/mp3/lameencoder.cpp:34
+msgctxt "LameEncoder|"
+msgid "Average bitrate"
+msgstr "Povprečna bitna hitrost"
+
+#: plugins/mp3/lameencoder.cpp:34
+msgctxt "LameEncoder|"
+msgid "Constant bitrate"
+msgstr "Stalna bitna hitrost"
+
+#: plugins/mp3/lameencoder.cpp:39
+msgctxt "LameEncoder|"
+msgid "VBR quality (V0 = best)"
+msgstr "Kakovost VBR (V0 = najboljša)"
+
+#: plugins/mp3/lameencoder.cpp:44
+msgctxt "LameEncoder|"
+msgid "V0 ≈ 245 kbit/s, V2 ≈ 190 kbit/s, V5 ≈ 130 kbit/s"
+msgstr "V0 ≈ 245 kbit/s, V2 ≈ 190 kbit/s, V5 ≈ 130 kbit/s"
+
+#: plugins/mp3/lameencoder.cpp:48
+msgctxt "LameEncoder|"
+msgid "ABR/CBR bitrate (kbit/s)"
+msgstr "Bitna hitrost ABR/CBR (kbit/s)"
+
+#: plugins/mp3/lameencoder.cpp:53
+msgctxt "LameEncoder|"
+msgid "Constant bitrate uses the nearest MP3 bitrate."
+msgstr ""
+"Pri stalni bitni hitrosti se uporabi najbližja možna bitna hitrost za format "
+"MP3."
+
+#: plugins/mp3/lameencoder.cpp:84
+msgctxt "LameEncoder|"
+msgid "Cannot create the LAME encoder."
+msgstr "Kodirnika LAME ni mogoče ustvariti."
+
+#: plugins/mp3/lameencoder.cpp:111
+msgctxt "LameEncoder|"
+msgid "Invalid LAME encoder settings."
+msgstr "Neveljavne nastavitve kodirnika LAME."
+
+#: plugins/mp3/lameencoder.cpp:126 plugins/mp3/lameencoder.cpp:137
+#, qt-format
+msgctxt "LameEncoder|"
+msgid "LAME encoder error %1."
+msgstr "Napaka kodirnika LAME %1."
+
+#: plugins/mp3/lameencoder.cpp:133
+msgctxt "LameEncoder|"
+msgid "The LAME encoder is not open."
+msgstr "Kodirnik LAME ni odprt."
+
+#: plugins/mp3/lameencoder.cpp:156
+msgctxt "LameEncoder|"
+msgid "Cannot write the MP3 file."
+msgstr "Datoteke MP3 ni mogoče zapisati."
+
+#: plugins/opus/opusencoder.cpp:31
+msgctxt "OpusEncoder|"
+msgid "Bitrate (kbit/s)"
+msgstr "Bitna hitrost (kbit/s)"
+
+#: plugins/opus/opusencoder.cpp:36
+msgctxt "OpusEncoder|"
+msgid "Variable bitrate target. 128–192 kbit/s is transparent for most music."
+msgstr ""
+"Ciljna spremenljiva bitna hitrost. Razpon 128–192 kbit/s je za večino glasbe "
+"slišno transparenten."
+
+#: plugins/opus/opusencoder.cpp:40
+msgctxt "OpusEncoder|"
+msgid "Complexity"
+msgstr "Zapletenost"
+
+#: plugins/opus/opusencoder.cpp:67
+msgctxt "OpusEncoder|"
+msgid "Cannot create the Opus comment block."
+msgstr "Bloka komentarjev za Opus ni mogoče ustvariti."
+
+#: plugins/opus/opusencoder.cpp:73
+#, qt-format
+msgctxt "OpusEncoder|"
+msgid "Cannot create the Opus file: %1"
+msgstr "Datoteke Opus ni mogoče ustvariti: %1"
+
+#: plugins/opus/opusencoder.cpp:79
+#, qt-format
+msgctxt "OpusEncoder|"
+msgid "Invalid Opus encoder settings: %1"
+msgstr "Neveljavne nastavitve kodirnika Opus: %1"
+
+#: plugins/opus/opusencoder.cpp:88 plugins/opus/opusencoder.cpp:99
+#, qt-format
+msgctxt "OpusEncoder|"
+msgid "Opus encoder error: %1"
+msgstr "Napaka kodirnika Opus: %1"
+
+#: plugins/opus/opusencoder.cpp:95
+msgctxt "OpusEncoder|"
+msgid "The Opus encoder is not open."
+msgstr "Kodirnik Opus ni odprt."
+
+#: utils/discsource.cpp:59
+msgctxt "Audex::DiscSource|"
+msgid ""
+"The drive stopped answering. Switch it off and on again (a USB drive: unplug "
+"it and plug it in again)."
+msgstr ""
+"Pogon se je prenehal odzivati. Izklopite ga in znova vklopite (pri pogonu "
+"USB: izključite ga in znova priključite)."
+
+#: utils/discsource.cpp:189
+msgctxt "Audex::DiscSource|"
+msgid "Simulated drive"
+msgstr "Simulirani pogon"
+
+#: utils/discsource.cpp:232
+#, qt-format
+msgctxt "Audex::DiscSource|"
+msgid "%1 is opened read-only; the read speed cannot be changed."
+msgstr ""
+"Datoteka %1 je odprta samo za branje; hitrosti branja ni mogoče spremeniti."
+
+#: utils/imagerepair.cpp:56
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "%1 files cannot be read back."
+msgstr "Datotek %1 ni mogoče ponovno prebrati."
+
+#: utils/imagerepair.cpp:66 utils/imagerepair.cpp:589
+msgctxt "Audex::ImageRepair|"
+msgid "canceled"
+msgstr "preklicano"
+
+#: utils/imagerepair.cpp:186
+msgctxt "Audex::ImageRepair|"
+msgid "CUETools database (CTDB) repair"
+msgstr "Popravilo s pomočjo zbirke podatkov CUETools (CTDB)"
+
+#: utils/imagerepair.cpp:198
+msgctxt "Audex::ImageRepair|"
+msgid "Not possible for this image."
+msgstr "Ni mogoče za to sliko."
+
+#: utils/imagerepair.cpp:204
+msgctxt "Audex::ImageRepair|"
+msgid "Not possible: the disc is too short or too long."
+msgstr "Ni mogoče: plošča je prekratka ali predolga."
+
+#: utils/imagerepair.cpp:216
+msgctxt "Audex::ImageRepair|"
+msgid "The database has no recovery data for this disc."
+msgstr "Podatkovna zbirka nima podatkov za obnovitev te plošče."
+
+#: utils/imagerepair.cpp:221
+msgctxt "Audex::ImageRepair|"
+msgid "Reading the image for the repair..."
+msgstr "Branje posnetka za popravilo..."
+
+#: utils/imagerepair.cpp:233
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "Reading %1 failed: %2"
+msgstr "Branje %1 ni uspelo: %2"
+
+#: utils/imagerepair.cpp:235
+msgctxt "Audex::ImageRepair|"
+msgid "the image is too short"
+msgstr "posnetek je prekratek"
+
+#: utils/imagerepair.cpp:248
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "[%1] (confidence %2)"
+msgstr "[%1] (stopnja zanesljivosti %2)"
+
+#: utils/imagerepair.cpp:251
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "%1: too different"
+msgstr "%1: prevelika razlika"
+
+#: utils/imagerepair.cpp:255
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "The image matches %1, nothing to repair."
+msgstr "Posnetek se ujema z %1, ni ničesar za popraviti."
+
+#: utils/imagerepair.cpp:259
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "%1: no recovery data"
+msgstr "%1: ni podatkov za obnovitev"
+
+#: utils/imagerepair.cpp:262
+msgctxt "Audex::ImageRepair|"
+msgid "Downloading the recovery data of the CUETools database..."
+msgstr "Prenos podatkov za obnovitev iz podatkovne zbirke CUETools..."
+
+#: utils/imagerepair.cpp:266
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "%1: download failed (%2)"
+msgstr "%1: prenos ni uspel (%2)"
+
+#: utils/imagerepair.cpp:273
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "%1: recovery data does not fit the entry"
+msgstr "%1: podatki za obnovitev ne ustrezajo vnosu"
+
+#: utils/imagerepair.cpp:278
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "%1: too much damage"
+msgstr "%1: prevelika poškodba"
+
+#: utils/imagerepair.cpp:289
+msgctxt "Audex::ImageRepair|"
+msgid "The image could not be repaired."
+msgstr "Posnetka ni bilo mogoče popraviti."
+
+#: utils/imagerepair.cpp:293
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "Entry [%1] (confidence %2)"
+msgstr "Vnos [%1] (stopnja zanesljivosti %2)"
+
+#: utils/imagerepair.cpp:295
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "Entry [%1] (confidence %2), other pressing with offset %3"
+msgstr "Vnos [%1] (stopnja zanesljivosti %2), druga izdaja z zamikom %3"
+
+#: utils/imagerepair.cpp:299
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "Corrections: %1 values at %2"
+msgstr "Popravki: %1 vrednosti na mestu %2"
+
+#: utils/imagerepair.cpp:302
+msgctxt "Audex::ImageRepair|"
+msgid "Writing the repaired image..."
+msgstr "Zapisovanje popravljenega posnetka..."
+
+#: utils/imagerepair.cpp:337
+msgctxt "Audex::ImageRepair|"
+msgid "the repaired audio does not match the entry"
+msgstr "popravljeni zvok se ne ujema z vnosom"
+
+#: utils/imagerepair.cpp:342
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "Writing the repaired image failed: %1"
+msgstr "Zapisovanje popravljenega posnetka ni uspelo: %1"
+
+#: utils/imagerepair.cpp:348
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "Tagging the repaired image failed: %1"
+msgstr "Dodajanje oznak popravljenemu posnetku ni uspelo: %1"
+
+#: utils/imagerepair.cpp:357
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "Backing up %1 failed; the repaired image is %2"
+msgstr "Ustvarjanje varnostne kopije %1 ni uspelo; popravljeni posnetek je %2"
+
+#: utils/imagerepair.cpp:365
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "Replacing %1 failed; the repaired image is %2"
+msgstr "Zamenjava %1 ni uspela; popravljeni posnetek je %2"
+
+#: utils/imagerepair.cpp:373
+msgctxt "Audex::ImageRepair|"
+msgid "Repaired: the image matches the database entry now."
+msgstr "Popravljeno: posnetek se zdaj ujema z vnosom v podatkovni zbirki."
+
+#: utils/imagerepair.cpp:375
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "The unrepaired image was kept as %1"
+msgstr "Nepopravljen posnetek je bil shranjen kot %1"
+
+#: utils/imagerepair.cpp:434
+msgctxt "Audex::ImageRepair|"
+msgid "the audio read again reaches beyond the end of the image"
+msgstr "ponovno prebrani zvok sega čez konec posnetka"
+
+#: utils/imagerepair.cpp:448
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "replacing %1 failed; the complete image is %2"
+msgstr "zamenjava %1 ni uspela; celoten posnetek je %2"
+
+#: utils/imagerepair.cpp:492
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "%1 cannot be read back."
+msgstr "%1 ni mogoče ponovno prebrati."
+
+#: utils/imagerepair.cpp:590
+msgctxt "Audex::ImageRepair|"
+msgid "the files are shorter than the disc"
+msgstr "datoteke so krajše od plošče"
+
+#: utils/ripjob.cpp:115
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "The output format \"%1\" is not available."
+msgstr "Izhodni format \"%1\" ni na voljo."
+
+#: utils/ripjob.cpp:131
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Track %1 is not an audio track and is skipped."
+msgstr "Skladba %1 ni zvočna skladba in bo izpuščena."
+
+#: utils/ripjob.cpp:147
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "No output file for track %1."
+msgstr "Za skladbo %1 ni izhodne datoteke."
+
+#: utils/ripjob.cpp:171
+msgctxt "Audex::RipJob|"
+msgid "No audio tracks selected."
+msgstr "Nobena zvočna sled ni izbrana."
+
+#: utils/ripjob.cpp:176
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid ""
+"Several tracks would be written to %1. Use a file name scheme that contains "
+"the track number."
+msgstr ""
+"Več skladb bi bilo zapisanih v %1. Uporabite shemo poimenovanja datotek, ki "
+"vključuje številko skladbe."
+
+#: utils/ripjob.cpp:181
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Cannot create the output folder %1."
+msgstr "Izhodne mape %1 ni mogoče ustvariti."
+
+#: utils/ripjob.cpp:185
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Cover: %1"
+msgstr "Ovitek: %1"
+
+#: utils/ripjob.cpp:188
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Opening %1..."
+msgstr "Odpiranje %1..."
+
+#: utils/ripjob.cpp:191
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Cannot open the drive: %1"
+msgstr "Pogona ni mogoče odpreti: %1"
+
+#: utils/ripjob.cpp:197
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid ""
+"This drive does not read accurately: the drive test measured reads up to %n "
+"sample(s) off after a seek (no \"accurate stream\"). Audex cannot compensate "
+"for this: secure mode reports almost every sector as suspicious, fast mode "
+"delivers shifted audio."
+msgid_plural ""
+"This drive does not read accurately: the drive test measured reads up to %n "
+"sample(s) off after a seek (no \"accurate stream\"). Audex cannot compensate "
+"for this: secure mode reports almost every sector as suspicious, fast mode "
+"delivers shifted audio."
+msgstr[0] ""
+"Ta pogon ne bere natančno: izmerjeni podatki pri testu pogona so po iskanju "
+"odčitali do %n vzorcev napačno (ni \"natančnega toka\"). Audex tega ne more "
+"nadomestiti: varni način poroča o skoraj vsakem sektorju kot sumljivem, "
+"hitri način pa zagotavlja premaknjen zvok."
+msgstr[1] ""
+"Ta pogon ne bere natančno: izmerjeni podatki pri testu pogona so po iskanju "
+"odčitali do %n vzorec napačno (ni \"natančnega toka\"). Audex tega ne more "
+"nadomestiti: varni način poroča o skoraj vsakem sektorju kot sumljivem, "
+"hitri način pa zagotavlja premaknjen zvok."
+msgstr[2] ""
+"Ta pogon ne bere natančno: izmerjeni podatki pri testu pogona so po iskanju "
+"odčitali do %n vzorca napačno (ni \"natančnega toka\"). Audex tega ne more "
+"nadomestiti: varni način poroča o skoraj vsakem sektorju kot sumljivem, "
+"hitri način pa zagotavlja premaknjen zvok."
+msgstr[3] ""
+"Ta pogon ne bere natančno: izmerjeni podatki pri testu pogona so po iskanju "
+"odčitali do %n vzorce napačno (ni \"natančnega toka\"). Audex tega ne more "
+"nadomestiti: varni način poroča o skoraj vsakem sektorju kot sumljivem, "
+"hitri način pa zagotavlja premaknjen zvok."
+
+#: utils/ripjob.cpp:201
+msgctxt "Audex::RipJob|"
+msgid ""
+"The drive reports that it does not read accurately (no \"accurate stream\"; "
+"not tested). If so, secure mode reports almost every sector as suspicious "
+"and fast mode delivers shifted audio. The drive test measures it."
+msgstr ""
+"Pogon sporoča, da ne bere natančno (ni »natančnega toka«; ni testirano). V "
+"tem primeru varni način (»secure mode«) označi skoraj vsak sektor kot "
+"sumljiv, hitri način (»fast mode«) pa poda zamaknjen zvok. Test pogona to "
+"izmeri."
+
+#: utils/ripjob.cpp:207
+msgctxt "Audex::RipJob|"
+msgid ""
+"Pregaps, indexes and ISRCs are not read: the drive test found no usable Q "
+"sub-channel on this drive."
+msgstr ""
+"Predpresledki (pregaps), kazala in kode ISRC niso prebrani: preizkus pogona "
+"na tej enoti ni zaznal nobenega uporabnega podkanala Q."
+
+#: utils/ripjob.cpp:210
+msgctxt "Audex::RipJob|"
+msgid "Reading pregaps, indexes and ISRCs from the Q sub-channel..."
+msgstr "Branje predvrzeli, kazal in kod ISRC iz podkanala Q..."
+
+#: utils/ripjob.cpp:210
+msgctxt "Audex::RipJob|"
+msgid "Reading pregaps and indexes from the Q sub-channel..."
+msgstr "Branje predvrzeli in indeksov iz podkanala Q..."
+
+#: utils/ripjob.cpp:236
+msgctxt "Audex::RipJob|"
+msgid ""
+"The pregaps stay at the end of the previous track: they could not be read "
+"from the Q sub-channel."
+msgstr ""
+"Predpresledki ostanejo na koncu prejšnje skladbe: iz podkanala Q jih ni bilo "
+"mogoče prebrati."
+
+#: utils/ripjob.cpp:289
+msgctxt "Audex::RipJob|"
+msgid "Measuring the drive cache..."
+msgstr "Merjenje predpomnilnika pogona..."
+
+#: utils/ripjob.cpp:297
+msgctxt "Audex::RipJob|"
+msgid "The drive did not answer while its cache was measured."
+msgstr "Pogon se ni odzval, medtem ko se je meril njegov predpomnilnik."
+
+#: utils/ripjob.cpp:302
+msgctxt "Audex::RipJob|"
+msgid ""
+"The drive cache could not be defeated reliably; re-reads may be served from "
+"the cache."
+msgstr ""
+"Predpomnilnika pogona ni bilo mogoče zanesljivo izključiti; ponovna branja "
+"so lahko postrežena iz predpomnilnika."
+
+#: utils/ripjob.cpp:310
+msgctxt "Audex::RipJob|"
+msgid "Looking up the disc in the AccurateRip database..."
+msgstr "Iskanje plošče v zbirki podatkov AccurateRip..."
+
+#: utils/ripjob.cpp:314
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "AccurateRip lookup failed: %1"
+msgstr "Iskanje v zbirki AccurateRip ni uspelo: %1"
+
+#: utils/ripjob.cpp:316
+msgctxt "Audex::RipJob|"
+msgid "Disc not found in the AccurateRip database."
+msgstr "Disk ni najden v podatkovni zbirki AccurateRip."
+
+#. %1 is a number of samples, possibly negative
+#: utils/ripjob.cpp:330
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid ""
+"The AccurateRip database knows another pressing of this disc (offset %1 "
+"sample(s)); it is checked as well."
+msgid_plural ""
+"The AccurateRip database knows another pressing of this disc (offset %1 "
+"sample(s)); it is checked as well."
+msgstr[0] ""
+"Podatkovna zbirka AccurateRip pozna še en odtis te plošče (odmik %1 "
+"vzorcev); tudi ta je preverjen."
+msgstr[1] ""
+"Podatkovna zbirka AccurateRip pozna še en odtis te plošče (odmik %1 vzorec); "
+"tudi ta je preverjen."
+msgstr[2] ""
+"Podatkovna zbirka AccurateRip pozna še en odtis te plošče (odmik %1 vzorca); "
+"tudi ta je preverjen."
+msgstr[3] ""
+"Podatkovna zbirka AccurateRip pozna še en odtis te plošče (odmik %1 "
+"vzorcev); tudi ta je preverjen."
+
+#: utils/ripjob.cpp:339
+msgctxt "Audex::RipJob|"
+msgid "Looking up the disc in the CUETools database..."
+msgstr "Iskanje plošče v zbirki podatkov CUETools..."
+
+#: utils/ripjob.cpp:342
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "CUETools database lookup failed: %1"
+msgstr "Iskanje v zbirki podatkov CUETools ni uspelo: %1"
+
+#: utils/ripjob.cpp:354
+msgctxt "Audex::RipJob|"
+msgid ""
+"Tracks cannot be replaced in this image afterwards; every track is read "
+"securely right away."
+msgstr ""
+"Sledi na tej sliki naknadno ni mogoče zamenjati; vsaka sled se takoj varno "
+"prebere."
+
+#: utils/ripjob.cpp:383
+msgctxt "Audex::RipJob|"
+msgid ""
+"Tracks that AccurateRip or the CUETools database confirm after one read are "
+"kept; the others are read again securely."
+msgstr ""
+"Sledi, ki jih zbirka podatkov AccurateRip ali CUETools potrdi že po enem "
+"branju, se ohranijo; preostale pa se ponovno preberejo z uporabo varnega "
+"branja."
+
+#: utils/ripjob.cpp:387
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Extracting %n track(s) to %1"
+msgid_plural "Extracting %n track(s) to %1"
+msgstr[0] "Izvlečenje %n sledi v %1"
+msgstr[1] "Izvlečenje %n sledi v %1"
+msgstr[2] "Izvlečenje %n sledi v %1"
+msgstr[3] "Izvlečenje %n sledi v %1"
+
+#: utils/ripjob.cpp:417
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Track %1 is HDCD encoded (%2)."
+msgstr "Sled %1 je kodirana v formatu HDCD (%2)."
+
+#: utils/ripjob.cpp:428
+msgctxt "Audex::RipJob|"
+msgid ""
+"CD+G graphics are not read: the drive test found no raw sub-channel on this "
+"drive."
+msgstr ""
+"Grafika CD+G ni prebrana: preizkus pogona je pokazal, da ta pogon ne podpira "
+"branja surovih podkanalov."
+
+#: utils/ripjob.cpp:434 utils/ripjob.cpp:477
+msgctxt "Audex::RipJob|"
+msgid "The disc carries no CD+G graphics; no .cdg files are written."
+msgstr "Plošča ne vsebuje grafike CD+G; datoteke .cdg niso zapisane."
+
+#: utils/ripjob.cpp:437
+msgctxt "Audex::RipJob|"
+msgid "Reading the CD+G graphics (the sub-channel, twice)..."
+msgstr "Branje grafike CD+G (podkanal, dvakrat)..."
+
+#: utils/ripjob.cpp:467
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "CD+G: %1"
+msgstr "CD+G: %1"
+
+#: utils/ripjob.cpp:471
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid ""
+"CD+G: %n graphics pack(s), the sub-channel is %1 sector(s) off and de-"
+"interleaved by the drive."
+msgid_plural ""
+"CD+G: %n graphics pack(s), the sub-channel is %1 sector(s) off and de-"
+"interleaved by the drive."
+msgstr[0] ""
+"CD+G: %n paketov grafike; podkanal je zamaknjen za %1 sektor(ov), pogon pa "
+"poskrbi za razplet prepletenih podatkov (de-interleaving)."
+msgstr[1] ""
+"CD+G: %n paket grafike; podkanal je zamaknjen za %1 sektor(ov), pogon pa "
+"poskrbi za razplet prepletenih podatkov (de-interleaving)."
+msgstr[2] ""
+"CD+G: %n paketa grafike; podkanal je zamaknjen za %1 sektor(ov), pogon pa "
+"poskrbi za razplet prepletenih podatkov (de-interleaving)."
+msgstr[3] ""
+"CD+G: %n paketi grafike; podkanal je zamaknjen za %1 sektor(ov), pogon pa "
+"poskrbi za razplet prepletenih podatkov (de-interleaving)."
+
+#: utils/ripjob.cpp:472
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid ""
+"CD+G: %n graphics pack(s), the sub-channel is %1 sector(s) off and not de-"
+"interleaved by the drive."
+msgid_plural ""
+"CD+G: %n graphics pack(s), the sub-channel is %1 sector(s) off and not de-"
+"interleaved by the drive."
+msgstr[0] ""
+"CD+G: %n paketov grafike; podkanal ima odmik %1 sektor(ov) in ga pogon ne "
+"razvrsti (ne izvede deinterleavinga)."
+msgstr[1] ""
+"CD+G: %n paket grafike; podkanal ima odmik %1 sektor(ov) in ga pogon ne "
+"razvrsti (ne izvede deinterleavinga)."
+msgstr[2] ""
+"CD+G: %n paketa grafike; podkanal ima odmik %1 sektor(ov) in ga pogon ne "
+"razvrsti (ne izvede deinterleavinga)."
+msgstr[3] ""
+"CD+G: %n paketov grafike; podkanal ima odmik %1 sektor(ov) in ga pogon ne "
+"razvrsti (ne izvede deinterleavinga)."
+
+#: utils/ripjob.cpp:475
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "CD+G: %n sector(s) read again, %1 without agreement."
+msgid_plural "CD+G: %n sector(s) read again, %1 without agreement."
+msgstr[0] "CD+G: %n sektorjev ponovno prebranih, %1 brez ujemanja."
+msgstr[1] "CD+G: %n sektor ponovno prebran, %1 brez ujemanja."
+msgstr[2] "CD+G: %n sektorja ponovno prebrana, %1 brez ujemanja."
+msgstr[3] "CD+G: %n sektorji ponovno prebrani, %1 brez ujemanja."
+
+#: utils/ripjob.cpp:482
+msgctxt "Audex::RipJob|"
+msgid "The drive was disconnected, the rip was aborted."
+msgstr "Pogon je bil odklopljen, postopek zajemanja je bil prekinjen."
+
+#: utils/ripjob.cpp:487
+msgctxt "Audex::RipJob|"
+msgid ""
+"The drive was disconnected after the audio was read; the CD+G graphics were "
+"not read completely."
+msgstr ""
+"Pogon je bil odklopljen po branju zvoka; grafika CD+G ni bila v celoti "
+"prebrana."
+
+#: utils/ripjob.cpp:493
+msgctxt "Audex::RipJob|"
+msgid ""
+"The drive stopped answering, the rip was aborted. Switch the drive off and "
+"on again (a USB drive: unplug it) before using it."
+msgstr ""
+"Pogon se je prenehal odzivati, zajemanje je bilo prekinjeno. Pred uporabo "
+"pogon izklopite in znova vklopite (pogon USB: izključite ga)."
+
+#: utils/ripjob.cpp:507
+msgctxt "Audex::RipJob|"
+msgid "Writing the tracks read again into the image..."
+msgstr "Zapisovanje sledi, ki se znova berejo v sliko..."
+
+#: utils/ripjob.cpp:525
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Tracks %1 were replaced in the image by their secure extraction."
+msgstr "Sledi %1 so bile na sliki zamenjane z njihovo varno ekstrakcijo."
+
+#: utils/ripjob.cpp:530
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid ""
+"The tracks read again could not be written into the image (%1). It still "
+"contains their first read."
+msgstr ""
+"Ponovno prebranih sledi ni bilo mogoče zapisati v sliko (%1). Še vedno "
+"vsebuje njihovo prvo branje."
+
+#: utils/ripjob.cpp:554
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Cannot write the HDCD tag into %1: %2"
+msgstr "Oznake HDCD ni mogoče zapisati v %1: %2"
+
+#: utils/ripjob.cpp:581
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Cannot write %1: %2"
+msgstr "Ne morem zapisati %1: %2"
+
+#: utils/ripjob.cpp:587
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "CD+G graphics saved to %1."
+msgstr "Grafika CD+G shranjena v %1."
+
+#: utils/ripjob.cpp:588
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "CD+G graphics saved as %n .cdg file(s) next to the tracks."
+msgid_plural "CD+G graphics saved as %n .cdg file(s) next to the tracks."
+msgstr[0] "Grafike CD+G so shranjene kot %n datotek .cdg poleg sledi."
+msgstr[1] "Grafike CD+G so shranjene kot %n datoteka .cdg poleg sledi."
+msgstr[2] "Grafike CD+G so shranjene kot %n datoteki .cdg poleg sledi."
+msgstr[3] "Grafike CD+G so shranjene kot %n datoteke .cdg poleg sledi."
+
+#: utils/ripjob.cpp:614
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "AccurateRip verification not performed: %1"
+msgstr "Preverjanje AccurateRip ni bilo izvedeno: %1"
+
+#: utils/ripjob.cpp:640
+msgctxt "Audex::RipJob|"
+msgid "Repairing the image with the CUETools database..."
+msgstr "Popravljanje slike z bazo podatkov CUETools..."
+
+#: utils/ripjob.cpp:661
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid ""
+"The image was repaired with the CUETools database (%n value(s) corrected)."
+msgid_plural ""
+"The image was repaired with the CUETools database (%n value(s) corrected)."
+msgstr[0] ""
+"Slika je bila popravljena z bazo podatkov CUETools (popravljenih %n "
+"vrednosti)."
+msgstr[1] ""
+"Slika je bila popravljena z bazo podatkov CUETools (popravljena %n vrednost)."
+msgstr[2] ""
+"Slika je bila popravljena z bazo podatkov CUETools (popravljeni %n "
+"vrednosti)."
+msgstr[3] ""
+"Slika je bila popravljena z bazo podatkov CUETools (popravljene %n "
+"vrednosti)."
+
+#: utils/ripjob.cpp:664
+msgctxt "Audex::RipJob|"
+msgid "Verifying the repaired image..."
+msgstr "Preverjanje popravljene slike..."
+
+#: utils/ripjob.cpp:708
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "The repaired image could not be verified: %1"
+msgstr "Popravljene slike ni bilo mogoče preveriti: %1"
+
+#: utils/ripjob.cpp:711
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "The image could not be repaired: %1"
+msgstr "Slike ni bilo mogoče popraviti: %1"
+
+#: utils/ripjob.cpp:765
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Cannot write the rip log %1: %2"
+msgstr "Ne morem zapisati dnevnika kopiranja %1: %2"
+
+#: utils/ripverify.cpp:166
+msgctxt "Audex::Verify|"
+msgid ""
+"This is not a rip log of Audex: it has no table of contents of the disc."
+msgstr "To ni dnevnik zajemanja Audexa: nima kazala vsebine diska."
+
+#: utils/ripverify.cpp:170
+msgctxt "Audex::Verify|"
+msgid "The rip log lists no tracks."
+msgstr "Dnevnik zajemanja ne navaja nobenih sledi."
+
+#: utils/ripverify.cpp:175
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "The rip log is incomplete: track %1 has no file or no range."
+msgstr "Dnevnik kopiranja je nepopoln: skladba %1 nima datoteke ali obsega."
+
+#: utils/ripverify.cpp:209
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Cannot read %1: %2"
+msgstr "Ni mogoče brati %1: %2"
+
+#: utils/ripverify.cpp:245
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "The file %1 was not found."
+msgstr "Datoteke %1 ni bilo mogoče najti."
+
+#: utils/ripverify.cpp:247
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid ""
+"%1 files cannot be read back; only lossless files (FLAC, WAVE, AIFF) can be "
+"checked."
+msgstr ""
+"%1 datotek ni mogoče prebrati nazaj; preveriti je mogoče samo datoteke brez "
+"izgube (FLAC, WAVE, AIFF)."
+
+#: utils/ripverify.cpp:291
+msgctxt "Audex::Verify|"
+msgid "Looking up the disc in the AccurateRip database..."
+msgstr "Iskanje plošče v zbirki podatkov AccurateRip..."
+
+#: utils/ripverify.cpp:313
+msgctxt "Audex::Verify|"
+msgid "Looking up the disc in the CUETools database..."
+msgstr "Iskanje plošče v zbirki podatkov CUETools..."
+
+#: utils/ripverify.cpp:325
+msgctxt "Audex::Verify|"
+msgid "canceled"
+msgstr "preklicano"
+
+#: utils/ripverify.cpp:345
+msgctxt "Audex::Verify|"
+msgid "Not checked with the databases: the file next to it is missing."
+msgstr "Ni preverjeno v zbirkah podatkov: manjka datoteka zraven."
+
+#: utils/ripverify.cpp:351
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Reading %1..."
+msgstr "Branje %1 ..."
+
+#: utils/ripverify.cpp:352
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Reading %n file(s)..."
+msgid_plural "Reading %n file(s)..."
+msgstr[0] "Branje %n datotek..."
+msgstr[1] "Branje %n datoteke..."
+msgstr[2] "Branje %n datotek..."
+msgstr[3] "Branje %n datotek..."
+
+#: utils/ripverify.cpp:358
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "The file could not be read: %1"
+msgstr "Datoteke ni bilo mogoče prebrati: %1"
+
+#: utils/ripverify.cpp:381
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Verification of the rip log %1"
+msgstr "Preverjanje dnevnika kopiranja %1"
+
+#: utils/ripverify.cpp:382
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Checked on %1, the log was written by %2"
+msgstr "Preverjeno %1, dnevnik je napisal %2"
+
+#: utils/ripverify.cpp:385
+msgctxt "Audex::Verify|"
+msgid "Hidden track one audio"
+msgstr "Skrita sled en zvok"
+
+#: utils/ripverify.cpp:385
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Track %1"
+msgstr "Sled %1"
+
+#: utils/ripverify.cpp:387
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "File %1"
+msgstr "Datoteka %1"
+
+#: utils/ripverify.cpp:390
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Copy CRC %1, CHANGED (the log says %2)"
+msgstr "Kopiraj CRC %1, SPREMENJENO (dnevnik piše %2)"
+
+#: utils/ripverify.cpp:391
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Copy CRC %1, unchanged"
+msgstr "Kopiraj CRC %1, nespremenjeno"
+
+#: utils/ripverify.cpp:393
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Copy CRC %1 (none in the log)"
+msgstr "Kopiraj CRC %1 (brez v dnevniku)"
+
+#: utils/ripverify.cpp:400
+msgctxt "Audex::Verify|"
+msgid "AccurateRip verification"
+msgstr "Verifikacija AccurateRip"
+
+#: utils/ripverify.cpp:400 utils/ripverify.cpp:405
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Lookup failed: %1"
+msgstr "Iskanje ni uspelo: %1"
+
+#: utils/ripverify.cpp:405
+msgctxt "Audex::Verify|"
+msgid "CUETools database (CTDB) verification"
+msgstr "Verifikacija v zbirki podatkov CUETools (CTDB)"
+
+#: utils/ripverify.cpp:433
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "The databases could not be asked: %1"
+msgstr "Baz podatkov ni bilo mogoče vprašati: %1"
+
+#: utils/ripverify.cpp:438
+msgctxt "Audex::Verify|"
+msgid "Not every track could be checked."
+msgstr "Vsake sledi ni bilo mogoče preveriti."
+
+#: utils/ripverify.cpp:442
+msgctxt "Audex::Verify|"
+msgid ""
+"Result: every file is unchanged, and every track is confirmed by a database."
+msgstr ""
+"Rezultat: vsaka datoteka je nespremenjena in vsaka sled je potrjena z bazo "
+"podatkov."
+
+#: utils/ripverify.cpp:442
+msgctxt "Audex::Verify|"
+msgid "Result: every file is unchanged."
+msgstr "Rezultat: vsaka datoteka je nespremenjena."
+
+#: utils/ripverify.cpp:445
+msgctxt "Audex::Verify|"
+msgid "Result: nothing is wrong, but not every track could be confirmed."
+msgstr "Rezultat: nič ni narobe, vendar ni bilo mogoče potrditi vsake sledi."
+
+#: utils/ripverify.cpp:448
+msgctxt "Audex::Verify|"
+msgid "Result: the rip is not correct (anymore)."
+msgstr "Rezultat: zajem ni (več) pravilen."
+
+#: utils/ripverify.cpp:451
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Result: %1"
+msgstr "Rezultat: %1"
+
+#~ msgctxt "core/drivefeatures.cpp:620"
+#~ msgid "Read offset"
+#~ msgstr "Podkanal R-W"
+
+#~ msgctxt "encoding/registry.cpp:266 encoding/registry.cpp:300"
+#~ msgid "Encoding was aborted."
+#~ msgstr "Kodiranje je bilo prekinjeno."
+
+#~ msgctxt "models/cdinfomodel.cpp:257"
+#~ msgid "Length"
+#~ msgstr "Dolžina"
+
+#~ msgctxt "online/accuraterip.cpp:401"
+#~ msgid "Track %1"
+#~ msgstr "Skladba %1"
+
+#~ msgctxt "online/ctdb.cpp:427"
+#~ msgid "Track %1"
+#~ msgstr "Skladba %1"
+
+#~ msgctxt "online/ctdb.cpp:450"
+#~ msgid "All tracks accurately ripped."
+#~ msgstr "Vse skladbe so bile natančno zajete."
+
+#~ msgctxt "online/gnudbprovider.cpp:157"
+#~ msgid "No network access manager"
+#~ msgstr "Upravljalnik omrežnega dostopa ni na voljo"
+
+#~ msgctxt "online/musicbrainzprovider.cpp:106"
+#~ msgid "No network access manager"
+#~ msgstr "Upravljalnik omrežnega dostopa ni na voljo"
+
+#~ msgctxt "plugins/aiff/aiffencoder.cpp:133 plugins/aiff/aiffencoder.cpp:144"
+#~ msgid "%1 contains no audio data."
+#~ msgstr "%1 ne vsebuje zvočnih podatkov."
+
+#~ msgctxt "plugins/aiff/aiffencoder.cpp:141"
+#~ msgid "%1 is not 16 bit stereo PCM at 44.1 kHz."
+#~ msgstr "%1 ni 16-bitni stereo zapis PCM pri 44,1 kHz."
+
+#~ msgctxt "utils/imagerepair.cpp:66 utils/imagerepair.cpp:582"
+#~ msgid "canceled"
+#~ msgstr "preklicano"
+
+#~ msgctxt "utils/ripjob.cpp:308"
+#~ msgid "Looking up the disc in the AccurateRip database..."
+#~ msgstr ""
+#~ "Predpomnilnika pogona ni bilo mogoče zanesljivo prebrati; ponovno branje "
+#~ "se lahko izvede iz predpomnilnika."
+
+#~ msgctxt "utils/ripjob.cpp:312"
+#~ msgid "AccurateRip lookup failed: %1"
+#~ msgstr "Iskanje diska v zbirki podatkov AccurateRip ..."
+
+#~ msgctxt "utils/ripjob.cpp:314"
+#~ msgid "Disc not found in the AccurateRip database."
+#~ msgstr "Iskanje AccurateRip ni uspelo: %1"
+
+#~ msgctxt "utils/ripverify.cpp:291"
+#~ msgid "Looking up the disc in the AccurateRip database..."
+#~ msgstr "Iskanje diska v bazi podatkov AccurateRip ..."
+
+#~ msgctxt "utils/ripverify.cpp:309"
+#~ msgid "Looking up the disc in the CUETools database..."
+#~ msgstr "Iskanje diska v bazi podatkov CUETools ..."
+
+#~ msgctxt "utils/ripverify.cpp:321"
+#~ msgid "canceled"
+#~ msgstr "preklicano"
+
+#~ msgctxt "utils/ripverify.cpp:381"
+#~ msgid "Track %1"
+#~ msgstr "Sledi %1"
+
+#~ msgctxt "utils/ripverify.cpp:396"
+#~ msgid "AccurateRip verification"
+#~ msgstr "Preverjanje AccurateRip"
+
+#~ msgctxt "utils/ripverify.cpp:401"
+#~ msgid "CUETools database (CTDB) verification"
+#~ msgstr "Preverjanje baze podatkov CUETools (CTDB)."

@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: audex\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:04+0000\n"
-"PO-Revision-Date: 2026-12-11 23:14+0200\n"
+"PO-Revision-Date: 2026-12-13 21:57+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -633,19 +633,19 @@ msgstr ""
 #: dialogs/driveassistantwidgetUI.ui:41
 #, kde-format
 msgid "Also measure the read offset (needs the AccurateRip database)"
-msgstr ""
+msgstr "Також виміряти зміщення читання (потребує бази даних AccurateRip)"
 
 #. i18n: ectx: property (toolTip), widget (KBusyIndicatorWidget, busyIndicator)
 #: dialogs/driveassistantwidgetUI.ui:81
 #, kde-format
 msgid "The test is running."
-msgstr ""
+msgstr "Виконуємо перевірку."
 
 #. i18n: ectx: property (text), widget (QLabel, label_status)
 #: dialogs/driveassistantwidgetUI.ui:94
 #, kde-format
 msgid "Insert an audio CD and start the test."
-msgstr ""
+msgstr "Вставте звуковий компакт-диск і почніть перевірку."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_details)
 #: dialogs/driveassistantwidgetUI.ui:106 widgets/discplaceholder.cpp:27
@@ -704,7 +704,7 @@ msgstr "Запуск…"
 #: dialogs/extractingprogressdialog.cpp:139
 #, kde-format
 msgid "Cannot Start Ripping"
-msgstr ""
+msgstr "Не вдалося розпочати видобування"
 
 #: dialogs/extractingprogressdialog.cpp:148
 #, kde-format
@@ -731,9 +731,53 @@ msgid_plural ""
 "\n"
 "Please use another drive."
 msgstr[0] ""
+"Тестування пристрою показало, що він не забезпечує точного зчитування: після "
+"кожного переходу на іншу позицію на диску дані зчитуються зі зміщенням до %1 "
+"фрагмента (немає «точного потоку»).\n"
+"\n"
+"Програма Audex не може компенсувати цю проблему. У безпечному режимі майже "
+"кожен сектор позначатиметься як підозрілий, а процес копіювання триватиме "
+"багато годин; у швидкому режимі звукові будуть зміщені, і система "
+"AccurateRip не зможе підтвердити їхню точність. В обох випадках отримана "
+"копія буде непридатною для використання.\n"
+"\n"
+"Будь ласка, скористайтеся іншим пристроєм."
 msgstr[1] ""
+"Тестування пристрою показало, що він не забезпечує точного зчитування: після "
+"кожного переходу на іншу позицію на диску дані зчитуються зі зміщенням до %1 "
+"фрагментів (немає «точного потоку»).\n"
+"\n"
+"Програма Audex не може компенсувати цю проблему. У безпечному режимі майже "
+"кожен сектор позначатиметься як підозрілий, а процес копіювання триватиме "
+"багато годин; у швидкому режимі звукові будуть зміщені, і система "
+"AccurateRip не зможе підтвердити їхню точність. В обох випадках отримана "
+"копія буде непридатною для використання.\n"
+"\n"
+"Будь ласка, скористайтеся іншим пристроєм."
 msgstr[2] ""
+"Тестування пристрою показало, що він не забезпечує точного зчитування: після "
+"кожного переходу на іншу позицію на диску дані зчитуються зі зміщенням до %1 "
+"фрагментів (немає «точного потоку»).\n"
+"\n"
+"Програма Audex не може компенсувати цю проблему. У безпечному режимі майже "
+"кожен сектор позначатиметься як підозрілий, а процес копіювання триватиме "
+"багато годин; у швидкому режимі звукові будуть зміщені, і система "
+"AccurateRip не зможе підтвердити їхню точність. В обох випадках отримана "
+"копія буде непридатною для використання.\n"
+"\n"
+"Будь ласка, скористайтеся іншим пристроєм."
 msgstr[3] ""
+"Тестування пристрою показало, що він не забезпечує точного зчитування: після "
+"кожного переходу на іншу позицію на диску дані зчитуються зі зміщенням до 1 "
+"фрагмента (немає «точного потоку»).\n"
+"\n"
+"Програма Audex не може компенсувати цю проблему. У безпечному режимі майже "
+"кожен сектор позначатиметься як підозрілий, а процес копіювання триватиме "
+"багато годин; у швидкому режимі звукові будуть зміщені, і система "
+"AccurateRip не зможе підтвердити їхню точність. В обох випадках отримана "
+"копія буде непридатною для використання.\n"
+"\n"
+"Будь ласка, скористайтеся іншим пристроєм."
 
 #: dialogs/extractingprogressdialog.cpp:160
 #, kde-format
@@ -745,21 +789,27 @@ msgid ""
 "The drive has not been tested yet. The drive test in the device settings "
 "measures it in about two minutes."
 msgstr ""
+"Цей пристрій повідомляє, що не забезпечує точного зчитування (немає «точного "
+"потоку даних»). Якщо це справді так, то у безпечному режимі майже кожен "
+"сектор буде позначено як підозрілий, а у швидкому режимі звукові дані буде "
+"зсунуто.\n"
+"Цей пристрій ще не проходив перевірку. Тестування приводу у параметрах "
+"пристрою триватиму близько двох хвилин."
 
 #: dialogs/extractingprogressdialog.cpp:165
 #, kde-format
 msgid "Drive Does Not Read Accurately"
-msgstr ""
+msgstr "Пристрій не прочитав дані точно"
 
 #: dialogs/extractingprogressdialog.cpp:166
 #, kde-format
 msgid "Rip Anyway"
-msgstr ""
+msgstr "Видобути попри це"
 
 #: dialogs/extractingprogressdialog.cpp:176
 #, kde-format
 msgid "The following files already exist. Do you want to overwrite them?"
-msgstr ""
+msgstr "Вказані нижче файли вже існують. Хочете перезаписати їх?"
 
 #: dialogs/extractingprogressdialog.cpp:178
 #, kde-format
@@ -773,16 +823,18 @@ msgid ""
 "The output folder %1 has %2 free, but the rip needs about %3. Start it "
 "anyway?"
 msgstr ""
+"У теці виведення %1 вільно %2, але для видобування потрібно близько %3. "
+"Розпочати його попри це?"
 
 #: dialogs/extractingprogressdialog.cpp:195
 #, kde-format
 msgid "Not Enough Disk Space"
-msgstr ""
+msgstr "Недостатньо місця на диску"
 
 #: dialogs/extractingprogressdialog.cpp:196
 #, kde-format
 msgid "Start Anyway"
-msgstr ""
+msgstr "Почати попри все"
 
 #: dialogs/extractingprogressdialog.cpp:279
 #, kde-format
@@ -809,7 +861,7 @@ msgstr "Увесь компакт-диск як файл образу"
 #: dialogs/extractingprogressdialog.cpp:308
 #, kde-format
 msgid "Track %1 again in secure mode"
-msgstr ""
+msgstr "Доріжка %1 знову у безпечному режимі"
 
 #: dialogs/extractingprogressdialog.cpp:310
 #, kde-format
@@ -836,14 +888,14 @@ msgstr[3] "%1 помилка читання"
 #, kde-format
 msgctxt "sector, re-read, read errors"
 msgid "%1 · re-read %2 of %3 · %4"
-msgstr ""
+msgstr "%1 · повторне читання %2 з %3 · %4"
 
 #: dialogs/extractingprogressdialog.cpp:326
 #: dialogs/extractingprogressdialog.cpp:418
 #, kde-format
 msgctxt "sector, read errors"
 msgid "%1 · %2"
-msgstr ""
+msgstr "%1 · %2"
 
 #: dialogs/extractingprogressdialog.cpp:395
 #, kde-format
@@ -854,17 +906,17 @@ msgstr "Завершення…"
 #, kde-format
 msgctxt "caption before the percentage on the disc map"
 msgid "CD+G"
-msgstr ""
+msgstr "CD+G"
 
 #: dialogs/extractingprogressdialog.cpp:404
 #, kde-format
 msgid "Differing sectors of the CD+G graphics again"
-msgstr ""
+msgstr "Повторний пошук відмінностей секторів графіки CD+G"
 
 #: dialogs/extractingprogressdialog.cpp:406
 #, kde-format
 msgid "CD+G graphics, pass %1 of 2"
-msgstr ""
+msgstr "Графіка CD+G, прохід %1 з 2"
 
 #: dialogs/extractingprogressdialog.cpp:461
 #, kde-format
@@ -882,27 +934,35 @@ msgid "%1 position could not be read reliably; the audio may contain errors."
 msgid_plural ""
 "%1 positions could not be read reliably; the audio may contain errors."
 msgstr[0] ""
+"Не вдалося надійно прочитати %1 позицію; у звукових даних можуть міститися "
+"помилки."
 msgstr[1] ""
+"Не вдалося надійно прочитати %1 позиції; у звукових даних можуть міститися "
+"помилки."
 msgstr[2] ""
+"Не вдалося надійно прочитати %1 позицій; у звукових даних можуть міститися "
+"помилки."
 msgstr[3] ""
+"Не вдалося надійно прочитати %1 позицію; у звукових даних можуть міститися "
+"помилки."
 
 #: dialogs/extractingprogressdialog.cpp:471
 #, kde-format
 msgid "%1 track does not match the AccurateRip database."
 msgid_plural "%1 tracks do not match the AccurateRip database."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%1 доріжка не відповідає даним з бази даних AccurateRip."
+msgstr[1] "%1 доріжки не відповідають даним з бази даних AccurateRip."
+msgstr[2] "%1 доріжок не відповідають даним з бази даних AccurateRip."
+msgstr[3] "%1 доріжка не відповідає даним з бази даних AccurateRip."
 
 #: dialogs/extractingprogressdialog.cpp:473
 #, kde-format
 msgid "%1 track does not match the CUETools database."
 msgid_plural "%1 tracks do not match the CUETools database."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%1 доріжка не відповідає даним з бази даних CUETools."
+msgstr[1] "%1 доріжки не відповідають даним з бази даних CUETools."
+msgstr[2] "%1 доріжок не відповідають даним з бази даних CUETools."
+msgstr[3] "%1 доріжка не відповідає даним з бази даних CUETools."
 
 #: dialogs/extractingprogressdialog.cpp:494
 #: dialogs/extractingprogressdialog.cpp:582
@@ -914,30 +974,30 @@ msgstr "Скасовано"
 #: dialogs/extractingprogressdialog.cpp:510
 #, kde-format
 msgid "Not performed"
-msgstr ""
+msgstr "Не виконано"
 
 #: dialogs/extractingprogressdialog.cpp:502
 #, kde-format
 msgid "%1 track extracted without read errors"
 msgid_plural "%1 tracks extracted without read errors"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%1 доріжку видобуто без помилок читання"
+msgstr[1] "%1 доріжки видобуто без помилок читання"
+msgstr[2] "%1 доріжок видобуто без помилок читання"
+msgstr[3] "%1 доріжку видобуто без помилок читання"
 
 #: dialogs/extractingprogressdialog.cpp:504
 #, kde-format
 msgid "Extracted with %1 unreliable position"
 msgid_plural "Extracted with %1 unreliable positions"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Видобуто з %1 ненадійною позицією"
+msgstr[1] "Видобуто з %1 ненадійними позиціями"
+msgstr[2] "Видобуто з %1 ненадійними позиціями"
+msgstr[3] "Видобуто з %1 ненадійною позицією"
 
 #: dialogs/extractingprogressdialog.cpp:505
 #, kde-format
 msgid "Extracted with warnings, see rip log"
-msgstr ""
+msgstr "Видобуто з попередженнями, див. журнал видобування"
 
 #: dialogs/extractingprogressdialog.cpp:506
 #, kde-format
@@ -948,36 +1008,36 @@ msgstr "Не вдалося видобути"
 #: dialogs/extractingprogressdialog.cpp:686
 #, kde-format
 msgid "Not requested"
-msgstr ""
+msgstr "Не було запиту"
 
 #: dialogs/extractingprogressdialog.cpp:512
 #, kde-format
 msgid "The repaired image could not be verified"
-msgstr ""
+msgstr "Відновлений образ не вдалося перевірити"
 
 #. i18n: AccurateRip and CTDB (CUETools database) are names of online databases
 #: dialogs/extractingprogressdialog.cpp:515
 #, kde-format
 msgid "%1 track confirmed by AccurateRip or CTDB"
 msgid_plural "%1 tracks confirmed by AccurateRip or CTDB"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%1 доріжку підтверджено AccurateRip або CTDB"
+msgstr[1] "%1 доріжки підтверджено AccurateRip або CTDB"
+msgstr[2] "%1 доріжок підтверджено AccurateRip або CTDB"
+msgstr[3] "%1 доріжку підтверджено AccurateRip або CTDB"
 
 #: dialogs/extractingprogressdialog.cpp:519
 #, kde-format
 msgid "%2 of %1 track confirmed"
 msgid_plural "%2 of %1 tracks confirmed"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%2 з %1 доріжку підтверджено"
+msgstr[1] "%2 з %1 доріжки підтверджено"
+msgstr[2] "%2 з %1 доріжок підтверджено"
+msgstr[3] "%2 з %1 доріжку підтверджено"
 
 #: dialogs/extractingprogressdialog.cpp:521
 #, kde-format
 msgid "Database mismatches detected"
-msgstr ""
+msgstr "Виявлено невідповідності із базою даних"
 
 #: dialogs/extractingprogressdialog.cpp:523
 #, kde-format
@@ -993,10 +1053,10 @@ msgstr "Перевірку завершено, див. журнал видобу
 #, kde-format
 msgid "%1 optional output task failed"
 msgid_plural "%1 optional output tasks failed"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "помилка %1 необов'язкового завдання з виведення даних"
+msgstr[1] "помилка %1 необов'язкових завдань з виведення даних"
+msgstr[2] "помилка %1 необов'язкових завдань з виведення даних"
+msgstr[3] "помилка %1 необов'язкового завдання з виведення даних"
 
 #. i18n: %1 is the folder the audio files were written to
 #: dialogs/extractingprogressdialog.cpp:536
@@ -1008,6 +1068,8 @@ msgstr "Збережено до %1"
 #, kde-format
 msgid "Audio saved, but some output operations failed, see rip log"
 msgstr ""
+"Звукові дані збережено, але виявлено помилки деяких завдань з виведення "
+"даних, див. журнал видобування"
 
 #: dialogs/extractingprogressdialog.cpp:538
 #, kde-format
@@ -1017,7 +1079,7 @@ msgstr "Не вдалося вивести звук"
 #: dialogs/extractingprogressdialog.cpp:541
 #, kde-format
 msgid "External command running separately, result pending"
-msgstr ""
+msgstr "Окремо запущено зовнішню команду, результат очікує у черзі"
 
 #: dialogs/extractingprogressdialog.cpp:555
 #, kde-format
@@ -1037,7 +1099,7 @@ msgstr "Завершено"
 #: dialogs/extractingprogressdialog.cpp:578
 #, kde-format
 msgid "Finished with warnings"
-msgstr ""
+msgstr "Завершено з попередженнями"
 
 #: dialogs/extractingprogressdialog.cpp:586
 #, kde-format
@@ -1049,21 +1111,21 @@ msgstr "Невдача"
 #, kde-format
 msgctxt "what is read, read speed"
 msgid "%1 · %2×"
-msgstr ""
+msgstr "%1 · %2×"
 
 #: dialogs/extractingprogressdialog.cpp:690
 #, kde-format
 msgid "Waiting for the first track"
-msgstr ""
+msgstr "Очікування на першу доріжку"
 
 #: dialogs/extractingprogressdialog.cpp:695
 #, kde-format
 msgid "%2 of %1 track confirmed so far"
 msgid_plural "%2 of %1 tracks confirmed so far"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "досі підтверджено %2 з %1 доріжки"
+msgstr[1] "досі підтверджено %2 з %1 доріжок"
+msgstr[2] "досі підтверджено %2 з %1 доріжок"
+msgstr[3] "досі підтверджено %2 з %1 доріжки"
 
 #: dialogs/extractingprogressdialog.cpp:747
 #, kde-format
@@ -1080,7 +1142,7 @@ msgstr "Показати/Приховати подробиці"
 #: dialogs/extractingprogresswidgetUI.ui:117
 #, kde-format
 msgid "Time since the rip started"
-msgstr ""
+msgstr "Час від початку видобування"
 
 #. i18n: ectx: property (text), widget (QLabel, stage_extraction_name)
 #: dialogs/extractingprogresswidgetUI.ui:171
@@ -1109,7 +1171,7 @@ msgstr "Зберегти журнал"
 #: dialogs/logviewdialog.cpp:69
 #, kde-format
 msgid "The log could not be saved to %1."
-msgstr ""
+msgstr "Не вдалося зберегти журнал до %1."
 
 #: dialogs/metadatacandidatedialog.cpp:21
 #, kde-format
@@ -1121,13 +1183,13 @@ msgstr "Виберіть дані щодо альбому"
 #, kde-format
 msgctxt "metadata source: candidate"
 msgid "%1: %2"
-msgstr ""
+msgstr "%1: %2"
 
 #. i18n: %1 is a number from 0 to 100; write the percent sign as usual in your language
 #: dialogs/metadatacandidatedialog.cpp:32
 #, kde-format
 msgid "Match quality: %1%"
-msgstr ""
+msgstr "Якість відповідності: %1%"
 
 #: dialogs/profiledatacoverdialog.cpp:11
 #, kde-format
@@ -1151,7 +1213,7 @@ msgstr "×"
 #: dialogs/profiledatacoverwidgetUI.ui:73
 #, kde-format
 msgid "Store as PNG instead of JPEG"
-msgstr ""
+msgstr "Зберегти як PNG замість JPEG"
 
 #. i18n: ectx: property (text), widget (QLabel, label_scheme)
 #: dialogs/profiledatacoverwidgetUI.ui:86
@@ -1203,7 +1265,7 @@ msgstr "Один файл на доріжку"
 #: dialogs/profiledatadialog.cpp:100
 #, kde-format
 msgid "Whole disc as one image file"
-msgstr ""
+msgstr "Увесь диск як один файл образу"
 
 #: dialogs/profiledatadialog.cpp:132
 #, kde-format
@@ -1223,12 +1285,13 @@ msgstr "Новий профіль"
 #: dialogs/profiledatadialog.cpp:314
 #, kde-format
 msgid "Only used when ripping one file per track"
-msgstr ""
+msgstr "Буде використано, лише якщо буде видобуто один файл на доріжку"
 
 #: dialogs/profiledatadialog.cpp:316
 #, kde-format
 msgid "Only used when ripping the whole disc as one image file"
 msgstr ""
+"Буде використано, лише якщо буде видобуто увесь диск як один файл образу"
 
 #: dialogs/profiledatadialog.cpp:333
 #, kde-format
@@ -1239,7 +1302,7 @@ msgstr "%1 (не встановлено)"
 #: dialogs/profiledatadialog.cpp:334 models/profilemodel.cpp:521
 #, kde-format
 msgid "An image requires a lossless encoder."
-msgstr ""
+msgstr "Для образу потрібен кодувальник без втрат."
 
 #. i18n: %1 is a sentence naming the missing plugin
 #: dialogs/profiledatadialog.cpp:347
@@ -1248,6 +1311,8 @@ msgid ""
 "%1 The settings are kept, but the profile cannot be used until the plugin is "
 "installed."
 msgstr ""
+"%1 Параметри збережено, але профілем не можна скористатися, доки не буде "
+"встановлено додаток."
 
 #: dialogs/profiledatahookdialog.cpp:11
 #, kde-format
@@ -1307,6 +1372,8 @@ msgid ""
 "Rip one file per track, or the whole disc as one image file (lossless "
 "encoders only)"
 msgstr ""
+"Видобути один файл на доріжку або увесь диск як один файл образу (лише для "
+"кодування без втрати якості)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_encoder)
 #: dialogs/profiledatawidgetUI.ui:67
@@ -1346,6 +1413,8 @@ msgstr "Замінити пробіли на «_»"
 msgid ""
 "A length parameter in the scheme, e.g. ${trackno length=3}, takes precedence."
 msgstr ""
+"Параметр тривалості у схемі, наприклад ${trackno length=3}, має вищий "
+"пріоритет."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_2digitstracknum)
 #: dialogs/profiledatawidgetUI.ui:181
@@ -1378,12 +1447,19 @@ msgid ""
 "the CTDB verification for image rips. Without differences nothing is "
 "downloaded or changed.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Якщо після копіювання база даних CUETools (CTDB) "
+"виявляє розбіжності, Audex завантажує дані для відновлення та виправляє "
+"образ. Образ замінюється лише в тому випадку, якщо після виправлення він "
+"збігається з даними в базі.</p><p>Вмикає перевірку CTDB для образів дисків. "
+"Якщо відмінностей немає, нічого не завантажується і не змінюється.</p></"
+"body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_ctdb_repair)
 #: dialogs/profiledatawidgetUI.ui:234
 #, kde-format
 msgid "Repair with the CUETools database if differences are found"
 msgstr ""
+"Відновити за допомогою бази даних CUETools, якщо буде виявлено відмінності"
 
 #. i18n: keep &lt;name&gt;.unrepaired.&lt;suffix&gt; as it is
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_ctdb_repair_keep_original)
@@ -1393,12 +1469,14 @@ msgid ""
 "Keep the image as it was read next to the repaired one, as \"<name>."
 "unrepaired.<suffix>\"."
 msgstr ""
+"Зберегти образ у прочитаному варіанті поряд з відновленим, як «<назва>."
+"unrepaired.<суфікс>»."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_ctdb_repair_keep_original)
 #: dialogs/profiledatawidgetUI.ui:262
 #, kde-format
 msgid "Keep the unrepaired image file"
-msgstr ""
+msgstr "Зберегти незмінний файл образу"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_2)
 #: dialogs/profiledatawidgetUI.ui:288
@@ -1442,6 +1520,14 @@ msgid ""
 "Read pregaps and indexes from the Q sub-channel&quot; the cue sheet has no "
 "pregaps.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Таблиця CUE описує диск: де саме в отриманих файлах "
+"розташовані доріжки, передпаузи та індекси. Завдяки йому можна згодом "
+"перевірити копію диска за допомогою баз даних AccurateRip або CUETools, а "
+"також записати диск так само, як оригінал.</p><p>Якщо для кожної доріжки "
+"створюється окремий файл, передпаузи розміщуються відповідно до параметра "
+"«Передпаузи у файлах доріжок» (у розділі «Загальне»). Якщо пункт «Зчитувати "
+"передпаузи та індекси з Q-підканалу» не позначено, файл CUE не міститиме "
+"відомостей про передпаузи.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_cue)
 #: dialogs/profiledatawidgetUI.ui:368
@@ -1459,7 +1545,7 @@ msgstr "Зберегти файл журналу"
 #: dialogs/profiledatawidgetUI.ui:396
 #, kde-format
 msgid "Run command after rip"
-msgstr ""
+msgstr "Запустити команду після видобування"
 
 #: main.cpp:27
 #, kde-format
@@ -1516,7 +1602,7 @@ msgstr "MusicBrainz"
 #: main.cpp:37
 #, kde-format
 msgid "Provides online disc lookup database"
-msgstr ""
+msgstr "Надає базу даних пошуку диска у мережі"
 
 #: main.cpp:38
 #, kde-format
@@ -1527,51 +1613,53 @@ msgstr "AccurateRip"
 #, kde-format
 msgid "Provides CD ripping accuracy verification"
 msgstr ""
+"Надає можливості з перевірки точності видобування даних з компакт-диска"
 
 #: main.cpp:39
 #, kde-format
 msgid "CUETools database"
-msgstr ""
+msgstr "База даних CUETools"
 
 #: main.cpp:40
 #, kde-format
 msgid "Provides rip verification and recovery data"
-msgstr ""
+msgstr "Надає можливості з перевірки видобутого і відновлення даних"
 
 #: main.cpp:43
 #, kde-format
 msgid "Gregory S. Chudov"
-msgstr ""
+msgstr "Gregory S. Chudov"
 
 #: main.cpp:44
 #, kde-format
 msgid "CUETools; the CTDB verification and repair follow its implementation"
 msgstr ""
+"CUETools; перевірку і відновлення за CTDB реалізовано за цією реалізацією"
 
 #: main.cpp:47
 #, kde-format
 msgid "René Mogensen"
-msgstr ""
+msgstr "René Mogensen"
 
 #: main.cpp:47
 #, kde-format
 msgid "gnudb.org; Provides online disc lookup database"
-msgstr ""
+msgstr "gnudb.org; надає базу даних пошуку дисків у мережі"
 
 #: main.cpp:48
 #, kde-format
 msgid "Thomas Schmitt"
-msgstr ""
+msgstr "Thomas Schmitt"
 
 #: main.cpp:49
 #, kde-format
 msgid "libburn; the CD-R/RW manufacturer codes follow its table"
-msgstr ""
+msgstr "libburn; коди виробників CD-R/RW відповідають таблиці з бібліотеки"
 
 #: main.cpp:52
 #, kde-format
 msgid "Chris Moeller"
-msgstr ""
+msgstr "Chris Moeller"
 
 #: main.cpp:53
 #, kde-format
@@ -1616,7 +1704,7 @@ msgstr "Виштовхнути"
 #: mainwindow.cpp:250
 #, kde-format
 msgid "Select the drive to rip from"
-msgstr ""
+msgstr "Виберіть пристрій для видобування даних"
 
 #. i18n: the drive selection in the toolbar
 #: mainwindow.cpp:255
@@ -1644,7 +1732,7 @@ msgstr "Профіль"
 #: mainwindow.cpp:301 widgets/generalsettingswidgetUI.ui:89
 #, kde-format
 msgid "gnudb (CDDB)"
-msgstr ""
+msgstr "gnudb (CDDB)"
 
 #. i18n: look up the album information online
 #: mainwindow.cpp:311 mainwindow.cpp:323
@@ -1667,7 +1755,7 @@ msgstr "Очистити"
 #: mainwindow.cpp:341
 #, kde-format
 msgid "Removes artist, titles and the cover of this disc"
-msgstr ""
+msgstr "Вилучає виконавця, назви композицій і обкладинку цього диска"
 
 #. i18n: rip: copy the audio of the CD into files
 #: mainwindow.cpp:347
@@ -1746,7 +1834,7 @@ msgstr "Вилучити метадані"
 #: mainwindow.cpp:530
 #, kde-format
 msgid "No usable profile is selected."
-msgstr ""
+msgstr "Не вибрано придатного до використання профілю."
 
 #: mainwindow.cpp:530
 #, kde-format

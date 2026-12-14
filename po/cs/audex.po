@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: cs.new\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:04+0000\n"
-"PO-Revision-Date: 2026-09-25 00:25+0200\n"
+"PO-Revision-Date: 2026-12-13 23:52+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. i18n: ectx: Menu (file)
 #: audexui.rc:6
@@ -36,8 +36,7 @@ msgstr "&Metadata"
 
 #. i18n: ectx: Menu (fetch)
 #: audexui.rc:17
-#, fuzzy, kde-format
-#| msgid "Fetch"
+#, kde-format
 msgctxt "@title:menu"
 msgid "Fetch"
 msgstr "Stáhnout"
@@ -66,11 +65,13 @@ msgid ""
 "No genre list found: genres.json is not installed, or not where Audex looks "
 "for its data. Type the genre."
 msgstr ""
+"Nebyl nalezen seznam žánrů: soubor genres.json není nainstalován nebo se "
+"nenachází v umístění, kde Audex hledá svá data. Zadejte žánr."
 
 #: dialogs/cddaheaderdatadialog.cpp:69
 #, kde-format
 msgid "Not checked: the HDCD detection is turned off or has not finished yet."
-msgstr ""
+msgstr "Není potvrzeno: detekce HDCD je vypnutá nebo ještě nebyla dokončena."
 
 #: dialogs/cddaheaderdatadialog.cpp:71 widgets/cddaheaderwidget.cpp:739
 #, kde-format
@@ -78,16 +79,18 @@ msgid ""
 "HDCD encoded disc. The bit-perfect rip preserves all HDCD information; see "
 "the README for decoding with FFmpeg."
 msgstr ""
+"Disk s kódováním HDCD. Rip v bitové kvalitě zachovává veškeré informace "
+"HDCD; informace o dekódování pomocí FFmpeg najdete v souboru README."
 
 #: dialogs/cddaheaderdatadialog.cpp:73
 #, kde-format
 msgid "No HDCD encoding found on this disc."
-msgstr ""
+msgstr "Na tomto disku nebylo nalezeno žádné kódování HDCD."
 
 #: dialogs/cddaheaderdatadialog.cpp:84
 #, kde-format
 msgid "No track is flagged with pre-emphasis."
-msgstr ""
+msgstr "Žádná stopa není označena předzesílením."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_various)
 #: dialogs/cddaheaderdatawidgetUI.ui:21
@@ -100,20 +103,20 @@ msgstr "Různí umělci"
 #: dialogs/cddaheaderdatawidgetUI.ui:28
 #, kde-format
 msgid "Multi CD"
-msgstr "Více CD"
+msgstr "Multi CD"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_hdcd)
 #: dialogs/cddaheaderdatawidgetUI.ui:37
 #, kde-format
 msgid "HDCD"
-msgstr ""
+msgstr "HDCD"
 
 #. i18n: CD term: the treble was raised at mastering and has to be lowered for playback
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_preemphasis)
 #: dialogs/cddaheaderdatawidgetUI.ui:44
 #, kde-format
 msgid "Pre-emphasis"
-msgstr ""
+msgstr "Předzesílení"
 
 #. i18n: ectx: property (text), widget (QLabel, label_artist)
 #: dialogs/cddaheaderdatawidgetUI.ui:59
@@ -173,52 +176,51 @@ msgstr "Číslo disku na CDDB:"
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Front"
-msgstr ""
+msgstr "Přední strana"
 
 #: dialogs/coverchooserdialog.cpp:38
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Back"
-msgstr ""
+msgstr "Zpět"
 
 #: dialogs/coverchooserdialog.cpp:40
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Booklet"
-msgstr ""
+msgstr "Knížečka"
 
 #. i18n: the disc itself
 #: dialogs/coverchooserdialog.cpp:43
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Medium"
-msgstr ""
+msgstr "Střední"
 
 #. i18n: the inlay behind the disc in a jewel case
 #: dialogs/coverchooserdialog.cpp:46
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Tray"
-msgstr ""
+msgstr "Přihrádka"
 
 #. i18n: the paper strip around Japanese releases
 #: dialogs/coverchooserdialog.cpp:49
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Obi"
-msgstr ""
+msgstr "Obi"
 
 #. i18n: the narrow side of the case
 #: dialogs/coverchooserdialog.cpp:52
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Spine"
-msgstr ""
+msgstr "Spin"
 
 #. i18n: the image for a single track
 #: dialogs/coverchooserdialog.cpp:55
-#, fuzzy, kde-format
-#| msgid "Track"
+#, kde-format
 msgctxt "@item cover art type"
 msgid "Track"
 msgstr "Stopa"
@@ -228,77 +230,76 @@ msgstr "Stopa"
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Liner"
-msgstr ""
+msgstr "Vložka"
 
 #: dialogs/coverchooserdialog.cpp:60
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Sticker"
-msgstr ""
+msgstr "Samolepka"
 
 #: dialogs/coverchooserdialog.cpp:62
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Poster"
-msgstr ""
+msgstr "Poster"
 
 #. i18n: the inscription in the inner ring of the disc
 #: dialogs/coverchooserdialog.cpp:65
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Matrix/Runout"
-msgstr ""
+msgstr "Matice/Vyklonění"
 
 #: dialogs/coverchooserdialog.cpp:67
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Top"
-msgstr ""
+msgstr "Nahoře"
 
 #: dialogs/coverchooserdialog.cpp:69
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Bottom"
-msgstr ""
+msgstr "Dole"
 
 #. i18n: a panel of a fold-out package such as a digipak
 #: dialogs/coverchooserdialog.cpp:72
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Panel"
-msgstr ""
+msgstr "Panel"
 
 #. i18n: a scan with a watermark
 #: dialogs/coverchooserdialog.cpp:75
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Watermark"
-msgstr ""
+msgstr "Vodoznak"
 
 #. i18n: a scan that has not been edited
 #: dialogs/coverchooserdialog.cpp:78
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Raw/Unedited"
-msgstr ""
+msgstr "Surové/neupravené"
 
 #: dialogs/coverchooserdialog.cpp:80
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Other"
-msgstr ""
+msgstr "Jiné"
 
 #: dialogs/coverchooserdialog.cpp:89
 #, kde-format
 msgctxt "@item separator in a list of cover art types"
 msgid ", "
-msgstr ""
+msgstr ", "
 
 #: dialogs/coverchooserdialog.cpp:141
-#, fuzzy, kde-format
-#| msgid "Remove Cover"
+#, kde-format
 msgid "Choose Cover"
-msgstr "Odstranit obal"
+msgstr "Vyberte obal"
 
 #: dialogs/coverchooserdialog.cpp:162
 #, kde-format
@@ -319,14 +320,14 @@ msgstr "Uložit obal"
 #, kde-format
 msgctxt "artist – album"
 msgid "%1 – %2"
-msgstr ""
+msgstr "%1 – %2"
 
 #. i18n: a cover image without a type
 #: dialogs/coverchooserdialog.cpp:223
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Image"
-msgstr ""
+msgstr "Obrázek"
 
 #: dialogs/coverchooserdialog.cpp:225
 #, kde-format
@@ -452,7 +453,7 @@ msgstr ""
 #: dialogs/driveassistantdialog.cpp:87 dialogs/driveassistantdialog.cpp:262
 #, kde-format
 msgid "Start Test"
-msgstr ""
+msgstr "Spustit test"
 
 #: dialogs/driveassistantdialog.cpp:90
 #, kde-format
@@ -470,12 +471,12 @@ msgstr ""
 #: dialogs/driveassistantdialog.cpp:101
 #, kde-format
 msgid "Check"
-msgstr ""
+msgstr "Zkontrolovat"
 
 #: dialogs/driveassistantdialog.cpp:101
 #, kde-format
 msgid "Result"
-msgstr ""
+msgstr "Výsledek"
 
 #: dialogs/driveassistantdialog.cpp:135
 #, fuzzy, kde-format
@@ -528,7 +529,7 @@ msgstr ""
 #, kde-format
 msgctxt "drive check: result"
 msgid "%1: %2"
-msgstr ""
+msgstr "%1: %2"
 
 #: dialogs/driveassistantdialog.cpp:256
 #, kde-format
@@ -538,7 +539,7 @@ msgstr ""
 #: dialogs/driveassistantdialog.cpp:262
 #, kde-format
 msgid "Stop"
-msgstr ""
+msgstr "Zastavit"
 
 #: dialogs/driveassistantdialog.cpp:268
 #, kde-format
@@ -627,17 +628,17 @@ msgstr ""
 #: dialogs/driveassistantwidgetUI.ui:106 widgets/discplaceholder.cpp:27
 #, kde-format
 msgid "Details"
-msgstr ""
+msgstr "Podrobnosti"
 
 #: dialogs/errordialog.cpp:33 dialogs/errordialog.cpp:100
 #, kde-format
 msgid "Warning"
-msgstr ""
+msgstr "Varování"
 
 #: dialogs/errordialog.cpp:33 dialogs/errordialog.cpp:100
 #, kde-format
 msgid "Error"
-msgstr ""
+msgstr "Chyba"
 
 #. i18n: ectx: property (text), widget (QPushButton, kpushbutton_copy)
 #: dialogs/errordialog.cpp:71 dialogs/errordialog.cpp:84
@@ -649,17 +650,17 @@ msgstr "Kopírovat"
 #: dialogs/errordialog.cpp:73
 #, kde-format
 msgid "Copy to clipboard"
-msgstr ""
+msgstr "Zkopírovat do schránky"
 
 #: dialogs/errordialog.cpp:81
 #, kde-format
 msgid "Copied"
-msgstr ""
+msgstr "Zkopírováno"
 
 #: dialogs/errordialog.cpp:97
 #, kde-format
 msgid "Unknown error."
-msgstr ""
+msgstr "Neznámá chyba."
 
 #: dialogs/extractingprogressdialog.cpp:45
 #, kde-format
@@ -674,10 +675,9 @@ msgstr "Ripování proběhlo v pořádku."
 
 #: dialogs/extractingprogressdialog.cpp:82
 #: dialogs/extractingprogressdialog.cpp:205
-#, fuzzy, kde-format
-#| msgid "Settings.."
+#, kde-format
 msgid "Starting..."
-msgstr "Nastavení..."
+msgstr "Spouštění..."
 
 #: dialogs/extractingprogressdialog.cpp:139
 #, kde-format
@@ -888,10 +888,9 @@ msgstr[2] ""
 
 #: dialogs/extractingprogressdialog.cpp:494
 #: dialogs/extractingprogressdialog.cpp:582
-#, fuzzy, kde-format
-#| msgid "Cancel"
+#, kde-format
 msgid "Canceled"
-msgstr "Zrušit"
+msgstr "Zrušeno"
 
 #: dialogs/extractingprogressdialog.cpp:496
 #: dialogs/extractingprogressdialog.cpp:510
@@ -1010,13 +1009,12 @@ msgstr "Zobrazit záznam ripování…"
 #: dialogs/extractingprogressdialog.cpp:560
 #, kde-format
 msgid "Open Folder"
-msgstr ""
+msgstr "Otevřít složku"
 
 #: dialogs/extractingprogressdialog.cpp:574
-#, fuzzy, kde-format
-#| msgid "Finished!"
+#, kde-format
 msgid "Finished"
-msgstr "Dokončeno!"
+msgstr "Dokončeno"
 
 #: dialogs/extractingprogressdialog.cpp:578
 #, kde-format
@@ -1024,10 +1022,9 @@ msgid "Finished with warnings"
 msgstr ""
 
 #: dialogs/extractingprogressdialog.cpp:586
-#, fuzzy, kde-format
-#| msgid "Failed!"
+#, kde-format
 msgid "Failed"
-msgstr "Selhalo!"
+msgstr "Selhalo"
 
 #. i18n: %1 is what is being read, %2 the read speed as a multiple of the normal playback speed of a CD
 #: dialogs/extractingprogressdialog.cpp:679
@@ -1068,30 +1065,27 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, stage_extraction_name)
 #: dialogs/extractingprogresswidgetUI.ui:171
-#, fuzzy, kde-format
-#| msgid "Cancel extraction"
+#, kde-format
 msgid "Extraction"
-msgstr "Zrušit získávání dat"
+msgstr "Extrakce"
 
 #. i18n: ectx: property (text), widget (QLabel, stage_verification_name)
 #: dialogs/extractingprogresswidgetUI.ui:209
 #, kde-format
 msgid "Verification"
-msgstr ""
+msgstr "Ověření"
 
 #. i18n: ectx: property (text), widget (QLabel, stage_output_name)
 #: dialogs/extractingprogresswidgetUI.ui:247
-#, fuzzy, kde-format
-#| msgid "Output File"
+#, kde-format
 msgid "Output"
-msgstr "Výstupní soubor"
+msgstr "Výstup"
 
 #: dialogs/logviewdialog.cpp:56 dialogs/logviewdialog.cpp:69
-#, fuzzy, kde-format
-#| msgid "Save %1"
+#, kde-format
 msgctxt "@title:window"
 msgid "Save Log"
-msgstr "Uložit %1"
+msgstr "Uložit záznam"
 
 #: dialogs/logviewdialog.cpp:69
 #, kde-format
@@ -1108,7 +1102,7 @@ msgstr ""
 #, kde-format
 msgctxt "metadata source: candidate"
 msgid "%1: %2"
-msgstr ""
+msgstr "%1: %2"
 
 #. i18n: %1 is a number from 0 to 100; write the percent sign as usual in your language
 #: dialogs/metadatacandidatedialog.cpp:32
@@ -1250,10 +1244,9 @@ msgstr "Nastavení obalů"
 
 #. i18n: ectx: property (text), widget (QLabel, label_command)
 #: dialogs/profiledatahookwidgetUI.ui:27
-#, fuzzy, kde-format
-#| msgid "Command Scheme:"
+#, kde-format
 msgid "Command:"
-msgstr "Příkazové schéma:"
+msgstr "Příkaz:"
 
 #. i18n: ectx: property (placeholderText), widget (SchemeEdit, schemeedit_command)
 #: dialogs/profiledatahookwidgetUI.ui:37 widgets/schemeedit.cpp:113
@@ -1292,10 +1285,9 @@ msgstr "Kodér"
 
 #. i18n: ectx: property (text), widget (QLabel, label_output)
 #: dialogs/profiledatawidgetUI.ui:50
-#, fuzzy, kde-format
-#| msgid "Output File"
+#, kde-format
 msgid "Output:"
-msgstr "Výstupní soubor"
+msgstr "Výstup:"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, kcombobox_output)
 #: dialogs/profiledatawidgetUI.ui:60
@@ -1358,7 +1350,7 @@ msgstr "Nastavit dvojmístné číslo skladby (např. 01, 02, 03...)…"
 #, kde-format
 msgctxt "@title:tab"
 msgid "Image"
-msgstr ""
+msgstr "Obrázek"
 
 #. i18n: a scheme is a file name pattern with placeholders such as $artist
 #. i18n: ectx: property (text), widget (QLabel, label_image_scheme)
@@ -1420,8 +1412,7 @@ msgstr "Uložit soubor s obrázkem obalu"
 #: dialogs/profiledatawidgetUI.ui:332 dialogs/profiledatawidgetUI.ui:358
 #: dialogs/profiledatawidgetUI.ui:375 dialogs/profiledatawidgetUI.ui:382
 #: dialogs/profiledatawidgetUI.ui:403
-#, fuzzy, kde-format
-#| msgid "Settings.."
+#, kde-format
 msgid "Settings..."
 msgstr "Nastavení..."
 
@@ -1474,10 +1465,9 @@ msgid "Audio ripping application"
 msgstr "Program pro ripování zvukových dat z CD"
 
 #: main.cpp:31
-#, fuzzy, kde-format
-#| msgid "Copyright © 2007-2025 Marco Nelles"
+#, kde-format
 msgid "Copyright © 2007-2026 Marco Nelles"
-msgstr "Autorská práva © 2007-2025 Marco Nelles"
+msgstr "Autorská práva © 2007–2026 Marco Nelles"
 
 #: main.cpp:34
 #, kde-format
@@ -1609,7 +1599,7 @@ msgstr "pavelfric@seznam.cz, libor.filipek@gmail.com"
 #: mainwindow.cpp:159 mainwindow.cpp:291 widgets/generalsettingswidgetUI.ui:84
 #, kde-format
 msgid "CD-Text"
-msgstr ""
+msgstr "CD-Text"
 
 #: mainwindow.cpp:239 widgets/discplaceholder.cpp:25
 #, kde-format
@@ -1625,7 +1615,7 @@ msgstr ""
 #: mainwindow.cpp:255
 #, kde-format
 msgid "Drive"
-msgstr ""
+msgstr "Mechanika"
 
 #: mainwindow.cpp:261
 #, kde-format
@@ -1665,7 +1655,7 @@ msgstr "Upravit"
 #: mainwindow.cpp:339
 #, kde-format
 msgid "Clear"
-msgstr ""
+msgstr "Vyprázdnit"
 
 #: mainwindow.cpp:341
 #, kde-format
@@ -1891,11 +1881,10 @@ msgstr "Automaticky vyplnit umělce"
 
 #. i18n: %1 is the name of the drive, %2 its device; shown only when two drives of the same model are attached
 #: mainwindow.cpp:806
-#, fuzzy, kde-format
-#| msgid "Copy"
+#, kde-format
 msgctxt "@item:inlistbox drive name (device)"
 msgid "%1 (%2)"
-msgstr "Kopírovat"
+msgstr "%1 (%2)"
 
 #: mainwindow.cpp:809
 #, kde-format
@@ -1964,10 +1953,9 @@ msgid ""
 msgstr ""
 
 #: mainwindow.cpp:1033 mainwindow.cpp:1053 mainwindow.cpp:1055
-#, fuzzy, kde-format
-#| msgid "&Metadata"
+#, kde-format
 msgid "Metadata Lookup"
-msgstr "&Metadata"
+msgstr "Vyhledat metadata"
 
 #: mainwindow.cpp:1053
 #, kde-format
@@ -2193,7 +2181,7 @@ msgstr "Schéma názvu souboru profilu není stanoveno."
 #: models/profilemodel.cpp:1053
 #, kde-format
 msgid "The file %1 does not exist."
-msgstr ""
+msgstr "Soubor %1 neexistuje."
 
 #: models/profilemodel.cpp:1061
 #, fuzzy, kde-format
@@ -2742,13 +2730,12 @@ msgstr "Vložit obal do hudebního souboru"
 #: widgets/cddaheaderwidget.cpp:202 widgets/cddaheaderwidget.cpp:282
 #, kde-format
 msgid "Unknown Album"
-msgstr ""
+msgstr "Neznámé album"
 
 #: widgets/cddaheaderwidget.cpp:205 widgets/cddaheaderwidget.cpp:283
-#, fuzzy, kde-format
-#| msgid "Track Artist"
+#, kde-format
 msgid "Unknown Artist"
-msgstr "Umělec stopy"
+msgstr "Neznámý umělec"
 
 #: widgets/cddaheaderwidget.cpp:251 widgets/cddaheaderwidget.cpp:278
 #, kde-format
@@ -2789,16 +2776,15 @@ msgstr ""
 #, kde-format
 msgctxt "disc number in the disc header"
 msgid "Disc %1"
-msgstr ""
+msgstr "Disk %1"
 
 #: widgets/cddaheaderwidget.cpp:319
-#, fuzzy, kde-format
-#| msgid "Track"
+#, kde-format
 msgid "%1 track"
 msgid_plural "%1 tracks"
-msgstr[0] "Stopa"
-msgstr[1] "Stopa"
-msgstr[2] "Stopa"
+msgstr[0] "%1 skladba"
+msgstr[1] "%1 skladby"
+msgstr[2] "%1 skladeb"
 
 #: widgets/cddaheaderwidget.cpp:372
 #, kde-format
@@ -2853,7 +2839,7 @@ msgstr ""
 #: widgets/cddaheaderwidget.cpp:398
 #, kde-format
 msgid "%1, %2"
-msgstr ""
+msgstr "%1, %2"
 
 #. i18n: width, height, image format and file size of the cover
 #: widgets/cddaheaderwidget.cpp:400
@@ -3434,7 +3420,7 @@ msgstr ""
 #: widgets/devicewidgetUI.ui:303
 #, kde-format
 msgid "Speed"
-msgstr ""
+msgstr "Rychlost"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_readSpeed)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, spinBox_readSpeed)
@@ -3480,11 +3466,10 @@ msgid ""
 msgstr ""
 
 #: widgets/discmapwidget.cpp:255
-#, fuzzy, kde-format
-#| msgid "%p%"
+#, kde-format
 msgctxt "Percent value"
 msgid "%1%"
-msgstr "%p%"
+msgstr "%1%"
 
 #: widgets/discplaceholder.cpp:24
 #, kde-format
@@ -3494,7 +3479,7 @@ msgstr ""
 #: widgets/discplaceholder.cpp:26
 #, kde-format
 msgid "Try Again"
-msgstr ""
+msgstr "Zkusit znovu"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: widgets/flacwidgetUI.ui:33
@@ -3520,7 +3505,7 @@ msgstr "Nejvyšší"
 #: widgets/generalsettingswidget.cpp:52 widgets/generalsettingswidgetUI.ui:196
 #, kde-format
 msgid "Clear Cache"
-msgstr ""
+msgstr "Vyčistit mezipaměť"
 
 #. i18n: %1 is the size of the cache, e.g. 2.4 MB
 #: widgets/generalsettingswidget.cpp:52
@@ -3569,10 +3554,9 @@ msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_metadata)
 #: widgets/generalsettingswidgetUI.ui:50
-#, fuzzy, kde-format
-#| msgid "&Metadata"
+#, kde-format
 msgid "Metadata"
-msgstr "&Metadata"
+msgstr "Metadata"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cddbLookupAuto)
 #: widgets/generalsettingswidgetUI.ui:56
@@ -3656,13 +3640,13 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:152
 #, kde-format
 msgid "1 week"
-msgstr ""
+msgstr "1 týden"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:157
 #, kde-format
 msgid "1 month"
-msgstr ""
+msgstr "1 měsíc"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:162
@@ -3674,7 +3658,7 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:167
 #, kde-format
 msgid "1 year"
-msgstr ""
+msgstr "1 rok"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:172
@@ -3695,10 +3679,9 @@ msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_cover)
 #: widgets/generalsettingswidgetUI.ui:208
-#, fuzzy, kde-format
-#| msgid "Cover File"
+#, kde-format
 msgid "Cover"
-msgstr "Soubor obalu"
+msgstr "Přebal"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_coverLookupAuto)
 #: widgets/generalsettingswidgetUI.ui:214
@@ -3719,7 +3702,7 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:226
 #, kde-format
 msgid "Size:"
-msgstr ""
+msgstr "Velikost:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:236
@@ -3751,7 +3734,7 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:255
 #, kde-format
 msgid "Original size"
-msgstr ""
+msgstr "Původní velikost"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_coverReleaseGroupFallback)
 #: widgets/generalsettingswidgetUI.ui:278
@@ -3900,7 +3883,7 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:446
 #, kde-format
 msgid "Tagging"
-msgstr ""
+msgstr "Značkování"
 
 #. i18n: ectx: property (text), widget (QLabel, label_preEmphasisTag)
 #: widgets/generalsettingswidgetUI.ui:452
@@ -3965,7 +3948,7 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:504
 #, kde-format
 msgid " px"
-msgstr ""
+msgstr " px"
 
 #. i18n: ectx: property (text), widget (QLabel, label_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:535
@@ -3993,13 +3976,13 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:556
 #, kde-format
 msgid "JPEG"
-msgstr ""
+msgstr "JPEG"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:561
 #, kde-format
 msgid "PNG"
-msgstr ""
+msgstr "PNG"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_after)
 #: widgets/generalsettingswidgetUI.ui:587
@@ -4215,13 +4198,12 @@ msgstr "Prosím, nastavte schéma"
 #, kde-format
 msgctxt "@action:inmenu placeholder name, the text it inserts"
 msgid "%1 (%2)"
-msgstr ""
+msgstr "%1 (%2)"
 
 #: widgets/schemeedit.cpp:143
-#, fuzzy, kde-format
-#| msgid "Album Title"
+#, kde-format
 msgid "Album"
-msgstr "Název alba"
+msgstr "Album"
 
 #: widgets/schemeedit.cpp:144
 #, kde-format
@@ -4258,7 +4240,7 @@ msgstr "# ze skladeb"
 #: widgets/schemeedit.cpp:152
 #, kde-format
 msgid "Today"
-msgstr ""
+msgstr "Dnes"
 
 #: widgets/schemeedit.cpp:155
 #, kde-format
@@ -4283,10 +4265,9 @@ msgstr "Stopa #"
 
 #. i18n: the placeholders of the encoder command
 #: widgets/schemeedit.cpp:164
-#, fuzzy, kde-format
-#| msgid "Command Scheme:"
+#, kde-format
 msgid "Command"
-msgstr "Příkazové schéma:"
+msgstr "Příkaz"
 
 #: widgets/schemeedit.cpp:165
 #, kde-format
@@ -4306,16 +4287,14 @@ msgid "Written Files"
 msgstr "Zapsat jeden soubor"
 
 #: widgets/schemeedit.cpp:170
-#, fuzzy, kde-format
-#| msgid "Output File"
+#, kde-format
 msgid "Output Directory"
-msgstr "Výstupní soubor"
+msgstr "Výstupní adresář"
 
 #: widgets/schemeedit.cpp:172
-#, fuzzy, kde-format
-#| msgid "Filenames"
+#, kde-format
 msgid "File"
-msgstr "Názvy souborů"
+msgstr "Soubor"
 
 #: widgets/schemeedit.cpp:173
 #, kde-format
