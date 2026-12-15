@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: cs.new\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 03:13+0000\n"
-"PO-Revision-Date: 2026-12-13 23:52+0100\n"
+"PO-Revision-Date: 2026-12-14 22:01+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -457,7 +457,7 @@ msgstr "CD #"
 #: dialogs/schemewizardwidgetUI.ui:426
 #, kde-format
 msgid "# of Tracks"
-msgstr "# ze skladeb"
+msgstr "# ze stop"
 
 #. i18n: ectx: property (text), widget (QPushButton, kpushbutton_date)
 #: dialogs/commandwizardwidgetUI.ui:400
@@ -501,7 +501,7 @@ msgstr "Ripovat a kódovat"
 #: dialogs/extractingprogressdialog.cpp:38
 #, kde-format
 msgid "Ripping whole CD as single track"
-msgstr "Celé CD se ripuje jako jedna skladba"
+msgstr "Celé CD se ripuje jako jedna stopa"
 
 #: dialogs/extractingprogressdialog.cpp:39
 #, kde-format
@@ -554,7 +554,7 @@ msgstr "Celkový postup (při ripování stopy %1 z %2)"
 #: dialogs/extractingprogressdialog.cpp:180
 #, kde-format
 msgid "Ripping whole CD as single track…"
-msgstr "Celé CD se ripuje jako jedna skladba…"
+msgstr "Celé CD se ripuje jako jedna stopa"
 
 #: dialogs/extractingprogressdialog.cpp:190
 #, kde-format
@@ -639,7 +639,7 @@ msgstr "Zápis o ripování"
 #: dialogs/extractingprogresswidgetUI.ui:29
 #, kde-format
 msgid "Show/hide details"
-msgstr "Ukázat/Skrýt podrobnosti"
+msgstr "Ukázat/skrýt podrobnosti"
 
 #. i18n: ectx: property (text), widget (QToolButton, details_button)
 #: dialogs/extractingprogresswidgetUI.ui:32
@@ -794,7 +794,7 @@ msgstr "Nastavení listů CUE"
 #: dialogs/profiledatasinglefilewidgetUI.ui:23
 #, kde-format
 msgid "Name/Scheme:"
-msgstr "Název/Schéma:"
+msgstr "Název/schéma:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_timestamps)
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_add_mcn_and_isrc)
@@ -962,7 +962,7 @@ msgstr ""
 #: dialogs/profiledatawidgetUI.ui:156
 #, kde-format
 msgid "Set 2 digits track number (e.g. 01, 02, 03)…"
-msgstr "Nastavit dvojmístné číslo skladby (např. 01, 02, 03...)…"
+msgstr "Nastavit dvojmístné číslo stopy (např. 01, 02, 03...)…"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_2)
 #: dialogs/profiledatawidgetUI.ui:180
@@ -974,7 +974,7 @@ msgstr "Navíc"
 #: dialogs/profiledatawidgetUI.ui:211
 #, kde-format
 msgid "Store cover file"
-msgstr "Uložit soubor s obrázkem obalu"
+msgstr "Uložit soubor s obalem"
 
 #. i18n: ectx: property (text), widget (QPushButton, kpushbutton_playlist)
 #. i18n: ectx: property (text), widget (QPushButton, kpushbutton_info)
@@ -1092,13 +1092,13 @@ msgstr "Zvláštní poděkování credativ GmbH (Německo) za podporu"
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Pavel Fric, Libor Filípek"
+msgstr "Pavel Fric,Libor Filípek"
 
 #: main.cpp:37
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "pavelfric@seznam.cz, libor.filipek@gmail.com"
+msgstr "pavelfric@seznam.cz,libor.filipek@gmail.com"
 
 #: mainwindow.cpp:35
 #, kde-format
@@ -2069,13 +2069,12 @@ msgid ""
 "table>"
 msgstr ""
 "<table><tr><th>Zástupný symbol</th><th>Popis</th></tr><tr><td>$tartist</"
-"td><td>Toto je interpret každé skladby. Je to užitečné zejména u "
-"kompilačních CD.</td></tr><tr><td>$ttitle</td><td>Název skladby. Obvykle má "
-"každá skladba na CD svůj vlastní název, kterým je název písně.</td></"
-"tr><tr><td>$trackno</td><td>Číslo skladby. První skladba má číslo 1.</td></"
-"tr><tr><td><tt>$isrc</tt></td><td>Mezinárodní standardní kód nahrávky (ISRC) "
-"skladby (k dispozici pouze v případě, že jej vaše zařízení podporuje).</td></"
-"tr></table>"
+"td><td>Toto je interpret každé stopy. Je to užitečné zejména u kompilačních "
+"CD.</td></tr><tr><td>$ttitle</td><td>Název stopy. Obvykle má každá stopa na "
+"CD svůj vlastní název, kterým je název skladby.</td></tr><tr><td>$trackno</"
+"td><td>Číslo stopy. První stopa má číslo 1.</td></tr><tr><td><tt>$isrc</tt></"
+"td><td>Mezinárodní standardní kód nahrávky (ISRC) stopy (k dispozici pouze v "
+"případě, že jej vaše zařízení podporuje).</td></tr></table>"
 
 #: utils/schemeparser.h:207
 #, kde-format
@@ -2192,7 +2191,7 @@ msgstr "Nastavit vlastní obal..."
 #: widgets/cddaheaderwidget.cpp:335
 #, kde-format
 msgid "Save Cover To File..."
-msgstr "Uložit obrázek obalu do souboru..."
+msgstr "Uložit obal do souboru..."
 
 #: widgets/cddaheaderwidget.cpp:340
 #, kde-format
