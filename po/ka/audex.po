@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: audex\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:04+0000\n"
-"PO-Revision-Date: 2026-12-12 07:36+0100\n"
+"PO-Revision-Date: 2026-12-14 07:17+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -61,11 +61,14 @@ msgid ""
 "No genre list found: genres.json is not installed, or not where Audex looks "
 "for its data. Type the genre."
 msgstr ""
+"ჟანრების სია აღმოჩენილი არაა: genres.json დაყენებული არაა, ან არაა იქ, სადაც "
+"Audex თავის მონაცემებს ეძებს. აკრიფეთ ჟანრის სახელი."
 
 #: dialogs/cddaheaderdatadialog.cpp:69
 #, kde-format
 msgid "Not checked: the HDCD detection is turned off or has not finished yet."
 msgstr ""
+"შემოწმებული არაა: HDCP-ის აღმოჩენა გამორთულია ან ის ჯერ არ დასრულებულა."
 
 #: dialogs/cddaheaderdatadialog.cpp:71 widgets/cddaheaderwidget.cpp:739
 #, kde-format
@@ -73,11 +76,13 @@ msgid ""
 "HDCD encoded disc. The bit-perfect rip preserves all HDCD information; see "
 "the README for decoding with FFmpeg."
 msgstr ""
+"HDCH-ით კოდირებული დისკი. ბიტური სიზუსტით დარიპვა HDCP-ის ინფორმაციას სრულად "
+"ინახავს. FFmpeg-ით დაკოდირებისთვის იხილეთ ფაილი README."
 
 #: dialogs/cddaheaderdatadialog.cpp:73
 #, kde-format
 msgid "No HDCD encoding found on this disc."
-msgstr ""
+msgstr "ამ დისკზე HDCP-ით კოდირება აღმოჩენილი არაა."
 
 #: dialogs/cddaheaderdatadialog.cpp:84
 #, kde-format
@@ -239,7 +244,7 @@ msgstr "პოსტერი"
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Matrix/Runout"
-msgstr ""
+msgstr "მატრიცა"
 
 #: dialogs/coverchooserdialog.cpp:67
 #, kde-format
@@ -272,7 +277,7 @@ msgstr "ჭვირნიშანი"
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Raw/Unedited"
-msgstr ""
+msgstr "ნედლი/დაუმუშავებელი"
 
 #: dialogs/coverchooserdialog.cpp:80
 #, kde-format
@@ -822,7 +827,7 @@ msgstr ""
 #: dialogs/extractingprogressdialog.cpp:406
 #, kde-format
 msgid "CD+G graphics, pass %1 of 2"
-msgstr ""
+msgstr "CD+G გრაფიკა. გავლა %1 2-დან"
 
 #: dialogs/extractingprogressdialog.cpp:461
 #, kde-format
@@ -901,7 +906,7 @@ msgstr "მოთხოვნილი არაა"
 #: dialogs/extractingprogressdialog.cpp:512
 #, kde-format
 msgid "The repaired image could not be verified"
-msgstr ""
+msgstr "შეკეთებული ასლის ფაილის გადამოწმება შეუძლებელია"
 
 #. i18n: AccurateRip and CTDB (CUETools database) are names of online databases
 #: dialogs/extractingprogressdialog.cpp:515
@@ -915,13 +920,13 @@ msgstr[1] ""
 #, kde-format
 msgid "%2 of %1 track confirmed"
 msgid_plural "%2 of %1 tracks confirmed"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "დადასტურებულია %2 ტრეკი %1-დან"
+msgstr[1] "დადასტურებულია %2 ტრეკი %1-დან"
 
 #: dialogs/extractingprogressdialog.cpp:521
 #, kde-format
 msgid "Database mismatches detected"
-msgstr ""
+msgstr "აღმოჩენილია მონაცემთა ბაზის შეუსაბამობა"
 
 #: dialogs/extractingprogressdialog.cpp:523
 #, kde-format
@@ -931,14 +936,14 @@ msgstr "მონაცემთა ბაზაში ძებნა ჩავ
 #: dialogs/extractingprogressdialog.cpp:525
 #, kde-format
 msgid "Verification incomplete, see rip log"
-msgstr ""
+msgstr "გადამოწმება დაუსრულებელია. იხილეთ დარიპვის ჟურნალი"
 
 #: dialogs/extractingprogressdialog.cpp:532
 #, kde-format
 msgid "%1 optional output task failed"
 msgid_plural "%1 optional output tasks failed"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 არასავალდებულო გამოტანის ამოცანა ჩავარდა"
+msgstr[1] "%1 არასავალდებულო გამოტანის ამოცანა ჩავარდა"
 
 #. i18n: %1 is the folder the audio files were written to
 #: dialogs/extractingprogressdialog.cpp:536
@@ -1002,8 +1007,8 @@ msgstr "პირველი ტრეკის მოლოდინი"
 #, kde-format
 msgid "%2 of %1 track confirmed so far"
 msgid_plural "%2 of %1 tracks confirmed so far"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ჯერჯერობით დადასტურებულია %2 ტრეკი %1-დან"
+msgstr[1] "ჯერჯერობით დადასტურებულია %2 ტრეკი %1-დან"
 
 #: dialogs/extractingprogressdialog.cpp:747
 #, kde-format
@@ -1049,7 +1054,7 @@ msgstr "ჟურნალის შენახვა"
 #: dialogs/logviewdialog.cpp:69
 #, kde-format
 msgid "The log could not be saved to %1."
-msgstr ""
+msgstr "ჟურნალის შენახვა %1-ში შეუძლებელია."
 
 #: dialogs/metadatacandidatedialog.cpp:21
 #, kde-format
@@ -1456,7 +1461,7 @@ msgstr "MusicBrainz"
 #: main.cpp:37
 #, kde-format
 msgid "Provides online disc lookup database"
-msgstr ""
+msgstr "მოგაწვდით ინტერნეტში დისკის მოძებნის მონაცემთა ბაზას"
 
 #: main.cpp:38
 #, kde-format
@@ -1466,7 +1471,7 @@ msgstr "AccurateRip"
 #: main.cpp:38
 #, kde-format
 msgid "Provides CD ripping accuracy verification"
-msgstr ""
+msgstr "მოგაწვდით CD-ის დარიპვის სიზუსტის გადამოწმებას"
 
 #: main.cpp:39
 #, kde-format
@@ -1476,7 +1481,7 @@ msgstr "CUETools-ის მონაცემთა ბაზა"
 #: main.cpp:40
 #, kde-format
 msgid "Provides rip verification and recovery data"
-msgstr ""
+msgstr "მოგაწვდით დარიპვის გადამოწმებას და მონაცემების აღდგენას"
 
 #: main.cpp:43
 #, kde-format
@@ -1856,7 +1861,7 @@ msgstr "ოპტიკური ამძრავები აღმოჩე�
 #: mainwindow.cpp:927
 #, kde-format
 msgid "Connect a CD drive or switch it on."
-msgstr ""
+msgstr "მიაერთეთ CD-ის ამძრავი ან ჩართეთ ის."
 
 #: mainwindow.cpp:930
 #, kde-format
@@ -2146,17 +2151,17 @@ msgstr "Audex-ის ამ ვერსიას სხვა პროგრ�
 #: utils/encoderassistant.cpp:130
 #, kde-format
 msgid "The MP3 encoder plugin is not installed (it requires %1)."
-msgstr ""
+msgstr "MP3-ის კოდირების დამატება დაყენებული არაა (მას სჭირდება %1)."
 
 #: utils/encoderassistant.cpp:132
 #, kde-format
 msgid "The Opus encoder plugin is not installed (it requires %1)."
-msgstr ""
+msgstr "Opus-ის კოდირების დამატება დაყენებული არაა (მას სჭირდება %1)."
 
 #: utils/encoderassistant.cpp:134
 #, kde-format
 msgid "The FLAC encoder plugin is not installed (it requires %1)."
-msgstr ""
+msgstr "FLAC-ის კოდირების დამატება დაყენებული არაა (მას სჭირდება %1)."
 
 #: utils/encoderassistant.cpp:136
 #, kde-format
@@ -2212,7 +2217,7 @@ msgstr "არასწორი პარამეტრები მდებ�
 #: utils/riprequestbuilder.cpp:278
 #, kde-format
 msgid "The name scheme results in an empty file name."
-msgstr ""
+msgstr "სახელის სქემა ფაილის ცარიელ სახელს აგენერირებს."
 
 #. i18n: title of audio hidden before track 1 (in its pregap), used when the disc names none
 #: utils/riprequestbuilder.cpp:358
@@ -2246,6 +2251,7 @@ msgstr "გამოტანის ფორმატი \"%1\" ხელმი
 msgid ""
 "The encoder command cannot be used. Please edit the command in the profile."
 msgstr ""
+"ენკოდერის ბრძანების გამოყენება შეუძლებელია. ჩაასწორეთ ბრძანება პროფილში."
 
 #: utils/riprequestbuilder.cpp:405
 #, kde-format
@@ -2966,7 +2972,7 @@ msgstr "არასანდო C2 შეცდომის მაჩვენ�
 #: widgets/devicewidget.cpp:182
 #, kde-format
 msgid "Reads the lead-in and the lead-out"
-msgstr ""
+msgstr "კითხულობს შეყვანას და გამოყვანას"
 
 #: widgets/devicewidget.cpp:184
 #, kde-format
@@ -3027,7 +3033,7 @@ msgstr ""
 #: widgets/devicewidget.cpp:259
 #, kde-format
 msgid "The read offset could not be detected: %1"
-msgstr ""
+msgstr "წაკითხვის წანაცვლების აღმოჩენა შეუძლებელია: %1"
 
 #: widgets/devicewidget.cpp:278
 #, kde-format
@@ -3080,7 +3086,7 @@ msgstr ""
 #: widgets/devicewidget.cpp:452
 #, kde-format
 msgid "Insert an audio CD into this drive first."
-msgstr ""
+msgstr "ჯერ ჩადეთ ამ ამძრავში აუდიო CD."
 
 #. i18n: ectx: property (text), widget (QLabel, label_device)
 #: widgets/devicewidgetUI.ui:23
@@ -3183,7 +3189,7 @@ msgstr ""
 #: widgets/devicewidgetUI.ui:153
 #, kde-format
 msgid "Overread into lead-in and lead-out"
-msgstr ""
+msgstr "გადაკითხვა შეყვანაში და გამოყვანაში"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_retries)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, spinBox_retriesOnReadError)
@@ -3750,7 +3756,7 @@ msgstr "ჭდის გარეშე"
 #: widgets/generalsettingswidgetUI.ui:472
 #, kde-format
 msgid "Tag for HDCD encoded tracks:"
-msgstr ""
+msgstr "ჭდე HDCH-ით კოდირებული ტრეკებისთვის:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_hdcdTag)
 #: widgets/generalsettingswidgetUI.ui:482
@@ -3791,7 +3797,7 @@ msgstr " პქს"
 #: widgets/generalsettingswidgetUI.ui:535
 #, kde-format
 msgid "Format of embedded covers:"
-msgstr ""
+msgstr "ჩაშენებული ყდების ფორმატი:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:547

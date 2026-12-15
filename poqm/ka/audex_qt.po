@@ -25,18 +25,19 @@ msgstr[1] "%1 სინჯი"
 #: cli/common.cpp:110
 msgctxt "Audex::Cli|"
 msgid "No optical drive found; name one with --device."
-msgstr ""
+msgstr "ოპტიკური ამძრავები აღმოჩენილი არაა. მიუთითეთ პარამეტრით --device."
 
 #: cli/common.cpp:111
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Several drives found (%1); choose one with --device."
 msgstr ""
+"აღმოჩენილია რამდენიმე ამძრავი (%1). მიუთითეთ სასურველი პარამეტრით --device."
 
 #: cli/common.cpp:118
 msgctxt "Audex::Cli|"
 msgid "The drive, e.g. /dev/sr0 (default: the only one)."
-msgstr ""
+msgstr "ამძრავი. მაგ: /dev/sr0 (ნაგულისხმევი: ერთადერთი)."
 
 #: cli/common.cpp:118
 msgctxt "Audex::Cli|value of --device"
@@ -59,8 +60,8 @@ msgstr ""
 msgctxt "Audex::Cli|"
 msgid "%1, measured with %n disc(s)"
 msgid_plural "%1, measured with %n disc(s)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1, გაზომილია %n დისკით"
+msgstr[1] "%1, გაზომილია %n დისკით"
 
 #: cli/disc.cpp:45
 msgctxt "Audex::Cli|HDCD flag"
@@ -144,7 +145,7 @@ msgstr "არცერთი"
 #: cli/disc.cpp:89
 msgctxt "Audex::Cli|"
 msgid "Checking for HDCD and CD+G graphics..."
-msgstr ""
+msgstr "HDCH და CD+G გრაფიკების შემოწმება..."
 
 #: cli/disc.cpp:92
 #, qt-format
@@ -191,12 +192,12 @@ msgstr "სიგრძე"
 #: cli/disc.cpp:110
 msgctxt "Audex::Cli|"
 msgid "hidden track one audio (digital silence)"
-msgstr ""
+msgstr "დამალული ტრეკი პირველის წინ (ციფრული სიჩუმე)"
 
 #: cli/disc.cpp:110
 msgctxt "Audex::Cli|"
 msgid "hidden track one audio"
-msgstr ""
+msgstr "დამალული ტრეკი პირველის წინ"
 
 #: cli/disc.cpp:114
 msgctxt "Audex::Cli|"
@@ -220,7 +221,7 @@ msgstr ""
 #: cli/disc.cpp:145 cli/rip.cpp:179
 msgctxt "Audex::Cli|"
 msgid "The disc has no audio tracks."
-msgstr ""
+msgstr "დისკს აუდიოტრეკები არ აქვს."
 
 #: cli/disc.cpp:149
 msgctxt "Audex::Cli|"
@@ -231,7 +232,7 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "AccurateRip lookup failed: %1"
-msgstr ""
+msgstr "AccurateRip-ში ძებნა ჩავარდა: %1"
 
 #: cli/disc.cpp:160
 msgctxt "Audex::Cli|"
@@ -241,7 +242,7 @@ msgstr ""
 #: cli/disc.cpp:164
 msgctxt "Audex::Cli|"
 msgid "Measuring the read offset..."
-msgstr ""
+msgstr "წაკითხვის წანაცვლების გაზომვა..."
 
 #: cli/disc.cpp:175
 #, qt-format
@@ -275,14 +276,14 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\" (agrees)"
-msgstr ""
+msgstr "%1 \"%2\"-სთვის (ეთანხმება)"
 
 #. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
 #: cli/disc.cpp:199
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\" (differs)"
-msgstr ""
+msgstr "%1 \"%2\"-სთვის (განსხვავდება)"
 
 #. %1 is the read offset with its unit, e.g. "+6 samples"
 #: cli/disc.cpp:203
@@ -353,7 +354,7 @@ msgstr "შენიშვნა: %1"
 #: cli/main.cpp:43
 msgctxt "Audex::Cli|"
 msgid "Usage: audex-cli <command> [options]"
-msgstr ""
+msgstr "გამოყენაბ: audex-cli <ბრძანება> [პარამეტრები]"
 
 #: cli/main.cpp:45
 msgctxt "Audex::Cli|"
@@ -399,7 +400,7 @@ msgstr ""
 #: cli/main.cpp:122
 msgctxt "Audex::Cli|"
 msgid "Rip log(s) of Audex."
-msgstr ""
+msgstr "Audex-ის დარიპვის ჟურნალ(ებ)-ი."
 
 #: cli/main.cpp:123
 msgctxt "Audex::Cli|"
@@ -424,7 +425,7 @@ msgstr "შედეგების გამოტანა JSON-ში."
 #: cli/main.cpp:127
 msgctxt "Audex::Cli|"
 msgid "Print only the result of each log."
-msgstr ""
+msgstr "მხოლოდ, თითოეული ჟურნალის შედეგის გამოტანა."
 
 #: cli/rip.cpp:39
 msgctxt "Audex::Cli|"
@@ -437,7 +438,7 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Empty entry in the track list \"%1\"."
-msgstr ""
+msgstr "ცარიელი ჩანაწერი ტრეკების სიაში \"%1\"."
 
 #: cli/rip.cpp:79
 #, qt-format
@@ -448,7 +449,7 @@ msgstr "\"%1\" ტრეკის ნომერი არაა."
 #: cli/rip.cpp:83
 msgctxt "Audex::Cli|"
 msgid "The disc has no hidden track (0)."
-msgstr ""
+msgstr "დისკს დამალული ტრეკი (0) არ აქვს."
 
 #: cli/rip.cpp:83
 #, qt-format
@@ -544,7 +545,7 @@ msgstr ""
 #: cli/rip.cpp:145
 msgctxt "Audex::Cli|"
 msgid "Read speed (default: the maximum)."
-msgstr ""
+msgstr "წაკითხვის სიჩქარე (ნაგულისხმევი: მაქსიმუმი)."
 
 #: cli/rip.cpp:147
 msgctxt "Audex::Cli|"
@@ -584,7 +585,7 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Read offset %1, saved for \"%2\"."
-msgstr ""
+msgstr "წაკითხულია წანაცვლება %1, შენახულია \"%2\"-სთვის."
 
 #: cli/rip.cpp:194
 msgctxt "Audex::Cli|"
@@ -650,7 +651,7 @@ msgstr "ტრეკი %1 %2-დან, %3 %"
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "CD+G graphics, pass %1, %2 %"
-msgstr ""
+msgstr "CD+G გრაფიკა, გავლა %1, %2 %"
 
 #: cli/rip.cpp:320
 #, qt-format
@@ -749,29 +750,29 @@ msgstr "შეცდომების გარეშე"
 #: cli/rip.cpp:386
 msgctxt "Audex::Cli|"
 msgid "NOT CHECKED (--no-accuraterip)"
-msgstr ""
+msgstr "შემოწმებული არაა (--no-accuraterip)"
 
 #: cli/rip.cpp:389
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "not checked, the lookup failed (%1)"
-msgstr ""
+msgstr "შემოწმებული არაა. ძებნა ჩავარდა (%1)"
 
 #: cli/rip.cpp:392
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%n track(s) NOT accurate"
 msgid_plural "%n track(s) NOT accurate"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n ტრეკი სწორი *არაა*"
+msgstr[1] "%n ტრეკი სწორი *არაა*"
 
 #: cli/rip.cpp:395
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "all %n track(s) accurately ripped"
 msgid_plural "all %n track(s) accurately ripped"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ყველა %n ტრეკი სწორადაა დარიპული"
+msgstr[1] "ყველა %n ტრეკი სწორადაა დარიპული"
 
 #: cli/rip.cpp:397
 #, qt-format
@@ -2592,7 +2593,7 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "AccurateRip lookup failed: %1"
-msgstr ""
+msgstr "AccurateRip-ში ძებნა ჩავარდა: %1"
 
 #: utils/ripjob.cpp:316
 msgctxt "Audex::RipJob|"

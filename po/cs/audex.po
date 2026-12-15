@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: cs.new\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:04+0000\n"
-"PO-Revision-Date: 2026-12-13 23:52+0100\n"
+"PO-Revision-Date: 2026-12-14 22:01+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -308,12 +308,14 @@ msgid ""
 "a>, for this release and, marked as such, for the release chosen for all "
 "releases of the album."
 msgstr ""
+"Obrázky z <a href=\"https://coverartarchive.org/\">Cover Art Archive</a> pro "
+"toto vydání a – pokud jsou takto označeny – pro vydání vybrané pro všechna "
+"vydání alba."
 
 #: dialogs/coverchooserdialog.cpp:169
-#, fuzzy, kde-format
-#| msgid "Save Cover"
+#, kde-format
 msgid "Use Cover"
-msgstr "Uložit obal"
+msgstr "Použít obal"
 
 #. i18n: %1 is the artist, %2 the album
 #: dialogs/coverchooserdialog.cpp:188 dialogs/extractingprogressdialog.cpp:76
@@ -332,104 +334,103 @@ msgstr "Obrázek"
 #: dialogs/coverchooserdialog.cpp:225
 #, kde-format
 msgid "(other release)"
-msgstr ""
+msgstr "(jiné vydání)"
 
 #: dialogs/coverchooserdialog.cpp:231
 #, kde-format
 msgid "From the release chosen for all releases of this album."
-msgstr ""
+msgstr "Z vydání vybraného pro všechna vydání tohoto alba."
 
 #: dialogs/coverchooserdialog.cpp:231
 #, kde-format
 msgid "From this release."
-msgstr ""
+msgstr "Z tohoto vydání."
 
 #: dialogs/coverchooserdialog.cpp:248
 #, kde-format
 msgid "The image is no longer available."
-msgstr ""
+msgstr "Obrázek již není k dispozici."
 
 #: dialogs/coverchooserdialog.cpp:290
 #, kde-format
 msgid "Downloading the cover..."
-msgstr ""
+msgstr "Stahování obalu..."
 
 #: dialogs/coverchooserdialog.cpp:292
 #, kde-format
 msgid "Looking up the covers at the Cover Art Archive..."
-msgstr ""
+msgstr "Prohlížení obalů v archivu Cover Art Archive..."
 
 #: dialogs/coverchooserdialog.cpp:294
 #, kde-format
 msgid "The Cover Art Archive has no covers for this album."
-msgstr ""
+msgstr "Cover Art Archive neobsahuje žádné obaly k tomuto albu."
 
 #: dialogs/coverchooserdialog.cpp:296
 #, kde-format
 msgid "One image. Pick it to use it as the cover."
 msgid_plural "%1 images. Pick one to use it as the cover."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Jeden obrázek. Vyberte jej a použijte jako obal."
+msgstr[1] "%1 obrázky. Vyberte jeden, který chcete použít jako obálku."
+msgstr[2] "%1 obrázků. Vyberte jeden, který chcete použít jako obálku."
 
 #: dialogs/coverchooserdialog.cpp:306
 #, kde-format
 msgid "Cover Art Archive: image of another release of “%1”."
-msgstr ""
+msgstr "Cover Art Archive: obrázek jiného vydání \"%1\"."
 
 #: dialogs/coverchooserdialog.cpp:307
 #, kde-format
 msgid "Cover Art Archive: image of the release “%1”."
-msgstr ""
+msgstr "Cover Art Archive: obrázek vydání \"%1\"."
 
 #. i18n: %2 is the list of image types, e.g. "Front, Booklet"
 #: dialogs/coverchooserdialog.cpp:311
 #, kde-format
 msgid "Cover Art Archive: image of another release of “%1” (%2)."
-msgstr ""
+msgstr "Cover Art Archive: obrázek jiného vydání \"%1\" (%2)."
 
 #. i18n: %2 is the list of image types, e.g. "Front, Booklet"
 #: dialogs/coverchooserdialog.cpp:313
 #, kde-format
 msgid "Cover Art Archive: image of the release “%1” (%2)."
-msgstr ""
+msgstr "Cover Art Archive: obrázek vydání \"%1\" (%2)."
 
 #. i18n: how many sectors the drive delivers per read command
 #: dialogs/driveassistantdialog.cpp:34
 #, kde-format
 msgid "Read command size"
-msgstr ""
+msgstr "Načíst velikost příkazu"
 
 #. i18n: a cache in the drive that holds audio it has read; secure re-reads have to bypass it
 #: dialogs/driveassistantdialog.cpp:37
-#, fuzzy, kde-format
-#| msgid "Audio Disc"
+#, kde-format
 msgid "Audio cache"
-msgstr "Audio disk"
+msgstr "Zvuková mezipaměť"
 
 #. i18n: accurate stream: CD drive term, the drive delivers the same audio at the same position after a seek
 #: dialogs/driveassistantdialog.cpp:40 widgets/devicewidget.cpp:166
 #, kde-format
 msgid "Accurate stream"
-msgstr ""
+msgstr "Přesný proud"
 
 #. i18n: C2 error pointers: CD drive term, flags the drive sets for bytes it could not correct
 #: dialogs/driveassistantdialog.cpp:43
 #, kde-format
 msgid "C2 error pointers"
-msgstr ""
+msgstr "Chybové ukazatele C2"
 
 #. i18n: reading into the lead-in or lead-out, the areas before the first and after the last track
 #: dialogs/driveassistantdialog.cpp:46
 #, kde-format
 msgid "Overread"
-msgstr ""
+msgstr "Přečteno vícekrát"
 
 #. i18n: CD term: the sub-channel that carries positions, pregaps and ISRCs
 #: dialogs/driveassistantdialog.cpp:49
 #, kde-format
 msgid "Q sub-channel"
-msgstr ""
+msgstr "Podkanál Q"
 
 #. i18n: read offset: the shift, in samples, by which a drive model delivers the audio too early or too late
 #. i18n: read offset: the shift, in samples, by which a drive model delivers the audio too early or too late
@@ -437,18 +438,18 @@ msgstr ""
 #: dialogs/driveassistantdialog.cpp:52 widgets/devicewidgetUI.ui:199
 #, kde-format
 msgid "Read offset"
-msgstr ""
+msgstr "Posun čtení"
 
 #. i18n: CD term: the sub-channels R to W, which carry the CD+G graphics
 #: dialogs/driveassistantdialog.cpp:55
 #, kde-format
 msgid "R-W sub-channel (CD+G)"
-msgstr ""
+msgstr "Podkanál R-W (CD+G)"
 
 #: dialogs/driveassistantdialog.cpp:78
 #, kde-format
 msgid "Drive Assistant"
-msgstr ""
+msgstr "Asistent řízení"
 
 #: dialogs/driveassistantdialog.cpp:87 dialogs/driveassistantdialog.cpp:262
 #, kde-format
@@ -461,12 +462,13 @@ msgid ""
 "Stores the results for this drive and fills in the settings that follow from "
 "them."
 msgstr ""
+"Uloží výsledky pro tento disk a vyplní nastavení, které z nich vyplývá."
 
 #. i18n: %1 is the name of the drive
 #: dialogs/driveassistantdialog.cpp:100
 #, kde-format
 msgid "Drive: %1"
-msgstr ""
+msgstr "Disk: %1"
 
 #: dialogs/driveassistantdialog.cpp:101
 #, kde-format
@@ -479,50 +481,49 @@ msgid "Result"
 msgstr "Výsledek"
 
 #: dialogs/driveassistantdialog.cpp:135
-#, fuzzy, kde-format
-#| msgid "Start ripping whole cd..."
+#, kde-format
 msgid "Stopping the test..."
-msgstr "Začít ripovat celé CD..."
+msgstr "Zastavení testu..."
 
 #: dialogs/driveassistantdialog.cpp:181
 #, kde-format
 msgid "The disc in the drive has no audio tracks."
-msgstr ""
+msgstr "Disk v mechanice neobsahuje žádné zvukové stopy."
 
 #: dialogs/driveassistantdialog.cpp:199
 #, kde-format
 msgid "not measured: this disc is not in the AccurateRip database"
-msgstr ""
+msgstr "není změřeno: tento disk není v databázi AccurateRip"
 
 #: dialogs/driveassistantdialog.cpp:200
 #, kde-format
 msgctxt "@info %1 is the reason"
 msgid "not measured: %1"
-msgstr ""
+msgstr "není změřeno: %1"
 
 #: dialogs/driveassistantdialog.cpp:208
 #, kde-format
 msgid "%1 sample"
 msgid_plural "%1 samples"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 vzorek"
+msgstr[1] "%1 vzorky"
+msgstr[2] "%1 vzorků"
 
 #: dialogs/driveassistantdialog.cpp:208
 #, kde-format
 msgid "not measured"
-msgstr ""
+msgstr "není změřeno"
 
 #. i18n: %1 is the name of a check, e.g. Audio cache
 #: dialogs/driveassistantdialog.cpp:232
 #, kde-format
 msgid "Measuring: %1..."
-msgstr ""
+msgstr "Měření: %1..."
 
 #: dialogs/driveassistantdialog.cpp:236
 #, kde-format
 msgid "running..."
-msgstr ""
+msgstr "běží..."
 
 #. i18n: %1 is the name of a drive check, %2 its result
 #: dialogs/driveassistantdialog.cpp:249
@@ -534,7 +535,7 @@ msgstr "%1: %2"
 #: dialogs/driveassistantdialog.cpp:256
 #, kde-format
 msgid "Finishing the test and releasing the drive..."
-msgstr ""
+msgstr "Dokončení testu a vysunutí disku..."
 
 #: dialogs/driveassistantdialog.cpp:262
 #, kde-format
@@ -544,17 +545,17 @@ msgstr "Zastavit"
 #: dialogs/driveassistantdialog.cpp:268
 #, kde-format
 msgid "Measuring..."
-msgstr ""
+msgstr "Měření..."
 
 #: dialogs/driveassistantdialog.cpp:278
 #, kde-format
 msgid "The drive could not be tested: %1"
-msgstr ""
+msgstr "Disk nebylo možné otestovat: %1"
 
 #: dialogs/driveassistantdialog.cpp:282
 #, kde-format
 msgid "Stopped. Nothing has been changed."
-msgstr ""
+msgstr "Zastaveno. Nic se nezměnilo."
 
 #: dialogs/driveassistantdialog.cpp:290
 #, kde-format
@@ -563,6 +564,9 @@ msgid ""
 "again (a USB drive: unplug it) before using it. Apply stores what was "
 "measured."
 msgstr ""
+"Po uplynutí časového limitu příkazu přestal disk reagovat. Před dalším "
+"použitím jej vypněte a znovu zapněte (v případě USB disku jej odpojte). "
+"Funkce Použít uloží naměřené hodnoty."
 
 #: dialogs/driveassistantdialog.cpp:292
 #, kde-format
@@ -571,6 +575,9 @@ msgid ""
 "again (a USB drive: unplug it) before using it. Apply stores what was "
 "measured."
 msgstr ""
+"Během kontroly \"%1\" přestal disk reagovat. Před dalším použitím jej "
+"vypněte a znovu zapněte (v případě USB disku jej odpojte). Funkce Použít "
+"uloží naměřené hodnoty."
 
 #. i18n: Apply is the button of this dialog; use its usual translation
 #: dialogs/driveassistantdialog.cpp:300
@@ -579,6 +586,8 @@ msgid ""
 "Done. Apply stores the results for this drive, fills in the settings that "
 "follow from them and enters the read offset %1."
 msgstr ""
+"Hotovo. Funkce Použít uloží výsledky pro tento disk, vyplní nastavení, která "
+"z nich vyplývají, a zadá posun čtení %1."
 
 #. i18n: Apply is the button of this dialog; use its usual translation
 #: dialogs/driveassistantdialog.cpp:302
@@ -587,6 +596,8 @@ msgid ""
 "Done. Apply stores the results for this drive and fills in the settings that "
 "follow from them."
 msgstr ""
+"Hotovo. Tlačítko Použít uloží výsledky pro tento disk a vyplní nastavení, "
+"která z nich vyplývají."
 
 #. i18n: ectx: property (text), widget (QLabel, label_intro)
 #: dialogs/driveassistantwidgetUI.ui:28
@@ -596,6 +607,9 @@ msgid ""
 "measures how the drive behaves. Nothing is written to the disc. Use a clean "
 "audio CD; it takes about two minutes."
 msgstr ""
+"Audex načte několik krátkých úseků z disku vloženého v mechanice a změří, "
+"jak se mechanika chová. Na disk se nic nezapisuje. Použijte čisté audio CD; "
+"proces trvá asi dvě minuty."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_offset)
 #: dialogs/driveassistantwidgetUI.ui:38
@@ -605,24 +619,27 @@ msgid ""
 "measure the read offset of the drive. Needs a disc that the database knows "
 "and an internet connection.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Porovná disk s databází AccurateRip za účelem měření "
+"odchylky čtení mechaniky. Vyžaduje disk, který je v databázi známý, a "
+"připojení k internetu.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_offset)
 #: dialogs/driveassistantwidgetUI.ui:41
 #, kde-format
 msgid "Also measure the read offset (needs the AccurateRip database)"
-msgstr ""
+msgstr "Změřit také posun čtení (vyžaduje databázi AccurateRip)"
 
 #. i18n: ectx: property (toolTip), widget (KBusyIndicatorWidget, busyIndicator)
 #: dialogs/driveassistantwidgetUI.ui:81
 #, kde-format
 msgid "The test is running."
-msgstr ""
+msgstr "Test právě probíhá."
 
 #. i18n: ectx: property (text), widget (QLabel, label_status)
 #: dialogs/driveassistantwidgetUI.ui:94
 #, kde-format
 msgid "Insert an audio CD and start the test."
-msgstr ""
+msgstr "Vložte zvukové CD a spusťte test."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_details)
 #: dialogs/driveassistantwidgetUI.ui:106 widgets/discplaceholder.cpp:27
@@ -668,10 +685,9 @@ msgid "Rip And Encode"
 msgstr "Ripovat a kódovat"
 
 #: dialogs/extractingprogressdialog.cpp:80
-#, fuzzy, kde-format
-#| msgid "Ripping OK."
+#, kde-format
 msgid "Ripping..."
-msgstr "Ripování proběhlo v pořádku."
+msgstr "Ripování..."
 
 #: dialogs/extractingprogressdialog.cpp:82
 #: dialogs/extractingprogressdialog.cpp:205
@@ -682,7 +698,7 @@ msgstr "Spouštění..."
 #: dialogs/extractingprogressdialog.cpp:139
 #, kde-format
 msgid "Cannot Start Ripping"
-msgstr ""
+msgstr "Ripování nelze spustit"
 
 #: dialogs/extractingprogressdialog.cpp:148
 #, kde-format
@@ -709,8 +725,38 @@ msgid_plural ""
 "\n"
 "Please use another drive."
 msgstr[0] ""
+"Test disku odhalil, že tento disk nečte přesně: po každém přesunu na jinou "
+"pozici na disku vykazují jeho čtení odchylku až o %1 vzorek (chybí \"přesný "
+"proud\").\n"
+"\n"
+"Audex tuto skutečnost nedokáže kompenzovat. V zabezpečeném režimu bude téměř "
+"každý sektor nahlášen jako podezřelý a ripování trvá mnoho hodin; v rychlém "
+"režimu je zvuk posunutý a AccurateRip jej nepotvrdí. Ani jeden z těchto "
+"režimů neposkytuje použitelnou kopii.\n"
+"\n"
+"Použijte prosím jinou mechaniku."
 msgstr[1] ""
+"Test disku odhalil, že tento disk nečte přesně: po každém přesunu na jinou "
+"pozici na disku vykazují jeho čtení odchylku až o %1 vzorky (chybí \"přesný "
+"proud\").\n"
+"\n"
+"Audex tuto skutečnost nedokáže kompenzovat. V zabezpečeném režimu bude téměř "
+"každý sektor nahlášen jako podezřelý a ripování trvá mnoho hodin; v rychlém "
+"režimu je zvuk posunutý a AccurateRip jej nepotvrdí. Ani jeden z těchto "
+"režimů neposkytuje použitelnou kopii.\n"
+"\n"
+"Použijte prosím jinou mechaniku."
 msgstr[2] ""
+"Test disku odhalil, že tento disk nečte přesně: po každém přesunu na jinou "
+"pozici na disku vykazují jeho čtení odchylku až o %1 vzorků (chybí \"přesný "
+"proud\").\n"
+"\n"
+"Audex tuto skutečnost nedokáže kompenzovat. V zabezpečeném režimu bude téměř "
+"každý sektor nahlášen jako podezřelý a ripování trvá mnoho hodin; v rychlém "
+"režimu je zvuk posunutý a AccurateRip jej nepotvrdí. Ani jeden z těchto "
+"režimů neposkytuje použitelnou kopii.\n"
+"\n"
+"Použijte prosím jinou mechaniku."
 
 #: dialogs/extractingprogressdialog.cpp:160
 #, kde-format
@@ -722,27 +768,32 @@ msgid ""
 "The drive has not been tested yet. The drive test in the device settings "
 "measures it in about two minutes."
 msgstr ""
+"Tento disk hlásí, že nečte přesně (chybí \"přesný proud\"). Pokud je to "
+"pravda, bezpečný režim označí téměř každý sektor za podezřelý a v rychlém "
+"režimu dojde ke zpoždění zvuku.\n"
+"\n"
+"Disk zatím nebyl otestován. Test disku v nastavení zařízení trvá přibližně "
+"dvě minuty."
 
 #: dialogs/extractingprogressdialog.cpp:165
 #, kde-format
 msgid "Drive Does Not Read Accurately"
-msgstr ""
+msgstr "Mechanika nečte přesně"
 
 #: dialogs/extractingprogressdialog.cpp:166
 #, kde-format
 msgid "Rip Anyway"
-msgstr ""
+msgstr "Přesto ripovat"
 
 #: dialogs/extractingprogressdialog.cpp:176
 #, kde-format
 msgid "The following files already exist. Do you want to overwrite them?"
-msgstr ""
+msgstr "Následující soubory již existují. Chcete je přepsat?"
 
 #: dialogs/extractingprogressdialog.cpp:178
-#, fuzzy, kde-format
-#| msgid "Folder \"%1\" already exists."
+#, kde-format
 msgid "Files Already Exist"
-msgstr "Složka \"%1\" již existuje."
+msgstr "Soubory již existují"
 
 #. i18n: %1 is a folder, %2 and %3 are data sizes such as 1.2 GB
 #: dialogs/extractingprogressdialog.cpp:191
@@ -751,115 +802,109 @@ msgid ""
 "The output folder %1 has %2 free, but the rip needs about %3. Start it "
 "anyway?"
 msgstr ""
+"Výstupní složka %1 má volných %2, ale ripování zabere asi %3. Spustit i tak?"
 
 #: dialogs/extractingprogressdialog.cpp:195
 #, kde-format
 msgid "Not Enough Disk Space"
-msgstr ""
+msgstr "Nedostatek místa na disku"
 
 #: dialogs/extractingprogressdialog.cpp:196
 #, kde-format
 msgid "Start Anyway"
-msgstr ""
+msgstr "Přesto spustit"
 
 #: dialogs/extractingprogressdialog.cpp:279
-#, fuzzy, kde-format
-#| msgid "Do you really want to cancel extraction?"
+#, kde-format
 msgid "Do you really want to cancel the extraction?"
 msgstr "Opravdu chcete zrušit získávání dat?"
 
 #: dialogs/extractingprogressdialog.cpp:280
 #: dialogs/extractingprogressdialog.cpp:281
-#, fuzzy, kde-format
-#| msgid "Cancel extraction"
+#, kde-format
 msgid "Cancel Extraction"
 msgstr "Zrušit získávání dat"
 
+# cancel button label
 #: dialogs/extractingprogressdialog.cpp:290
 #: dialogs/extractingprogressdialog.cpp:291
-#, fuzzy, kde-format
-#| msgid "Cancel"
+#, kde-format
 msgid "Canceling..."
-msgstr "Zrušit"
+msgstr "Ruší se..."
 
 #: dialogs/extractingprogressdialog.cpp:306
-#, fuzzy, kde-format
-#| msgid "Write single file"
+#, kde-format
 msgid "Whole CD as image file"
-msgstr "Zapsat jeden soubor"
+msgstr "Celé CD jako soubor obrazu"
 
 #: dialogs/extractingprogressdialog.cpp:308
 #, kde-format
 msgid "Track %1 again in secure mode"
-msgstr ""
+msgstr "Stopa %1 znovu v zabezpečeném režimu"
 
 #: dialogs/extractingprogressdialog.cpp:310
-#, fuzzy, kde-format
-#| msgid "Track %1"
+#, kde-format
 msgid "Track %1 of %2"
-msgstr "Stopa %1"
+msgstr "Stopa %1 z %2"
 
 #: dialogs/extractingprogressdialog.cpp:321
 #: dialogs/extractingprogressdialog.cpp:416
 #, kde-format
 msgid "Sector %1 of %2"
-msgstr ""
+msgstr "Sektor %1 z %2"
 
 #: dialogs/extractingprogressdialog.cpp:322
 #: dialogs/extractingprogressdialog.cpp:417
-#, fuzzy, kde-format
-#| msgid "Skip read errors"
+#, kde-format
 msgid "%1 read error"
 msgid_plural "%1 read errors"
-msgstr[0] "Přeskakovat chyby čtení"
-msgstr[1] "Přeskakovat chyby čtení"
-msgstr[2] "Přeskakovat chyby čtení"
+msgstr[0] "%1 chyba čtení"
+msgstr[1] "%1 chyby čtení"
+msgstr[2] "%1 chyb čtení"
 
 #: dialogs/extractingprogressdialog.cpp:324
 #, kde-format
 msgctxt "sector, re-read, read errors"
 msgid "%1 · re-read %2 of %3 · %4"
-msgstr ""
+msgstr "%1 · znovu přečteno %2 z %3 · %4"
 
 #: dialogs/extractingprogressdialog.cpp:326
 #: dialogs/extractingprogressdialog.cpp:418
 #, kde-format
 msgctxt "sector, read errors"
 msgid "%1 · %2"
-msgstr ""
+msgstr "%1 · %2"
 
 #: dialogs/extractingprogressdialog.cpp:395
 #, kde-format
 msgid "Finishing..."
-msgstr ""
+msgstr "Dokončování..."
 
 #: dialogs/extractingprogressdialog.cpp:402
 #, kde-format
 msgctxt "caption before the percentage on the disc map"
 msgid "CD+G"
-msgstr ""
+msgstr "CD+G"
 
 #: dialogs/extractingprogressdialog.cpp:404
 #, kde-format
 msgid "Differing sectors of the CD+G graphics again"
-msgstr ""
+msgstr "Opět se liší grafické prvky jednotlivých sektorů formátu CD+G"
 
 #: dialogs/extractingprogressdialog.cpp:406
 #, kde-format
 msgid "CD+G graphics, pass %1 of 2"
-msgstr ""
+msgstr "Grafika CD+G, průchod %1 z 2"
 
 #: dialogs/extractingprogressdialog.cpp:461
-#, fuzzy, kde-format
-#| msgid "Ripping log"
+#, kde-format
 msgid "Ripping canceled."
-msgstr "Zápis o ripování"
+msgstr "Ripování bylo zrušeno."
 
 #: dialogs/extractingprogressdialog.cpp:463
-#, fuzzy, kde-format
-#| msgid "Ripping log"
+#, kde-format
 msgid "Ripping failed."
-msgstr "Zápis o ripování"
+msgstr "Ripování selhalo."
 
 #: dialogs/extractingprogressdialog.cpp:466
 #, kde-format
@@ -867,24 +912,30 @@ msgid "%1 position could not be read reliably; the audio may contain errors."
 msgid_plural ""
 "%1 positions could not be read reliably; the audio may contain errors."
 msgstr[0] ""
+"%1 pozici se nepodařilo spolehlivě načíst; zvukový záznam může obsahovat "
+"chyby."
 msgstr[1] ""
+"%1 pozice se nepodařilo spolehlivě načíst; zvukový záznam může obsahovat "
+"chyby."
 msgstr[2] ""
+"%1 pozic se nepodařilo spolehlivě načíst; zvukový záznam může obsahovat "
+"chyby."
 
 #: dialogs/extractingprogressdialog.cpp:471
 #, kde-format
 msgid "%1 track does not match the AccurateRip database."
 msgid_plural "%1 tracks do not match the AccurateRip database."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 stopa neodpovídá databázi AccurateRip."
+msgstr[1] "%1 stopy neodpovídají databázi AccurateRip."
+msgstr[2] "%1 stop neodpovídá databázi AccurateRip."
 
 #: dialogs/extractingprogressdialog.cpp:473
 #, kde-format
 msgid "%1 track does not match the CUETools database."
 msgid_plural "%1 tracks do not match the CUETools database."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 stopa neodpovídá databázi CUETools."
+msgstr[1] "%1 stopy neodpovídají databázi CUETools."
+msgstr[2] "%1 stop neodpovídá databázi CUETools."
 
 #: dialogs/extractingprogressdialog.cpp:494
 #: dialogs/extractingprogressdialog.cpp:582
@@ -896,115 +947,111 @@ msgstr "Zrušeno"
 #: dialogs/extractingprogressdialog.cpp:510
 #, kde-format
 msgid "Not performed"
-msgstr ""
+msgstr "Neprovedeno"
 
 #: dialogs/extractingprogressdialog.cpp:502
 #, kde-format
 msgid "%1 track extracted without read errors"
 msgid_plural "%1 tracks extracted without read errors"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 stopa byla extrahována bez chyb čtení"
+msgstr[1] "%1 stopy byly extrahovány bez chyb čtení"
+msgstr[2] "%1 stop bylo extrahováno bez chyb čtení"
 
 #: dialogs/extractingprogressdialog.cpp:504
 #, kde-format
 msgid "Extracted with %1 unreliable position"
 msgid_plural "Extracted with %1 unreliable positions"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Extrahováno s %1 nespolehlivou pozicí"
+msgstr[1] "Extrahováno se %1 nespolehlivými pozicemi"
+msgstr[2] "Extrahováno s %1 nespolehlivými pozicemi"
 
 #: dialogs/extractingprogressdialog.cpp:505
 #, kde-format
 msgid "Extracted with warnings, see rip log"
-msgstr ""
+msgstr "Extrahováno s varováním, viz protokol ripování"
 
 #: dialogs/extractingprogressdialog.cpp:506
-#, fuzzy, kde-format
-#| msgid "Extraction interrupted"
+#, kde-format
 msgid "Extraction failed"
-msgstr "Získávání bylo přerušeno"
+msgstr "Extrakce se nezdařila"
 
 #: dialogs/extractingprogressdialog.cpp:510
 #: dialogs/extractingprogressdialog.cpp:686
 #, kde-format
 msgid "Not requested"
-msgstr ""
+msgstr "Nepožadováno"
 
 #: dialogs/extractingprogressdialog.cpp:512
 #, kde-format
 msgid "The repaired image could not be verified"
-msgstr ""
+msgstr "Opravený obraz se nepodařilo ověřit"
 
 #. i18n: AccurateRip and CTDB (CUETools database) are names of online databases
 #: dialogs/extractingprogressdialog.cpp:515
 #, kde-format
 msgid "%1 track confirmed by AccurateRip or CTDB"
 msgid_plural "%1 tracks confirmed by AccurateRip or CTDB"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 stopa potvrzena službou AccurateRip nebo CTDB"
+msgstr[1] "%1 stopy potvrzeny službou AccurateRip nebo CTDB"
+msgstr[2] "%1 stop potvrzeno službou AccurateRip nebo CTDB"
 
 #: dialogs/extractingprogressdialog.cpp:519
 #, kde-format
 msgid "%2 of %1 track confirmed"
 msgid_plural "%2 of %1 tracks confirmed"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Potvrzena %2 z %1 stop"
+msgstr[1] "Potvrzeny %2 z %1 stop"
+msgstr[2] "Potvrzeno %2 z %1 stop"
 
 #: dialogs/extractingprogressdialog.cpp:521
 #, kde-format
 msgid "Database mismatches detected"
-msgstr ""
+msgstr "Zjištěny nesrovnalosti v databázi"
 
 #: dialogs/extractingprogressdialog.cpp:523
-#, fuzzy, kde-format
-#| msgid "CDD Lookup Failure"
+#, kde-format
 msgid "Database lookup failed"
-msgstr "Vyhledávání v CDDB se nezdařilo"
+msgstr "Vyhledávání v databázi se nezdařilo"
 
 #: dialogs/extractingprogressdialog.cpp:525
 #, kde-format
 msgid "Verification incomplete, see rip log"
-msgstr ""
+msgstr "Ověření není dokončeno, viz protokol ripování"
 
 #: dialogs/extractingprogressdialog.cpp:532
 #, kde-format
 msgid "%1 optional output task failed"
 msgid_plural "%1 optional output tasks failed"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 volitelná výstupní úloha selhala"
+msgstr[1] "%1 volitelné výstupní úlohy selhaly"
+msgstr[2] "%1 volitelných výstupních úloh selhalo"
 
 #. i18n: %1 is the folder the audio files were written to
 #: dialogs/extractingprogressdialog.cpp:536
-#, fuzzy, kde-format
-#| msgid "Save %1"
+#, kde-format
 msgid "Saved to %1"
-msgstr "Uložit %1"
+msgstr "Uloženo do %1"
 
 #: dialogs/extractingprogressdialog.cpp:537
 #, kde-format
 msgid "Audio saved, but some output operations failed, see rip log"
 msgstr ""
+"Zvuk byl uložen, ale některé výstupní operace selhaly, viz protokol ripování"
 
 #: dialogs/extractingprogressdialog.cpp:538
-#, fuzzy, kde-format
-#| msgid "Output File"
+#, kde-format
 msgid "Audio output failed"
-msgstr "Výstupní soubor"
+msgstr "Selhal zvukový výstup"
 
 #: dialogs/extractingprogressdialog.cpp:541
 #, kde-format
 msgid "External command running separately, result pending"
-msgstr ""
+msgstr "Externí příkaz se spouští samostatně, výsledek zatím není k dispozici"
 
 #: dialogs/extractingprogressdialog.cpp:555
-#, fuzzy, kde-format
-#| msgid "Show Rip Log…"
+#, kde-format
 msgid "Show Rip Log..."
-msgstr "Zobrazit záznam ripování…"
+msgstr "Zobrazit záznam ripování..."
 
 #: dialogs/extractingprogressdialog.cpp:560
 #, kde-format
@@ -1019,7 +1066,7 @@ msgstr "Dokončeno"
 #: dialogs/extractingprogressdialog.cpp:578
 #, kde-format
 msgid "Finished with warnings"
-msgstr ""
+msgstr "Dokončeno s varováním"
 
 #: dialogs/extractingprogressdialog.cpp:586
 #, kde-format
@@ -1031,20 +1078,20 @@ msgstr "Selhalo"
 #, kde-format
 msgctxt "what is read, read speed"
 msgid "%1 · %2×"
-msgstr ""
+msgstr "%1 · %2×"
 
 #: dialogs/extractingprogressdialog.cpp:690
 #, kde-format
 msgid "Waiting for the first track"
-msgstr ""
+msgstr "Čekání na první stopu"
 
 #: dialogs/extractingprogressdialog.cpp:695
 #, kde-format
 msgid "%2 of %1 track confirmed so far"
 msgid_plural "%2 of %1 tracks confirmed so far"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Dosud byla potvrzena %2 z %1 stop"
+msgstr[1] "Dosud byly potvrzeny %2 z %1 stop"
+msgstr[2] "Dosud bylo potvrzeno %2 z %1 stop"
 
 #: dialogs/extractingprogressdialog.cpp:747
 #, kde-format
@@ -1055,13 +1102,13 @@ msgstr "Zápis o ripování"
 #: dialogs/extractingprogresswidgetUI.ui:33
 #, kde-format
 msgid "Show/hide details"
-msgstr "Ukázat/Skrýt podrobnosti"
+msgstr "Ukázat/skrýt podrobnosti"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_time)
 #: dialogs/extractingprogresswidgetUI.ui:117
 #, kde-format
 msgid "Time since the rip started"
-msgstr ""
+msgstr "Doba, která uplynula od začátku ripování"
 
 #. i18n: ectx: property (text), widget (QLabel, stage_extraction_name)
 #: dialogs/extractingprogresswidgetUI.ui:171
@@ -1090,12 +1137,12 @@ msgstr "Uložit záznam"
 #: dialogs/logviewdialog.cpp:69
 #, kde-format
 msgid "The log could not be saved to %1."
-msgstr ""
+msgstr "Záznam se nepodařilo uložit do %1."
 
 #: dialogs/metadatacandidatedialog.cpp:21
 #, kde-format
 msgid "Select Album Information"
-msgstr ""
+msgstr "Vybrat informace o albu"
 
 #. i18n: %1 is where the candidate comes from (MusicBrainz, gnudb, CD-Text), %2 describes the candidate
 #: dialogs/metadatacandidatedialog.cpp:29
@@ -1108,7 +1155,7 @@ msgstr "%1: %2"
 #: dialogs/metadatacandidatedialog.cpp:32
 #, kde-format
 msgid "Match quality: %1%"
-msgstr ""
+msgstr "Kvalita shody: %1%"
 
 #: dialogs/profiledatacoverdialog.cpp:11
 #, kde-format
@@ -1132,7 +1179,7 @@ msgstr "×"
 #: dialogs/profiledatacoverwidgetUI.ui:73
 #, kde-format
 msgid "Store as PNG instead of JPEG"
-msgstr ""
+msgstr "Uložit jako PNG místo JPEG"
 
 #. i18n: ectx: property (text), widget (QLabel, label_scheme)
 #: dialogs/profiledatacoverwidgetUI.ui:86
@@ -1152,28 +1199,21 @@ msgstr "Nastavení listů CUE"
 #: dialogs/profiledataplaylistwidgetUI.ui:27
 #, kde-format
 msgid "Name/Scheme:"
-msgstr "Název/Schéma:"
+msgstr "Název/schéma:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_mcn_isrc)
 #: dialogs/profiledatacuewidgetUI.ui:41
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>Write Media Catalog Number (MCN) and International "
-#| "Standard Recording Codes (ISRC, ISO 3901) of the tracks into the cue "
-#| "sheet (if your drive have the capability).</p><p>Depending in your drive "
-#| "it could take a few seconds at the end of your ripping process to fetch "
-#| "those numbers and codes.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>Write Media Catalog Number (MCN) and International "
 "Standard Recording Codes (ISRC, ISO 3901) of the tracks into the cue sheet "
 "(if your drive have the capability).</p><p>Depending on your drive it could "
 "take a few seconds at the end of your ripping process.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Zapsat katalogové číslo média (MCN) a mezinárodní "
-"standardní kódy záznamu (ISRC, ISO 3901) stop do listu CUE (pokud to vaše "
-"jednotka umožňuje).</p><p>V závislosti na vaší jednotce může načtení těchto "
-"čísel a kódů trvat několik sekund na konci procesu ripování.</p></body></"
-"html>"
+"<html><head/><body><p>Do cue listu zapsat katalogové číslo média (MCN) a "
+"mezinárodní standardní kódy nahrávek (ISRC, ISO 3901) jednotlivých stop "
+"(pokud to vaše jednotka umožňuje).</p><p>V závislosti na vaší jednotce to "
+"může na konci procesu ripování trvat několik sekund.</p></body></html>"
 
 #. i18n: MCN: media catalog number (the barcode of the disc); ISRC: International Standard Recording Code
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_mcn_isrc)
@@ -1185,12 +1225,12 @@ msgstr "Přidat hodnoty MCN a ISRC (pokud jsou dostupné)"
 #: dialogs/profiledatadialog.cpp:99
 #, kde-format
 msgid "One file per track"
-msgstr ""
+msgstr "Jeden soubor na jednu stopu"
 
 #: dialogs/profiledatadialog.cpp:100
 #, kde-format
 msgid "Whole disc as one image file"
-msgstr ""
+msgstr "Celý disk jako jeden soubor obrazu"
 
 #: dialogs/profiledatadialog.cpp:132
 #, kde-format
@@ -1210,23 +1250,24 @@ msgstr "Nový profil"
 #: dialogs/profiledatadialog.cpp:314
 #, kde-format
 msgid "Only used when ripping one file per track"
-msgstr ""
+msgstr "Používá se pouze při ripování jednoho souboru na jednu stopu"
 
 #: dialogs/profiledatadialog.cpp:316
 #, kde-format
 msgid "Only used when ripping the whole disc as one image file"
 msgstr ""
+"Používá se pouze při ripování celého disku jako jednoho obrazového souboru"
 
 #: dialogs/profiledatadialog.cpp:333
 #, kde-format
 msgctxt "@item encoder"
 msgid "%1 (not installed)"
-msgstr ""
+msgstr "%1 (není nainstalováno)"
 
 #: dialogs/profiledatadialog.cpp:334 models/profilemodel.cpp:521
 #, kde-format
 msgid "An image requires a lossless encoder."
-msgstr ""
+msgstr "Obraz vyžaduje bezztrátový kodér."
 
 #. i18n: %1 is a sentence naming the missing plugin
 #: dialogs/profiledatadialog.cpp:347
@@ -1235,12 +1276,13 @@ msgid ""
 "%1 The settings are kept, but the profile cannot be used until the plugin is "
 "installed."
 msgstr ""
+"%1 Nastavení se zachovají, ale profil nelze používat, dokud nebude "
+"nainstalován modul."
 
 #: dialogs/profiledatahookdialog.cpp:11
-#, fuzzy, kde-format
-#| msgid "Cover Settings"
+#, kde-format
 msgid "Command Settings"
-msgstr "Nastavení obalů"
+msgstr "Nastavení příkazu"
 
 #. i18n: ectx: property (text), widget (QLabel, label_command)
 #: dialogs/profiledatahookwidgetUI.ui:27
@@ -1250,10 +1292,9 @@ msgstr "Příkaz:"
 
 #. i18n: ectx: property (placeholderText), widget (SchemeEdit, schemeedit_command)
 #: dialogs/profiledatahookwidgetUI.ui:37 widgets/schemeedit.cpp:113
-#, fuzzy, kde-format
-#| msgid "Please set a command scheme"
+#, kde-format
 msgid "Please set a command"
-msgstr "Prosím, nastavte příkazové schéma"
+msgstr "Nastavte prosím příkaz"
 
 #: dialogs/profiledatalogfiledialog.cpp:11
 #, kde-format
@@ -1296,13 +1337,14 @@ msgid ""
 "Rip one file per track, or the whole disc as one image file (lossless "
 "encoders only)"
 msgstr ""
+"Ripovat jeden soubor na jednu stopu nebo celý disk jako jeden soubor obrazu "
+"(pouze bezztrátové kodéry)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_encoder)
 #: dialogs/profiledatawidgetUI.ui:67
-#, fuzzy, kde-format
-#| msgid "Encoder"
+#, kde-format
 msgid "Encoder:"
-msgstr "Kodér"
+msgstr "Kodér:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_3)
 #: dialogs/profiledatawidgetUI.ui:107
@@ -1336,13 +1378,13 @@ msgstr "Nahradit mezery podtržítky"
 msgid ""
 "A length parameter in the scheme, e.g. ${trackno length=3}, takes precedence."
 msgstr ""
+"Parametr délky v tomto schématu, např. ${trackno length=3}, má přednost."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_2digitstracknum)
 #: dialogs/profiledatawidgetUI.ui:181
-#, fuzzy, kde-format
-#| msgid "Set 2 digits track number (e.g. 01, 02, 03)…"
+#, kde-format
 msgid "Set 2 digits track number (e.g. 01, 02, 03)..."
-msgstr "Nastavit dvojmístné číslo skladby (např. 01, 02, 03...)…"
+msgstr "Nastavit dvojmístné číslo stopy (např. 01, 02, 03...)..."
 
 #. i18n: the tab for ripping the whole disc into one image file, not a picture
 #. i18n: ectx: attribute (title), widget (QWidget, tab_image)
@@ -1350,15 +1392,14 @@ msgstr "Nastavit dvojmístné číslo skladby (např. 01, 02, 03...)…"
 #, kde-format
 msgctxt "@title:tab"
 msgid "Image"
-msgstr "Obrázek"
+msgstr "Obraz"
 
 #. i18n: a scheme is a file name pattern with placeholders such as $artist
 #. i18n: ectx: property (text), widget (QLabel, label_image_scheme)
 #: dialogs/profiledatawidgetUI.ui:217
-#, fuzzy, kde-format
-#| msgid "Cover scheme:"
+#, kde-format
 msgid "Image scheme:"
-msgstr "Schéma obalu:"
+msgstr "Schéma obrazu:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_ctdb_repair)
 #: dialogs/profiledatawidgetUI.ui:231
@@ -1370,12 +1411,17 @@ msgid ""
 "the CTDB verification for image rips. Without differences nothing is "
 "downloaded or changed.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Pokud databáze CUETools (CTDB) po ripování nahlásí "
+"rozdíly, Audex stáhne data pro obnovu a obraz opraví. Obraz se nahradí pouze "
+"v případě, že se poté shoduje s databází.</p><p>Povoluje ověření CTDB u "
+"ripovaných obrazů. Pokud nejsou zjištěny žádné rozdíly, nic se nestáhne ani "
+"nezmění.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_ctdb_repair)
 #: dialogs/profiledatawidgetUI.ui:234
 #, kde-format
 msgid "Repair with the CUETools database if differences are found"
-msgstr ""
+msgstr "Opravit pomocí databáze CUETools, pokud budou zjištěny rozdíly"
 
 #. i18n: keep &lt;name&gt;.unrepaired.&lt;suffix&gt; as it is
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_ctdb_repair_keep_original)
@@ -1385,12 +1431,14 @@ msgid ""
 "Keep the image as it was read next to the repaired one, as \"<name>."
 "unrepaired.<suffix>\"."
 msgstr ""
+"Zachovat obraz v podobě, v jaké byl načten, vedle opraveného obrazu, a to "
+"pod názvem \"<název>.unrepaired.<přípona>\"."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_ctdb_repair_keep_original)
 #: dialogs/profiledatawidgetUI.ui:262
 #, kde-format
 msgid "Keep the unrepaired image file"
-msgstr ""
+msgstr "Zachovat neopravený soubor obrazu"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_2)
 #: dialogs/profiledatawidgetUI.ui:288
@@ -1402,7 +1450,7 @@ msgstr "Navíc"
 #: dialogs/profiledatawidgetUI.ui:319
 #, kde-format
 msgid "Store cover file"
-msgstr "Uložit soubor s obrázkem obalu"
+msgstr "Uložit soubor s obalem"
 
 #. i18n: ectx: property (text), widget (QPushButton, kpushbutton_playlist)
 #. i18n: ectx: property (text), widget (QPushButton, kpushbutton_cover)
@@ -1434,6 +1482,14 @@ msgid ""
 "Read pregaps and indexes from the Q sub-channel&quot; the cue sheet has no "
 "pregaps.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Soubor cue popisuje disk: kde se v zkopírovaných "
+"souborech nacházejí jednotlivé stopy, pregapy a indexy. Díky němu lze "
+"zkopírovaný disk později znovu porovnat s AccurateRip a databází CUETools, "
+"nebo jej vypálit stejně jako originál.</p><p>V případě jednoho souboru na "
+"jednu stopu se pregapy nacházejí tam, kam je umístí volba &quot;Pregapy v "
+"souborech stop&quot; (obecná nastavení). Bez volby &quot;Načíst pregapy a "
+"indexy z podkanálu Q&quot; cue sheet žádné pregapy neobsahuje.</p></body></"
+"html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_cue)
 #: dialogs/profiledatawidgetUI.ui:368
@@ -1451,7 +1507,7 @@ msgstr "Uložit záznam do souboru"
 #: dialogs/profiledatawidgetUI.ui:396
 #, kde-format
 msgid "Run command after rip"
-msgstr ""
+msgstr "Spustit příkaz po ripování"
 
 #: main.cpp:27
 #, kde-format
@@ -1503,72 +1559,72 @@ msgstr "vývoj"
 #: main.cpp:37 mainwindow.cpp:296 widgets/generalsettingswidgetUI.ui:79
 #, kde-format
 msgid "MusicBrainz"
-msgstr ""
+msgstr "MusicBrainz"
 
 #: main.cpp:37
 #, kde-format
 msgid "Provides online disc lookup database"
-msgstr ""
+msgstr "Poskytuje online databázi pro vyhledávání disků"
 
 #: main.cpp:38
 #, kde-format
 msgid "AccurateRip"
-msgstr ""
+msgstr "AccurateRip"
 
 #: main.cpp:38
 #, kde-format
 msgid "Provides CD ripping accuracy verification"
-msgstr ""
+msgstr "Umožňuje ověření přesnosti ripování CD"
 
 #: main.cpp:39
 #, kde-format
 msgid "CUETools database"
-msgstr ""
+msgstr "Databáze CUETools"
 
 #: main.cpp:40
 #, kde-format
 msgid "Provides rip verification and recovery data"
-msgstr ""
+msgstr "Poskytuje ověření ripu a data pro obnovu"
 
 #: main.cpp:43
 #, kde-format
 msgid "Gregory S. Chudov"
-msgstr ""
+msgstr "Gregory S. Chudov"
 
 #: main.cpp:44
 #, kde-format
 msgid "CUETools; the CTDB verification and repair follow its implementation"
-msgstr ""
+msgstr "CUETools; ověření a oprava CTDB v návaznosti na jeho implementaci"
 
 #: main.cpp:47
 #, kde-format
 msgid "René Mogensen"
-msgstr ""
+msgstr "René Mogensen"
 
 #: main.cpp:47
 #, kde-format
 msgid "gnudb.org; Provides online disc lookup database"
-msgstr ""
+msgstr "gnudb.org; Poskytuje online databázi pro vyhledávání disků"
 
 #: main.cpp:48
 #, kde-format
 msgid "Thomas Schmitt"
-msgstr ""
+msgstr "Thomas Schmitt"
 
 #: main.cpp:49
 #, kde-format
 msgid "libburn; the CD-R/RW manufacturer codes follow its table"
-msgstr ""
+msgstr "libburn; kódy výrobců CD-R/RW jsou uvedeny v této tabulce"
 
 #: main.cpp:52
 #, kde-format
 msgid "Chris Moeller"
-msgstr ""
+msgstr "Chris Moeller"
 
 #: main.cpp:53
 #, kde-format
 msgid "FFmpeg's HDCD filter; the HDCD detection is ported from it"
-msgstr ""
+msgstr "Filtr HDCD v FFmpeg; detekce HDCD je z něj převzata"
 
 #: main.cpp:56
 #, kde-format
@@ -1576,22 +1632,21 @@ msgid "credativ GmbH"
 msgstr "credativ GmbH"
 
 #: main.cpp:56
-#, fuzzy, kde-format
-#| msgid "Special thanks to credativ GmbH (Germany) for support"
+#, kde-format
 msgid "Special thanks to credativ GmbH (Germany)"
-msgstr "Zvláštní poděkování credativ GmbH (Německo) za podporu"
+msgstr "Zvláštní poděkování patří společnosti credativ GmbH (Německo)"
 
 #: main.cpp:57
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Pavel Fric, Libor Filípek"
+msgstr "Pavel Fric,Libor Filípek"
 
 #: main.cpp:57
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "pavelfric@seznam.cz, libor.filipek@gmail.com"
+msgstr "pavelfric@seznam.cz,libor.filipek@gmail.com"
 
 #. i18n: CD term: titles stored on the disc itself
 #. i18n: CD term: titles stored on the disc itself
@@ -1609,7 +1664,7 @@ msgstr "Vysunout"
 #: mainwindow.cpp:250
 #, kde-format
 msgid "Select the drive to rip from"
-msgstr ""
+msgstr "Vyberte disk, ze kterého chcete provést ripování"
 
 #. i18n: the drive selection in the toolbar
 #: mainwindow.cpp:255
@@ -1637,7 +1692,7 @@ msgstr "Profil"
 #: mainwindow.cpp:301 widgets/generalsettingswidgetUI.ui:89
 #, kde-format
 msgid "gnudb (CDDB)"
-msgstr ""
+msgstr "gnudb (CDDB)"
 
 #. i18n: look up the album information online
 #: mainwindow.cpp:311 mainwindow.cpp:323
@@ -1655,12 +1710,12 @@ msgstr "Upravit"
 #: mainwindow.cpp:339
 #, kde-format
 msgid "Clear"
-msgstr "Vyprázdnit"
+msgstr "Vymazat"
 
 #: mainwindow.cpp:341
 #, kde-format
 msgid "Removes artist, titles and the cover of this disc"
-msgstr ""
+msgstr "Odstraní jméno interpreta, názvy skladeb a obal tohoto disku"
 
 #. i18n: rip: copy the audio of the CD into files
 #: mainwindow.cpp:347
@@ -1669,10 +1724,9 @@ msgid "Rip..."
 msgstr "Ripovat..."
 
 #: mainwindow.cpp:354
-#, fuzzy, kde-format
-#| msgid "Rip..."
+#, kde-format
 msgid "Check Rip..."
-msgstr "Ripovat..."
+msgstr "Zkontrolovat rip..."
 
 #: mainwindow.cpp:356
 #, kde-format
@@ -1680,6 +1734,8 @@ msgid ""
 "Reads a finished rip back and checks it against its rip log, AccurateRip and "
 "the CUETools database"
 msgstr ""
+"Načte hotový rip a porovná jej s protokolem ripu, službou AccurateRip a "
+"databází CUETools"
 
 #: mainwindow.cpp:363
 #, kde-format
@@ -1725,28 +1781,31 @@ msgid ""
 "\n"
 "The environment variable AUDEX_ENCODER_PLUGIN_PATH adds further folders."
 msgstr ""
+"Moduly kodéru se hledají v: \n"
+"%1\n"
+"\n"
+"Proměnná prostředí AUDEX_ENCODER_PLUGIN_PATH přidává další složky."
 
 #: mainwindow.cpp:505
-#, fuzzy, kde-format
-#| msgid "Do you really want to swap all artists and titles?"
+#, kde-format
 msgid "Do you really want to remove artist, titles and the cover of this disc?"
-msgstr "Opravdu si přejete vyměnit všechny umělce a názvy?"
+msgstr ""
+"Opravdu chcete odstranit jméno interpreta, názvy skladeb a obal tohoto disku?"
 
 #: mainwindow.cpp:506
-#, fuzzy, kde-format
-#| msgid "&Metadata"
+#, kde-format
 msgid "Clear Metadata"
-msgstr "&Metadata"
+msgstr "Vymazat metadata"
 
 #: mainwindow.cpp:530
 #, kde-format
 msgid "No usable profile is selected."
-msgstr ""
+msgstr "Není vybrán žádný použitelný profil."
 
 #: mainwindow.cpp:530
 #, kde-format
 msgid "Profile not available"
-msgstr ""
+msgstr "Profil není k dispozici"
 
 #: mainwindow.cpp:536
 #, kde-format
@@ -1754,12 +1813,14 @@ msgid ""
 "The profile creates an image, which requires a lossless encoder (FLAC, WAVE "
 "or AIFF). Please change the profile."
 msgstr ""
+"Tento profil vytváří obraz, což vyžaduje bezztrátový kodér (FLAC, WAVE nebo "
+"AIFF). Změňte prosím profil."
 
 #. i18n: a rip of the whole disc into one image file
 #: mainwindow.cpp:538
 #, kde-format
 msgid "Image rip"
-msgstr ""
+msgstr "Obraz ripu"
 
 #: mainwindow.cpp:548
 #, kde-format
@@ -1774,17 +1835,17 @@ msgstr "Obal je prázdný"
 #: mainwindow.cpp:589 mainwindow.cpp:595 mainwindow.cpp:629
 #, kde-format
 msgid "Check Rip"
-msgstr ""
+msgstr "Zkontrolovat rip"
 
 #: mainwindow.cpp:589
 #, kde-format
 msgid "Rip logs (*.log);;All files (*)"
-msgstr ""
+msgstr "Záznamy ripu (*.log);;Všechny soubory (*)"
 
 #: mainwindow.cpp:594
 #, kde-format
 msgid "Checking the rip..."
-msgstr ""
+msgstr "Kontrola ripu..."
 
 #: mainwindow.cpp:594
 #, kde-format
@@ -1794,27 +1855,27 @@ msgstr "Zrušit"
 #: mainwindow.cpp:629
 #, kde-format
 msgid "The rip cannot be checked."
-msgstr ""
+msgstr "Tento rip nelze zkontrolovat."
 
 #: mainwindow.cpp:635
 #, kde-format
 msgid "Check Rip: Everything Is Fine"
-msgstr ""
+msgstr "Kontrola ripu: Vše je v pořádku"
 
 #: mainwindow.cpp:638
 #, kde-format
 msgid "Check Rip: Not Confirmed"
-msgstr ""
+msgstr "Kontrola ripu: Nepotvrzeno"
 
 #: mainwindow.cpp:641
 #, kde-format
 msgid "Check Rip: Not Correct"
-msgstr ""
+msgstr "Kontrola ripu: Nesprávné"
 
 #: mainwindow.cpp:644
 #, kde-format
 msgid "Check Rip: Not Checked Completely"
-msgstr ""
+msgstr "Kontrola ripu: Není zcela zkontrolováno"
 
 #: mainwindow.cpp:655
 #, kde-format
@@ -1890,60 +1951,59 @@ msgstr "%1 (%2)"
 #, kde-format
 msgctxt "@item:inlistbox drive and its disc"
 msgid "%1 – audio CD"
-msgstr ""
+msgstr "%1 – zvukové CD"
 
 #: mainwindow.cpp:812
 #, kde-format
 msgctxt "@item:inlistbox drive and its disc"
 msgid "%1 – no audio CD"
-msgstr ""
+msgstr "%1 – žádné zvukové CD"
 
 #: mainwindow.cpp:815
 #, kde-format
 msgctxt "@item:inlistbox drive and its disc"
 msgid "%1 – no disc"
-msgstr ""
+msgstr "%1 – žádný disk"
 
 #: mainwindow.cpp:821 mainwindow.cpp:927 widgets/devicewidget.cpp:418
 #, kde-format
 msgid "No optical drive found"
-msgstr ""
+msgstr "Nenalezena žádná optická mechanika"
 
 #: mainwindow.cpp:927
 #, kde-format
 msgid "Connect a CD drive or switch it on."
-msgstr ""
+msgstr "Připojte jednotku CD nebo ji zapněte."
 
 #: mainwindow.cpp:930
 #, kde-format
 msgid "No disc in %1"
-msgstr ""
+msgstr "V %1 není žádný disk"
 
 #: mainwindow.cpp:930
 #, kde-format
 msgid "Insert an audio CD to rip it."
-msgstr ""
+msgstr "Vložte zvukové CD, abyste jej mohli ripovat."
 
 #: mainwindow.cpp:934
-#, fuzzy, kde-format
-#| msgid "No audio CD detected"
+#, kde-format
 msgid "No audio CD in %1"
-msgstr "Nebyl zjištěn žádný disk CD"
+msgstr "V %1 není žádné zvukové CD"
 
 #: mainwindow.cpp:935
 #, kde-format
 msgid "The disc in this drive has no audio tracks."
-msgstr ""
+msgstr "Disk v této mechanice neobsahuje žádné zvukové stopy."
 
 #: mainwindow.cpp:939
 #, kde-format
 msgid "Reading the CD…"
-msgstr ""
+msgstr "Načítání z CD…"
 
 #: mainwindow.cpp:945
 #, kde-format
 msgid "The CD in %1 cannot be read"
-msgstr ""
+msgstr "CD v %1 nelze přečíst"
 
 #: mainwindow.cpp:1032
 #, kde-format
@@ -1951,6 +2011,8 @@ msgid ""
 "gnudb requires an email address with every request. Please enter one in the "
 "settings."
 msgstr ""
+"gnudb vyžaduje u každého požadavku zadání e-mailové adresy. Zadejte ji "
+"prosím v nastavení."
 
 #: mainwindow.cpp:1033 mainwindow.cpp:1053 mainwindow.cpp:1055
 #, kde-format
@@ -1960,12 +2022,12 @@ msgstr "Vyhledat metadata"
 #: mainwindow.cpp:1053
 #, kde-format
 msgid "The metadata lookup failed."
-msgstr ""
+msgstr "Vyhledání metadat se nezdařilo."
 
 #: mainwindow.cpp:1055
 #, kde-format
 msgid "No metadata found for this disc."
-msgstr ""
+msgstr "Pro tento disk nebyla nalezena žádná metadata."
 
 #: mainwindow.cpp:1103
 #, kde-format
@@ -1973,17 +2035,19 @@ msgid ""
 "Cover Art Archive: the cover chosen for all releases of “%1”; this release "
 "has none of its own."
 msgstr ""
+"Cover Art Archive: obal vybraný pro všechna vydání alba \"%1\"; toto vydání "
+"nemá vlastní obal."
 
 #: mainwindow.cpp:1104
 #, kde-format
 msgid "Cover Art Archive: front cover of the release “%1”."
-msgstr ""
+msgstr "Cover Art Archive: přední obal alba \"%1\"."
 
 #. i18n: %1 is the name of a metadata service, e.g. MusicBrainz
 #: mainwindow.cpp:1111
 #, kde-format
 msgid "%1 offers no cover for this album."
-msgstr ""
+msgstr "%1 nenabízí obal k tomuto albu."
 
 #: mainwindow.cpp:1112
 #, kde-format
@@ -1991,27 +2055,28 @@ msgid ""
 "Only the release group has a cover, and its use is turned off in the "
 "settings."
 msgstr ""
+"Pouze skupina vydání má obálku a její použití je v nastaveních deaktivováno."
 
 #: mainwindow.cpp:1188
 #, kde-format
 msgid "No cover was found for “%1”."
-msgstr ""
+msgstr "Pro \"%1\" nebyl nalezen žádný obal."
 
 #. i18n: %1 is one sentence or more naming the missing plugins
 #: mainwindow.cpp:1300
 #, kde-format
 msgid "Profiles that need a missing encoder plugin are disabled. %1"
-msgstr ""
+msgstr "Profily, kterým chybí modul pro kodér, jsou deaktivovány. %1"
 
 #: models/profilemodel.cpp:133
 #, kde-format
 msgid "%1: the whole disc as one image file"
-msgstr ""
+msgstr "%1: celý disk jako jeden soubor obrazu"
 
 #: models/profilemodel.cpp:134
 #, kde-format
 msgid "%1: one file per track"
-msgstr ""
+msgstr "%1: jeden soubor na jednu stopu"
 
 #: models/profilemodel.cpp:301
 #, kde-format
@@ -2074,16 +2139,13 @@ msgid "The image file format is unknown."
 msgstr "Formát souboru obrázku je neznámý."
 
 #: models/profilemodel.cpp:448
-#, fuzzy, kde-format
-#| msgid ""
-#| "Your given image file format is unknown. Please choose on of these "
-#| "formats: JPEG, PNG, TIFF or BMP."
+#, kde-format
 msgid ""
 "Your given image file format is unknown. Please choose one of these formats: "
 "JPEG or PNG."
 msgstr ""
-"Zadaný formát souboru obrázku je neznámý. Vyberte některý z těchto formátů: "
-"JPEG, PNG, TIFF nebo BMP."
+"Zadaný formát souboru obrázku není znám. Vyberte prosím jeden z těchto "
+"formátů: JPEG nebo PNG."
 
 #: models/profilemodel.cpp:457
 #, kde-format
@@ -2118,31 +2180,30 @@ msgstr "Nezadali jste žádný název souboru záznamu. Nastavte ho prosím."
 #: models/profilemodel.cpp:515
 #, kde-format
 msgid "Unknown output type."
-msgstr ""
+msgstr "Neznámý typ výstupu."
 
 #: models/profilemodel.cpp:522
 #, kde-format
 msgid "Please choose FLAC, WAVE or AIFF as encoder, or rip one file per track."
 msgstr ""
+"Jako kodér prosím vyberte formát FLAC, WAVE nebo AIFF, případně ripujte po "
+"jednom souboru na každou stopu."
 
 #: models/profilemodel.cpp:531
-#, fuzzy, kde-format
-#| msgid "Profile filename scheme is not defined."
+#, kde-format
 msgid "Image filename scheme is not defined."
-msgstr "Schéma názvu souboru profilu není stanoveno."
+msgstr "Schéma názvů souborů obrázků není definováno."
 
 #: models/profilemodel.cpp:532
-#, fuzzy, kde-format
-#| msgid "You have given no filename scheme for the profile. Please set one."
+#, kde-format
 msgid "You have given no filename scheme for the image file. Please set one."
 msgstr ""
-"Nezadali jste pro profil žádné schéma názvu souboru. Nastavte ho prosím."
+"Nezadali jste žádné schéma názvu souboru pro obrázek. Zadejte jej prosím."
 
 #: models/profilemodel.cpp:544
-#, fuzzy, kde-format
-#| msgid "Cue filename name must not be empty."
+#, kde-format
 msgid "Cue sheet name must not be empty."
-msgstr "Název souboru CUE nesmí zůstat prázdný."
+msgstr "Název cue seznamu nesmí být prázdný."
 
 #: models/profilemodel.cpp:544
 #, kde-format
@@ -2153,30 +2214,28 @@ msgstr "Nezadali jste žádný název souboru CUE. Prosím, jeden zadejte."
 #, kde-format
 msgctxt "%1 is the encoder, e.g. FLAC"
 msgid "%1 Image (CUE)"
-msgstr ""
+msgstr "%1 obraz (CUE)"
 
 #: models/profilemodel.cpp:982
-#, fuzzy, kde-format
-#| msgid "Copy"
+#, kde-format
 msgctxt "@item name of a copied profile"
 msgid "%1 (Copy)"
-msgstr "Kopírovat"
+msgstr "%1 (kopie)"
 
 #: models/profilemodel.cpp:1038
 #, kde-format
 msgid "Cannot save the profiles."
-msgstr ""
+msgstr "Profily nelze uložit."
 
 #: models/profilemodel.cpp:1038
 #, kde-format
 msgid "The file %1 cannot be written."
-msgstr ""
+msgstr "Do souboru %1 nelze zapisovat."
 
 #: models/profilemodel.cpp:1053
-#, fuzzy, kde-format
-#| msgid "Profile filename scheme is not defined."
+#, kde-format
 msgid "Profile file not found."
-msgstr "Schéma názvu souboru profilu není stanoveno."
+msgstr "Soubor profilu nebyl nalezen."
 
 #: models/profilemodel.cpp:1053
 #, kde-format
@@ -2184,35 +2243,36 @@ msgid "The file %1 does not exist."
 msgstr "Soubor %1 neexistuje."
 
 #: models/profilemodel.cpp:1061
-#, fuzzy, kde-format
-#| msgid "No new codecs found"
+#, kde-format
 msgid "No profiles found."
-msgstr "Žádné nové kodeky nebyly nalezeny"
+msgstr "Nebyly nalezeny žádné profily."
 
 #: models/profilemodel.cpp:1061
 #, kde-format
 msgid "The file %1 does not contain any profiles."
-msgstr ""
+msgstr "Soubor %1 neobsahuje žádné profily."
 
 #: models/profilemodel.cpp:1075
 #, kde-format
 msgid "These profiles used a custom encoder and rip to WAVE now: %1"
 msgstr ""
+"Tyto profily nyní používají vlastní kodér a ukládají soubory ve formátu "
+"WAVE: %1"
 
 #: models/profilemodel.cpp:1077
 #, kde-format
 msgid "The command after the rip of these profiles is ignored: %1"
-msgstr ""
+msgstr "Příkaz následující po ripování těchto profilů se ignoruje: %1"
 
 #: models/profilemodel.cpp:1078
 #, kde-format
 msgid "This version of Audex cannot start other programs."
-msgstr ""
+msgstr "Tato verze programu Audex nemůže spouštět jiné programy."
 
 #: utils/encoderassistant.cpp:130
 #, kde-format
 msgid "The MP3 encoder plugin is not installed (it requires %1)."
-msgstr ""
+msgstr "Modul pro kódování MP3 není nainstalován (vyžaduje %1)."
 
 #: utils/encoderassistant.cpp:132
 #, kde-format
@@ -2782,9 +2842,9 @@ msgstr "Disk %1"
 #, kde-format
 msgid "%1 track"
 msgid_plural "%1 tracks"
-msgstr[0] "%1 skladba"
-msgstr[1] "%1 skladby"
-msgstr[2] "%1 skladeb"
+msgstr[0] "%1 stopa"
+msgstr[1] "%1 stopy"
+msgstr[2] "%1 stop"
 
 #: widgets/cddaheaderwidget.cpp:372
 #, kde-format
@@ -2930,7 +2990,7 @@ msgstr "Nastavit vlastní obal..."
 #: widgets/cddaheaderwidget.cpp:707
 #, kde-format
 msgid "Save Cover To File..."
-msgstr "Uložit obrázek obalu do souboru..."
+msgstr "Uložit obal do souboru..."
 
 #: widgets/cddaheaderwidget.cpp:712
 #, kde-format
@@ -3781,7 +3841,7 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:316
 #, kde-format
 msgid "Read pregaps and indexes from the Q sub-channel"
-msgstr ""
+msgstr "Načíst pregapy a indexy z podkanálu Q"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_readIsrcMcn)
 #: widgets/generalsettingswidgetUI.ui:341
@@ -3804,7 +3864,7 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:371
 #, kde-format
 msgid "Pregaps in track files:"
-msgstr ""
+msgstr "Pregapy v souborech stop:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:381
@@ -4235,7 +4295,7 @@ msgstr "CD #"
 #: widgets/schemeedit.cpp:151
 #, kde-format
 msgid "# of Tracks"
-msgstr "# ze skladeb"
+msgstr "# ze stop"
 
 #: widgets/schemeedit.cpp:152
 #, kde-format
