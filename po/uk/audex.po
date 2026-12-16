@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: audex\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:04+0000\n"
-"PO-Revision-Date: 2026-12-14 10:26+0200\n"
+"PO-Revision-Date: 2026-12-15 14:31+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -1854,12 +1854,14 @@ msgid ""
 "The profile creates an image, which requires a lossless encoder (FLAC, WAVE "
 "or AIFF). Please change the profile."
 msgstr ""
+"Профіль створює образ, для якого потрібен кодувальник без втрат якості "
+"(FLAC, WAVE або AIFF). Будь ласка, змініть профіль."
 
 #. i18n: a rip of the whole disc into one image file
 #: mainwindow.cpp:538
 #, kde-format
 msgid "Image rip"
-msgstr ""
+msgstr "Видобування образу"
 
 #: mainwindow.cpp:548
 #, kde-format
@@ -1874,17 +1876,17 @@ msgstr "Порожня обкладинка"
 #: mainwindow.cpp:589 mainwindow.cpp:595 mainwindow.cpp:629
 #, kde-format
 msgid "Check Rip"
-msgstr ""
+msgstr "Перевірка видобутого"
 
 #: mainwindow.cpp:589
 #, kde-format
 msgid "Rip logs (*.log);;All files (*)"
-msgstr ""
+msgstr "журнали видобування (*.log);;усі файли (*)"
 
 #: mainwindow.cpp:594
 #, kde-format
 msgid "Checking the rip..."
-msgstr ""
+msgstr "Перевіряємо видобуте…"
 
 #: mainwindow.cpp:594
 #, kde-format
@@ -1894,27 +1896,27 @@ msgstr "Скасувати"
 #: mainwindow.cpp:629
 #, kde-format
 msgid "The rip cannot be checked."
-msgstr ""
+msgstr "Видобуте не може бути перевірено."
 
 #: mainwindow.cpp:635
 #, kde-format
 msgid "Check Rip: Everything Is Fine"
-msgstr ""
+msgstr "Перевірка видобутого: усе добре"
 
 #: mainwindow.cpp:638
 #, kde-format
 msgid "Check Rip: Not Confirmed"
-msgstr ""
+msgstr "Перевірка видобутого: не підтверджено"
 
 #: mainwindow.cpp:641
 #, kde-format
 msgid "Check Rip: Not Correct"
-msgstr ""
+msgstr "Перевірка видобутого: є некоректним"
 
 #: mainwindow.cpp:644
 #, kde-format
 msgid "Check Rip: Not Checked Completely"
-msgstr ""
+msgstr "Перевірка видобутого: перевірено не повністю"
 
 #: mainwindow.cpp:655
 #, kde-format
@@ -1996,7 +1998,7 @@ msgstr "%1 – звуковий компакт-диск"
 #, kde-format
 msgctxt "@item:inlistbox drive and its disc"
 msgid "%1 – no audio CD"
-msgstr ""
+msgstr "%1 – не є звуковим компакт-диском"
 
 #: mainwindow.cpp:815
 #, kde-format
@@ -2012,7 +2014,7 @@ msgstr "Не знайдено пристрою для читання оптич�
 #: mainwindow.cpp:927
 #, kde-format
 msgid "Connect a CD drive or switch it on."
-msgstr ""
+msgstr "Встановити з'єднання з пристроєм компакт-диска або увімкнути його."
 
 #: mainwindow.cpp:930
 #, kde-format
@@ -2022,7 +2024,7 @@ msgstr "Немає диска у %1"
 #: mainwindow.cpp:930
 #, kde-format
 msgid "Insert an audio CD to rip it."
-msgstr ""
+msgstr "Вставте звуковий компакт-диск для видобування його даних."
 
 #: mainwindow.cpp:934
 #, kde-format
@@ -2032,17 +2034,17 @@ msgstr "Немає звукового компакт-диска у %1"
 #: mainwindow.cpp:935
 #, kde-format
 msgid "The disc in this drive has no audio tracks."
-msgstr ""
+msgstr "На диску у цьому пристрої немає звукових доріжок."
 
 #: mainwindow.cpp:939
 #, kde-format
 msgid "Reading the CD…"
-msgstr ""
+msgstr "Витання компакт-диска…"
 
 #: mainwindow.cpp:945
 #, kde-format
 msgid "The CD in %1 cannot be read"
-msgstr ""
+msgstr "Не вдалося прочитати компакт-диск у %1"
 
 #: mainwindow.cpp:1032
 #, kde-format
@@ -2050,6 +2052,8 @@ msgid ""
 "gnudb requires an email address with every request. Please enter one in the "
 "settings."
 msgstr ""
+"Для кожного запиту gnudb вимагає вказати адресу електронної пошти. Будь "
+"ласка, введіть її у параметрах."
 
 #: mainwindow.cpp:1033 mainwindow.cpp:1053 mainwindow.cpp:1055
 #, kde-format
@@ -2059,12 +2063,12 @@ msgstr "Пошук за метаданими"
 #: mainwindow.cpp:1053
 #, kde-format
 msgid "The metadata lookup failed."
-msgstr ""
+msgstr "Не вдалося виконати пошук за метаданими."
 
 #: mainwindow.cpp:1055
 #, kde-format
 msgid "No metadata found for this disc."
-msgstr ""
+msgstr "Для цього диска метаданих не знайдено."
 
 #: mainwindow.cpp:1103
 #, kde-format
@@ -2072,17 +2076,19 @@ msgid ""
 "Cover Art Archive: the cover chosen for all releases of “%1”; this release "
 "has none of its own."
 msgstr ""
+"Архів графіки обкладинок: вибрана обкладинка для усіх випусків «%1»; у цього "
+"випуску немає власної."
 
 #: mainwindow.cpp:1104
 #, kde-format
 msgid "Cover Art Archive: front cover of the release “%1”."
-msgstr ""
+msgstr "Cover Art Archive: фас обкладинки випуску «%1»."
 
 #. i18n: %1 is the name of a metadata service, e.g. MusicBrainz
 #: mainwindow.cpp:1111
 #, kde-format
 msgid "%1 offers no cover for this album."
-msgstr ""
+msgstr "%1 не пропонує обкладинок для цього альбому."
 
 #: mainwindow.cpp:1112
 #, kde-format
@@ -2090,6 +2096,7 @@ msgid ""
 "Only the release group has a cover, and its use is turned off in the "
 "settings."
 msgstr ""
+"Обкладинку має лише група випуску і її використання вимкнено у параметрах."
 
 #: mainwindow.cpp:1188
 #, kde-format
@@ -2100,12 +2107,12 @@ msgstr "Не знайдено обкладинки для «%1»."
 #: mainwindow.cpp:1300
 #, kde-format
 msgid "Profiles that need a missing encoder plugin are disabled. %1"
-msgstr ""
+msgstr "Профілі, для яких немає додатка кодування, вимкнено. %1"
 
 #: models/profilemodel.cpp:133
 #, kde-format
 msgid "%1: the whole disc as one image file"
-msgstr ""
+msgstr "%1: увесь диск як один файл образу"
 
 #: models/profilemodel.cpp:134
 #, kde-format
@@ -2217,12 +2224,14 @@ msgstr ""
 #: models/profilemodel.cpp:515
 #, kde-format
 msgid "Unknown output type."
-msgstr ""
+msgstr "Невідомий тип результатів."
 
 #: models/profilemodel.cpp:522
 #, kde-format
 msgid "Please choose FLAC, WAVE or AIFF as encoder, or rip one file per track."
 msgstr ""
+"Будь ласка, виберіть FLAC, WAVE або AIFF як кодувальник або видобудьте по "
+"одному файлу на доріжку."
 
 #: models/profilemodel.cpp:531
 #, kde-format
@@ -2249,7 +2258,7 @@ msgstr ""
 #, kde-format
 msgctxt "%1 is the encoder, e.g. FLAC"
 msgid "%1 Image (CUE)"
-msgstr ""
+msgstr "Образ %1 (CUE)"
 
 #: models/profilemodel.cpp:982
 #, kde-format
@@ -2265,7 +2274,7 @@ msgstr "Не вдалося зберегти профілі."
 #: models/profilemodel.cpp:1038
 #, kde-format
 msgid "The file %1 cannot be written."
-msgstr ""
+msgstr "Не вдалося записати файл %1."
 
 #: models/profilemodel.cpp:1053
 #, kde-format
@@ -2285,37 +2294,39 @@ msgstr "Профілі не знайдені."
 #: models/profilemodel.cpp:1061
 #, kde-format
 msgid "The file %1 does not contain any profiles."
-msgstr ""
+msgstr "У файлі %1 не міститься жодних профілів."
 
 #: models/profilemodel.cpp:1075
 #, kde-format
 msgid "These profiles used a custom encoder and rip to WAVE now: %1"
 msgstr ""
+"У цих профілях використано нетиповий кодувальник, вони видобувають до WAVE: "
+"%1"
 
 #: models/profilemodel.cpp:1077
 #, kde-format
 msgid "The command after the rip of these profiles is ignored: %1"
-msgstr ""
+msgstr "Команду після видобування за цими профілями проігноровано: %1"
 
 #: models/profilemodel.cpp:1078
 #, kde-format
 msgid "This version of Audex cannot start other programs."
-msgstr ""
+msgstr "Ця версія Audex не може запускати інші програми."
 
 #: utils/encoderassistant.cpp:130
 #, kde-format
 msgid "The MP3 encoder plugin is not installed (it requires %1)."
-msgstr ""
+msgstr "Додаток кодувальника MP3 не встановлено (він потребує %1)."
 
 #: utils/encoderassistant.cpp:132
 #, kde-format
 msgid "The Opus encoder plugin is not installed (it requires %1)."
-msgstr ""
+msgstr "Додаток кодувальника Opus не встановлено (він потребує %1)."
 
 #: utils/encoderassistant.cpp:134
 #, kde-format
 msgid "The FLAC encoder plugin is not installed (it requires %1)."
-msgstr ""
+msgstr "Додаток кодувальника FLAC не встановлено (він потребує %1)."
 
 #: utils/encoderassistant.cpp:136
 #, kde-format
@@ -2355,7 +2366,7 @@ msgstr "AIFF (без обробки, без стискання)"
 #: utils/encoderassistant.h:88
 #, kde-format
 msgid "Custom (External Encoder)"
-msgstr ""
+msgstr "Нетиповий (зовнішній кодувальник)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButton_custom)
 #: utils/encoderassistant.h:89 widgets/lamewidgetUI.ui:134
@@ -2366,18 +2377,18 @@ msgstr "Нетипова"
 #: utils/parameters.cpp:52
 #, kde-format
 msgid "Invalid parameters at position %1."
-msgstr ""
+msgstr "Некоректні параметри у позиції %1."
 
 #: utils/riprequestbuilder.cpp:278
 #, kde-format
 msgid "The name scheme results in an empty file name."
-msgstr ""
+msgstr "Використання схеми назв призводить до порожньої назви файла."
 
 #. i18n: title of audio hidden before track 1 (in its pregap), used when the disc names none
 #: utils/riprequestbuilder.cpp:358
 #, kde-format
 msgid "Hidden Track"
-msgstr ""
+msgstr "Прихована доріжка"
 
 #. i18n: title of a track the disc names none for; %1 is its number
 #: utils/riprequestbuilder.cpp:360
@@ -2398,23 +2409,27 @@ msgstr "Не позначено жодної доріжки."
 #: utils/riprequestbuilder.cpp:391
 #, kde-format
 msgid "The output format \"%1\" is not available."
-msgstr ""
+msgstr "Формат результатів «%1» є недоступним."
 
 #: utils/riprequestbuilder.cpp:401
 #, kde-format
 msgid ""
 "The encoder command cannot be used. Please edit the command in the profile."
 msgstr ""
+"Не вдалося скористатися командою кодувальника. Будь ласка, змініть команду у "
+"профілі."
 
 #: utils/riprequestbuilder.cpp:405
 #, kde-format
 msgid "No encoder command configured."
-msgstr ""
+msgstr "Команду кодувальника не налаштовано."
 
 #: utils/riprequestbuilder.cpp:415
 #, kde-format
 msgid "Please set a file suffix for the custom encoder in the profile."
 msgstr ""
+"Будь ласка, встановіть суфікс назв файлів для нетипового кодувальника у "
+"профілі."
 
 #: utils/riprequestbuilder.cpp:423
 #, kde-format
@@ -2425,7 +2440,7 @@ msgstr "Схема назв файлів є некоректною: %1"
 #: utils/riprequestbuilder.cpp:441
 #, kde-format
 msgid "The name scheme \"%1\" is invalid: %2"
-msgstr ""
+msgstr "Схема назв «%1» є некоректною: %2"
 
 #: utils/riprequestbuilder.cpp:450
 #, kde-format
@@ -2433,16 +2448,18 @@ msgid ""
 "Several tracks would be written to the same file. Use a file name scheme "
 "that contains the track number."
 msgstr ""
+"Декілька доріжок буде записано до одного файла. Скористайтеся схемою назв "
+"файлів, у якій міститься номер доріжки."
 
 #: utils/riprequestbuilder.cpp:456
 #, kde-format
 msgid "Cannot create the output folder %1."
-msgstr ""
+msgstr "Не вдалося створити теку результатів %1."
 
 #: utils/riprequestbuilder.cpp:463
 #, kde-format
 msgid "Cannot write to the output folder %1."
-msgstr ""
+msgstr "Не вдалося виконати запису до теки результатів %1."
 
 #. i18n: %1 is a file, %2 the reason the system gives
 #: utils/riprequestbuilder.cpp:668 utils/riprequestbuilder.cpp:725
@@ -2453,7 +2470,7 @@ msgstr "Не вдалося записати %1: %2"
 #: utils/riprequestbuilder.cpp:679
 #, kde-format
 msgid "The cover cannot be decoded and is not saved."
-msgstr ""
+msgstr "Не вдалося декодувати обкладинку, обкладинку не збережено."
 
 #: utils/riprequestbuilder.cpp:685
 #, kde-format
@@ -2474,21 +2491,24 @@ msgstr "Список відтворення збережено до %1."
 #, kde-format
 msgid "Cannot write the playlist: no audio files were saved."
 msgstr ""
+"Не вдалося виконати запис списку відтворення: файли звукових даних не "
+"збережено."
 
 #: utils/riprequestbuilder.cpp:761
 #, kde-format
 msgid "Cannot write the CUE sheet: no audio files were saved."
 msgstr ""
+"Не вдалося виконати запис таблиці CUE: файли звукових даних не збережено."
 
 #: utils/riprequestbuilder.cpp:773 utils/riprequestbuilder.cpp:795
 #, kde-format
 msgid "Cannot start command: %1"
-msgstr ""
+msgstr "Не вдалося розпочати виконання команди: %1"
 
 #: utils/riprequestbuilder.cpp:789
 #, kde-format
 msgid "Command started: %1"
-msgstr ""
+msgstr "Виконання команди розпочато: %1"
 
 #: utils/riprequestbuilder.cpp:803
 #, kde-format
@@ -2498,25 +2518,25 @@ msgstr "Виконання команди завершено: %1"
 #: utils/riprequestbuilder.cpp:805
 #, kde-format
 msgid "The command failed (exit code %1): %2"
-msgstr ""
+msgstr "Виконання команди завершилося помилкою (код виходу %1): %2"
 
 #. i18n: %2 is the command line, %3 what the command wrote as error output
 #: utils/riprequestbuilder.cpp:808
 #, kde-format
 msgid "The command failed (exit code %1): %2 — %3"
-msgstr ""
+msgstr "Не вдалося виконати команду (код виходу %1): %2 — %3"
 
 #. i18n: %1 is the name of a placeholder
 #: utils/schemeparser.cpp:24
 #, kde-format
 msgid "%1 is not available in this scheme and is left out."
-msgstr ""
+msgstr "%1 є недоступним у цій схемі, його не використано."
 
 #. i18n: %1 is a placeholder as written in the scheme, %2 the name of the parameter
 #: utils/schemeparser.cpp:27
 #, kde-format
 msgid "%1: the parameter %2 is unknown and ignored."
-msgstr ""
+msgstr "%1: невідомий параметр %2, параметр проігноровано."
 
 #: utils/schemeparser.cpp:37
 #, kde-format
@@ -2536,7 +2556,7 @@ msgstr "Незакриті лапки у позиції %1."
 #: utils/schemeparser.cpp:43
 #, kde-format
 msgid "Parameter without a value at position %1."
-msgstr ""
+msgstr "Параметр без значення у позиції %1."
 
 #. i18n: replace_char_list_from and replace_char_list_to are parameter names, do not translate them
 #: utils/schemeparser.cpp:46
@@ -2545,18 +2565,20 @@ msgid ""
 "Position %1: replace_char_list_from and replace_char_list_to must have the "
 "same number of characters."
 msgstr ""
+"Позиція %1: replace_char_list_from і replace_char_list_to мають складатися з "
+"однакової кількості символів."
 
 #. i18n: %1 is a program, e.g. opusenc
 #: utils/schemeparser.cpp:56
 #, kde-format
 msgid "%1 was not found. Is it installed?"
-msgstr ""
+msgstr "Не знайдено %1. Чи встановлено програму?"
 
 #. i18n: %1 is a placeholder as written, e.g. ${title lowercase=true}
 #: utils/schemeparser.cpp:64
 #, kde-format
 msgid "%1: parameters are not supported in a command."
-msgstr ""
+msgstr "%1: у команді не передбачено параметрів."
 
 #. i18n: %1 is a placeholder as written in the command, e.g. $cover
 #: utils/schemeparser.cpp:67
@@ -2565,12 +2587,14 @@ msgid ""
 "%1 cannot be filled in: Audex embeds the cover itself and does not write a "
 "cover file."
 msgstr ""
+"%1 не може бути заповнено: Audex вбудовує саму обкладинку і не записує файл "
+"обкладинки."
 
 #. i18n: %1 is a placeholder as written, e.g. $tittle
 #: utils/schemeparser.cpp:74
 #, kde-format
 msgid "%1 is not a known placeholder."
-msgstr ""
+msgstr "%1 є невідомим замінником."
 
 #. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
 #: utils/schemeparser.cpp:93
@@ -2728,6 +2752,24 @@ msgid ""
 "Audex embeds the cover itself instead of writing a file. A command that uses "
 "them is refused before the rip starts.</p>"
 msgstr ""
+"<table><tr><th>Замінник</th><th>Опис</th></tr><tr><td><tt>$o</tt></"
+"td><td>Файл, у який команда має записувати дані.</td></tr><tr><td><tt>"
+"$tartist</tt>, <tt>$ttitle</tt>, <tt>$trackno</tt>, <tt>$isrc</tt></"
+"td><td>Дані про доріжку. Вони заповнюються в момент відкриття файла "
+"відповідної доріжки. Якщо видобування виконується в один файл (образ диска) "
+"окремих доріжок не буде, тому буде використано дані альбому.</td></tr></"
+"table><p>Команда отримує звукові дані у форматі WAVE через стандартний "
+"вхідний потік: більшість кодувальників зчитують їх за допомогою <tt>-</tt>, "
+"деякі — через <tt>-i -</tt> або <tt>pipe:0</tt>.</p><p>Команда не "
+"виконується в оболонці: вона одноразово розбивається на аргументи, у які "
+"потім підставляються відповідні значення. Тому наявність лапок або пробілів "
+"у назві доріжки не впливає на структуру командного рядка, а запис <tt>$$</"
+"tt> сприймається просто як символ долара. Підтримки параметрів всередині "
+"замінників (наприклад, <tt>${title lowercase=true}</tt>) тут не передбачено; "
+"також неможливо заповнити <tt>$cover</tt>, оскільки Audex вбудовує "
+"обкладинку безпосередньо у файл, а не створює для неї окремий файл. Якщо "
+"команда містить такі елементи, її виконання буде відхилено ще до початку "
+"процесу видобування.</p>"
 
 #. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
 #: utils/schemeparser.cpp:172
@@ -2746,6 +2788,20 @@ msgid ""
 "lowercase=true}</tt>) are not supported, and a name Audex does not know is "
 "left in the command as it is.</p>"
 msgstr ""
+"<table><tr><th>Замінник</th><th>Опис</th></tr><tr><td><tt>$files</tt></"
+"td><td>Список записаних звукових файлів. Якщо цей замінник використовується "
+"як окремий аргумент, кожен файл стає окремим аргументом; якщо ж він є "
+"частиною довшого аргументу, назви файлів об’єднуються через пробіли.</td></"
+"tr><tr><td><tt>$dir</tt></td><td>Каталог результатів, у який було записано "
+"файли.</td></tr><tr><td><tt>$$</tt></td><td>Звичайний символ долара.</td></"
+"tr></table><p>Ця команда виконується після успішного завершення процесу "
+"видобування. Вона не запускається через командну оболонку: рядок команди "
+"розбивається на аргументи, після чого в них підставляються відповідні "
+"значення, тому брати значення в лапки не потрібно. Тут доступні лише "
+"наведені вище атрибути альбому — атрибути окремих доріжок (зокрема <tt>$o</"
+"tt>) недоступні. Підтримки використання параметрів у замінниках (наприклад, "
+"<tt>${title lowercase=true}</tt>) не передбачено; якщо Audex не розпізнає "
+"назву параметра, вона залишається в команді без змін.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_suffix)
 #: widgets/aiffwidgetUI.ui:35 widgets/customwidgetUI.ui:103
@@ -2762,6 +2818,8 @@ msgid ""
 "The tags and the cover are written as ID3v2, as music players and DJ "
 "software read them from AIFF files."
 msgstr ""
+"Мітку і обкладинку буде записано у форматі ID3v2, оскільки музичні "
+"програвачі та програмне забезпечення для діджеїв зчитують їх із файлів AIFF."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_embedcover)
 #: widgets/aiffwidgetUI.ui:76 widgets/customwidgetUI.ui:86
@@ -2848,18 +2906,20 @@ msgstr "Натисніть, щоб встановити обкладинку з 
 #: widgets/cddaheaderwidget.cpp:379
 #, kde-format
 msgid "The cover could not be loaded: %1"
-msgstr ""
+msgstr "Не вдалося завантажити обкладинку: %1"
 
 #: widgets/cddaheaderwidget.cpp:380
 #, kde-format
 msgid ""
 "Click to set one from a file, or use “Fetch Cover Again” in the context menu."
 msgstr ""
+"Натисніть, щоб вибрати обкладинку з файла, або скористайтеся пунктом "
+"«Отримати обкладинку знову» у контекстному меню."
 
 #: widgets/cddaheaderwidget.cpp:382
 #, kde-format
 msgid "No cover. Click to set one from a file."
-msgstr ""
+msgstr "Немає обкладинки. Натисніть, щоб встановити обкладинку з файла."
 
 #: widgets/cddaheaderwidget.cpp:386
 #, kde-format
@@ -2921,6 +2981,10 @@ msgid ""
 "playback. The rip keeps it unchanged; see the README for de-emphasis with "
 "FFmpeg."
 msgstr ""
+"Під час остаточної обробки звукових даних було підсилено високі частоти, "
+"тому для відтворення слід застосувати зворотне виправлення. У цих видобутих "
+"даних звук залишено без змін; відомості щодо виконання зворотного "
+"виправлення за допомогою FFmpeg наведено у файлі README."
 
 #: widgets/cddaheaderwidget.cpp:562
 #, kde-format
@@ -2957,6 +3021,8 @@ msgid ""
 "Shows all images the Cover Art Archive has for this album (needs MusicBrainz "
 "metadata)."
 msgstr ""
+"Показує всі зображення, які є у Cover Art Archive для цього альбому "
+"(потрібні метадані MusicBrainz)."
 
 #: widgets/cddaheaderwidget.cpp:696
 #, kde-format
@@ -2989,6 +3055,8 @@ msgid ""
 "Opens the page the cover comes from, e.g. the cover art of the release at "
 "MusicBrainz."
 msgstr ""
+"Відкриває сторінку, з якої взято обкладинку, наприклад, сторінку з "
+"оформленням випуску на MusicBrainz."
 
 #: widgets/cddaheaderwidget.cpp:723
 #, kde-format
@@ -3001,6 +3069,8 @@ msgid ""
 "CD+G disc: graphics in the sub-channel. Turn on \"Save CD+G graphics as .cdg "
 "files\" in the general settings to keep them."
 msgstr ""
+"Диск CD+G: графіка у підканалі. Щоб зберегти її, позначте пункт «Зберігати "
+"графіку CD+G як файли .cdg» у загальних параметрах."
 
 #: widgets/cddaheaderwidget.cpp:745
 #, kde-format
@@ -3019,6 +3089,8 @@ msgid ""
 "Usually a copy: AccurateRip confirms it only if it was burned bit-exact from "
 "a pressing. Burned discs age and can be harder to read."
 msgstr ""
+"Зазвичай копія: AccurateRip підтверджує це, лише якщо запис був зроблений з "
+"точною точністю до копії. Записані диски старіють і їх важче читати."
 
 #: widgets/customwidget.cpp:38
 #, kde-format
@@ -3027,6 +3099,10 @@ msgid ""
 "a separate image file.</p><p>This works for all formats listed under \"Write "
 "tags to music file\" that can hold a picture.</p>"
 msgstr ""
+"<p>Вбудовує зображення обкладинки у музичний файл, завдяки чому програвачі "
+"можуть показувати його без окремого файла зображення.</p><p>Це працює для "
+"всіх форматів, перелічених у розділі «Запис міток до музичного файла», де "
+"передбачено підтримку збереження зображень.</p>"
 
 #: widgets/customwidget.cpp:42
 #, kde-format
@@ -3037,6 +3113,13 @@ msgid ""
 "Audex is built with an older version of TagLib, the library it uses for "
 "tags. With TagLib 2 or newer, the cover goes into these files as well.</p>"
 msgstr ""
+"<p>Вбудовує зображення обкладинки до музичного файла, завдяки чому "
+"програвачі можуть показувати його без необхідності в окремому файлі "
+"зображення.</p><p>Це працює для форматів MP3, FLAC, Ogg Vorbis, Opus та M4A. "
+"В інших форматах (наприклад, WavPack або APE) мітки зберігаються, але "
+"обкладинка — ні: поточна версія Audex зібрана з використанням старішої "
+"версії TagLib — бібліотеки, що відповідає за роботу з мітками. У версії "
+"TagLib 2 або новішій обкладинки додаватимуться і до таких файлів.</p>"
 
 #: widgets/customwidget.cpp:64
 #, kde-format
@@ -3044,6 +3127,8 @@ msgid ""
 "No encoder presets found: encoderpresets.json is not installed, or not where "
 "Audex looks for its data."
 msgstr ""
+"Не знайдено наборів параметрів кодувальника: файл encoderpresets.json не "
+"встановлено або він зберігається не там, де Audex шукає свої дані."
 
 #. i18n: the encoder command, with placeholders such as $o
 #. i18n: ectx: property (text), widget (QLabel, label)
@@ -3073,6 +3158,18 @@ msgid ""
 "General settings. Players need the pre-emphasis marker to play such "
 "recordings correctly.</p>"
 msgstr ""
+"<p>Після завершення роботи кодувальника Audex записує до файла назву "
+"композиції, виконавця, альбом та інші дані з компакт-диска. Для цього "
+"використовується бібліотека TagLib — інструмент для роботи з мітками, "
+"спільний для багатьох музичних програм.</p><p>У TagLib передбачено підтримку "
+"форматів MP3, FLAC, Ogg Vorbis, Opus, M4A (AAC, ALAC), WavPack, Monkey's "
+"Audio (APE), Musepack, TTA, WMA, AIFF та WAV. Формат визначається переважно "
+"за суфіксом назви файла, тому вона має відповідати фактичному формату. "
+"Мітки, які кодувальник додав самостійно, замінюються. Файли інших форматів "
+"залишаються без міток, про що зазначається в журналі копіювання.</p><p>Без "
+"міток файли також втрачають позначки «pre-emphasis» (попереднє підсилення) "
+"та HDCD, задані у загальних параметрах. Програвачам необхідна позначка «pre-"
+"emphasis» для правильного відтворення таких записів.</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_tags)
 #: widgets/customwidgetUI.ui:74
@@ -3088,6 +3185,12 @@ msgid ""
 "with it are not usable: secure mode reports almost every sector as "
 "suspicious, fast mode delivers shifted audio. Please use another drive."
 msgstr ""
+"Цей привід не забезпечує точного зчитування (немає точного потоку даних): "
+"після кожного переходу в інше місце на диску результати зчитування "
+"виявляються неточними, і Audex не може це компенсувати. Отримані за його "
+"допомогою копії непридатні для використання: у безпечному режимі майже кожен "
+"сектор позначається як підозрілий, а у швидкому режимі звукові дані "
+"виявляються зміщеними. Будь ласка, скористайтеся іншим пристроєм."
 
 #: widgets/devicewidget.cpp:157
 #, kde-format
@@ -3095,25 +3198,27 @@ msgid ""
 "This drive has not been tested yet. The test needs an audio CD and takes "
 "about two minutes."
 msgstr ""
+"Цей пристрій ще не перевірено. Для перевірки потрібен звуковий компакт-диск; "
+"вона триває близько двох хвилин."
 
 #: widgets/devicewidget.cpp:164
 #, kde-format
 msgid "%1 sector per read command"
 msgid_plural "%1 sectors per read command"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%1 сектор на команду читання"
+msgstr[1] "%1 сектори на команду читання"
+msgstr[2] "%1 секторів на команду читання"
+msgstr[3] "%1 сектор на команду читання"
 
 #. i18n: %1 is how many samples the reads of the drive are off
 #: widgets/devicewidget.cpp:168
 #, kde-format
 msgid "No accurate stream, %1 sample off"
 msgid_plural "No accurate stream, %1 samples off"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Немає точного потоку даних, зсув на %1 фрагмент"
+msgstr[1] "Немає точного потоку даних, зсув на %1 фрагменти"
+msgstr[2] "Немає точного потоку даних, зсув на %1 фрагментів"
+msgstr[3] "Немає точного потоку даних, зсув на %1 фрагмент"
 
 #. i18n: %1 is how many reads far away on the disc empty the audio cache of the drive
 #: widgets/devicewidget.cpp:171
@@ -3121,9 +3226,13 @@ msgstr[3] ""
 msgid "Audio cache, %1 far read flushes it"
 msgid_plural "Audio cache, %1 far reads flush it"
 msgstr[0] ""
+"Звуковий кеш, %1 зчитування з великим відступом призводить до його скидання"
 msgstr[1] ""
+"Звуковий кеш, %1 зчитування з великим відступом призводять до його скидання"
 msgstr[2] ""
+"Звуковий кеш, %1 зчитувань з великим відступом призводять до його скидання"
 msgstr[3] ""
+"Звуковий кеш, %1 зчитування з великим відступом призводить до його скидання"
 
 #: widgets/devicewidget.cpp:173
 #, kde-format
@@ -3133,33 +3242,33 @@ msgstr "Немає кешу звукових даних"
 #: widgets/devicewidget.cpp:175
 #, kde-format
 msgid "No C2 error pointers"
-msgstr ""
+msgstr "Немає вказівників на помилки C2"
 
 #: widgets/devicewidget.cpp:177
 #, kde-format
 msgid "Reliable C2 error pointers"
-msgstr ""
+msgstr "Гідні довіри вказівники на помилки C2"
 
 #: widgets/devicewidget.cpp:179
 #, kde-format
 msgid "Unreliable C2 error pointers"
-msgstr ""
+msgstr "Не гідні довіри вказівники на помилки C2"
 
 #. i18n: lead-in, lead-out: CD terms for the areas before the first and after the last track
 #: widgets/devicewidget.cpp:182
 #, kde-format
 msgid "Reads the lead-in and the lead-out"
-msgstr ""
+msgstr "Зчитує вхідну та вихідну доріжки"
 
 #: widgets/devicewidget.cpp:184
 #, kde-format
 msgid "Reads the lead-out"
-msgstr ""
+msgstr "Зчитує вихідну доріжку"
 
 #: widgets/devicewidget.cpp:186
 #, kde-format
 msgid "Reads the lead-in"
-msgstr ""
+msgstr "Зчитує вхідну доріжку"
 
 #. i18n: the drive cannot read into the lead-in or the lead-out
 #: widgets/devicewidget.cpp:189
@@ -3170,12 +3279,12 @@ msgstr "Невдале надмірне читання"
 #: widgets/devicewidget.cpp:191
 #, kde-format
 msgid "No Q sub-channel"
-msgstr ""
+msgstr "Немає підканалу Q"
 
 #: widgets/devicewidget.cpp:193
 #, kde-format
 msgid "No CD+G graphics (raw sub-channel)"
-msgstr ""
+msgstr "Немає графіки CD+G (необроблений підканал)"
 
 #. i18n: %1 is the date and time of the drive test; the features of the drive follow, one per line
 #: widgets/devicewidget.cpp:196
@@ -3192,7 +3301,7 @@ msgstr "Виявляємо…"
 #: widgets/devicewidget.cpp:244 widgets/devicewidgetUI.ui:265
 #, kde-format
 msgid "Detect with inserted CD"
-msgstr ""
+msgstr "Визначити за допомогою вставленого компакт-диска"
 
 #. i18n: %1 is a number of samples, %2 a sentence with details of the measurement
 #: widgets/devicewidget.cpp:253
@@ -3201,16 +3310,18 @@ msgid ""
 "Read offset %1 detected and entered. %2 Confirm it with a second CD: a disc "
 "from another pressing can shift the result."
 msgstr ""
+"Зсув зчитування %1 виявлено та введено. %2 Підтвердьте його за допомогою "
+"другого компакт-диска: інший диск може змінити результат."
 
 #: widgets/devicewidget.cpp:258
 #, kde-format
 msgid "This disc is not in the AccurateRip database; try another one."
-msgstr ""
+msgstr "Цього диска немає у базі даних AccurateRip; спробуйте інший."
 
 #: widgets/devicewidget.cpp:259
 #, kde-format
 msgid "The read offset could not be detected: %1"
-msgstr ""
+msgstr "Не вдалося визначити зміщення читання: %1"
 
 #: widgets/devicewidget.cpp:278
 #, kde-format
@@ -3227,13 +3338,15 @@ msgstr "Отримання…"
 msgid ""
 "This drive does not support C2 error pointers; the setting has no effect."
 msgstr ""
+"У цьому пристрої не передбачено підтримки вказівників на помилки C2; "
+"параметр ні на що не впливає."
 
 #. i18n: ectx: property (text), widget (QPushButton, pushButton_fetchOffset)
 #: widgets/devicewidget.cpp:311 widgets/devicewidget.cpp:339
 #: widgets/devicewidgetUI.ui:249
 #, kde-format
 msgid "Fetch from AccurateRip"
-msgstr ""
+msgstr "Отримати з AccurateRip"
 
 #. i18n: %1 is the model name of the drive
 #: widgets/devicewidget.cpp:320
@@ -3242,6 +3355,8 @@ msgid ""
 "The drive \"%1\" was not found in the AccurateRip drive database. Look up a "
 "similar model name via the link below and enter the offset manually."
 msgstr ""
+"Пристрою «%1» не знайдено в базі даних пристроїв AccurateRip. Знайдіть схожу "
+"модель за посиланням нижче і введіть зміщення вручну."
 
 #. i18n: %1 is a number of samples, possibly negative, %2 the drive model
 #: widgets/devicewidget.cpp:329
@@ -3253,25 +3368,33 @@ msgid_plural ""
 "The read offset of \"%2\" is %1 samples (AccurateRip drive database). The "
 "value has been entered."
 msgstr[0] ""
+"Зміщення зчитування для «%2» становить %1 фрагмент (база даних пристроїв "
+"AccurateRip). Значення внесено."
 msgstr[1] ""
+"Зміщення зчитування для «%2» становить %1 фрагменти (база даних пристроїв "
+"AccurateRip). Значення внесено."
 msgstr[2] ""
+"Зміщення зчитування для «%2» становить %1 фрагментів (база даних пристроїв "
+"AccurateRip). Значення внесено."
 msgstr[3] ""
+"Зміщення зчитування для «%2» становить %1 фрагмент (база даних пристроїв "
+"AccurateRip). Значення внесено."
 
 #: widgets/devicewidget.cpp:343
 #, kde-format
 msgid "Could not fetch the AccurateRip drive database: %1"
-msgstr ""
+msgstr "Не вдалося отримати дані з бази даних пристроїв AccurateRip: %1"
 
 #: widgets/devicewidget.cpp:452
 #, kde-format
 msgid "Insert an audio CD into this drive first."
-msgstr ""
+msgstr "Спочатку вставте до цього пристрою звуковий компакт-диск."
 
 #. i18n: ectx: property (text), widget (QLabel, label_device)
 #: widgets/devicewidgetUI.ui:23
 #, kde-format
 msgid "Settings for drive:"
-msgstr ""
+msgstr "Параметри для пристрою:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_features)
 #: widgets/devicewidgetUI.ui:42
@@ -3288,18 +3411,24 @@ msgid ""
 "cache, C2 error pointers, overread, Q sub-channel and, on request, the read "
 "offset. The settings below are filled in from the result.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Зчитує кілька коротких фрагментів із компакт-диска у "
+"пристрої іаналізує поведінку пристрою: розмір команди зчитування, точність "
+"потоку даних, звуковий кеш, вказівники на помилки C2, зчитування за межами "
+"доріжки,підканал Q, а також — за запитом — зміщення при зчитуванні. Наведені "
+"нижче параметри заповнюються на основі отриманих результатів.</p></body></"
+"html>"
 
 #. i18n: ectx: property (text), widget (QPushButton, pushButton_assistant)
 #: widgets/devicewidgetUI.ui:69
 #, kde-format
 msgid "Test this drive..."
-msgstr ""
+msgstr "Перевірити цей пристрій…"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_accuracy)
 #: widgets/devicewidgetUI.ui:94
 #, kde-format
 msgid "Reading accuracy"
-msgstr ""
+msgstr "Точність читання"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_secureMode)
 #: widgets/devicewidgetUI.ui:100
@@ -3311,13 +3440,19 @@ msgid ""
 "after the first read is not read a second time (not for image profiles).</"
 "p></body></html>"
 msgstr ""
+"<html><head/><body><p>Зчитує кожен сектор двічі, а ті, що відрізняються — "
+"зчитує повторно, доки копії не стануть ідентичними. Цей процес повільніший, "
+"проте помилки зчитування не залишаться непоміченими. Якщо увімкнено "
+"перевірку через AccurateRip або CTDB, то доріжка, підтверджена базою даних "
+"після першого зчитування, не зчитуватиметься вдруге (це не стосується "
+"профілів образів).</p></body></html>"
 
 #. i18n: the reading mode that reads every sector at least twice; not a security feature
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_secureMode)
 #: widgets/devicewidgetUI.ui:103
 #, kde-format
 msgid "Secure mode"
-msgstr ""
+msgstr "Безпечний режим"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_useC2)
 #: widgets/devicewidgetUI.ui:128
@@ -3327,13 +3462,17 @@ msgid ""
 "trusted if the drive reports no C2 errors. In secure mode this replaces the "
 "second pass. Not all drives support C2 pointers.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Використати вказівники помилок C2 пристрою: копія "
+"вважається надійною, лише якщо пристрій не повідомляє про помилки C2. У "
+"безпечному режимі це замінює другий прохід. Підтримку вказівників C2 "
+"передбачено не на всіх пристроях.</p></body></html>"
 
 #. i18n: C2 error pointers: CD drive term, flags the drive sets for bytes it could not correct
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_useC2)
 #: widgets/devicewidgetUI.ui:131
 #, kde-format
 msgid "Use C2 error pointers"
-msgstr ""
+msgstr "Використовувати вказівники помилок C2"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_cacheDefeat)
 #: widgets/devicewidgetUI.ui:138
@@ -3343,13 +3482,17 @@ msgid ""
 "serving them from its cache: before every re-read a sector far away is read. "
 "Recommended for secure mode.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Примусити пристрій дійсно зчитувати сектори заново, а "
+"не видавати їх із власного кешу: перед кожним повторним зчитуванням "
+"виконується читання віддаленого сектора. Рекомендовано для безпечного режиму."
+"</p></body></html>"
 
 #. i18n: make the drive read again instead of answering from its cache
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_cacheDefeat)
 #: widgets/devicewidgetUI.ui:141
 #, kde-format
 msgid "Defeat drive cache"
-msgstr ""
+msgstr "Вимкнути кеш пристрою"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_overread)
 #: widgets/devicewidgetUI.ui:150
@@ -3369,7 +3512,7 @@ msgstr ""
 #: widgets/devicewidgetUI.ui:153
 #, kde-format
 msgid "Overread into lead-in and lead-out"
-msgstr ""
+msgstr "Перечитувати до вхідної та вихідної ділянок"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_retries)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, spinBox_retriesOnReadError)
@@ -3382,6 +3525,12 @@ msgid ""
 "data are decided by the comparison rounds. Every attempt on a damaged sector "
 "can take seconds.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Скільки разів сектор, з якого пристрій взагалі не "
+"отримує даних, буде зчитано повторно, перш ніж Audex припинить спроби. У "
+"безпечному режимі це стосується лише тих секторів, з яких дані не надходять "
+"зовсім; щодо секторів, які все ж повертають дані, рішення приймається за "
+"результатами порівняльних зчитувань. Кожна спроба зчитати пошкоджений сектор "
+"може тривати кілька секунд.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_retries)
 #: widgets/devicewidgetUI.ui:165
@@ -3421,6 +3570,9 @@ msgid ""
 "AccurateRip drive database (accuraterip.com) and enters it into the spin box."
 "</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Шукає зміщення зчитування для цієї моделі пристрою у "
+"базі даних AccurateRip (accuraterip.com) і вносить його в поле лічильника.</"
+"p></body></html>"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, pushButton_detectOffset)
 #: widgets/devicewidgetUI.ui:262
@@ -3430,6 +3582,9 @@ msgid ""
 "Works with any disc that is in the AccurateRip database and takes about a "
 "minute.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Вимірює зміщення при зчитуванні для компакт-диска, "
+"який перебуває у пристрої. Працює з будь-яким диском, наявним у базі даних "
+"AccurateRip; процедура триває близько хвилини.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_offsetHint)
 #: widgets/devicewidgetUI.ui:287
@@ -3461,12 +3616,15 @@ msgid ""
 "<html><head/><body><p>Read speed in x (1x = 176.4 kB/s, 75 audio sectors per "
 "second). 0 lets the drive run at its maximum speed.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Швидкість зчитування в одиницях «x» (1x = 176,4 кБ/с, "
+"75 звукових секторів за секунду). Значення 0 дозволяє пристрою працювати з "
+"максимальною швидкістю.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_readSpeed)
 #: widgets/devicewidgetUI.ui:312
 #, kde-format
 msgid "Read speed (0 = maximum):"
-msgstr ""
+msgstr "Швидкість читання (0 = максимальна):"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_errorReadSpeed)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, spinBox_errorReadSpeed)
@@ -3483,7 +3641,7 @@ msgstr ""
 #: widgets/devicewidgetUI.ui:341
 #, kde-format
 msgid "Read speed on errors (0 = unchanged):"
-msgstr ""
+msgstr "Швидкість читання при помилках (0 = без змін):"
 
 #: widgets/discmapwidget.cpp:30
 #, kde-format
@@ -3492,6 +3650,9 @@ msgid ""
 "Yellow: not confirmed, read again in secure mode · Red: could not be read "
 "reliably"
 msgstr ""
+"Синій: прочитано · Зелений: підтверджено через AccurateRip або базу даних "
+"CUETools · Жовтий: не підтверджено, виконано повторне читання у безпечному "
+"режимі · Червоний: не вдалося надійно прочитати"
 
 #: widgets/discmapwidget.cpp:255
 #, kde-format
@@ -3502,7 +3663,7 @@ msgstr "%1%"
 #: widgets/discplaceholder.cpp:24
 #, kde-format
 msgid "Open Tray"
-msgstr ""
+msgstr "Відкрити лоток"
 
 #: widgets/discplaceholder.cpp:26
 #, kde-format
@@ -3545,7 +3706,7 @@ msgstr "Спорожнити кеш (%1)"
 #: widgets/generalsettingswidgetUI.ui:21
 #, kde-format
 msgid "Reading the CD"
-msgstr ""
+msgstr "Читання компакт-диска"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_hdcdDetect)
 #: widgets/generalsettingswidgetUI.ui:27
@@ -3555,13 +3716,16 @@ msgid ""
 "information when a disc is detected and mark HDCD discs in the header.</p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>Після виявлення диска просканувати кілька секунд "
+"звукових даних для пошуку керівної інформації HDCD і позначити диски HDCD у "
+"заголовку.</p></body></html>"
 
 #. i18n: HDCD (High Definition Compatible Digital): an encoding hidden in the audio of some CDs
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_hdcdDetect)
 #: widgets/generalsettingswidgetUI.ui:30
 #, kde-format
 msgid "Detect HDCD encoded discs"
-msgstr ""
+msgstr "Визначати диски у кодуванні HDCD"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cdgDetect)
 #: widgets/generalsettingswidgetUI.ui:37
@@ -3572,13 +3736,17 @@ msgid ""
 "for drives on which the drive test found no raw sub-channel.</p></body></"
 "html>"
 msgstr ""
+"<html><head/><body><p>Під час виявлення диска зчитувати дані підканалу "
+"(протягом кількох секунд), і в заголовку позначати диски, що містять графіку "
+"CD+G (караоке). Цей крок буде пропущено для пристроїв, тестування яких не "
+"виявило необроблених даних підканалу.</p></body></html>"
 
 #. i18n: CD+G: karaoke graphics stored in the sub-channel of a CD
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_cdgDetect)
 #: widgets/generalsettingswidgetUI.ui:40
 #, kde-format
 msgid "Detect CD+G graphics"
-msgstr ""
+msgstr "Виявляти графіку CD+G"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_metadata)
 #: widgets/generalsettingswidgetUI.ui:50
@@ -3594,12 +3762,17 @@ msgid ""
 "read: inserted, in the drive when Audex starts, or after switching the "
 "drive. Metadata that was cleared is not looked up again.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Під час зчитування диска буде виконано пошук назв "
+"виконавця, альбому та композицій — це відбувається, коли диск вставляють, "
+"коли він уже перебуває у пристрої під час запуску Audex, або після зміни "
+"пристрою. Пошук метаданих, які були вилучені, повторно не відбуватиметься.</"
+"p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_cddbLookupAuto)
 #: widgets/generalsettingswidgetUI.ui:59
 #, kde-format
 msgid "Fetch metadata automatically"
-msgstr ""
+msgstr "Отримувати метадані автоматично"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_metadataProvider)
 #: widgets/generalsettingswidgetUI.ui:68
@@ -3611,18 +3784,24 @@ msgid ""
 "entries are less consistent than MusicBrainz and it requires a contact "
 "address.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Audex звертається до джерела в момент пошуку даних про "
+"диск. Відомості CD-Text буде зчитано безпосередньо з самого диска, при цьому "
+"з'єднання з мережею не потрібне. gnudb є продовженням бази даних freedb: "
+"вона містить відомості про багато старих збірок і регіональних видань, проте "
+"її записи менш впорядковані, ніж у MusicBrainz, до того ж для роботи з нею "
+"потрібно вказати контактну адресу.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_metadataProvider)
 #: widgets/generalsettingswidgetUI.ui:71
 #, kde-format
 msgid "Preferred metadata provider:"
-msgstr ""
+msgstr "Пріоритетний надавач метаданих:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_gnudbEmail)
 #: widgets/generalsettingswidgetUI.ui:114
 #, kde-format
 msgid "Email address for gnudb:"
-msgstr ""
+msgstr "Адреса ел. пошти для gnudb:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_gnudbEmail)
 #: widgets/generalsettingswidgetUI.ui:124
@@ -3632,12 +3811,15 @@ msgid ""
 "blocks requests without one. The address is only sent to gnudb when fetching "
 "data.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>gnudb потребує наявності контактної адреси для "
+"виконання запитів і блокує запити, у яких її немає. Ця адреса надсилається "
+"до gnudb лише під час отримання даних.</p></body></html>"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_gnudbEmail)
 #: widgets/generalsettingswidgetUI.ui:127
 #, kde-format
 msgid "you@example.org"
-msgstr ""
+msgstr "you@example.org"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_onlineCache)
 #: widgets/generalsettingswidgetUI.ui:138
@@ -3647,12 +3829,16 @@ msgid ""
 "Archive are cached locally for faster re-lookups. Using the Fetch menu "
 "forces a fresh online lookup.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Відповіді від MusicBrainz, gnudb та Cover Art Archive "
+"зберігаються у локальному кеші для прискорення повторного пошуку. "
+"Використання меню «Отримати» ініціює новий пошук в інтернеті.</p></body></"
+"html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_onlineCache)
 #: widgets/generalsettingswidgetUI.ui:141
 #, kde-format
 msgid "Keep metadata in cache"
-msgstr ""
+msgstr "Зберігати метадані у кеші"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:148
@@ -3663,6 +3849,11 @@ msgid ""
 "</p><p><b>Never delete</b> keeps entries until the cache is cleared, without "
 "a size limit.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Визначає, як довго зберігається запис у кеші. Старі "
+"записи оновлюються. Крім того, найстаріші записи буде вилучено, якщо розмір "
+"кешу перевищує 200 МіБ.</p><p>Параметр <b>«Ніколи не вилучати»</b> зберігає "
+"записи до моменту очищення кешу; обмеження за розміром немає.</p></body></"
+"html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:152
@@ -3715,12 +3906,15 @@ msgid ""
 "automatically. After a manual lookup the cover is always fetched.</p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>Також отримати обкладинку, якщо пошук метаданих "
+"відбуватиметься автоматично. Якщо пошук відбувається вручну, обкладинка "
+"завантажується завжди.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_coverLookupAuto)
 #: widgets/generalsettingswidgetUI.ui:217
 #, kde-format
 msgid "Fetch the cover with the automatic lookup"
-msgstr ""
+msgstr "Отримувати обкладинку за допомогою автоматичного пошуку"
 
 #. i18n: ectx: property (text), widget (QLabel, label_coverSize)
 #: widgets/generalsettingswidgetUI.ui:226
@@ -3735,6 +3929,9 @@ msgid ""
 "<html><head/><body><p>The Cover Art Archive offers every cover in these "
 "sizes. Originals are often scans of several megabytes.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Cover Art Archive пропонує кожну обкладинку в таких "
+"розмірах. Оригінали часто являють собою скани обсягом у кілька мегабайтів.</"
+"p></body></html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:240
@@ -3768,12 +3965,16 @@ msgid ""
 "issues, have no cover of their own at MusicBrainz. Then the cover chosen for "
 "all releases of the album is used.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Багато випусків — наприклад, інші варіанти видання або "
+"перевидання — не мають власної обкладинки на MusicBrainz. У таких випадках "
+"використовується обкладинка, обрана для всіх випусків цього альбому.</p></"
+"body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_coverReleaseGroupFallback)
 #: widgets/generalsettingswidgetUI.ui:281
 #, kde-format
 msgid "Use the release group's cover if the release has none"
-msgstr ""
+msgstr "Використовувати обкладинку групи випусків, якщо сам випуск її не має"
 
 #. i18n: ectx: property (text), widget (QLabel, label_coverSource)
 #: widgets/generalsettingswidgetUI.ui:288
@@ -3782,6 +3983,8 @@ msgid ""
 "Covers come from the <a href=\"https://coverartarchive.org/\">Cover Art "
 "Archive</a> and are fetched for albums found at MusicBrainz."
 msgstr ""
+"Обкладинки буде взято з <a href=\"https://coverartarchive.org/\">Cover Art "
+"Archive</a> і отримано для альбомів, знайдених у MusicBrainz."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_ripping)
 #: widgets/generalsettingswidgetUI.ui:307
@@ -3798,12 +4001,18 @@ msgid ""
 "rip log. Takes a few seconds per track. Left out for drives on which the "
 "drive test found no usable Q sub-channel.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Перед копіюванням зчитується Q-підканал для виявлення "
+"попередніх пауз (INDEX 00) та подальших індексів. Ці дані вносяться до файла "
+"опису (cue sheet) та журналу копіювання. Процес триває кілька секунд для "
+"кожного треку. Цей етап буде пропущено для приводів, у яких під час "
+"тестування не вдалося виявити придатний для використання Q-підканал.</p></"
+"body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_detectGaps)
 #: widgets/generalsettingswidgetUI.ui:316
 #, kde-format
 msgid "Read pregaps and indexes from the Q sub-channel"
-msgstr ""
+msgstr "Зчитати пропуски перед доріжками та індекси з підканалу Q"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_readIsrcMcn)
 #: widgets/generalsettingswidgetUI.ui:341
@@ -3813,6 +4022,9 @@ msgid ""
 "Needed only for tags and cue sheets; reading takes a few extra seconds per "
 "track.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Зчитування ISRC для кожної доріжки та номера носія у "
+"каталозі. Це потрібно лише для створення міток і таблиць CUE; зчитування "
+"триває додаткові кілька секунд на кожну доріжку.</p></body></html>"
 
 #. i18n: ISRC: International Standard Recording Code; media catalog number: the barcode of the disc
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_readIsrcMcn)
@@ -3826,7 +4038,7 @@ msgstr "Зчитати ISRC і номер у каталозі мультимед
 #: widgets/generalsettingswidgetUI.ui:371
 #, kde-format
 msgid "Pregaps in track files:"
-msgstr ""
+msgstr "Передпаузи у файлах доріжок:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:381
@@ -3839,18 +4051,26 @@ msgid ""
 "database check the tracks as the TOC defines them either way. Images always "
 "contain the whole disc.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Коли для кожного треку буде створено окремий файл, "
+"виникає питання: куди дівається передпауза (INDEX 00)? Більшість програм для "
+"видобування даних з дисків розміщують її в кінці попередньої доріжки; якщо ж "
+"доріжку виділено в окремий файл, то цей файл починається саме з паузи (або, "
+"наприклад, зі вступних слів чи оплесків), що передує музичній частині. "
+"Системи AccurateRip та база даних CUETools перевіряють доріжки відповідно до "
+"їх визначення в змісті диска (TOC), незалежно від обраного способу. Образи "
+"дисків завжди містять увесь диск цілком.</p></body></html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:385
 #, kde-format
 msgid "At the end of the previous track"
-msgstr ""
+msgstr "Наприкінці попередньої доріжки"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:390
 #, kde-format
 msgid "At the start of their own track"
-msgstr ""
+msgstr "На початку власної доріжки"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cdgRead)
 #: widgets/generalsettingswidgetUI.ui:413
@@ -3862,12 +4082,19 @@ msgid ""
 "image. Players such as VLC, mpv or karaoke software show them with the audio "
 "file of the same name.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Для дисків, на яких функція «Виявляти графіку CD+G» "
+"знайшла графічні дані: після зчитування аудіо виконується подвійне "
+"зчитування підканалів, а графічні дані CD+G зберігаються поруч із звуковими "
+"файлами — по одному файлу .cdg для кожної доріжки (або для всього образу). "
+"Такі програвачі, як VLC чи mpv, а також спеціалізоване програмне "
+"забезпечення для караоке, показують ці дані разом зі звуковим файлом, що має "
+"таку саму назву.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_cdgRead)
 #: widgets/generalsettingswidgetUI.ui:416
 #, kde-format
 msgid "Save CD+G graphics as .cdg files"
-msgstr ""
+msgstr "Зберігати графіку CD+G як файли .cdg"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_accurateRipVerify)
 #: widgets/generalsettingswidgetUI.ui:423
@@ -3878,12 +4105,16 @@ msgid ""
 "mode, a track the database confirms after the first read is not read a "
 "second time.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Порівнює скопійовані доріжки з базою даних AccurateRip "
+"(accuraterip.com) і записує результат у журнал копіювання. У безпечному "
+"режимі доріжка, підтверджена базою даних після першого зчитування, вдруге не "
+"зчитується.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_accurateRipVerify)
 #: widgets/generalsettingswidgetUI.ui:426
 #, kde-format
 msgid "Verify ripped tracks with AccurateRip"
-msgstr ""
+msgstr "Перевірити видобуті доріжки за допомогою AccurateRip"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_ctdbVerify)
 #: widgets/generalsettingswidgetUI.ui:433
@@ -3894,12 +4125,16 @@ msgid ""
 "and writes the result to the rip log. In secure mode, a track the database "
 "confirms after the first read is not read a second time.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Порівнює скопійовані доріжки з базою даних CUETools "
+"(db.cuetools.net), де є дані дисків, яких немає в AccurateRip, і записує "
+"результат у журнал копіювання. У безпечному режимі доріжка, підтверджена "
+"базою даних після першого зчитування, вдруге не зчитується.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ctdbVerify)
 #: widgets/generalsettingswidgetUI.ui:436
 #, kde-format
 msgid "Verify ripped tracks with the CUETools database"
-msgstr ""
+msgstr "Перевірити видобуті доріжки за допомогою бази даних CUETools"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_tagging)
 #: widgets/generalsettingswidgetUI.ui:446
@@ -3911,7 +4146,7 @@ msgstr "Створення міток"
 #: widgets/generalsettingswidgetUI.ui:452
 #, kde-format
 msgid "Tag for tracks with pre-emphasis:"
-msgstr ""
+msgstr "Додавати мітки для доріжок із попереднім виокремленням:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_preEmphasisTag)
 #: widgets/generalsettingswidgetUI.ui:462
@@ -3922,6 +4157,12 @@ msgid ""
 "processing can de-emphasize them. An image gets it only if all tracks are "
 "flagged. Leave empty to write no tag.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Назва мітки (значення «1»), яку буде записано до "
+"доріжок, для яких на диску встановлено прапорець «pre-emphasis» (попереднє "
+"виокремлення), щоб програвачі або засоби подальшої обробки могли виконати "
+"зворотнє виправлення. Для образу диска цю мітку буде додано лише в тому "
+"випадку, якщо такий прапорець встановлено для всіх треків. Залиште поле "
+"порожнім, щоб не записувати мітку.</p></body></html>"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_preEmphasisTag)
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_hdcdTag)
@@ -3935,7 +4176,7 @@ msgstr "Немає мітки"
 #: widgets/generalsettingswidgetUI.ui:472
 #, kde-format
 msgid "Tag for HDCD encoded tracks:"
-msgstr ""
+msgstr "Мітка для закодованих доріжок HDCD:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_hdcdTag)
 #: widgets/generalsettingswidgetUI.ui:482
@@ -3948,6 +4189,13 @@ msgid ""
 "encoded. Needs &quot;Detect HDCD encoded discs&quot;. Leave empty to write "
 "no tag.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Назва мітки (значення «1»), яку буде записано до "
+"доріжок, які містять керівні відомості HDCD, щоб їх можна було згодом знайти "
+"та декодувати (звукові дані зберігаються в тому ж вигляді, що і на диску). "
+"Audex перевіряє кожну доріжку під час видобування; якщо хоча б одна з "
+"доріжок містить кодування HDCD, до образу додається відповідна мітка. "
+"Потребує позначення пункту «Виявляти диски з кодуванням HDCD». Залиште поле "
+"порожнім, якщо не потрібно додавати мітку.</p></body></html>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_embedCoverScale)
 #: widgets/generalsettingswidgetUI.ui:492
@@ -3958,12 +4206,16 @@ msgid ""
 "and every file carries its own copy. The cover file of a profile is not "
 "affected.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Обкладинки великого розміру зменшуються перед "
+"вбудовуванням у музичні файли. Багато програвачів і автомобільних магнітол "
+"не можуть показувати великі обкладинки, до того ж кожен файл містить власну "
+"копію. Файл обкладинки у профілі залишається без змін.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_embedCoverScale)
 #: widgets/generalsettingswidgetUI.ui:495
 #, kde-format
 msgid "Scale embedded covers down to at most:"
-msgstr ""
+msgstr "Масштабувати вбудовані обкладинки до принаймні:"
 
 #. i18n: unit after the number of a spin box; keep the leading space if your language puts one there
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_embedCoverMaxSize)
@@ -3976,7 +4228,7 @@ msgstr " пк"
 #: widgets/generalsettingswidgetUI.ui:535
 #, kde-format
 msgid "Format of embedded covers:"
-msgstr ""
+msgstr "Формат вбудованих обкладинок:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:547
@@ -3987,12 +4239,17 @@ msgid ""
 "it has; other formats become JPEG, or PNG if they are transparent.</p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>JPEG надає змогу зберігати фотографії компактними, "
+"тоді як PNG забезпечує те, що не буде втрачено якість, але файли виходять "
+"значно більшими. Пункт «Зберегти JPEG або PNG» залишає обкладинку в її "
+"початковому форматі; інші формати перетворюються на JPEG (або на PNG, якщо "
+"зображення містить прозорість).</p></body></html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:551
 #, kde-format
 msgid "Keep JPEG or PNG"
-msgstr ""
+msgstr "Зберігати JPEG або PNG"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:556
@@ -4019,6 +4276,9 @@ msgid ""
 "<html><head/><body><p>Replace existing files without asking. Off: Audex "
 "lists the files and asks before the rip starts.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Замінювати наявні файли без запиту. Вимкнено: Audex "
+"виводить список файлів і запитує підтвердження перед початком копіювання.</"
+"p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_overwriteExistingFiles)
 #: widgets/generalsettingswidgetUI.ui:596
@@ -4123,6 +4383,8 @@ msgid ""
 "Every frame gets the same bitrate. Otherwise the bitrate varies around the "
 "target (ABR)."
 msgstr ""
+"Кожен кадр отримує однаковий бітову частоту. В іншому випадку бітова частота "
+"варіюється навколо цільового значення (ABR)."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_cbr)
 #: widgets/lamewidgetUI.ui:147
@@ -4210,7 +4472,7 @@ msgstr "Довідка"
 msgctxt ""
 "example of an encoder command: - is standard input, $o the output file"
 msgid "e.g. opusenc --quiet - $o"
-msgstr ""
+msgstr "Приклад: opusenc --quiet - $o"
 
 #. i18n: a scheme is a file name pattern with placeholders such as $artist
 #: widgets/schemeedit.cpp:115
@@ -4222,7 +4484,7 @@ msgstr "Будь ласка, встановіть схему"
 #, kde-format
 msgctxt "@action:inmenu placeholder name, the text it inserts"
 msgid "%1 (%2)"
-msgstr ""
+msgstr "%1 (%2)"
 
 #: widgets/schemeedit.cpp:143
 #, kde-format

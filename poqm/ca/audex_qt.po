@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: audex\n"
-"PO-Revision-Date: 2026-12-14 18:30+0100\n"
+"PO-Revision-Date: 2026-12-15 19:26+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -18,8 +18,8 @@ msgstr ""
 "X-Generator: Lokalize 25.04.0\n"
 "X-Qt-Contexts: true\n"
 
-#. %1 is a read offset with its sign, e.g. +6 or -1164
-#: cli/common.cpp:68
+#. %1 is a read offset with its sign, e.g. +6 or -1164; %n is its absolute value. The result is put in for %1 in other strings, e.g. "%1, measured with %n disc(s)"
+#: cli/common.cpp:69
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 sample(s)"
@@ -27,23 +27,23 @@ msgid_plural "%1 sample(s)"
 msgstr[0] "%1 mostra"
 msgstr[1] "%1 mostres"
 
-#: cli/common.cpp:110
+#: cli/common.cpp:111
 msgctxt "Audex::Cli|"
 msgid "No optical drive found; name one with --device."
 msgstr "No s'ha trobat cap unitat òptica; anomeu-ne una amb --device."
 
-#: cli/common.cpp:111
+#: cli/common.cpp:112
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Several drives found (%1); choose one with --device."
 msgstr "S'han trobat diverses unitats (%1); trieu-ne una amb --device."
 
-#: cli/common.cpp:118
+#: cli/common.cpp:119
 msgctxt "Audex::Cli|"
 msgid "The drive, e.g. /dev/sr0 (default: the only one)."
 msgstr "La unitat, p. ex. /dev/sr0 (predeterminat: la única)."
 
-#: cli/common.cpp:118
+#: cli/common.cpp:119
 msgctxt "Audex::Cli|value of --device"
 msgid "node"
 msgstr "node"
@@ -58,7 +58,7 @@ msgctxt "Audex::Cli|"
 msgid "none (measure it with \"audex-cli offset\")"
 msgstr "sense (mesureu-ho amb «audex-cli offset»)"
 
-#. %1 is the read offset with its unit, e.g. "+6 samples"
+#. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %n counts the discs
 #: cli/disc.cpp:40
 #, qt-format
 msgctxt "Audex::Cli|"
@@ -281,14 +281,14 @@ msgctxt "Audex::Cli|"
 msgid "this model is not listed at AccurateRip"
 msgstr "aquest model no està llistat a AccurateRip"
 
-#. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
+#. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model
 #: cli/disc.cpp:197
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\" (agrees)"
 msgstr "%1 per a «%2» (està d'acord)"
 
-#. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
+#. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model
 #: cli/disc.cpp:199
 #, qt-format
 msgctxt "Audex::Cli|"
@@ -324,8 +324,8 @@ msgctxt "Audex::Cli|"
 msgid "Saved"
 msgstr "Desat"
 
-#. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
-#: cli/disc.cpp:226
+#. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model; %n counts the discs
+#: cli/disc.cpp:227
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\", measured with %n disc(s)"
@@ -333,24 +333,33 @@ msgid_plural "%1 for \"%2\", measured with %n disc(s)"
 msgstr[0] "%1 per a «%2», mesurat amb %n disc"
 msgstr[1] "%1 per a «%2», mesurat amb %n discs"
 
-#: cli/disc.cpp:227
+#: cli/disc.cpp:228
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "in %1"
 msgstr "a %1"
 
-#. %1 is the read offset saved before, with its unit, e.g. "+6 samples"
-#: cli/disc.cpp:230
-#, qt-format
+#. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit, saved before; %n counts the discs
+#: cli/disc.cpp:231
+#, fuzzy, qt-format
+#| msgctxt "Audex::Cli|"
+#| msgid ""
+#| "Before, %1 were saved (measured with %n disc(s)). A disc whose database "
+#| "entries come from another pressing gives a different result; measure "
+#| "again with another disc."
+#| msgid_plural ""
+#| "Before, %1 were saved (measured with %n disc(s)). A disc whose database "
+#| "entries come from another pressing gives a different result; measure "
+#| "again with another disc."
 msgctxt "Audex::Cli|"
 msgid ""
-"Before, %1 were saved (measured with %n disc(s)). A disc whose database "
-"entries come from another pressing gives a different result; measure again "
-"with another disc."
+"Before, the saved offset was %1 (measured with %n disc(s)). A disc whose "
+"database entries come from another pressing gives a different result; "
+"measure again with another disc."
 msgid_plural ""
-"Before, %1 were saved (measured with %n disc(s)). A disc whose database "
-"entries come from another pressing gives a different result; measure again "
-"with another disc."
+"Before, the saved offset was %1 (measured with %n disc(s)). A disc whose "
+"database entries come from another pressing gives a different result; "
+"measure again with another disc."
 msgstr[0] ""
 "Abans, %1 s'havia desat (mesurat amb %n disc). Un disc les entrades del qual "
 "a la base de dades provenen d'una altra premsada dona un resultat diferent; "
@@ -360,12 +369,12 @@ msgstr[1] ""
 "qual a la base de dades provenen d'una altra premsada dona un resultat "
 "diferent; torneu a mesurar amb un altre disc."
 
-#: cli/disc.cpp:237
+#: cli/disc.cpp:238
 msgctxt "Audex::Cli|"
 msgid "Measured with one disc so far. Confirm it with one or two other discs."
 msgstr "Mesurat amb un disc fins ara. Confirmeu-ho amb un o dos discos més."
 
-#: cli/disc.cpp:242
+#: cli/disc.cpp:243
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Note: %1"
@@ -1329,8 +1338,7 @@ msgstr "lliurat: es poden llegir gràfics de CD+G"
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, %1 sector(s) off (corrected): CD+G graphics can be read"
 msgstr ""
-"lliurat, %1 sector/s desactivat/s (corregit/s): es poden llegir els gràfics "
-"de CD+G"
+"lliurat, a %1 sector/s (corregit/s): es poden llegir els gràfics de CD+G"
 
 #: core/drivefeatures.cpp:619
 msgctxt "Audex::DriveFeatures|"
@@ -1967,52 +1975,45 @@ msgid "All tracks accurately ripped."
 msgstr "Totes les pistes s'han extret amb precisió."
 
 #: online/accuraterip.cpp:452
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "%n track(s) accurately ripped, %1 not present in the database."
 msgid_plural "%n track(s) accurately ripped, %1 not present in the database."
 msgstr[0] ""
-"%n pista(es) esborrada(es) amb precisió, %1 no està present a la base de "
-"dades."
+"%n pista extreta amb precisió, %1 no està present a la base de dades."
 msgstr[1] ""
-"%n pista(es) esborrada(es) amb precisió, %1 no està present a la base de "
-"dades."
+"%n pistes extretes amb precisió, %1 no està present a la base de dades."
 
 #: online/accuraterip.cpp:454
-#, fuzzy
 msgctxt "Audex::AccurateRip|"
 msgid "No track is present in the AccurateRip database."
 msgstr "No hi ha cap pista a la base de dades AccurateRip."
 
 #: online/accuraterip.cpp:523
-#, fuzzy
 msgctxt "Audex::AccurateRip|"
 msgid "Not found on the server (404)."
 msgstr "No s'ha trobat al servidor (404)."
 
 #: online/blockingfetch.cpp:50 online/blockingfetch.cpp:84
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::Online|"
 msgid "timeout after %1 s"
-msgstr "temps d'espera després de %1 s"
+msgstr "temps excedit després de %1 s"
 
 #: online/blockingfetch.cpp:82
-#, fuzzy
 msgctxt "Audex::Online|"
 msgid "canceled"
 msgstr "cancel·lat"
 
 #: online/blockingfetch.cpp:92
-#, fuzzy
 msgctxt "Audex::Online|"
 msgid "redirect not allowed"
 msgstr "no es permet la redirecció"
 
 #: online/coverartarchive.cpp:54
-#, fuzzy
 msgctxt "Audex::CoverArtArchive|"
 msgid "not a Cover Art Archive listing"
-msgstr "no és un llistat d'arxius d'art de coberta"
+msgstr "no és un llistat de Cover Art Archive"
 
 #: online/coverartfetcher.cpp:78 online/coverartfetcher.cpp:144
 msgctxt "Audex::CoverArtFetcher|"
@@ -2020,46 +2021,43 @@ msgid "No network access manager"
 msgstr "Cap gestor d'accés a la xarxa"
 
 #: online/coverartfetcher.cpp:78
-#, fuzzy
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Invalid cover URL"
-msgstr "URL de portada no vàlida"
+msgstr "URL no vàlid de caràtula"
 
 #: online/coverartfetcher.cpp:107
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Cover image exceeds %1 MiB"
-msgstr "La imatge de portada excedeix %1 MiB"
+msgstr "La imatge de caràtula excedeix %1 MiB"
 
 #: online/coverartfetcher.cpp:125
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Cover download failed: %1"
 msgstr "Ha fallat la baixada de la caràtula: %1"
 
 #: online/coverartfetcher.cpp:131
-#, fuzzy
 msgctxt "Audex::CoverArtFetcher|"
 msgid "The downloaded file is not an image"
 msgstr "El fitxer baixat no és una imatge"
 
 #: online/coverartfetcher.cpp:144
-#, fuzzy
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Invalid listing URL"
-msgstr "URL de llistat no vàlid"
+msgstr "URL no vàlid de llistat"
 
 #: online/coverartfetcher.cpp:167
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Cover listing failed: %1"
-msgstr "Ha fallat el llistat de la portada: %1"
+msgstr "Ha fallat el llistat de les caràtules: %1"
 
 #: online/coverartfetcher.cpp:172
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Cover listing unreadable: %1"
-msgstr "Llista de caràtules il·legibles: %1"
+msgstr "Llistat de caràtules il·legible: %1"
 
 #: online/ctdb.cpp:187
 msgctxt "Audex::Ctdb|"
@@ -2067,19 +2065,17 @@ msgid "unexpected response"
 msgstr "resposta inesperada"
 
 #: online/ctdb.cpp:212
-#, fuzzy
 msgctxt "Audex::Ctdb|"
 msgid "untrusted CTDB recovery URL"
-msgstr "URL de recuperació CTDB no fiable"
+msgstr "URL no fiable de recuperació CTDB"
 
 #: online/ctdb.cpp:220
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "incomplete recovery data (%1 of %2 bytes)"
 msgstr "dades de recuperació incompletes (%1 de %2 bytes)"
 
 #: online/ctdb.cpp:261
-#, fuzzy
 msgctxt "Audex::Ctdb|"
 msgid "CUETools database (CTDB) verification"
 msgstr "verificació de la base de dades CUETools (CTDB)"
@@ -2096,28 +2092,24 @@ msgid "Disc not found in the CUETools database."
 msgstr "El disc no s'ha trobat a la base de dades CUETools."
 
 #: online/ctdb.cpp:375
-#, fuzzy
 msgctxt "Audex::Ctdb|"
 msgid "different audio length or format"
 msgstr "longitud o format d'àudio diferent"
 
 #: online/ctdb.cpp:377
-#, fuzzy
 msgctxt "Audex::Ctdb|"
 msgid "not compared, not all tracks were ripped"
 msgstr "no s'ha comparat, no s'han extret totes les pistes"
 
 #: online/ctdb.cpp:387
-#, fuzzy
 msgctxt "Audex::Ctdb|"
 msgid "no match"
 msgstr "sense coincidència"
 
 #: online/ctdb.cpp:389
-#, fuzzy
 msgctxt "Audex::Ctdb|"
 msgid "accurately ripped"
-msgstr "estripat amb precisió"
+msgstr "extret amb precisió"
 
 #: online/ctdb.cpp:391
 #, qt-format
@@ -2132,24 +2124,24 @@ msgid "Track %1"
 msgstr "Pista %1"
 
 #: online/ctdb.cpp:432
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "%1: accurately ripped (confidence %2 of %3)"
 msgstr "%1: s'ha extret amb precisió (confiança %2 de %3)"
 
 #: online/ctdb.cpp:435
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "%1: NOT accurately ripped"
 msgstr "%1: NO s'ha extret amb precisió"
 
 #: online/ctdb.cpp:438
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "%1: cannot be verified (no track checksums in the database)"
 msgstr ""
-"%1: no es pot verificar (no hi ha sumes de verificació de seguiment a la "
-"base de dades)"
+"%1: no es pot verificar (no hi ha sumes de verificació de pista a la base de "
+"dades)"
 
 #: online/ctdb.cpp:443
 msgctxt "Audex::Ctdb|"
@@ -2158,29 +2150,27 @@ msgstr ""
 "Les altres premsades només es reconeixen quan AccurateRip coneix el disc."
 
 #: online/ctdb.cpp:448
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "Warning: %n track(s) do not match the CUETools database."
 msgid_plural "Warning: %n track(s) do not match the CUETools database."
-msgstr[0] "Avís: %n pistes no coincideixen amb la base de dades CUETools."
+msgstr[0] "Avís: %n pista no coincideix amb la base de dades CUETools."
 msgstr[1] "Avís: %n pistes no coincideixen amb la base de dades CUETools."
 
 #: online/ctdb.cpp:450
-#, fuzzy
 msgctxt "Audex::Ctdb|"
 msgid "All tracks accurately ripped."
 msgstr "Totes les pistes s'han extret amb precisió."
 
 #: online/ctdb.cpp:452
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "%n track(s) accurately ripped, %1 cannot be verified."
 msgid_plural "%n track(s) accurately ripped, %1 cannot be verified."
-msgstr[0] "%n track(s) extret(s) amb precisió, %1 no es pot verificar."
-msgstr[1] "%n track(s) extret(s) amb precisió, %1 no es pot verificar."
+msgstr[0] "%n pista extreta amb precisió, %1 no es pot verificar."
+msgstr[1] "%n pistes extretes amb precisió, %1 no es pot verificar."
 
 #: online/gnudbprovider.cpp:153
-#, fuzzy
 msgctxt "Audex::GnudbProvider|"
 msgid "gnudb needs an email address; see the settings"
 msgstr ""
@@ -2197,22 +2187,22 @@ msgid "No network access manager"
 msgstr "Cap gestor d'accés a la xarxa"
 
 #: plugins/aiff/aiffencoder.cpp:128
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "AiffEncoder|"
 msgid "%1 is not an AIFF file."
 msgstr "%1 no és un fitxer AIFF."
 
 #: plugins/aiff/aiffencoder.cpp:133 plugins/aiff/aiffencoder.cpp:144
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "AiffEncoder|"
 msgid "%1 contains no audio data."
 msgstr "%1 no conté dades d'àudio."
 
 #: plugins/aiff/aiffencoder.cpp:141
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "AiffEncoder|"
 msgid "%1 is not 16 bit stereo PCM at 44.1 kHz."
-msgstr "%1 no és PCM estèreo de 16 bits a 44.1 kHz."
+msgstr "%1 no és PCM estèreo de 16 bits a 44,1 kHz."
 
 #: plugins/flac/flacencoder.cpp:33
 msgctxt "FlacEncoder|"
@@ -2220,83 +2210,74 @@ msgid "Compression level"
 msgstr "Nivell de compressió"
 
 #: plugins/flac/flacencoder.cpp:38
-#, fuzzy
 msgctxt "FlacEncoder|"
 msgid ""
 "0 = fastest, 8 = smallest files. The audio data is identical for all levels."
 msgstr ""
-"0 , més ràpid, 8 , fitxers més petits. Les dades d'àudio són idèntiques per "
+"0 = més ràpid, 8 = fitxers més petits. Les dades d'àudio són idèntiques per "
 "a tots els nivells."
 
 #: plugins/flac/flacencoder.cpp:42
-#, fuzzy
 msgctxt "FlacEncoder|"
 msgid "Verify while encoding"
 msgstr "Verifica en codificar"
 
 #: plugins/flac/flacencoder.cpp:45
-#, fuzzy
 msgctxt "FlacEncoder|"
 msgid "Decode the output in parallel and compare it with the input."
 msgstr "Descodifica la sortida en paral·lel i la compara amb l'entrada."
 
 #: plugins/flac/flacencoder.cpp:68
-#, fuzzy
 msgctxt "FlacEncoder|"
 msgid "Cannot create the FLAC encoder."
 msgstr "No es pot crear el codificador FLAC."
 
 #: plugins/flac/flacencoder.cpp:86
-#, fuzzy
 msgctxt "FlacEncoder|"
 msgid "Cannot configure the FLAC encoder."
 msgstr "No es pot configurar el codificador FLAC."
 
 #: plugins/flac/flacencoder.cpp:93
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "FlacEncoder|"
 msgid "Cannot start the FLAC encoder: %1"
 msgstr "No s'ha pogut iniciar el codificador FLAC: %1"
 
 #: plugins/flac/flacencoder.cpp:112
-#, fuzzy
 msgctxt "FlacEncoder|"
 msgid "The FLAC encoder is not open."
 msgstr "El codificador FLAC no està obert."
 
 #: plugins/flac/flacencoder.cpp:142
-#, fuzzy
 msgctxt "FlacEncoder|"
 msgid "FLAC verification failed: the encoded audio differs from the input."
 msgstr ""
 "Ha fallat la verificació del FLAC: l'àudio codificat difereix de l'entrada."
 
 #: plugins/flac/flacencoder.cpp:143
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "FlacEncoder|"
 msgid "FLAC encoder error: %1"
 msgstr "Error del codificador FLAC: %1"
 
 #: plugins/flac/flacencoder.cpp:177
-#, fuzzy
 msgctxt "FlacEncoder|"
 msgid "Cannot create the FLAC decoder."
 msgstr "No es pot crear el descodificador FLAC."
 
 #: plugins/flac/flacencoder.cpp:182
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "FlacEncoder|"
 msgid "Cannot open %1 for reading."
 msgstr "No s'ha pogut obrir %1 per a lectura."
 
 #: plugins/flac/flacencoder.cpp:186
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "FlacEncoder|"
 msgid "%1 is not 16 bit stereo audio at 44.1 kHz."
-msgstr "%1 no és àudio estèreo de 16 bits a 44.1 kHz."
+msgstr "%1 no és àudio estèreo de 16 bits a 44,1 kHz."
 
 #: plugins/flac/flacencoder.cpp:202
-#, fuzzy
 msgctxt "FlacEncoder|"
 msgid "FLAC decoding failed: the MD5 checksum does not match."
 msgstr ""
@@ -2310,13 +2291,12 @@ msgid "FLAC decoder error: %1"
 msgstr "Error del descodificador FLAC: %1"
 
 #: plugins/flac/flacencoder.cpp:230
-#, fuzzy
 msgctxt "FlacEncoder|"
 msgid "Unexpected FLAC frame format."
 msgstr "Format de marc FLAC inesperat."
 
 #: plugins/flac/flacencoder.cpp:256
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "FlacEncoder|"
 msgid "FLAC decoding error: %1"
 msgstr "Error de descodificació FLAC: %1"
@@ -2342,55 +2322,47 @@ msgid "Constant bitrate"
 msgstr "Taxa de bits constant"
 
 #: plugins/mp3/lameencoder.cpp:39
-#, fuzzy
 msgctxt "LameEncoder|"
 msgid "VBR quality (V0 = best)"
-msgstr "Qualitat VBR (V0 ) millor)"
+msgstr "Qualitat VBR (V0 = millor)"
 
 #: plugins/mp3/lameencoder.cpp:44
-#, fuzzy
 msgctxt "LameEncoder|"
 msgid "V0 ≈ 245 kbit/s, V2 ≈ 190 kbit/s, V5 ≈ 130 kbit/s"
-msgstr "V0 , 245 kbit/s, V2 , 190 kbit/s, V5 , 130 kbit/s"
+msgstr "V0 ≈ 245 kbit/s, V2 ≈ 190 kbit/s, V5 ≈ 130 kbit/s"
 
 #: plugins/mp3/lameencoder.cpp:48
-#, fuzzy
 msgctxt "LameEncoder|"
 msgid "ABR/CBR bitrate (kbit/s)"
 msgstr "Taxa de bits ABR/CBR (kbit/s)"
 
 #: plugins/mp3/lameencoder.cpp:53
-#, fuzzy
 msgctxt "LameEncoder|"
 msgid "Constant bitrate uses the nearest MP3 bitrate."
 msgstr "La taxa de bits constant utilitza la taxa de bits MP3 més propera."
 
 #: plugins/mp3/lameencoder.cpp:84
-#, fuzzy
 msgctxt "LameEncoder|"
 msgid "Cannot create the LAME encoder."
 msgstr "No es pot crear el codificador LAME."
 
 #: plugins/mp3/lameencoder.cpp:111
-#, fuzzy
 msgctxt "LameEncoder|"
 msgid "Invalid LAME encoder settings."
 msgstr "La configuració del codificador LAME no és vàlida."
 
 #: plugins/mp3/lameencoder.cpp:126 plugins/mp3/lameencoder.cpp:137
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "LameEncoder|"
 msgid "LAME encoder error %1."
 msgstr "Error del codificador LAME %1."
 
 #: plugins/mp3/lameencoder.cpp:133
-#, fuzzy
 msgctxt "LameEncoder|"
 msgid "The LAME encoder is not open."
 msgstr "El codificador LAME no està obert."
 
 #: plugins/mp3/lameencoder.cpp:156
-#, fuzzy
 msgctxt "LameEncoder|"
 msgid "Cannot write the MP3 file."
 msgstr "No es pot escriure el fitxer MP3."
@@ -2401,11 +2373,10 @@ msgid "Bitrate (kbit/s)"
 msgstr "Taxa de bits (kbit/s)"
 
 #: plugins/opus/opusencoder.cpp:36
-#, fuzzy
 msgctxt "OpusEncoder|"
 msgid "Variable bitrate target. 128–192 kbit/s is transparent for most music."
 msgstr ""
-"Objectiu de taxa de bits variable. 128–192 kbit/s és transparent per a la "
+"Objectiu de la taxa de bits variable. 128–192 kbit/s és transparent per a la "
 "majoria de la música."
 
 #: plugins/opus/opusencoder.cpp:40
@@ -2414,44 +2385,41 @@ msgid "Complexity"
 msgstr "Complexitat"
 
 #: plugins/opus/opusencoder.cpp:67
-#, fuzzy
 msgctxt "OpusEncoder|"
 msgid "Cannot create the Opus comment block."
 msgstr "No es pot crear el bloc de comentaris Opus."
 
 #: plugins/opus/opusencoder.cpp:73
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "OpusEncoder|"
 msgid "Cannot create the Opus file: %1"
 msgstr "No s'ha pogut crear el fitxer Opus: %1"
 
 #: plugins/opus/opusencoder.cpp:79
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "OpusEncoder|"
 msgid "Invalid Opus encoder settings: %1"
-msgstr "Configuració del codificador Opus no vàlida: %1"
+msgstr "Configuració no vàlida del codificador Opus: %1"
 
 #: plugins/opus/opusencoder.cpp:88 plugins/opus/opusencoder.cpp:99
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "OpusEncoder|"
 msgid "Opus encoder error: %1"
 msgstr "Error del codificador Opus: %1"
 
 #: plugins/opus/opusencoder.cpp:95
-#, fuzzy
 msgctxt "OpusEncoder|"
 msgid "The Opus encoder is not open."
 msgstr "El codificador Opus no està obert."
 
 #: utils/discsource.cpp:59
-#, fuzzy
 msgctxt "Audex::DiscSource|"
 msgid ""
 "The drive stopped answering. Switch it off and on again (a USB drive: unplug "
 "it and plug it in again)."
 msgstr ""
-"La unitat va deixar de respondre. Apagueu-lo i engegueu-lo de nou (una "
-"unitat USB: desconnecteu-lo i connecteu-lo de nou)."
+"La unitat ha deixat de respondre. Apagueu-la i engegueu-la de nou (una "
+"unitat USB: desconnecteu-la i connecteu-la de nou)."
 
 #: utils/discsource.cpp:189
 msgctxt "Audex::DiscSource|"
@@ -2459,206 +2427,192 @@ msgid "Simulated drive"
 msgstr "Unitat simulada"
 
 #: utils/discsource.cpp:232
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::DiscSource|"
 msgid "%1 is opened read-only; the read speed cannot be changed."
 msgstr "%1 s'obre només de lectura; la velocitat de lectura no es pot canviar."
 
 #: utils/imagerepair.cpp:56
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "%1 files cannot be read back."
-msgstr "%1 fitxers no es poden llegir enrere."
+msgstr "%1 fitxers no es poden tornar a llegir."
 
 #: utils/imagerepair.cpp:66 utils/imagerepair.cpp:589
-#, fuzzy
 msgctxt "Audex::ImageRepair|"
 msgid "canceled"
 msgstr "cancel·lat"
 
 #: utils/imagerepair.cpp:186
-#, fuzzy
 msgctxt "Audex::ImageRepair|"
 msgid "CUETools database (CTDB) repair"
 msgstr "Reparació de la base de dades CUETools (CTDB)"
 
 #: utils/imagerepair.cpp:198
-#, fuzzy
 msgctxt "Audex::ImageRepair|"
 msgid "Not possible for this image."
 msgstr "No és possible per a aquesta imatge."
 
 #: utils/imagerepair.cpp:204
-#, fuzzy
 msgctxt "Audex::ImageRepair|"
 msgid "Not possible: the disc is too short or too long."
 msgstr "No és possible: el disc és massa curt o massa llarg."
 
 #: utils/imagerepair.cpp:216
-#, fuzzy
 msgctxt "Audex::ImageRepair|"
 msgid "The database has no recovery data for this disc."
 msgstr "La base de dades no té dades de recuperació per a aquest disc."
 
 #: utils/imagerepair.cpp:221
-#, fuzzy
 msgctxt "Audex::ImageRepair|"
 msgid "Reading the image for the repair..."
-msgstr "Llegint la imatge per a la reparació..."
+msgstr "S'està llegint la imatge per a la reparació..."
 
 #: utils/imagerepair.cpp:233
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "Reading %1 failed: %2"
 msgstr "Ha fallat en llegir %1: %2"
 
 #: utils/imagerepair.cpp:235
-#, fuzzy
 msgctxt "Audex::ImageRepair|"
 msgid "the image is too short"
 msgstr "la imatge és massa curta"
 
 #: utils/imagerepair.cpp:248
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "[%1] (confidence %2)"
 msgstr "[%1] (confiança %2)"
 
 #: utils/imagerepair.cpp:251
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "%1: too different"
-msgstr "%1: és massa diferent"
+msgstr "%1: massa diferent"
 
 #: utils/imagerepair.cpp:255
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "The image matches %1, nothing to repair."
 msgstr "La imatge coincideix amb %1, no hi ha res a reparar."
 
 #: utils/imagerepair.cpp:259
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "%1: no recovery data"
 msgstr "%1: sense dades de recuperació"
 
 #: utils/imagerepair.cpp:262
-#, fuzzy
 msgctxt "Audex::ImageRepair|"
 msgid "Downloading the recovery data of the CUETools database..."
 msgstr ""
 "S'estan baixant les dades de recuperació de la base de dades CUETools..."
 
 #: utils/imagerepair.cpp:266
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "%1: download failed (%2)"
 msgstr "%1: ha fallat la baixada (%2)"
 
 #: utils/imagerepair.cpp:273
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "%1: recovery data does not fit the entry"
 msgstr "%1: les dades de recuperació no s'ajusten a l'entrada"
 
 #: utils/imagerepair.cpp:278
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "%1: too much damage"
 msgstr "%1: hi ha massa danys"
 
 #: utils/imagerepair.cpp:289
-#, fuzzy
 msgctxt "Audex::ImageRepair|"
 msgid "The image could not be repaired."
 msgstr "No s'ha pogut reparar la imatge."
 
 #: utils/imagerepair.cpp:293
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "Entry [%1] (confidence %2)"
 msgstr "Entrada [%1] (confiança %2)"
 
 #: utils/imagerepair.cpp:295
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "Entry [%1] (confidence %2), other pressing with offset %3"
 msgstr "Entrada [%1] (confiança %2), altra premsada amb el decalatge %3"
 
 #: utils/imagerepair.cpp:299
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "Corrections: %1 values at %2"
 msgstr "Correccions: %1 valors a %2"
 
 #: utils/imagerepair.cpp:302
-#, fuzzy
 msgctxt "Audex::ImageRepair|"
 msgid "Writing the repaired image..."
 msgstr "S'està escrivint la imatge reparada..."
 
 #: utils/imagerepair.cpp:337
-#, fuzzy
 msgctxt "Audex::ImageRepair|"
 msgid "the repaired audio does not match the entry"
 msgstr "l'àudio reparat no coincideix amb l'entrada"
 
 #: utils/imagerepair.cpp:342
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "Writing the repaired image failed: %1"
 msgstr "Ha fallat en escriure la imatge reparada: %1"
 
 #: utils/imagerepair.cpp:348
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "Tagging the repaired image failed: %1"
 msgstr "Ha fallat l'etiquetatge de la imatge reparada: %1"
 
 #: utils/imagerepair.cpp:357
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "Backing up %1 failed; the repaired image is %2"
 msgstr "Ha fallat la còpia de seguretat de %1; la imatge reparada és %2"
 
 #: utils/imagerepair.cpp:365
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "Replacing %1 failed; the repaired image is %2"
 msgstr "Ha fallat la substitució de %1; la imatge reparada és %2"
 
 #: utils/imagerepair.cpp:373
-#, fuzzy
 msgctxt "Audex::ImageRepair|"
 msgid "Repaired: the image matches the database entry now."
-msgstr "Reparat: la imatge coincideix ara amb l'entrada de la base de dades."
+msgstr "Reparada: ara la imatge coincideix amb l'entrada de la base de dades."
 
 #: utils/imagerepair.cpp:375
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "The unrepaired image was kept as %1"
 msgstr "La imatge no reparada s'ha mantingut com a %1"
 
 #: utils/imagerepair.cpp:434
-#, fuzzy
 msgctxt "Audex::ImageRepair|"
 msgid "the audio read again reaches beyond the end of the image"
 msgstr "la lectura d'àudio torna a arribar més enllà del final de la imatge"
 
 #: utils/imagerepair.cpp:448
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "replacing %1 failed; the complete image is %2"
 msgstr "ha fallat la substitució de %1; la imatge completa és %2"
 
 #: utils/imagerepair.cpp:492
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "%1 cannot be read back."
-msgstr "%1 no es pot llegir enrere."
+msgstr "%1 no es pot tornar a llegir."
 
 #: utils/imagerepair.cpp:590
-#, fuzzy
 msgctxt "Audex::ImageRepair|"
 msgid "the files are shorter than the disc"
 msgstr "els fitxers són més curts que el disc"
@@ -2670,19 +2624,18 @@ msgid "The output format \"%1\" is not available."
 msgstr "El format de sortida «%1» no està disponible."
 
 #: utils/ripjob.cpp:131
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Track %1 is not an audio track and is skipped."
 msgstr "La pista %1 no és una pista d'àudio i s'ha omès."
 
 #: utils/ripjob.cpp:147
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid "No output file for track %1."
 msgstr "No hi ha cap fitxer de sortida per a la pista %1."
 
 #: utils/ripjob.cpp:171
-#, fuzzy
 msgctxt "Audex::RipJob|"
 msgid "No audio tracks selected."
 msgstr "No s'ha seleccionat cap pista d'àudio."
@@ -2710,7 +2663,7 @@ msgid "Cover: %1"
 msgstr "Caràtula: %1"
 
 #: utils/ripjob.cpp:188
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Opening %1..."
 msgstr "S'està obrint %1..."
@@ -2722,7 +2675,7 @@ msgid "Cannot open the drive: %1"
 msgstr "No s'ha pogut obrir la unitat: %1"
 
 #: utils/ripjob.cpp:197
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
 "This drive does not read accurately: the drive test measured reads up to %n "
@@ -2735,28 +2688,27 @@ msgid_plural ""
 "for this: secure mode reports almost every sector as suspicious, fast mode "
 "delivers shifted audio."
 msgstr[0] ""
-"Aquesta unitat no es llegeix amb precisió: la prova de la unitat mesurada "
-"llegeix fins a %n mostra(es) desactivada després d'una cerca (no hi ha cap "
-"\"flux exacte\"). Audex no pot compensar això: informes en mode segur "
-"gairebé tots els sectors com sospitós, mode ràpid ofereix àudio desplaçat."
+"Aquesta unitat no llegeix amb precisió: la prova de la unitat mesurada "
+"llegeix fins a %n mostra després d'una cerca (no hi ha cap «flux acurat»). "
+"L'Audex no ho pot compensar: el mode segur informa gairebé tots els sectors "
+"com sospitosos, el mode ràpid té l'àudio desplaçat."
 msgstr[1] ""
-"Aquesta unitat no es llegeix amb precisió: la prova de la unitat mesurada "
-"llegeix fins a %n mostra(es) desactivada després d'una cerca (no hi ha cap "
-"\"flux exacte\"). Audex no pot compensar això: informes en mode segur "
-"gairebé tots els sectors com sospitós, mode ràpid ofereix àudio desplaçat."
+"Aquesta unitat no llegeix amb precisió: la prova de la unitat mesurada "
+"llegeix fins a %n mostres després d'una cerca (no hi ha cap «flux acurat»). "
+"L'Audex no ho pot compensar: el mode segur informa gairebé tots els sectors "
+"com sospitosos, el mode ràpid té l'àudio desplaçat."
 
 #: utils/ripjob.cpp:201
-#, fuzzy
 msgctxt "Audex::RipJob|"
 msgid ""
 "The drive reports that it does not read accurately (no \"accurate stream\"; "
 "not tested). If so, secure mode reports almost every sector as suspicious "
 "and fast mode delivers shifted audio. The drive test measures it."
 msgstr ""
-"La unitat informa que no es llegeix amb precisió (sense \"flux exacte\"; no "
+"La unitat informa que no es llegeix amb precisió (sense «flux acurat»; no "
 "s'ha provat). Si és així, el mode segur informa de gairebé tots els sectors "
-"com a mode sospitós i ràpid ofereix àudio desplaçat. La prova de unitat ho "
-"mesura."
+"com a mode sospitós i ràpid ofereix àudio desplaçat. La prova de la unitat "
+"ho mesura."
 
 #: utils/ripjob.cpp:207
 msgctxt "Audex::RipJob|"
@@ -2787,29 +2739,25 @@ msgstr ""
 "del subcanal Q."
 
 #: utils/ripjob.cpp:289
-#, fuzzy
 msgctxt "Audex::RipJob|"
 msgid "Measuring the drive cache..."
 msgstr "S'està mesurant la memòria cau de la unitat..."
 
 #: utils/ripjob.cpp:297
-#, fuzzy
 msgctxt "Audex::RipJob|"
 msgid "The drive did not answer while its cache was measured."
-msgstr "La unitat no va respondre mentre es mesurava la seva memòria cau."
+msgstr "La unitat no ha respost mentre es mesurava la seva memòria cau."
 
 #: utils/ripjob.cpp:302
-#, fuzzy
 msgctxt "Audex::RipJob|"
 msgid ""
 "The drive cache could not be defeated reliably; re-reads may be served from "
 "the cache."
 msgstr ""
-"La memòria cau de la unitat no s'ha pogut derrotar de manera fiable; les "
+"La memòria cau de la unitat no s'ha pogut superar de manera fiable; les "
 "relectures es poden servir des de la memòria cau."
 
 #: utils/ripjob.cpp:310
-#, fuzzy
 msgctxt "Audex::RipJob|"
 msgid "Looking up the disc in the AccurateRip database..."
 msgstr "S'està cercant el disc a la base de dades AccurateRip..."
@@ -2827,7 +2775,7 @@ msgstr "El disc no s'ha trobat a la base de dades AccurateRip."
 
 #. %1 is a number of samples, possibly negative
 #: utils/ripjob.cpp:330
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
 "The AccurateRip database knows another pressing of this disc (offset %1 "
@@ -2837,25 +2785,23 @@ msgid_plural ""
 "sample(s)); it is checked as well."
 msgstr[0] ""
 "La base de dades AccurateRip coneix una altra premsada d'aquest disc "
-"(desplaça %1 mostra/es); també està comprovada."
+"(decalatge de %1 mostra); també està comprovada."
 msgstr[1] ""
 "La base de dades AccurateRip coneix una altra premsada d'aquest disc "
-"(desplaça %1 mostra/es); també està comprovada."
+"(decalatge de %1 mostres); també està comprovada."
 
 #: utils/ripjob.cpp:339
-#, fuzzy
 msgctxt "Audex::RipJob|"
 msgid "Looking up the disc in the CUETools database..."
 msgstr "S'està cercant el disc a la base de dades CUETools..."
 
 #: utils/ripjob.cpp:342
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CUETools database lookup failed: %1"
-msgstr "Ha fallat la cerca de la base de dades CUETools: %1"
+msgstr "Ha fallat la cerca a la base de dades CUETools: %1"
 
 #: utils/ripjob.cpp:354
-#, fuzzy
 msgctxt "Audex::RipJob|"
 msgid ""
 "Tracks cannot be replaced in this image afterwards; every track is read "
@@ -2865,31 +2811,29 @@ msgstr ""
 "llegeix de forma segura immediatament."
 
 #: utils/ripjob.cpp:383
-#, fuzzy
 msgctxt "Audex::RipJob|"
 msgid ""
 "Tracks that AccurateRip or the CUETools database confirm after one read are "
 "kept; the others are read again securely."
 msgstr ""
-"Tracks que AccurateRip o la base de dades CUETools confirmen després de "
-"mantenir una lectura; els altres es tornen a llegir de manera segura."
+"Les pistes que AccurateRip o la base de dades CUETools confirmen després "
+"d'una lectura es mantenen; les altres es tornen a llegir de manera segura."
 
 #: utils/ripjob.cpp:387
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Extracting %n track(s) to %1"
 msgid_plural "Extracting %n track(s) to %1"
 msgstr[0] "S'està extraient %n pista a %1"
-msgstr[1] "S'està extraient %n pista a %1"
+msgstr[1] "S'estan extraient %n pistes a %1"
 
 #: utils/ripjob.cpp:417
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Track %1 is HDCD encoded (%2)."
 msgstr "La pista %1 està codificada amb HDCD (%2)."
 
 #: utils/ripjob.cpp:428
-#, fuzzy
 msgctxt "Audex::RipJob|"
 msgid ""
 "CD+G graphics are not read: the drive test found no raw sub-channel on this "
@@ -2899,16 +2843,14 @@ msgstr ""
 "subcanal en brut en aquesta unitat."
 
 #: utils/ripjob.cpp:434 utils/ripjob.cpp:477
-#, fuzzy
 msgctxt "Audex::RipJob|"
 msgid "The disc carries no CD+G graphics; no .cdg files are written."
 msgstr "El disc no té gràfics de CD+G; no s'escriuen fitxers .cdg."
 
 #: utils/ripjob.cpp:437
-#, fuzzy
 msgctxt "Audex::RipJob|"
 msgid "Reading the CD+G graphics (the sub-channel, twice)..."
-msgstr "Llegint els gràfics de CD+G (el subcanal, dues vegades)..."
+msgstr "S'està llegint els gràfics de CD+G (el subcanal, dues vegades)..."
 
 #: utils/ripjob.cpp:467
 #, qt-format
@@ -2917,7 +2859,7 @@ msgid "CD+G: %1"
 msgstr "CD+G: %1"
 
 #: utils/ripjob.cpp:471
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
 "CD+G: %n graphics pack(s), the sub-channel is %1 sector(s) off and de-"
@@ -2926,14 +2868,14 @@ msgid_plural ""
 "CD+G: %n graphics pack(s), the sub-channel is %1 sector(s) off and de-"
 "interleaved by the drive."
 msgstr[0] ""
-"CD+G: %n paquet(s) de gràfics, el subcanal és %1 sector(s) desactivat i "
-"desentrellaçat per la unitat."
+"CD+G: %n paquet de gràfics, el subcanal és a %1 sector i desentrellaçat per "
+"la unitat."
 msgstr[1] ""
-"CD+G: %n paquet(s) de gràfics, el subcanal és %1 sector(s) desactivat i "
-"desentrellaçat per la unitat."
+"CD+G: %n paquets de gràfics, el subcanal és a %1 sectors i desentrellaçat "
+"per la unitat."
 
 #: utils/ripjob.cpp:472
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
 "CD+G: %n graphics pack(s), the sub-channel is %1 sector(s) off and not de-"
@@ -2942,19 +2884,19 @@ msgid_plural ""
 "CD+G: %n graphics pack(s), the sub-channel is %1 sector(s) off and not de-"
 "interleaved by the drive."
 msgstr[0] ""
-"CD+G: %n paquet(s) de gràfics, el subcanal és %1 sector(s) desactivat i no "
-"desentrellaçat per la unitat."
+"CD+G: %n paquet de gràfics, el subcanal és a %1 sector i desentrellaçat per "
+"la unitat."
 msgstr[1] ""
-"CD+G: %n paquet(s) de gràfics, el subcanal és %1 sector(s) desactivat i no "
-"desentrellaçat per la unitat."
+"CD+G: %n paquets de gràfics, el subcanal és a %1 sectors i no desentrellaçat "
+"per la unitat."
 
 #: utils/ripjob.cpp:475
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G: %n sector(s) read again, %1 without agreement."
 msgid_plural "CD+G: %n sector(s) read again, %1 without agreement."
-msgstr[0] "CD+G: %n sector(s) torna a llegir, %1 sense acord."
-msgstr[1] "CD+G: %n sector(s) torna a llegir, %1 sense acord."
+msgstr[0] "CD+G: %n sector es torna a llegir, %1 sense acord."
+msgstr[1] "CD+G: %n sectors es tornen a llegir, %1 sense acord."
 
 #: utils/ripjob.cpp:482
 msgctxt "Audex::RipJob|"
@@ -2962,54 +2904,51 @@ msgid "The drive was disconnected, the rip was aborted."
 msgstr "La unitat està desconnectada, s'ha interromput l'extracció."
 
 #: utils/ripjob.cpp:487
-#, fuzzy
 msgctxt "Audex::RipJob|"
 msgid ""
 "The drive was disconnected after the audio was read; the CD+G graphics were "
 "not read completely."
 msgstr ""
-"La unitat es va desconnectar després de llegir l'àudio; els gràfics de CD+G "
-"no es van llegir completament."
+"La unitat s'ha desconnectat després de llegir l'àudio; els gràfics de CD+G "
+"no s'han llegit completament."
 
 #: utils/ripjob.cpp:493
-#, fuzzy
 msgctxt "Audex::RipJob|"
 msgid ""
 "The drive stopped answering, the rip was aborted. Switch the drive off and "
 "on again (a USB drive: unplug it) before using it."
 msgstr ""
-"La unitat va deixar de respondre, es va avortar l'extracció. Desconnecta i "
-"torna a activar la unitat (una unitat USB: desconnecta-la) abans d'utilitzar-"
-"la."
+"La unitat ha deixat de respondre, s'ha interromput l'extracció. Desconnecteu "
+"i torneu a activar la unitat (una unitat USB: desconnecteu-la) abans "
+"d'utilitzar-la."
 
 #: utils/ripjob.cpp:507
-#, fuzzy
 msgctxt "Audex::RipJob|"
 msgid "Writing the tracks read again into the image..."
 msgstr "S'estan escrivint les pistes llegides de nou a la imatge..."
 
 #: utils/ripjob.cpp:525
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Tracks %1 were replaced in the image by their secure extraction."
 msgstr ""
 "Les pistes %1 s'han reemplaçat a la imatge per la seva extracció segura."
 
 #: utils/ripjob.cpp:530
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
 "The tracks read again could not be written into the image (%1). It still "
 "contains their first read."
 msgstr ""
-"No s'han pogut escriure les pistes a la imatge (%1). Encara conté la seva "
-"primera lectura."
+"Les pistes que s'han tornat a llegir no s'han pogut escriure a la imatge "
+"(%1). Encara contenen la seva primera lectura."
 
 #: utils/ripjob.cpp:554
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the HDCD tag into %1: %2"
-msgstr "No s'ha pogut escriure l'etiqueta HDCD a %1: %2"
+msgstr "No s'ha pogut escriure l'etiqueta HDCD en %1: %2"
 
 #: utils/ripjob.cpp:581
 #, qt-format
@@ -3018,46 +2957,44 @@ msgid "Cannot write %1: %2"
 msgstr "No s'ha pogut escriure %1: %2"
 
 #: utils/ripjob.cpp:587
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G graphics saved to %1."
 msgstr "Els gràfics de CD+G s'han desat a %1."
 
 #: utils/ripjob.cpp:588
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G graphics saved as %n .cdg file(s) next to the tracks."
 msgid_plural "CD+G graphics saved as %n .cdg file(s) next to the tracks."
 msgstr[0] ""
 "Els gràfics de CD+G s'han desat com a %n fitxer .cdg al costat de les pistes."
 msgstr[1] ""
-"Els gràfics de CD+G s'han desat com a %n fitxer .cdg al costat de les pistes."
+"Els gràfics de CD+G s'han desat com a %n fitxers .cdg al costat de les "
+"pistes."
 
 #: utils/ripjob.cpp:614
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid "AccurateRip verification not performed: %1"
-msgstr "No s'ha realitzat la verificació AccurateRip: %1"
+msgstr "No s'ha efectuat la verificació AccurateRip: %1"
 
 #: utils/ripjob.cpp:640
-#, fuzzy
 msgctxt "Audex::RipJob|"
 msgid "Repairing the image with the CUETools database..."
 msgstr "Reparació de la imatge amb la base de dades CUETools..."
 
 #: utils/ripjob.cpp:661
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
 "The image was repaired with the CUETools database (%n value(s) corrected)."
 msgid_plural ""
 "The image was repaired with the CUETools database (%n value(s) corrected)."
 msgstr[0] ""
-"La imatge es va reparar amb la base de dades CUETools (%n valor(s) "
-"corregit(s)."
+"La imatge s'ha reparat amb la base de dades CUETools (%n valor corregit)."
 msgstr[1] ""
-"La imatge es va reparar amb la base de dades CUETools (%n valor(s) "
-"corregit(s)."
+"La imatge s'ha reparat amb la base de dades CUETools (%n valors corregits)."
 
 #: utils/ripjob.cpp:664
 msgctxt "Audex::RipJob|"
@@ -3077,28 +3014,26 @@ msgid "The image could not be repaired: %1"
 msgstr "No s'ha pogut reparar la imatge: %1"
 
 #: utils/ripjob.cpp:765
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the rip log %1: %2"
 msgstr "No s'ha pogut escriure el registre d'extracció %1: %2"
 
 #: utils/ripverify.cpp:166
-#, fuzzy
 msgctxt "Audex::Verify|"
 msgid ""
 "This is not a rip log of Audex: it has no table of contents of the disc."
 msgstr ""
-"Això no és un registre d'extracció d'Audex: no té cap taula de continguts "
+"Això no és un registre d'extracció de l'Audex: no té cap taula de contingut "
 "del disc."
 
 #: utils/ripverify.cpp:170
-#, fuzzy
 msgctxt "Audex::Verify|"
 msgid "The rip log lists no tracks."
-msgstr "El registre d'extracció no llista pistes."
+msgstr "El registre d'extracció no llista cap pista."
 
 #: utils/ripverify.cpp:175
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::Verify|"
 msgid "The rip log is incomplete: track %1 has no file or no range."
 msgstr ""
@@ -3118,38 +3053,34 @@ msgid "The file %1 was not found."
 msgstr "No s'ha trobat el fitxer %1."
 
 #: utils/ripverify.cpp:247
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::Verify|"
 msgid ""
 "%1 files cannot be read back; only lossless files (FLAC, WAVE, AIFF) can be "
 "checked."
 msgstr ""
-"%1 fitxers no es poden llegir enrere; només es poden comprovar els fitxers "
+"%1 fitxers no es poden tornar a llegir; només es poden comprovar els fitxers "
 "sense pèrdua (FLAC, WAVE, AIFF)."
 
 #: utils/ripverify.cpp:291
-#, fuzzy
 msgctxt "Audex::Verify|"
 msgid "Looking up the disc in the AccurateRip database..."
 msgstr "S'està cercant el disc a la base de dades AccurateRip..."
 
 #: utils/ripverify.cpp:313
-#, fuzzy
 msgctxt "Audex::Verify|"
 msgid "Looking up the disc in the CUETools database..."
 msgstr "S'està cercant el disc a la base de dades CUETools..."
 
 #: utils/ripverify.cpp:325
-#, fuzzy
 msgctxt "Audex::Verify|"
 msgid "canceled"
 msgstr "cancel·lat"
 
 #: utils/ripverify.cpp:345
-#, fuzzy
 msgctxt "Audex::Verify|"
 msgid "Not checked with the databases: the file next to it is missing."
-msgstr "No s'ha comprovat amb les bases de dades: falta el fitxer al costat."
+msgstr "No s'ha comprovat amb les bases de dades: falta el fitxer del costat."
 
 #: utils/ripverify.cpp:351
 #, qt-format
@@ -3158,12 +3089,12 @@ msgid "Reading %1..."
 msgstr "S'està llegint %1..."
 
 #: utils/ripverify.cpp:352
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::Verify|"
 msgid "Reading %n file(s)..."
 msgid_plural "Reading %n file(s)..."
-msgstr[0] "S'està llegint %n fitxer(s)..."
-msgstr[1] "S'està llegint %n fitxer(s)..."
+msgstr[0] "S'està llegint %n fitxer..."
+msgstr[1] "S'estan llegint %n fitxers..."
 
 #: utils/ripverify.cpp:358
 #, qt-format
@@ -3172,19 +3103,18 @@ msgid "The file could not be read: %1"
 msgstr "No s'ha pogut llegir el fitxer: %1"
 
 #: utils/ripverify.cpp:381
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::Verify|"
 msgid "Verification of the rip log %1"
 msgstr "Verificació del registre d'extracció %1"
 
 #: utils/ripverify.cpp:382
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::Verify|"
 msgid "Checked on %1, the log was written by %2"
-msgstr "Comprovat a %1, el registre ha estat escrit per %2"
+msgstr "Comprovat a %1, el registre l'ha escrit %2"
 
 #: utils/ripverify.cpp:385
-#, fuzzy
 msgctxt "Audex::Verify|"
 msgid "Hidden track one audio"
 msgstr "Pista oculta un àudio"
@@ -3202,22 +3132,22 @@ msgid "File %1"
 msgstr "Fitxer %1"
 
 #: utils/ripverify.cpp:390
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::Verify|"
 msgid "Copy CRC %1, CHANGED (the log says %2)"
-msgstr "Copia el CRC %1, canviat (el registre diu %2)"
+msgstr "Copia el CRC %1, canviat (el registre indica %2)"
 
 #: utils/ripverify.cpp:391
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::Verify|"
 msgid "Copy CRC %1, unchanged"
 msgstr "Copia el CRC %1, sense canvis"
 
 #: utils/ripverify.cpp:393
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::Verify|"
 msgid "Copy CRC %1 (none in the log)"
-msgstr "Copia el CRC %1 (cap al registre)"
+msgstr "Copia el CRC %1 (res al registre)"
 
 #: utils/ripverify.cpp:400
 msgctxt "Audex::Verify|"
@@ -3231,31 +3161,28 @@ msgid "Lookup failed: %1"
 msgstr "Ha fallat la cerca: %1"
 
 #: utils/ripverify.cpp:405
-#, fuzzy
 msgctxt "Audex::Verify|"
 msgid "CUETools database (CTDB) verification"
-msgstr "verificació de la base de dades CUETools (CTDB)"
+msgstr "Verificació de la base de dades CUETools (CTDB)"
 
 #: utils/ripverify.cpp:433
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "Audex::Verify|"
 msgid "The databases could not be asked: %1"
-msgstr "No s'ha pogut preguntar a les bases de dades: %1"
+msgstr "No s'ha pogut demanar a les bases de dades: %1"
 
 #: utils/ripverify.cpp:438
-#, fuzzy
 msgctxt "Audex::Verify|"
 msgid "Not every track could be checked."
 msgstr "No s'han pogut comprovar totes les pistes."
 
 #: utils/ripverify.cpp:442
-#, fuzzy
 msgctxt "Audex::Verify|"
 msgid ""
 "Result: every file is unchanged, and every track is confirmed by a database."
 msgstr ""
-"Resultat: cada fitxer no canvia i cada pista és confirmada per una base de "
-"dades."
+"Resultat: cada fitxer està sense canvis i cada pista és confirmada per una "
+"base de dades."
 
 #: utils/ripverify.cpp:442
 msgctxt "Audex::Verify|"

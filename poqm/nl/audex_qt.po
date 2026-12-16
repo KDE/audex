@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-14 15:55+0100\n"
-"Last-Translator: Freek de Kruijf <f.de.kruijf@gmail.com>\n"
+"PO-Revision-Date: 2026-12-15 23:48+0100\n"
+"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
@@ -13,35 +13,35 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 26.08.3\n"
 
-#. %1 is a read offset with its sign, e.g. +6 or -1164
-#: cli/common.cpp:68
+#. %1 is a read offset with its sign, e.g. +6 or -1164; %n is its absolute value. The result is put in for %1 in other strings, e.g. "%1, measured with %n disc(s)"
+#: cli/common.cpp:69
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 sample(s)"
 msgid_plural "%1 sample(s)"
-msgstr[0] "%1 sample"
-msgstr[1] "%1 samples"
-
-#: cli/common.cpp:110
-msgctxt "Audex::Cli|"
-msgid "No optical drive found; name one with --device."
-msgstr "Geen optisch station gevonden; benoem er een met --device."
+msgstr[0] "%1 sample(s)"
+msgstr[1] "%1 sample(s)"
 
 #: cli/common.cpp:111
+msgctxt "Audex::Cli|"
+msgid "No optical drive found; name one with --device."
+msgstr "Geen optisch station gevonden; benoem er een met --device"
+
+#: cli/common.cpp:112
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Several drives found (%1); choose one with --device."
-msgstr "Meerdere stations gevonden (%1); kies er een met --device."
+msgstr "Meerdere schijven gevonden (%1); kies er een met --device."
 
-#: cli/common.cpp:118
+#: cli/common.cpp:119
 msgctxt "Audex::Cli|"
 msgid "The drive, e.g. /dev/sr0 (default: the only one)."
 msgstr "Het station, bijv. /dev/sr0 (standaard: het enige aanwezige station)."
 
-#: cli/common.cpp:118
+#: cli/common.cpp:119
 msgctxt "Audex::Cli|value of --device"
 msgid "node"
-msgstr "knoop"
+msgstr "knooppunt"
 
 #: cli/disc.cpp:35
 msgctxt "Audex::Cli|"
@@ -51,16 +51,16 @@ msgstr "onbekend stationsmodel"
 #: cli/disc.cpp:38
 msgctxt "Audex::Cli|"
 msgid "none (measure it with \"audex-cli offset\")"
-msgstr "Geen (meet het met \"audex-cli offset\")"
+msgstr "geen (bepaal dit met \"audex-cli offset\")"
 
-#. %1 is the read offset with its unit, e.g. "+6 samples"
+#. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %n counts the discs
 #: cli/disc.cpp:40
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1, measured with %n disc(s)"
 msgid_plural "%1, measured with %n disc(s)"
-msgstr[0] "%1, gemeten met %n schijf"
-msgstr[1] "%1, gemeten met %n schijven"
+msgstr[0] "%1, gemeten met %n schijf/schijven"
+msgstr[1] "%1, gemeten met %n schijf/schijven"
 
 #: cli/disc.cpp:45
 msgctxt "Audex::Cli|HDCD flag"
@@ -78,13 +78,13 @@ msgid ""
 "Shows the drive and the disc in it: tracks, lengths, data tracks, hidden "
 "track, CD-Text, HDCD and CD+G graphics."
 msgstr ""
-"Toont het station en de schijf die zich daarin bevindt: tracks, tijdsduur, "
+"Toont het station en de daarin aanwezige schijf: tracks, tijdsduur, "
 "datatracks, verborgen track, CD-Text, HDCD en CD+G-graphics."
 
 #: cli/disc.cpp:55 cli/disc.cpp:133 cli/main.cpp:121 cli/rip.cpp:129
 msgctxt "Audex::Cli|"
 msgid "The command."
-msgstr "De opdracht."
+msgstr "Het commando."
 
 #: cli/disc.cpp:57
 msgctxt "Audex::Cli|"
@@ -220,48 +220,46 @@ msgid ""
 "the AccurateRip database, and saves it for the drive model in %1. Confirm it "
 "with one or two other discs."
 msgstr ""
-"Meet de lees-offset van het station met de daarin geplaatste schijf – die in "
-"de AccurateRip-database moet voorkomen – en sla deze op voor het "
+"Meet de lees-offset van het station terwijl de schijf erin zit – deze schijf "
+"moet in de AccurateRip-database voorkomen – en slaat de waarde op voor het "
 "stationsmodel in %1. Bevestig dit met een of twee andere schijven."
 
 #: cli/disc.cpp:145 cli/rip.cpp:179
 msgctxt "Audex::Cli|"
 msgid "The disc has no audio tracks."
-msgstr "De schijf bevat geen audiotracks."
+msgstr ""
 
 #: cli/disc.cpp:149
 msgctxt "Audex::Cli|"
 msgid "Looking up the disc in the AccurateRip database..."
-msgstr "De schijf opzoeken in de AccurateRip-database..."
+msgstr ""
 
 #: cli/disc.cpp:157
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "AccurateRip lookup failed: %1"
-msgstr "AccurateRip-opzoeking mislukt: %1"
+msgstr ""
 
 #: cli/disc.cpp:160
 msgctxt "Audex::Cli|"
 msgid "This disc is not in the AccurateRip database. Try a more common one."
 msgstr ""
-"Deze schijf staat niet in de AccurateRip-database. Probeer een gangbaarder "
-"exemplaar."
 
 #: cli/disc.cpp:164
 msgctxt "Audex::Cli|"
 msgid "Measuring the read offset..."
-msgstr "Lees-offset meten..."
+msgstr ""
 
 #: cli/disc.cpp:175
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "The read offset could not be measured with this disc. %1"
-msgstr "De lees-offset kon bij deze schijf niet worden gemeten. %1"
+msgstr ""
 
 #: cli/disc.cpp:191 cli/disc.cpp:193 cli/disc.cpp:200
 msgctxt "Audex::Cli|"
 msgid "Drive list"
-msgstr "Lijst met stations"
+msgstr ""
 
 #: cli/disc.cpp:191
 msgctxt "Audex::Cli|"
@@ -277,21 +275,21 @@ msgstr "niet bereikbaar (%1)"
 #: cli/disc.cpp:193
 msgctxt "Audex::Cli|"
 msgid "this model is not listed at AccurateRip"
-msgstr "dit model staat niet vermeld bij AccurateRip"
+msgstr ""
 
-#. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
+#. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model
 #: cli/disc.cpp:197
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\" (agrees)"
-msgstr "%1 voor \"%2\" (komt overeen)"
+msgstr ""
 
-#. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
+#. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model
 #: cli/disc.cpp:199
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\" (differs)"
-msgstr "%1 voor \"%2\" (verschilt)"
+msgstr ""
 
 #. %1 is the read offset with its unit, e.g. "+6 samples"
 #: cli/disc.cpp:203
@@ -299,8 +297,6 @@ msgstr "%1 voor \"%2\" (verschilt)"
 msgctxt "Audex::Cli|"
 msgid "AccurateRip lists %1 for this model. Measure again with another disc."
 msgstr ""
-"AccurateRip vermeldt %1 voor dit model. Voer de meting opnieuw uit met een "
-"andere schijf."
 
 #: cli/disc.cpp:207
 msgctxt "Audex::Cli|"
@@ -308,8 +304,6 @@ msgid ""
 "The drive did not tell its model; the offset is not saved. Pass it to "
 "\"audex-cli rip\" with --offset."
 msgstr ""
-"Het station gaf het model niet door; de offset is niet opgeslagen. Geef deze "
-"door aan \"audex-cli rip\" met --offset."
 
 #: cli/disc.cpp:221
 #, qt-format
@@ -322,52 +316,42 @@ msgctxt "Audex::Cli|"
 msgid "Saved"
 msgstr "Opgeslagen"
 
-#. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
-#: cli/disc.cpp:226
+#. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model; %n counts the discs
+#: cli/disc.cpp:227
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\", measured with %n disc(s)"
 msgid_plural "%1 for \"%2\", measured with %n disc(s)"
-msgstr[0] "%1 voor \"%2\", gemeten met %n schij(f/ven)"
-msgstr[1] "%1 voor \"%2\", gemeten met %n schij(f/ven)"
+msgstr[0] ""
+msgstr[1] ""
 
-#: cli/disc.cpp:227
+#: cli/disc.cpp:228
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "in %1"
 msgstr "in %1"
 
-#. %1 is the read offset saved before, with its unit, e.g. "+6 samples"
-#: cli/disc.cpp:230
+#. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit, saved before; %n counts the discs
+#: cli/disc.cpp:231
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid ""
-"Before, %1 were saved (measured with %n disc(s)). A disc whose database "
-"entries come from another pressing gives a different result; measure again "
-"with another disc."
+"Before, the saved offset was %1 (measured with %n disc(s)). A disc whose "
+"database entries come from another pressing gives a different result; "
+"measure again with another disc."
 msgid_plural ""
-"Before, %1 were saved (measured with %n disc(s)). A disc whose database "
-"entries come from another pressing gives a different result; measure again "
-"with another disc."
+"Before, the saved offset was %1 (measured with %n disc(s)). A disc whose "
+"database entries come from another pressing gives a different result; "
+"measure again with another disc."
 msgstr[0] ""
-"Voorheen werd %1 opgeslagen (gemeten aan de hand van %n schij(f/ven). Een "
-"schijf waarvan de databasevermeldingen afkomstig zijn van een andere persing "
-"levert een ander resultaat op; voer de meting opnieuw uit met een andere "
-"schijf."
 msgstr[1] ""
-"Voorheen werden %1 opgeslagen (gemeten aan de hand van %n schij(f/ven). Een "
-"schijf waarvan de databasevermeldingen afkomstig zijn van een andere persing "
-"levert een ander resultaat op; voer de meting opnieuw uit met een andere "
-"schijf."
 
-#: cli/disc.cpp:237
+#: cli/disc.cpp:238
 msgctxt "Audex::Cli|"
 msgid "Measured with one disc so far. Confirm it with one or two other discs."
 msgstr ""
-"Tot nu toe gemeten met één schijf. Bevestig dit met nog een of twee andere "
-"schijven."
 
-#: cli/disc.cpp:242
+#: cli/disc.cpp:243
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Note: %1"
@@ -376,7 +360,7 @@ msgstr "Opmerking: %1"
 #: cli/main.cpp:43
 msgctxt "Audex::Cli|"
 msgid "Usage: audex-cli <command> [options]"
-msgstr "Gebruik: audex-cli <commando> [opties]"
+msgstr ""
 
 #: cli/main.cpp:45
 msgctxt "Audex::Cli|"
@@ -386,20 +370,18 @@ msgstr "Commando's:"
 #: cli/main.cpp:46
 msgctxt "Audex::Cli|"
 msgid "Show information about the drive and the inserted disc"
-msgstr "Informatie over het station en de geplaatste schijf weergeven"
+msgstr ""
 
 #: cli/main.cpp:47
 msgctxt "Audex::Cli|"
 msgid "Measure the read offset of the drive with AccurateRip and save it"
-msgstr "Meet de lees-offset van het station met AccurateRip en sla deze op"
+msgstr ""
 
 #: cli/main.cpp:48
 msgctxt "Audex::Cli|"
 msgid ""
 "Rip the disc as WAV files with cue sheet and log, verified with AccurateRip"
 msgstr ""
-"Rip de schijf naar WAV-bestanden, inclusief cue-sheet en logbestand, en "
-"verifieer het resultaat met AccurateRip."
 
 #: cli/main.cpp:49
 msgctxt "Audex::Cli|"
@@ -407,16 +389,12 @@ msgid ""
 "Check finished rips against their rip log, AccurateRip and the CUETools "
 "database"
 msgstr ""
-"Controleer voltooide rips aan de hand van hun rip-log, AccurateRip en de "
-"CUETools-database."
 
 #: cli/main.cpp:51
 msgctxt "Audex::Cli|"
 msgid ""
 "Use 'audex-cli <command> --help' to show options for a specific command."
 msgstr ""
-"Gebruik 'audex-cli <commando> --help' om de opties voor een specifiek "
-"commando weer te geven."
 
 #: cli/main.cpp:118
 msgctxt "Audex::Cli|"
@@ -424,38 +402,31 @@ msgid ""
 "Checks finished rips: the files are read back and compared with the copy "
 "CRCs of the rip log. AccurateRip and the CUETools database are checked again."
 msgstr ""
-"Controleert voltooide rips: de bestanden worden opnieuw ingelezen en "
-"vergeleken met de kopie in het rip-logbestand. Daarnaast worden de CRC-"
-"waarden gecontroleerd aan de hand van de AccurateRip- en CUETools-databases."
 
 #: cli/main.cpp:122
 msgctxt "Audex::Cli|"
 msgid "Rip log(s) of Audex."
-msgstr "Rip-log(s) van Audex."
+msgstr ""
 
 #: cli/main.cpp:123
 msgctxt "Audex::Cli|"
 msgid "Only compare the files with the log without querying online databases."
 msgstr ""
-"Vergelijk de bestanden uitsluitend met het logbestand, zonder online "
-"databases te raadplegen."
 
 #: cli/main.cpp:124
 msgctxt "Audex::Cli|"
 msgid "Look for the files in <folder> (one log only)."
-msgstr "Zoek de bestanden in <map> (slechts één logbestand)."
+msgstr ""
 
 #: cli/main.cpp:125
 msgctxt "Audex::Cli|"
 msgid "Minimum database confidence required for a track (default: 2)."
 msgstr ""
-"Minimaal vereist databasebetrouwbaarheidsniveau voor een nummer (standaard: "
-"2)."
 
 #: cli/main.cpp:126
 msgctxt "Audex::Cli|"
 msgid "Print the results as JSON."
-msgstr "Druk de resultaten als JSON af."
+msgstr ""
 
 #: cli/main.cpp:127
 msgctxt "Audex::Cli|"
@@ -767,7 +738,7 @@ msgstr ""
 #: cli/rip.cpp:381
 msgctxt "Audex::Cli|"
 msgid "Reading"
-msgstr "Er wordt gelezen"
+msgstr "Lezen"
 
 #: cli/rip.cpp:382
 #, qt-format
@@ -1278,7 +1249,7 @@ msgstr ""
 #: core/drivefeatures.cpp:619
 msgctxt "Audex::DriveFeatures|"
 msgid "Read command size"
-msgstr ""
+msgstr "Opdrachtgrootte lezen"
 
 #: core/drivefeatures.cpp:620
 msgctxt "Audex::DriveFeatures|"
@@ -1288,12 +1259,12 @@ msgstr "Audio-cache"
 #: core/drivefeatures.cpp:621
 msgctxt "Audex::DriveFeatures|"
 msgid "Accurate stream"
-msgstr ""
+msgstr "Accurate stream"
 
 #: core/drivefeatures.cpp:622
 msgctxt "Audex::DriveFeatures|"
 msgid "Q sub-channel"
-msgstr ""
+msgstr "Q sub-kanaal"
 
 #: core/drivefeatures.cpp:624
 msgctxt "Audex::DriveFeatures|"
@@ -1308,12 +1279,12 @@ msgstr ""
 #: core/drivefeatures.cpp:628
 msgctxt "Audex::DriveFeatures|"
 msgid "Overread"
-msgstr ""
+msgstr "Te vaak gelezen"
 
 #: core/drivefeatures.cpp:629
 msgctxt "Audex::DriveFeatures|"
 msgid "C2 error pointers"
-msgstr ""
+msgstr "C2 foutaanwijzers"
 
 #: core/drivefeatures.cpp:654
 msgctxt "Audex::DriveFeatures|"
@@ -1550,7 +1521,7 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "Cannot start \"%1\": %2"
-msgstr "Kan \"%1' niet starten: %2"
+msgstr "Kan \"%1\" niet starten: %2"
 
 #: encoding/registry.cpp:261
 msgctxt "Audex::Encoding|"
@@ -1723,7 +1694,7 @@ msgstr[1] ""
 #: models/cdinfomodel.cpp:181
 msgctxt "Audex::CDInfoModel|"
 msgid "Composer"
-msgstr "Opsteller"
+msgstr "Componist"
 
 #: models/cdinfomodel.cpp:182
 msgctxt "Audex::CDInfoModel|"
@@ -1738,7 +1709,7 @@ msgstr "ISRC"
 #: models/cdinfomodel.cpp:184
 msgctxt "Audex::CDInfoModel|"
 msgid "Comment"
-msgstr "Toelichting"
+msgstr "Commentaar"
 
 #: models/cdinfomodel.cpp:188
 #, qt-format
@@ -2211,17 +2182,17 @@ msgstr "Constante bitrate"
 #: plugins/mp3/lameencoder.cpp:39
 msgctxt "LameEncoder|"
 msgid "VBR quality (V0 = best)"
-msgstr "VBR-kwaliteit (V0 = best)"
+msgstr ""
 
 #: plugins/mp3/lameencoder.cpp:44
 msgctxt "LameEncoder|"
 msgid "V0 ≈ 245 kbit/s, V2 ≈ 190 kbit/s, V5 ≈ 130 kbit/s"
-msgstr "V0 ≈ 245 kbit/s, V2 ≈ 190 kbit/s, V5 ≈ 130 kbit/s"
+msgstr ""
 
 #: plugins/mp3/lameencoder.cpp:48
 msgctxt "LameEncoder|"
 msgid "ABR/CBR bitrate (kbit/s)"
-msgstr "ABR/CBR bitsnelheid (kbit/s)"
+msgstr ""
 
 #: plugins/mp3/lameencoder.cpp:53
 msgctxt "LameEncoder|"
@@ -2911,7 +2882,7 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Reading %1..."
-msgstr "%1 wordt gelezen..."
+msgstr "%1 lezen..."
 
 #: utils/ripverify.cpp:352
 #, qt-format
@@ -2954,7 +2925,7 @@ msgstr "Track %1"
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "File %1"
-msgstr "Bestand %1"
+msgstr ""
 
 #: utils/ripverify.cpp:390
 #, qt-format
@@ -3027,7 +2998,3 @@ msgstr ""
 msgctxt "Audex::Verify|"
 msgid "Result: %1"
 msgstr "Resultaat: %1"
-
-#~ msgctxt "Audex::CDInfoModel|"
-#~ msgid "%1 MiB"
-#~ msgstr "%1 MiB"

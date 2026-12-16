@@ -15,31 +15,31 @@ msgstr ""
 "X-Crowdin-File: /kf6-trunk/messages/audex/audex_qt.pot\n"
 "X-Crowdin-File-ID: 60797\n"
 
-#. %1 is a read offset with its sign, e.g. +6 or -1164
-#: cli/common.cpp:68
+#. %1 is a read offset with its sign, e.g. +6 or -1164; %n is its absolute value. The result is put in for %1 in other strings, e.g. "%1, measured with %n disc(s)"
+#: cli/common.cpp:69
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 sample(s)"
 msgid_plural "%1 sample(s)"
 msgstr[0] ""
 
-#: cli/common.cpp:110
+#: cli/common.cpp:111
 msgctxt "Audex::Cli|"
 msgid "No optical drive found; name one with --device."
 msgstr ""
 
-#: cli/common.cpp:111
+#: cli/common.cpp:112
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Several drives found (%1); choose one with --device."
 msgstr ""
 
-#: cli/common.cpp:118
+#: cli/common.cpp:119
 msgctxt "Audex::Cli|"
 msgid "The drive, e.g. /dev/sr0 (default: the only one)."
 msgstr ""
 
-#: cli/common.cpp:118
+#: cli/common.cpp:119
 msgctxt "Audex::Cli|value of --device"
 msgid "node"
 msgstr ""
@@ -54,7 +54,7 @@ msgctxt "Audex::Cli|"
 msgid "none (measure it with \"audex-cli offset\")"
 msgstr ""
 
-#. %1 is the read offset with its unit, e.g. "+6 samples"
+#. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %n counts the discs
 #: cli/disc.cpp:40
 #, qt-format
 msgctxt "Audex::Cli|"
@@ -269,14 +269,14 @@ msgctxt "Audex::Cli|"
 msgid "this model is not listed at AccurateRip"
 msgstr ""
 
-#. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
+#. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model
 #: cli/disc.cpp:197
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\" (agrees)"
 msgstr ""
 
-#. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
+#. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model
 #: cli/disc.cpp:199
 #, qt-format
 msgctxt "Audex::Cli|"
@@ -308,40 +308,40 @@ msgctxt "Audex::Cli|"
 msgid "Saved"
 msgstr ""
 
-#. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
-#: cli/disc.cpp:226
+#. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model; %n counts the discs
+#: cli/disc.cpp:227
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\", measured with %n disc(s)"
 msgid_plural "%1 for \"%2\", measured with %n disc(s)"
 msgstr[0] ""
 
-#: cli/disc.cpp:227
+#: cli/disc.cpp:228
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "in %1"
 msgstr ""
 
-#. %1 is the read offset saved before, with its unit, e.g. "+6 samples"
-#: cli/disc.cpp:230
+#. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit, saved before; %n counts the discs
+#: cli/disc.cpp:231
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid ""
-"Before, %1 were saved (measured with %n disc(s)). A disc whose database "
-"entries come from another pressing gives a different result; measure again "
-"with another disc."
+"Before, the saved offset was %1 (measured with %n disc(s)). A disc whose "
+"database entries come from another pressing gives a different result; "
+"measure again with another disc."
 msgid_plural ""
-"Before, %1 were saved (measured with %n disc(s)). A disc whose database "
-"entries come from another pressing gives a different result; measure again "
-"with another disc."
+"Before, the saved offset was %1 (measured with %n disc(s)). A disc whose "
+"database entries come from another pressing gives a different result; "
+"measure again with another disc."
 msgstr[0] ""
 
-#: cli/disc.cpp:237
+#: cli/disc.cpp:238
 msgctxt "Audex::Cli|"
 msgid "Measured with one disc so far. Confirm it with one or two other discs."
 msgstr ""
 
-#: cli/disc.cpp:242
+#: cli/disc.cpp:243
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Note: %1"
