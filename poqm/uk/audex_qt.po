@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-15 20:34+0200\n"
+"PO-Revision-Date: 2026-12-16 12:44+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -360,9 +360,25 @@ msgid_plural ""
 "database entries come from another pressing gives a different result; "
 "measure again with another disc."
 msgstr[0] ""
+"Раніше збережене зміщення зсув становило %1 (виміряно за допомогою %n "
+"диска). Якщо записи у базі даних для певного диска походять з іншого диска, "
+"результат буде іншим; виконайте вимірювання ще раз, використовуючи інший "
+"диск."
 msgstr[1] ""
+"Раніше збережене зміщення зсув становило %1 (виміряно за допомогою %n "
+"дисків). Якщо записи у базі даних для певного диска походять з іншого диска, "
+"результат буде іншим; виконайте вимірювання ще раз, використовуючи інший "
+"диск."
 msgstr[2] ""
+"Раніше збережене зміщення зсув становило %1 (виміряно за допомогою %n "
+"дисків). Якщо записи у базі даних для певного диска походять з іншого диска, "
+"результат буде іншим; виконайте вимірювання ще раз, використовуючи інший "
+"диск."
 msgstr[3] ""
+"Раніше збережене зміщення зсув становило %1 (виміряно за допомогою %n "
+"диска). Якщо записи у базі даних для певного диска походять з іншого диска, "
+"результат буде іншим; виконайте вимірювання ще раз, використовуючи інший "
+"диск."
 
 #: cli/disc.cpp:238
 msgctxt "Audex::Cli|"
@@ -412,6 +428,8 @@ msgid ""
 "Check finished rips against their rip log, AccurateRip and the CUETools "
 "database"
 msgstr ""
+"Звірити готові результати видобування з відповідними записами у журналах "
+"копіювання, а також із базами даних AccurateRip та CUETools."
 
 #: cli/main.cpp:51
 msgctxt "Audex::Cli|"
@@ -427,6 +445,10 @@ msgid ""
 "Checks finished rips: the files are read back and compared with the copy "
 "CRCs of the rip log. AccurateRip and the CUETools database are checked again."
 msgstr ""
+"Перевірка завершених результатів видобування: файли зчитуються повторно та "
+"порівнюються за контрольними сумами (CRC), що містяться в журналі "
+"копіювання. Також буде виконано повторну перевірку за допомогою AccurateRip "
+"і бази даних CUETools."
 
 #: cli/main.cpp:122
 msgctxt "Audex::Cli|"
@@ -524,6 +546,10 @@ msgid ""
 "and verifies them with AccurateRip. Pregaps, indexes, ISRCs and the catalog "
 "number are read from the Q sub-channel."
 msgstr ""
+"Виконує видобування даних з диска у вигляді файлів WAVE (по одному на кожну "
+"доріжку), створюючи таблицю CUE та журнал процесу копіювання, а також "
+"перевіряє їх за допомогою AccurateRip. Передпаузи, індекси, коди ISRC та "
+"номер за каталогом зчитуються з підканалу Q."
 
 #: cli/rip.cpp:132
 msgctxt "Audex::Cli|"
@@ -554,6 +580,8 @@ msgid ""
 "Read offset of the drive in samples (default: the one \"audex-cli offset\" "
 "saved for the drive model)."
 msgstr ""
+"Зсув читання пристрою у фрагментах (типове значення: значення, збережене "
+"командою «audex-cli offset» для цієї моделі пристрою)."
 
 #: cli/rip.cpp:140
 msgctxt "Audex::Cli|value of --offset"
@@ -593,12 +621,16 @@ msgid ""
 "Put each pregap at the start of its own track's file (default: at the end of "
 "the previous one)."
 msgstr ""
+"Розміщувати кожен передпроміжок на початка файлу відповідної доріжки "
+"(типовий варіант: наприкінці попереднього файла)."
 
 #: cli/rip.cpp:148
 msgctxt "Audex::Cli|"
 msgid ""
 "Save CD+G graphics as .cdg files next to the tracks, if the disc has them."
 msgstr ""
+"Зберегти графіку CD+G як файли .cdg поруч із доріжками, якщо вона була на "
+"диску."
 
 #: cli/rip.cpp:149
 msgctxt "Audex::Cli|"
@@ -1250,7 +1282,7 @@ msgstr "неможливо: пристрій відмовився читати �
 #: core/drivefeatures.cpp:508
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered: the drive does not answer reads of the Q sub-channel"
-msgstr ""
+msgstr "не доставлено: пристрій не відповів на читання підканалу Q"
 
 #: core/drivefeatures.cpp:509
 msgctxt "Audex::DriveFeatures|"
@@ -1276,7 +1308,7 @@ msgstr ""
 #: core/drivefeatures.cpp:530
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered: pregaps, indexes and ISRCs can be read"
-msgstr ""
+msgstr "доставлено: може бути прочитано передпаузи, індекси і ISRC"
 
 #: core/drivefeatures.cpp:530
 msgctxt "Audex::DriveFeatures|"
