@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-16 12:44+0200\n"
+"PO-Revision-Date: 2026-12-18 15:29+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -665,6 +665,9 @@ msgid ""
 "The read offset of this drive is not known. Measure it with \"audex-cli "
 "offset\" (saved for the drive model) or pass it with --offset."
 msgstr ""
+"Зміщення читання) для цього пристрою невідоме. Визначте його за допомогою "
+"«audex-cli offset» (значення буде збережено для цієї моделі пристрою) або "
+"вкажіть його за допомогою параметра --offset."
 
 #: cli/rip.cpp:198
 msgctxt "Audex::Cli|"
@@ -708,20 +711,20 @@ msgstr "УВАГА: %1"
 msgctxt "Audex::Cli|"
 msgid "Ripping %n track(s) from %1 to %2 (secure)..."
 msgid_plural "Ripping %n track(s) from %1 to %2 (secure)..."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Видобування %n доріжки від %1 до %2 (безпечно)..."
+msgstr[1] "Видобування %n доріжок від %1 до %2 (безпечно)..."
+msgstr[2] "Видобування %n доріжок від %1 до %2 (безпечно)..."
+msgstr[3] "Видобування %n доріжки від %1 до %2 (безпечно)..."
 
 #: cli/rip.cpp:284
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Ripping %n track(s) from %1 to %2 (fast)..."
 msgid_plural "Ripping %n track(s) from %1 to %2 (fast)..."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Видобування %n доріжки від %1 до %2 (швидко)..."
+msgstr[1] "Видобування %n доріжок від %1 до %2 (швидко)..."
+msgstr[2] "Видобування %n доріжок від %1 до %2 (швидко)..."
+msgstr[3] "Видобування %n доріжки від %1 до %2 (швидко)..."
 
 #: cli/rip.cpp:303
 #, qt-format
@@ -788,7 +791,7 @@ msgstr "Таблиця CUE"
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 (no pregaps: the drive gave no Q sub-channel)"
-msgstr ""
+msgstr "%1 (немає передпауз: пристроєм не надано підканалу Q)"
 
 #: cli/rip.cpp:378
 msgctxt "Audex::Cli|"
@@ -800,10 +803,10 @@ msgstr "на диску немає графіки, не буде файлів .c
 msgctxt "Audex::Cli|"
 msgid "%n .cdg file(s) next to the tracks"
 msgid_plural "%n .cdg file(s) next to the tracks"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%n файл .cdg поряд із доріжками"
+msgstr[1] "%n файли .cdg поряд із доріжками"
+msgstr[2] "%n файлів .cdg поряд із доріжками"
+msgstr[3] "%n файл .cdg поряд із доріжками"
 
 #: cli/rip.cpp:380
 msgctxt "Audex::Cli|"
@@ -968,6 +971,7 @@ msgstr[3] ""
 msgctxt "Audex::CdText|"
 msgid "MS-JIS (Shift_JIS) text cannot be decoded: no codec available"
 msgstr ""
+"Текст MS-JIS (Shift_JIS) не вдалося декодувати: немає доступних кодеків"
 
 #: core/cdtext.cpp:57
 #, qt-format
