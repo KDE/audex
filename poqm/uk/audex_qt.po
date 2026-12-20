@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-18 15:29+0200\n"
+"PO-Revision-Date: 2026-12-19 21:39+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -879,19 +879,27 @@ msgid_plural ""
 "all %n track(s) accurately ripped; the hidden track is not in the database "
 "(it never is)"
 msgstr[0] ""
+"усю %n доріжку було точно видобуто; прихованої доріжки немає у базі даних (і "
+"ніколи не було)"
 msgstr[1] ""
+"усі %n доріжки було точно видобуто; прихованої доріжки немає у базі даних (і "
+"ніколи не було)"
 msgstr[2] ""
+"усі %n доріжок було точно видобуто; прихованої доріжки немає у базі даних (і "
+"ніколи не було)"
 msgstr[3] ""
+"усю %n доріжку було точно видобуто; прихованої доріжки немає у базі даних (і "
+"ніколи не було)"
 
 #: cli/rip.cpp:401
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 of %n track(s) confirmed, the others are not in the database"
 msgid_plural "%1 of %n track(s) confirmed, the others are not in the database"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%1 з %n доріжки підтверджено, інших немає у базі даних"
+msgstr[1] "%1 з %n доріжок підтверджено, інших немає у базі даних"
+msgstr[2] "%1 з %n доріжок підтверджено, інших немає у базі даних"
+msgstr[3] "%1 з %n доріжки підтверджено, інших немає у базі даних"
 
 #: cli/rip.cpp:410
 #, qt-format
@@ -1092,10 +1100,10 @@ msgstr "LBA %1: обидва читання надали однакові фра
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: the second read is shifted by %2 sample(s)"
 msgid_plural "LBA %1: the second read is shifted by %2 sample(s)"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "LBA %1: друге читання було зсунуто на %2 фрагментів"
+msgstr[1] "LBA %1: друге читання було зсунуто на %2 фрагментів"
+msgstr[2] "LBA %1: друге читання було зсунуто на %2 фрагментів"
+msgstr[3] "LBA %1: друге читання було зсунуто на %2 фрагментів"
 
 #: core/drivefeatures.cpp:323
 #, qt-format
@@ -1107,9 +1115,21 @@ msgid_plural ""
 "no: reads are up to %n sample(s) off after a seek; Audex cannot compensate "
 "for this, rips with this drive are not reliable"
 msgstr[0] ""
+"ні: після переходу до певної позиції зчитування відхиляються на %n фрагмент; "
+"Audex не може це компенсувати, тому видобування даних за допомогою цього "
+"пристрою є ненадійним"
 msgstr[1] ""
+"ні: після переходу до певної позиції зчитування відхиляються на %n "
+"фрагменти; Audex не може це компенсувати, тому видобування даних за "
+"допомогою цього пристрою є ненадійним"
 msgstr[2] ""
+"ні: після переходу до певної позиції зчитування відхиляються на %n "
+"фрагментів; Audex не може це компенсувати, тому видобування даних за "
+"допомогою цього пристрою є ненадійним"
 msgstr[3] ""
+"ні: після переходу до певної позиції зчитування відхиляються на %n фрагмент; "
+"Audex не може це компенсувати, тому видобування даних за допомогою цього "
+"пристрою є ненадійним"
 
 #: core/drivefeatures.cpp:328
 msgctxt "Audex::DriveFeatures|"
@@ -1144,10 +1164,10 @@ msgstr "повідомлено пристроєм, але читання з вк
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: read of %n sector(s) with C2 pointers: %2"
 msgid_plural "LBA %1: read of %n sector(s) with C2 pointers: %2"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "LBA %1: прочитано %n сектор з вказівниками C2: %2"
+msgstr[1] "LBA %1: прочитано %n сектори з вказівниками C2: %2"
+msgstr[2] "LBA %1: прочитано %n секторів з вказівниками C2: %2"
+msgstr[3] "LBA %1: прочитано %n сектор з вказівниками C2: %2"
 
 #: core/drivefeatures.cpp:384 core/drivefeatures.cpp:390
 msgctxt "Audex::DriveFeatures|"
@@ -1170,20 +1190,20 @@ msgstr "не перевірено: не вдалося повторно проч
 msgctxt "Audex::DriveFeatures|"
 msgid "%n read(s) of LBA %1: %2 faulty, %3 of them flagged by C2"
 msgid_plural "%n read(s) of LBA %1: %2 faulty, %3 of them flagged by C2"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%n читання LBA %1: %2 помилок, %3 з них позначено C2"
+msgstr[1] "%n читання LBA %1: %2 помилок, %3 з них позначено C2"
+msgstr[2] "%n читання LBA %1: %2 помилок, %3 з них позначено C2"
+msgstr[3] "%n читання LBA %1: %2 помилок, %3 з них позначено C2"
 
 #: core/drivefeatures.cpp:427
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%n read(s) carried C2 pointers although the data was correct"
 msgid_plural "%n read(s) carried C2 pointers although the data was correct"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%n читання принесло вказівник C2, хоча дані були правильними"
+msgstr[1] "%n читання принесли вказівник C2, хоча дані були правильними"
+msgstr[2] "%n читань принесли вказівник C2, хоча дані були правильними"
+msgstr[3] "%n читання принесло вказівник C2, хоча дані були правильними"
 
 #: core/drivefeatures.cpp:430
 msgctxt "Audex::DriveFeatures|"
@@ -1292,6 +1312,8 @@ msgstr "не доставлено: пристрій не відповів на �
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with formatted Q sub-channel: no answer in time (timeout)"
 msgstr ""
+"READ CD із форматованим підканалом Q: немає вчасної відповіді (перевищено "
+"час очікування)"
 
 #: core/drivefeatures.cpp:511
 msgctxt "Audex::DriveFeatures|"
@@ -1301,13 +1323,13 @@ msgstr "не доставлено цим пристроєм"
 #: core/drivefeatures.cpp:512
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with formatted Q sub-channel returned no data"
-msgstr ""
+msgstr "READ CD із форматованим підканалом Q не повернуло даних"
 
 #: core/drivefeatures.cpp:527
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%1 of %2 frames valid, %3 with the requested position"
-msgstr ""
+msgstr "%1 з %2 кадрів коректні, %3 із запитаної позиції"
 
 #: core/drivefeatures.cpp:530
 msgctxt "Audex::DriveFeatures|"
@@ -1322,27 +1344,30 @@ msgstr "доставлено, але кадри є непридатними до
 #: core/drivefeatures.cpp:555
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered: the drive does not answer reads of the raw sub-channel"
-msgstr ""
+msgstr "не доставлено: пристрій не відповів на читання необробленого підканалу"
 
 #: core/drivefeatures.cpp:556
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with raw P-W sub-channel: no answer in time (timeout)"
 msgstr ""
+"READ CD із необробленим підканалом P-W: немає вчасної відповіді (перевищено "
+"час очікування)"
 
 #: core/drivefeatures.cpp:558
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered by this drive: CD+G graphics cannot be read"
-msgstr ""
+msgstr "не доставлено цим пристроєм: не вдалося прочитати графіку CD+G"
 
 #: core/drivefeatures.cpp:559
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with raw P-W sub-channel returned no data"
-msgstr ""
+msgstr "READ CD із необробленим підканалом P-W не повернуло даних"
 
 #: core/drivefeatures.cpp:577
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, but unusable: no valid Q frame in it"
 msgstr ""
+"доставлено, але непридатне до використання: у ньому немає коректного кадру Q"
 
 #: core/drivefeatures.cpp:587
 #, qt-format
@@ -1350,16 +1375,17 @@ msgctxt "Audex::DriveFeatures|"
 msgid ""
 "%1 of %2 blocks with a valid Q frame, the sub-channel is %3 sector(s) off"
 msgstr ""
+"%1 з %2 блоків з коректним кадром Q, підканал відхиляється на %3 секторів"
 
 #: core/drivefeatures.cpp:593
 msgctxt "Audex::DriveFeatures|"
 msgid "No CD+G graphics at this position of the disc."
-msgstr ""
+msgstr "Немає графіки CD+G на цій позиції диска."
 
 #: core/drivefeatures.cpp:595
 msgctxt "Audex::DriveFeatures|"
 msgid "CD+G graphics on this disc, delivered already de-interleaved."
-msgstr ""
+msgstr "Графіка CD+G на цьому диску, доставлено вже розділеним."
 
 #: core/drivefeatures.cpp:597
 msgctxt "Audex::DriveFeatures|"
@@ -1367,17 +1393,21 @@ msgid ""
 "CD+G graphics on this disc, delivered as on the disc (de-interleaved by "
 "Audex)."
 msgstr ""
+"Графіка CD+G на цьому диску, доставлено вже розділеним, як на диску "
+"(розділено Audex)."
 
 #: core/drivefeatures.cpp:599
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered: CD+G graphics can be read"
-msgstr ""
+msgstr "доставлено: можна прочитати графіку CD+G"
 
 #: core/drivefeatures.cpp:599
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, %1 sector(s) off (corrected): CD+G graphics can be read"
 msgstr ""
+"доставлено, відхилення у %1 секторів (виправлено): можна прочитати графіку CD"
+"+G"
 
 #: core/drivefeatures.cpp:619
 msgctxt "Audex::DriveFeatures|"
@@ -1423,29 +1453,32 @@ msgstr "Вказівники помилок C2"
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: the drive stopped answering after a timeout"
 msgstr ""
+"не перевірено: пристрій припинив відповідати з перевищенням часу очікування"
 
 #: core/ripengine.cpp:267
 msgctxt "Audex::RipEngine|"
 msgid "C2 error pointers requested, but not supported by the drive. Ignoring."
 msgstr ""
+"Надіслано запит щодо вказівників на помилки C2, але підтримки цього не "
+"передбачено на пристрої. Ігноруємо."
 
 #: core/ripengine.cpp:276
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Unable to set read speed to %1x."
-msgstr ""
+msgstr "Не вдалося встановити швидкість читання у %1x."
 
 #: core/ripengine.cpp:438
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Track %1 confirmed after one read."
-msgstr ""
+msgstr "Доріжку %1 підтверджено після одного читання."
 
 #: core/ripengine.cpp:444 core/ripengine.cpp:472
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Track %1 could not be discarded for a secure extraction"
-msgstr ""
+msgstr "Доріжку %1 не вдалося відкинути для безпечного видобування"
 
 #: core/ripengine.cpp:449
 #, qt-format
@@ -1473,13 +1506,15 @@ msgstr ""
 #: core/ripengine.cpp:530
 msgctxt "Audex::RipEngine|"
 msgid "The drive was disconnected while reading"
-msgstr ""
+msgstr "Пристрій від'єднався під час читання"
 
 #: core/ripengine.cpp:543
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "The drive stopped answering: %1 read commands in a row timed out"
 msgstr ""
+"Пристрій припинив відповідати: %1 команд читання поспіль перевищили час "
+"очікування"
 
 #: core/ripengine.cpp:607
 #, qt-format
