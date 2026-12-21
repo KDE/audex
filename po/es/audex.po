@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: audex\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:04+0000\n"
-"PO-Revision-Date: 2026-12-14 01:42+0100\n"
+"PO-Revision-Date: 2026-12-21 00:38+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -19,7 +19,7 @@ msgstr ""
 "X-Poedit-Language: Spanish\n"
 "X-Poedit-Country: SPAIN\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. i18n: ectx: Menu (file)
 #: audexui.rc:6
@@ -1104,7 +1104,7 @@ msgstr "×"
 #: dialogs/profiledatacoverwidgetUI.ui:73
 #, kde-format
 msgid "Store as PNG instead of JPEG"
-msgstr ""
+msgstr "Guardar como PNG en lugar de como JPEG"
 
 #. i18n: ectx: property (text), widget (QLabel, label_scheme)
 #: dialogs/profiledatacoverwidgetUI.ui:86
@@ -1420,7 +1420,7 @@ msgstr "Guardar archivo de registro"
 #: dialogs/profiledatawidgetUI.ui:396
 #, kde-format
 msgid "Run command after rip"
-msgstr ""
+msgstr "Ejecutar orden tras la extracción"
 
 #: main.cpp:27
 #, kde-format
@@ -1492,7 +1492,7 @@ msgstr ""
 #: main.cpp:39
 #, kde-format
 msgid "CUETools database"
-msgstr ""
+msgstr "Base de datos de CUETools"
 
 #: main.cpp:40
 #, kde-format
@@ -1629,7 +1629,7 @@ msgstr "Borrar"
 #: mainwindow.cpp:341
 #, kde-format
 msgid "Removes artist, titles and the cover of this disc"
-msgstr ""
+msgstr "Elimina el artista, los títulos y la carátula de este disco"
 
 #. i18n: rip: copy the audio of the CD into files
 #: mainwindow.cpp:347
@@ -1638,10 +1638,9 @@ msgid "Rip..."
 msgstr "Extraer…"
 
 #: mainwindow.cpp:354
-#, fuzzy, kde-format
-#| msgid "Rip..."
+#, kde-format
 msgid "Check Rip..."
-msgstr "Extraer…"
+msgstr "Comprobar extracción…"
 
 #: mainwindow.cpp:356
 #, kde-format
@@ -1742,17 +1741,17 @@ msgstr "La carátula está vacía"
 #: mainwindow.cpp:589 mainwindow.cpp:595 mainwindow.cpp:629
 #, kde-format
 msgid "Check Rip"
-msgstr ""
+msgstr "Comprobar extracción"
 
 #: mainwindow.cpp:589
 #, kde-format
 msgid "Rip logs (*.log);;All files (*)"
-msgstr ""
+msgstr "Registros de extracción (*.log);;Todos los archivos (*)"
 
 #: mainwindow.cpp:594
 #, kde-format
 msgid "Checking the rip..."
-msgstr ""
+msgstr "Comprobando la extracción…"
 
 #: mainwindow.cpp:594
 #, kde-format
@@ -1762,7 +1761,7 @@ msgstr "Cancelar"
 #: mainwindow.cpp:629
 #, kde-format
 msgid "The rip cannot be checked."
-msgstr ""
+msgstr "No se puede comprobar la extracción."
 
 #: mainwindow.cpp:635
 #, kde-format
@@ -1858,24 +1857,24 @@ msgstr "%1 (%2)"
 #, kde-format
 msgctxt "@item:inlistbox drive and its disc"
 msgid "%1 – audio CD"
-msgstr ""
+msgstr "%1 – CD de audio"
 
 #: mainwindow.cpp:812
 #, kde-format
 msgctxt "@item:inlistbox drive and its disc"
 msgid "%1 – no audio CD"
-msgstr ""
+msgstr "%1 – no es CD de audio"
 
 #: mainwindow.cpp:815
 #, kde-format
 msgctxt "@item:inlistbox drive and its disc"
 msgid "%1 – no disc"
-msgstr ""
+msgstr "%1 – no hay disco"
 
 #: mainwindow.cpp:821 mainwindow.cpp:927 widgets/devicewidget.cpp:418
 #, kde-format
 msgid "No optical drive found"
-msgstr ""
+msgstr "No se ha encontrado ningún dispositivo óptico"
 
 #: mainwindow.cpp:927
 #, kde-format
@@ -1885,7 +1884,7 @@ msgstr ""
 #: mainwindow.cpp:930
 #, kde-format
 msgid "No disc in %1"
-msgstr ""
+msgstr "No hay disco en %1"
 
 #: mainwindow.cpp:930
 #, kde-format
@@ -1906,7 +1905,7 @@ msgstr ""
 #: mainwindow.cpp:939
 #, kde-format
 msgid "Reading the CD…"
-msgstr ""
+msgstr "Leyendo el CD…"
 
 #: mainwindow.cpp:945
 #, kde-format
@@ -1974,12 +1973,12 @@ msgstr ""
 #: models/profilemodel.cpp:133
 #, kde-format
 msgid "%1: the whole disc as one image file"
-msgstr ""
+msgstr "%1: todo el disco como un archivo de imagen"
 
 #: models/profilemodel.cpp:134
 #, kde-format
 msgid "%1: one file per track"
-msgstr ""
+msgstr "%1: un archivo por pista"
 
 #: models/profilemodel.cpp:301
 #, kde-format
@@ -2044,16 +2043,13 @@ msgid "The image file format is unknown."
 msgstr "Formato de archivo de imagen desconocido."
 
 #: models/profilemodel.cpp:448
-#, fuzzy, kde-format
-#| msgid ""
-#| "Your given image file format is unknown. Please choose on of these "
-#| "formats: JPEG, PNG, TIFF or BMP."
+#, kde-format
 msgid ""
 "Your given image file format is unknown. Please choose one of these formats: "
 "JPEG or PNG."
 msgstr ""
 "El formato de imagen proporcionado es desconocido. Seleccione uno de los "
-"siguientes formatos: JPEG, PNG, TIFF o BMP."
+"siguientes formatos: JPEG o PNG."
 
 #: models/profilemodel.cpp:457
 #, kde-format
@@ -2089,7 +2085,7 @@ msgstr "No ha indicado ningún nombre para el archivo de registro. Defina uno."
 #: models/profilemodel.cpp:515
 #, kde-format
 msgid "Unknown output type."
-msgstr ""
+msgstr "Tipo de salida desconocido."
 
 #: models/profilemodel.cpp:522
 #, kde-format
@@ -2237,7 +2233,7 @@ msgstr "AIFF (datos en bruto sin comprimir)"
 #: utils/encoderassistant.h:88
 #, kde-format
 msgid "Custom (External Encoder)"
-msgstr ""
+msgstr "Personalizado (codificador externo)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButton_custom)
 #: utils/encoderassistant.h:89 widgets/lamewidgetUI.ui:134
@@ -2345,16 +2341,14 @@ msgid "Cover saved to %1."
 msgstr "Carátula guardada en %1."
 
 #: utils/riprequestbuilder.cpp:688
-#, fuzzy, kde-format
-#| msgid "Unable to save cover \"%1\"."
+#, kde-format
 msgid "Cannot save the cover to %1."
-msgstr "No se ha podido crear la carátula «%1»."
+msgstr "No se ha podido guardar la carátula en %1."
 
 #: utils/riprequestbuilder.cpp:722
-#, fuzzy, kde-format
-#| msgid "Playlist name must not be empty."
+#, kde-format
 msgid "Playlist saved to %1."
-msgstr "El nombre de la lista de reproducción no puede estar vacío."
+msgstr "Lista de reproducción guardada en %1."
 
 #: utils/riprequestbuilder.cpp:731
 #, kde-format
@@ -2369,18 +2363,17 @@ msgstr ""
 #: utils/riprequestbuilder.cpp:773 utils/riprequestbuilder.cpp:795
 #, kde-format
 msgid "Cannot start command: %1"
-msgstr ""
+msgstr "No se ha podido iniciar la orden: %1"
 
 #: utils/riprequestbuilder.cpp:789
 #, kde-format
 msgid "Command started: %1"
-msgstr ""
+msgstr "Orden iniciada: %1"
 
 #: utils/riprequestbuilder.cpp:803
-#, fuzzy, kde-format
-#| msgid "Command Scheme:"
+#, kde-format
 msgid "Command finished: %1"
-msgstr "Esquema de orden:"
+msgstr "Orden terminada: %1"
 
 #: utils/riprequestbuilder.cpp:805
 #, kde-format
@@ -2731,7 +2724,7 @@ msgstr ""
 #, kde-format
 msgctxt "accessible name of the disc header: album, artist"
 msgid "%1 by %2"
-msgstr ""
+msgstr "%1, por %2"
 
 #: widgets/cddaheaderwidget.cpp:292
 #, kde-format
@@ -2756,12 +2749,11 @@ msgid "Disc %1"
 msgstr "Disco %1"
 
 #: widgets/cddaheaderwidget.cpp:319
-#, fuzzy, kde-format
-#| msgid "Track"
+#, kde-format
 msgid "%1 track"
 msgid_plural "%1 tracks"
-msgstr[0] "Pista"
-msgstr[1] "Pista"
+msgstr[0] "%1 pista"
+msgstr[1] "%1 pistas"
 
 #: widgets/cddaheaderwidget.cpp:372
 #, kde-format
@@ -2782,7 +2774,7 @@ msgstr "Al menos un trabajo ha fallado."
 #: widgets/cddaheaderwidget.cpp:379
 #, kde-format
 msgid "The cover could not be loaded: %1"
-msgstr ""
+msgstr "No se ha podido cargar la carátula: %1"
 
 #: widgets/cddaheaderwidget.cpp:380
 #, kde-format
@@ -2798,13 +2790,13 @@ msgstr ""
 #: widgets/cddaheaderwidget.cpp:386
 #, kde-format
 msgid "From the file %1."
-msgstr ""
+msgstr "Del archivo %1."
 
 #. i18n: %1 is where the cover comes from, e.g. a web address
 #: widgets/cddaheaderwidget.cpp:389
 #, kde-format
 msgid "From %1."
-msgstr ""
+msgstr "De %1."
 
 #: widgets/cddaheaderwidget.cpp:391
 #, kde-format
@@ -2836,7 +2828,7 @@ msgstr "Imágenes (*.jpg *.jpeg *.png *.gif *.webp *.bmp)"
 #: widgets/cddaheaderwidget.cpp:492
 #, kde-format
 msgid "Cannot load the cover."
-msgstr ""
+msgstr "No se puede cargar la carátula."
 
 #: widgets/cddaheaderwidget.cpp:507
 #, kde-format
@@ -2846,7 +2838,7 @@ msgstr "Guardar carátula"
 #: widgets/cddaheaderwidget.cpp:511
 #, kde-format
 msgid "Cannot save the cover."
-msgstr ""
+msgstr "No se puede guardar la carátula."
 
 #: widgets/cddaheaderwidget.cpp:559
 #, kde-format
@@ -2876,7 +2868,7 @@ msgstr "No se ha encontrado ninguna carátula"
 #: widgets/cddaheaderwidget.cpp:661
 #, kde-format
 msgid "Cover could not be loaded"
-msgstr ""
+msgstr "No se ha podido cargar la carátula"
 
 #: widgets/cddaheaderwidget.cpp:690
 #, kde-format
@@ -2893,7 +2885,7 @@ msgstr ""
 #: widgets/cddaheaderwidget.cpp:696
 #, kde-format
 msgid "Fetch Cover Again"
-msgstr ""
+msgstr "Volver a obtener la carátula"
 
 #: widgets/cddaheaderwidget.cpp:702
 #, kde-format
@@ -2913,7 +2905,7 @@ msgstr "Mostrar la carátula a tamaño completo…"
 #: widgets/cddaheaderwidget.cpp:717
 #, kde-format
 msgid "Show Cover Source"
-msgstr ""
+msgstr "Mostrar fuente de la carátula"
 
 #: widgets/cddaheaderwidget.cpp:718
 #, kde-format
@@ -3009,10 +3001,9 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_tags)
 #: widgets/customwidgetUI.ui:74
-#, fuzzy, kde-format
-#| msgid "Write single file"
+#, kde-format
 msgid "Write tags to music file"
-msgstr "Escribir archivo único"
+msgstr "Escribir etiquetas en archivo de música"
 
 #: widgets/devicewidget.cpp:148
 #, kde-format
@@ -3108,10 +3099,9 @@ msgstr ""
 
 #. i18n: %1 is the date and time of the drive test; the features of the drive follow, one per line
 #: widgets/devicewidget.cpp:196
-#, fuzzy, kde-format
-#| msgid "created on "
+#, kde-format
 msgid "Tested on %1:"
-msgstr "creado el "
+msgstr "Probado el %1:"
 
 #: widgets/devicewidget.cpp:212
 #, kde-format
@@ -3143,10 +3133,9 @@ msgid "The read offset could not be detected: %1"
 msgstr ""
 
 #: widgets/devicewidget.cpp:278
-#, fuzzy, kde-format
-#| msgid "No audio CD detected"
+#, kde-format
 msgid "No drive is selected."
-msgstr "No se ha detectado ningún disco de audio"
+msgstr "No se ha seleccionado ninguna unidad."
 
 #: widgets/devicewidget.cpp:293
 #, kde-format
@@ -3164,7 +3153,7 @@ msgstr ""
 #: widgets/devicewidgetUI.ui:249
 #, kde-format
 msgid "Fetch from AccurateRip"
-msgstr ""
+msgstr "Obtener de AccurateRip"
 
 #. i18n: %1 is the model name of the drive
 #: widgets/devicewidget.cpp:320
@@ -3194,19 +3183,19 @@ msgstr ""
 #: widgets/devicewidget.cpp:452
 #, kde-format
 msgid "Insert an audio CD into this drive first."
-msgstr ""
+msgstr "Inserte un CD de audio en esta unidad primero."
 
 #. i18n: ectx: property (text), widget (QLabel, label_device)
 #: widgets/devicewidgetUI.ui:23
 #, kde-format
 msgid "Settings for drive:"
-msgstr ""
+msgstr "Preferencias de la unidad:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_features)
 #: widgets/devicewidgetUI.ui:42
 #, kde-format
 msgid "Drive features"
-msgstr ""
+msgstr "Características del dispositivo"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, pushButton_assistant)
 #: widgets/devicewidgetUI.ui:66
@@ -3222,13 +3211,13 @@ msgstr ""
 #: widgets/devicewidgetUI.ui:69
 #, kde-format
 msgid "Test this drive..."
-msgstr ""
+msgstr "Probar este dispositivo…"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_accuracy)
 #: widgets/devicewidgetUI.ui:94
 #, kde-format
 msgid "Reading accuracy"
-msgstr ""
+msgstr "Precisión de lectura"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_secureMode)
 #: widgets/devicewidgetUI.ui:100
@@ -3246,7 +3235,7 @@ msgstr ""
 #: widgets/devicewidgetUI.ui:103
 #, kde-format
 msgid "Secure mode"
-msgstr ""
+msgstr "Modo seguro"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_useC2)
 #: widgets/devicewidgetUI.ui:128
@@ -3262,7 +3251,7 @@ msgstr ""
 #: widgets/devicewidgetUI.ui:131
 #, kde-format
 msgid "Use C2 error pointers"
-msgstr ""
+msgstr "Usar punteros de error C2"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_cacheDefeat)
 #: widgets/devicewidgetUI.ui:138
@@ -3387,7 +3376,7 @@ msgstr ""
 #: widgets/devicewidgetUI.ui:303
 #, kde-format
 msgid "Speed"
-msgstr ""
+msgstr "Velocidad"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_readSpeed)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, spinBox_readSpeed)
@@ -3402,7 +3391,7 @@ msgstr ""
 #: widgets/devicewidgetUI.ui:312
 #, kde-format
 msgid "Read speed (0 = maximum):"
-msgstr ""
+msgstr "Velocidad de lectura (0 = máxima):"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_errorReadSpeed)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, spinBox_errorReadSpeed)
@@ -3500,7 +3489,7 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:30
 #, kde-format
 msgid "Detect HDCD encoded discs"
-msgstr ""
+msgstr "Detectar discos codificados con HDCD"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cdgDetect)
 #: widgets/generalsettingswidgetUI.ui:37
@@ -3517,7 +3506,7 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:40
 #, kde-format
 msgid "Detect CD+G graphics"
-msgstr ""
+msgstr "Detectar gráficos CD+G"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_metadata)
 #: widgets/generalsettingswidgetUI.ui:50
@@ -3538,7 +3527,7 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:59
 #, kde-format
 msgid "Fetch metadata automatically"
-msgstr ""
+msgstr "Obtener metadatos automáticamente"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_metadataProvider)
 #: widgets/generalsettingswidgetUI.ui:68
@@ -3555,13 +3544,13 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:71
 #, kde-format
 msgid "Preferred metadata provider:"
-msgstr ""
+msgstr "Proveedor de metadatos preferido:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_gnudbEmail)
 #: widgets/generalsettingswidgetUI.ui:114
 #, kde-format
 msgid "Email address for gnudb:"
-msgstr ""
+msgstr "Dirección de correo para gnudb:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_gnudbEmail)
 #: widgets/generalsettingswidgetUI.ui:124
@@ -3576,7 +3565,7 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:127
 #, kde-format
 msgid "you@example.org"
-msgstr ""
+msgstr "nombre@ejemplo.org"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_onlineCache)
 #: widgets/generalsettingswidgetUI.ui:138
@@ -3591,7 +3580,7 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:141
 #, kde-format
 msgid "Keep metadata in cache"
-msgstr ""
+msgstr "Conservar metadatos en la caché"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:148
@@ -3728,11 +3717,9 @@ msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_ripping)
 #: widgets/generalsettingswidgetUI.ui:307
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Audio ripping application"
+#, kde-format
 msgid "Ripping and verification"
-msgstr "Aplicación de extracción de sonido"
+msgstr "Extracción y verificación"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_detectGaps)
 #: widgets/generalsettingswidgetUI.ui:313
@@ -3789,13 +3776,13 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:385
 #, kde-format
 msgid "At the end of the previous track"
-msgstr ""
+msgstr "Al final de la pista anterior"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:390
 #, kde-format
 msgid "At the start of their own track"
-msgstr ""
+msgstr "Al principio de su propia pista"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cdgRead)
 #: widgets/generalsettingswidgetUI.ui:413
@@ -3850,7 +3837,7 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:446
 #, kde-format
 msgid "Tagging"
-msgstr ""
+msgstr "Etiquetado"
 
 #. i18n: ectx: property (text), widget (QLabel, label_preEmphasisTag)
 #: widgets/generalsettingswidgetUI.ui:452
@@ -3874,7 +3861,7 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:485
 #, kde-format
 msgid "No tag"
-msgstr ""
+msgstr "Sin etiquetas"
 
 #. i18n: ectx: property (text), widget (QLabel, label_hdcdTag)
 #: widgets/generalsettingswidgetUI.ui:472
@@ -3921,7 +3908,7 @@ msgstr " px"
 #: widgets/generalsettingswidgetUI.ui:535
 #, kde-format
 msgid "Format of embedded covers:"
-msgstr ""
+msgstr "Formato de las carátulas integradas:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:547
@@ -3937,7 +3924,7 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:551
 #, kde-format
 msgid "Keep JPEG or PNG"
-msgstr ""
+msgstr "Conservar JPEG o PNG"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:556
@@ -3955,7 +3942,7 @@ msgstr "PNG"
 #: widgets/generalsettingswidgetUI.ui:587
 #, kde-format
 msgid "After ripping"
-msgstr ""
+msgstr "Tras la extracción"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_overwriteExistingFiles)
 #: widgets/generalsettingswidgetUI.ui:593
@@ -3973,10 +3960,9 @@ msgstr "Sobrescribir archivos existentes"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ejectCDTray)
 #: widgets/generalsettingswidgetUI.ui:603
-#, fuzzy, kde-format
-#| msgid "Eject CD tray after finished extraction"
+#, kde-format
 msgid "Eject CD tray after finish"
-msgstr "Expulsar bandeja del CD tras terminar la extracción"
+msgstr "Expulsar bandeja del CD al terminar"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: widgets/generalsettingswidgetUI.ui:613
@@ -4025,8 +4011,7 @@ msgstr ""
 #. i18n: name of a preset of the LAME MP3 encoder
 #. i18n: ectx: property (text), widget (QRadioButton, radioButton_extreme)
 #: widgets/lamewidgetUI.ui:76
-#, fuzzy, kde-format
-#| msgid "Extreme (220...260 kbits/s)"
+#, kde-format
 msgid "Extreme (220...260 kbit/s)"
 msgstr "Extrema (220…260 kbits/s)"
 
@@ -4156,7 +4141,7 @@ msgstr "Ayuda"
 msgctxt ""
 "example of an encoder command: - is standard input, $o the output file"
 msgid "e.g. opusenc --quiet - $o"
-msgstr ""
+msgstr "por ejemplo, opusenc --quiet - $o"
 
 #. i18n: a scheme is a file name pattern with placeholders such as $artist
 #: widgets/schemeedit.cpp:115

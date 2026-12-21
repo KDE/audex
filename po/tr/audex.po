@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: playground-multimedia-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:04+0000\n"
-"PO-Revision-Date: 2026-12-18 17:55+0300\n"
+"PO-Revision-Date: 2026-12-20 12:58+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. i18n: ectx: Menu (file)
 #: audexui.rc:6
@@ -1945,38 +1945,37 @@ msgstr "Bulunan optik sürücü yok"
 #: mainwindow.cpp:927
 #, kde-format
 msgid "Connect a CD drive or switch it on."
-msgstr ""
+msgstr "Bir CD sürücüsü bağlayın veya onu açın"
 
 #: mainwindow.cpp:930
 #, kde-format
 msgid "No disc in %1"
-msgstr ""
+msgstr "%1 içinde disk yok"
 
 #: mainwindow.cpp:930
 #, kde-format
 msgid "Insert an audio CD to rip it."
-msgstr ""
+msgstr "Aktarmak için bir ses CD’si takın"
 
 #: mainwindow.cpp:934
-#, fuzzy, kde-format
-#| msgid "No audio CD detected"
+#, kde-format
 msgid "No audio CD in %1"
-msgstr "Algılanan ses CD’si yok"
+msgstr "%1 içinde ses CD’si yok"
 
 #: mainwindow.cpp:935
 #, kde-format
 msgid "The disc in this drive has no audio tracks."
-msgstr ""
+msgstr "Bu sürücüdeki diskte ses parçası yok"
 
 #: mainwindow.cpp:939
 #, kde-format
 msgid "Reading the CD…"
-msgstr ""
+msgstr "CD okunuyor…"
 
 #: mainwindow.cpp:945
 #, kde-format
 msgid "The CD in %1 cannot be read"
-msgstr ""
+msgstr "%1 içindeki CD okunamıyor"
 
 #: mainwindow.cpp:1032
 #, kde-format
@@ -1984,22 +1983,23 @@ msgid ""
 "gnudb requires an email address with every request. Please enter one in the "
 "settings."
 msgstr ""
+"gnudb, her bir istek için bir e-posta adresi ister. Lütfen ayarlarda bir "
+"tane girin."
 
 #: mainwindow.cpp:1033 mainwindow.cpp:1053 mainwindow.cpp:1055
-#, fuzzy, kde-format
-#| msgid "&Metadata"
+#, kde-format
 msgid "Metadata Lookup"
-msgstr "Ü&st Veri"
+msgstr "Üst Veri Arama"
 
 #: mainwindow.cpp:1053
 #, kde-format
 msgid "The metadata lookup failed."
-msgstr ""
+msgstr "Üst veri araması başarısız oldu."
 
 #: mainwindow.cpp:1055
 #, kde-format
 msgid "No metadata found for this disc."
-msgstr ""
+msgstr "Bu disk için üst veri bulunamadı."
 
 #: mainwindow.cpp:1103
 #, kde-format
@@ -2007,17 +2007,19 @@ msgid ""
 "Cover Art Archive: the cover chosen for all releases of “%1”; this release "
 "has none of its own."
 msgstr ""
+"Cover Art Archive: “%1” diskinin tüm yayımları için bir kapak seçildi; bu "
+"yayımın kendisinin bir kapağı yok."
 
 #: mainwindow.cpp:1104
 #, kde-format
 msgid "Cover Art Archive: front cover of the release “%1”."
-msgstr ""
+msgstr "Cover Art Archive: “%1” yayımının ön kapağı."
 
 #. i18n: %1 is the name of a metadata service, e.g. MusicBrainz
 #: mainwindow.cpp:1111
 #, kde-format
 msgid "%1 offers no cover for this album."
-msgstr ""
+msgstr "%1, bu albüm için bir kapak sağlamıyor."
 
 #: mainwindow.cpp:1112
 #, kde-format
@@ -2025,28 +2027,31 @@ msgid ""
 "Only the release group has a cover, and its use is turned off in the "
 "settings."
 msgstr ""
+"Yalnızca yayım grubunun bir kapağı var ve onun kullanımı ayarlarda devre "
+"dışı bırakılmış."
 
 #: mainwindow.cpp:1188
-#, fuzzy, kde-format
-#| msgid "No cover found."
+#, kde-format
 msgid "No cover was found for “%1”."
-msgstr "Kapak bulunamadı."
+msgstr "“%1” için bulunan kapak yok."
 
 #. i18n: %1 is one sentence or more naming the missing plugins
 #: mainwindow.cpp:1300
 #, kde-format
 msgid "Profiles that need a missing encoder plugin are disabled. %1"
 msgstr ""
+"Eksik olan bir kodlayıcı eklentisine gereksinimi olan profiller devre dışı "
+"bırakıldı. %1"
 
 #: models/profilemodel.cpp:133
 #, kde-format
 msgid "%1: the whole disc as one image file"
-msgstr ""
+msgstr "%1: Bütün disk tek bir kalıp dosyası olarak"
 
 #: models/profilemodel.cpp:134
 #, kde-format
 msgid "%1: one file per track"
-msgstr ""
+msgstr "%1: Parça başına bir dosya"
 
 #: models/profilemodel.cpp:301
 #, kde-format
@@ -2056,7 +2061,7 @@ msgstr "Bilinmeyen hata: Profil modelinde indeks bulunamadı."
 #: models/profilemodel.cpp:301 models/profilemodel.cpp:515
 #, kde-format
 msgid "This is an internal error. Please report."
-msgstr "Bu bir iç hata. Lütfen raporlayın."
+msgstr "Bu, içsel bir hata. Lütfen raporlayın."
 
 #: models/profilemodel.cpp:386
 #, kde-format
@@ -2106,16 +2111,13 @@ msgid "The image file format is unknown."
 msgstr "Görsel dosyası biçimi bilinmiyor."
 
 #: models/profilemodel.cpp:448
-#, fuzzy, kde-format
-#| msgid ""
-#| "Your given image file format is unknown. Please choose on of these "
-#| "formats: JPEG, PNG, TIFF or BMP."
+#, kde-format
 msgid ""
 "Your given image file format is unknown. Please choose one of these formats: "
 "JPEG or PNG."
 msgstr ""
 "Verdiğiniz görsel dosyası biçimi geçersiz. Lütfen şu biçimlerden birini "
-"seçin: JPEG, PNG, TIFF veya BMP."
+"seçin: JPEG veya PNG."
 
 #: models/profilemodel.cpp:457
 #, kde-format
@@ -2150,24 +2152,25 @@ msgstr "Günlük dosyası için bir ad vermediniz. Lütfen bir tane koyun."
 #: models/profilemodel.cpp:515
 #, kde-format
 msgid "Unknown output type."
-msgstr ""
+msgstr "Bilinmeyen çıkış türü."
 
 #: models/profilemodel.cpp:522
 #, kde-format
 msgid "Please choose FLAC, WAVE or AIFF as encoder, or rip one file per track."
 msgstr ""
+"Kodlayıcı olarak lütfen FLAC, WAVE veya AIFF seçin veya parça başına bir "
+"dosya aktarın."
 
 #: models/profilemodel.cpp:531
-#, fuzzy, kde-format
-#| msgid "Profile filename scheme is not defined."
+#, kde-format
 msgid "Image filename scheme is not defined."
-msgstr "Profil dosya adı şeması tanımlı değil."
+msgstr "Görsel dosya adı şeması tanımlı değil."
 
 #: models/profilemodel.cpp:532
-#, fuzzy, kde-format
-#| msgid "You have given no filename scheme for the profile. Please set one."
+#, kde-format
 msgid "You have given no filename scheme for the image file. Please set one."
-msgstr "Profil için bir dosya adı şeması yok. Lütfen bir tane ayarlayın."
+msgstr ""
+"Görsel dosyası için bir dosya adı şeması yok. Lütfen bir tane ayarlayın."
 
 #: models/profilemodel.cpp:544
 #, kde-format
@@ -2183,90 +2186,84 @@ msgstr "İşaret sayfası için bir ad yok. Lüften bir ad ayarlayın."
 #, kde-format
 msgctxt "%1 is the encoder, e.g. FLAC"
 msgid "%1 Image (CUE)"
-msgstr ""
+msgstr "%1 kalıbı (CUE)"
 
 #: models/profilemodel.cpp:982
-#, fuzzy, kde-format
-#| msgid "Copy"
+#, kde-format
 msgctxt "@item name of a copied profile"
 msgid "%1 (Copy)"
-msgstr "Kopyala"
+msgstr "%1 (Kopya)"
 
 #: models/profilemodel.cpp:1038
-#, fuzzy, kde-format
-#| msgid "Cannot save file"
+#, kde-format
 msgid "Cannot save the profiles."
-msgstr "Dosya kaydedilemiyor"
+msgstr "Profiller kaydedilemiyor."
 
 #: models/profilemodel.cpp:1038
 #, kde-format
 msgid "The file %1 cannot be written."
-msgstr ""
+msgstr "%1 dosyası yazılamadı."
 
 #: models/profilemodel.cpp:1053
-#, fuzzy, kde-format
-#| msgid "Profile filename scheme is not defined."
+#, kde-format
 msgid "Profile file not found."
-msgstr "Profil dosya adı şeması tanımlı değil."
+msgstr "Profil dosyası bulunamadı."
 
 #: models/profilemodel.cpp:1053
-#, fuzzy, kde-format
-#| msgid "File does not exist."
+#, kde-format
 msgid "The file %1 does not exist."
-msgstr "Dosya bulunamadı."
+msgstr "%1 dosyası yok."
 
 #: models/profilemodel.cpp:1061
-#, fuzzy, kde-format
-#| msgid "No cover found."
+#, kde-format
 msgid "No profiles found."
-msgstr "Kapak bulunamadı."
+msgstr "Bulunan profil yok."
 
 #: models/profilemodel.cpp:1061
 #, kde-format
 msgid "The file %1 does not contain any profiles."
-msgstr ""
+msgstr "%1 dosyası bir profil içermiyor."
 
 #: models/profilemodel.cpp:1075
 #, kde-format
 msgid "These profiles used a custom encoder and rip to WAVE now: %1"
 msgstr ""
+"Bu profiller özel bir kodlayıcı kullandı ve şimdi WAVE olarak aktarıyor: %1"
 
 #: models/profilemodel.cpp:1077
 #, kde-format
 msgid "The command after the rip of these profiles is ignored: %1"
-msgstr ""
+msgstr "Bu profillerin aktarımı sonrasındaki komut yok sayılıyor: %1"
 
 #: models/profilemodel.cpp:1078
 #, kde-format
 msgid "This version of Audex cannot start other programs."
-msgstr ""
+msgstr "Audex’in bu sürümü başka programları başlatamaz."
 
 #: utils/encoderassistant.cpp:130
 #, kde-format
 msgid "The MP3 encoder plugin is not installed (it requires %1)."
-msgstr ""
+msgstr "MP3 kodlayıcı eklentisi kurulu değil (%1 gerektiriyor)."
 
 #: utils/encoderassistant.cpp:132
 #, kde-format
 msgid "The Opus encoder plugin is not installed (it requires %1)."
-msgstr ""
+msgstr "Opus kodlayıcı eklentisi kurulu değil (%1 gerektiriyor)."
 
 #: utils/encoderassistant.cpp:134
 #, kde-format
 msgid "The FLAC encoder plugin is not installed (it requires %1)."
-msgstr ""
+msgstr "FLAC kodlayıcı eklentisi kurulu değil (%1 gerektiriyor)."
 
 #: utils/encoderassistant.cpp:136
-#, fuzzy, kde-format
-#| msgid "Profile encoder is not defined."
+#, kde-format
 msgid "The AIFF encoder plugin is not installed."
-msgstr "Profil kodlayıcısı belirtilmemiş."
+msgstr "AIFF kodlayıcı eklentisi kurulu değil."
 
 #: utils/encoderassistant.cpp:138
-#, fuzzy, kde-format
-#| msgid "Profile encoder is not defined."
+#, kde-format
 msgid "The encoder is not available."
-msgstr "Profil kodlayıcısı belirtilmemiş."
+msgstr "Kodlayıcı kullanılabilir değil."
 
 #: utils/encoderassistant.h:49
 #, kde-format
@@ -2289,15 +2286,14 @@ msgid "WAVE (Raw Uncompressed)"
 msgstr "WAVE (Ham Sıkıştırılmamış)"
 
 #: utils/encoderassistant.h:82
-#, fuzzy, kde-format
-#| msgid "WAVE (Raw Uncompressed)"
+#, kde-format
 msgid "AIFF (Raw Uncompressed)"
-msgstr "WAVE (Ham Sıkıştırılmamış)"
+msgstr "AIFF (Ham Sıkıştırılmamış)"
 
 #: utils/encoderassistant.h:88
 #, kde-format
 msgid "Custom (External Encoder)"
-msgstr ""
+msgstr "Özel (Dış Kodlayıcı)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButton_custom)
 #: utils/encoderassistant.h:89 widgets/lamewidgetUI.ui:134
@@ -2308,18 +2304,18 @@ msgstr "Özel"
 #: utils/parameters.cpp:52
 #, kde-format
 msgid "Invalid parameters at position %1."
-msgstr ""
+msgstr "%1 konumunda geçersiz parametreler."
 
 #: utils/riprequestbuilder.cpp:278
 #, kde-format
 msgid "The name scheme results in an empty file name."
-msgstr ""
+msgstr "Ad şeması, boş bir dosya adı veriyor."
 
 #. i18n: title of audio hidden before track 1 (in its pregap), used when the disc names none
 #: utils/riprequestbuilder.cpp:358
 #, kde-format
 msgid "Hidden Track"
-msgstr ""
+msgstr "Gizli Parça"
 
 #. i18n: title of a track the disc names none for; %1 is its number
 #: utils/riprequestbuilder.cpp:360
@@ -2330,45 +2326,44 @@ msgstr "Parça %1"
 #: utils/riprequestbuilder.cpp:379
 #, kde-format
 msgid "No disc in drive."
-msgstr ""
+msgstr "Sürücüde disk yok."
 
 #: utils/riprequestbuilder.cpp:383
 #, kde-format
 msgid "No tracks selected."
-msgstr ""
+msgstr "Seçili parça yok."
 
 #: utils/riprequestbuilder.cpp:391
 #, kde-format
 msgid "The output format \"%1\" is not available."
-msgstr ""
+msgstr "Çıkış biçimi “%1”, kullanılabilir değil."
 
 #: utils/riprequestbuilder.cpp:401
 #, kde-format
 msgid ""
 "The encoder command cannot be used. Please edit the command in the profile."
-msgstr ""
+msgstr "Kodlayıcı komutu kullanılamıyor. Lütfen profilde komutu düzenleyin."
 
 #: utils/riprequestbuilder.cpp:405
 #, kde-format
 msgid "No encoder command configured."
-msgstr ""
+msgstr "Yapılandırılmış kodlayıcı komutu yok."
 
 #: utils/riprequestbuilder.cpp:415
 #, kde-format
 msgid "Please set a file suffix for the custom encoder in the profile."
-msgstr ""
+msgstr "Lütfen profilde özel kodlayıcı için bir dosya adı son eki ayarlayın."
 
 #: utils/riprequestbuilder.cpp:423
-#, fuzzy, kde-format
-#| msgid "Profile filename scheme is not defined."
+#, kde-format
 msgid "The file name scheme is invalid: %1"
-msgstr "Profil dosya adı şeması tanımlı değil."
+msgstr "Dosya adı şeması geçersiz: %1"
 
 #. i18n: %1 is the scheme, %2 the error in it
 #: utils/riprequestbuilder.cpp:441
 #, kde-format
 msgid "The name scheme \"%1\" is invalid: %2"
-msgstr ""
+msgstr "Ad şeması “%1”, geçersiz: %2"
 
 #: utils/riprequestbuilder.cpp:450
 #, kde-format
@@ -2376,51 +2371,49 @@ msgid ""
 "Several tracks would be written to the same file. Use a file name scheme "
 "that contains the track number."
 msgstr ""
+"Birkaç parça aynı dosyaya yazılacak. Parça numarasını içeren bir dosya adı "
+"şeması kullanın."
 
 #: utils/riprequestbuilder.cpp:456
-#, fuzzy, kde-format
-#| msgid "Unable to create folder \"%1\"."
+#, kde-format
 msgid "Cannot create the output folder %1."
-msgstr "“%1” klasörü oluşturulamıyor."
+msgstr "Çıktı klasörü %1, oluşturulamıyor."
 
 #: utils/riprequestbuilder.cpp:463
 #, kde-format
 msgid "Cannot write to the output folder %1."
-msgstr ""
+msgstr "%1 çıktı klasörüne yazılamıyor."
 
 #. i18n: %1 is a file, %2 the reason the system gives
 #: utils/riprequestbuilder.cpp:668 utils/riprequestbuilder.cpp:725
-#, fuzzy, kde-format
-#| msgid "Cannot write on device"
+#, kde-format
 msgid "Cannot write %1: %2"
-msgstr "Aygıta yazılamıyor"
+msgstr "%1 yazılamıyor: %2"
 
 #: utils/riprequestbuilder.cpp:679
 #, kde-format
 msgid "The cover cannot be decoded and is not saved."
-msgstr ""
+msgstr "Kapak kodu çözülemedi ve kaydedilmedi."
 
 #: utils/riprequestbuilder.cpp:685
 #, kde-format
 msgid "Cover saved to %1."
-msgstr ""
+msgstr "Kapak, %1 konumuna kaydedildi."
 
 #: utils/riprequestbuilder.cpp:688
-#, fuzzy, kde-format
-#| msgid "Unable to save cover \"%1\"."
+#, kde-format
 msgid "Cannot save the cover to %1."
-msgstr "“%1” kapağı kaydedilemedi."
+msgstr "Kapak, %1 konumuna kaydedildi."
 
 #: utils/riprequestbuilder.cpp:722
-#, fuzzy, kde-format
-#| msgid "Playlist name must not be empty."
+#, kde-format
 msgid "Playlist saved to %1."
-msgstr "Çalma listesi adı boş olamaz."
+msgstr "Çalma listesi, %1 konumuna kaydedildi."
 
 #: utils/riprequestbuilder.cpp:731
 #, kde-format
 msgid "Cannot write the playlist: no audio files were saved."
-msgstr ""
+msgstr "Çalma listesi yazılamıyor: Kaydedilen ses dosyası yok."
 
 #: utils/riprequestbuilder.cpp:761
 #, kde-format
@@ -2430,64 +2423,60 @@ msgstr "İşaret sayfası yazılamıyor: Kaydedilen ses dosyası yok."
 #: utils/riprequestbuilder.cpp:773 utils/riprequestbuilder.cpp:795
 #, kde-format
 msgid "Cannot start command: %1"
-msgstr ""
+msgstr "Komut başlatılamıyor: %1"
 
 #: utils/riprequestbuilder.cpp:789
 #, kde-format
 msgid "Command started: %1"
-msgstr ""
+msgstr "Komut başlatıldı: %1"
 
 #: utils/riprequestbuilder.cpp:803
-#, fuzzy, kde-format
-#| msgid "Command Scheme:"
+#, kde-format
 msgid "Command finished: %1"
-msgstr "Komut şeması:"
+msgstr "Komut bitti: %1"
 
 #: utils/riprequestbuilder.cpp:805
 #, kde-format
 msgid "The command failed (exit code %1): %2"
-msgstr ""
+msgstr "Komut başarısız oldu (çıkış kodu %1): %2"
 
 #. i18n: %2 is the command line, %3 what the command wrote as error output
 #: utils/riprequestbuilder.cpp:808
 #, kde-format
 msgid "The command failed (exit code %1): %2 — %3"
-msgstr ""
+msgstr "Komut başarısız oldu (çıkış kodu %1): %2 — %3"
 
 #. i18n: %1 is the name of a placeholder
 #: utils/schemeparser.cpp:24
 #, kde-format
 msgid "%1 is not available in this scheme and is left out."
-msgstr ""
+msgstr "%1, bu şemada kullanılabilir değil ve dışarıda bırakıldı."
 
 #. i18n: %1 is a placeholder as written in the scheme, %2 the name of the parameter
 #: utils/schemeparser.cpp:27
 #, kde-format
 msgid "%1: the parameter %2 is unknown and ignored."
-msgstr ""
+msgstr "%1: %2 parametresi bilinmiyor ve yok sayıldı."
 
 #: utils/schemeparser.cpp:37
-#, fuzzy, kde-format
-#| msgid "Unclosed brace."
+#, kde-format
 msgid "Unclosed brace at position %1."
-msgstr "Kapatılmamış ayraç bulundu."
+msgstr "%1 konumunda kapatılmamış ayraç bulundu."
 
 #: utils/schemeparser.cpp:39
-#, fuzzy, kde-format
-#| msgid "Illegal character found at index %1: %2"
+#, kde-format
 msgid "Illegal character \"%1\" at position %2."
-msgstr "%1 indeksinde izin verilmeyen karakter bulundu: %2"
+msgstr "%2 konumunda izin verilmeyen karakter “%1” bulundu."
 
 #: utils/schemeparser.cpp:41
-#, fuzzy, kde-format
-#| msgid "Unclosed quote found"
+#, kde-format
 msgid "Unclosed quote at position %1."
-msgstr "Kapatılmamış tırnak bulundu"
+msgstr "%1 konumunda kapatılmamış tırnak bulundu."
 
 #: utils/schemeparser.cpp:43
 #, kde-format
 msgid "Parameter without a value at position %1."
-msgstr ""
+msgstr "%1 konumunda değeri olmayan bir parametre bulundu."
 
 #. i18n: replace_char_list_from and replace_char_list_to are parameter names, do not translate them
 #: utils/schemeparser.cpp:46
