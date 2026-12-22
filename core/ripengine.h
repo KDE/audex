@@ -94,7 +94,8 @@ struct RipOptions {
     // Secure mode: read every segment once and keep it if the verify callback
     // accepts its checksums; otherwise discard it and extract it again securely.
     // Segments without AccurateRip checksums (Segment::accurateRip false, the
-    // hidden track) cannot be confirmed and are extracted securely right away.
+    // hidden track) cannot be confirmed and are extracted securely right away,
+    // as are the sectors no checksum covers (extractToConfirm()).
     bool verifyFirst = false;
 };
 
@@ -289,8 +290,10 @@ private:
     void resetSegment(int index);
     void updateChecksums(int index);
     void segmentComplete(int index);
-    bool extractFast(const ReadPlan &plan, Stream &stream);
-    bool extractSecure(const ReadPlan &plan, Stream &stream);
+    // drive sectors [first, last]: the next ones of the run
+    bool extractFast(int first, int last, Stream &stream);
+    bool extractSecure(int first, int last, Stream &stream);
+    bool extractToConfirm(const QList<int> &segmentIndices, const ReadPlan &plan, Stream &stream);
 
     SectorKind kindOf(int lba) const;
     int homogeneousLength(int lba, int maxCount) const;

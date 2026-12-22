@@ -1209,6 +1209,91 @@ AUDEX_TEST("pregaps with their own track: a track read again for its pregap alon
         AUDEX_EQUAL_DATA(t, capture.segments.at(i), expected(reader, segments.at(i), options, area));
 }
 
+AUDEX_TEST("verifyFirst reads what no checksum covers securely")
+{
+    // The first read of one sector is wrong. Inside the checksums the track is
+    // not confirmed and read again; where no checksum looks, the error must
+    // not reach the file of a track that is kept after one read.
+    const auto disc = SimulatedDisc::generate({1000, 1000, 1000}, 0, 45);
+    const ReadableArea area{0, 3000};
+
+    struct Case {
+        int badLba;
+        bool pregapAlone; // only track 2, its file starts with its pre-gap
+        int shift; // of the checksums that confirm a track
+        bool kept; // after one read
+    };
+    const QList<Case> cases{
+        {0, false, 0, true}, // AccurateRip leaves out 5 sectors at both ends of the disc,
+        {4, false, 0, true},
+        {9, false, 0, true}, // the CTDB 10 (and more at the end)
+        {2985, false, 0, true},
+        {2999, false, 0, true},
+        {500, false, 0, false},
+        {1500, false, 0, false},
+        {850, true, 0, true}, // the pre-gap lies in the checksums of track 1
+        {999, true, 0, true},
+        {1000, true, 1000, true}, // a window 1000 samples later starts in sector 1001
+        {1999, true, -1000, true},
+        {1500, true, 1000, false},
+    };
+    for (const Case &c : cases) {
+        DriveModel model;
+        SimulatedSectorReader reader(disc, model);
+        reader.addDefect(c.badLba, Defect{DefectKind::Noisy, 1.0, 0, {true, false, false, false, false, false}});
+
+        RipOptions options;
+        options.mode = ReadMode::Secure;
+        options.verifyFirst = true;
+        options.cacheDefeat = false;
+        if (c.shift != 0)
+            options.accurateRipShifts = {c.shift};
+
+        QList<Segment> segments = threeTracks();
+        segments[0].ctdbSkipFirst = 10 * Cdda::SamplesPerSector;
+        segments[2].ctdbSkipLast = 15 * Cdda::SamplesPerSector;
+        if (c.pregapAlone) {
+            segments = {segments.at(1)};
+            keepPregapsWithTrack(segments, Index00, 1);
+        }
+
+        // what the CTDB knows: the CRC of the window, moved by the shift
+        const auto confirms = [&](const SegmentResult &r) {
+            const Segment &s = r.segment;
+            const qint64 from = qint64(s.checksumFirst()) * Cdda::SamplesPerSector + s.ctdbSkipFirst + c.shift;
+            const qint64 to = qint64(s.checksumLast() + 1) * Cdda::SamplesPerSector - s.ctdbSkipLast + c.shift;
+            const quint32 crc = Crc32::compute(QByteArrayView(disc.audio).sliced(from * Cdda::BytesPerSample, (to - from) * Cdda::BytesPerSample));
+            return crc == (c.shift != 0 ? r.accurateRipShifted.at(0).ctdb : r.ctdbCrc);
+        };
+
+        RipCapture capture;
+        capture.segments.resize(segments.size());
+        QList<int> discarded;
+        RipCallbacks callbacks;
+        callbacks.write = [&capture](int index, QByteArrayView data) {
+            capture.segments[index].append(data.data(), data.size());
+            return true;
+        };
+        callbacks.verify = [&](int, const SegmentResult &r) {
+            return confirms(r);
+        };
+        callbacks.discard = [&](int index) {
+            discarded << index;
+            capture.segments[index].clear();
+            return true;
+        };
+        RipEngine engine(reader, area, options, std::move(callbacks));
+        const RipResult result = engine.run(segments);
+
+        const QString where = QStringLiteral("LBA %1, shift %2").arg(c.badLba).arg(c.shift);
+        AUDEX_CHECK_MSG(t, result.completed, where);
+        AUDEX_CHECK_MSG(t, discarded.isEmpty() == c.kept, where);
+        AUDEX_CHECK_MSG(t, !result.hasSuspiciousPositions(), where);
+        for (qsizetype i = 0; i < segments.size(); ++i)
+            AUDEX_CHECK_MSG(t, capture.segments.at(i) == expected(reader, segments.at(i), options, area), where);
+    }
+}
+
 AUDEX_TEST("an unplugged drive ends the rip at once")
 {
     // every command fails at once after the unplug; without noticing it the

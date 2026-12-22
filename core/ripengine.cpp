@@ -347,7 +347,13 @@ bool RipEngine::extractRun(const QList<int> &segmentIndices, ReadMode mode)
             .arg(plan.outputBytes));
 
     Stream stream(*this, segmentIndices, plan, qint64(first.firstLba - from) * SectorBytes);
-    const bool ok = mode == ReadMode::Fast ? extractFast(plan, stream) : extractSecure(plan, stream);
+    bool ok = false;
+    if (mode == ReadMode::Secure)
+        ok = extractSecure(plan.firstSector, plan.lastSector, stream);
+    else if (m_verifying)
+        ok = extractToConfirm(segmentIndices, plan, stream);
+    else
+        ok = extractFast(plan.firstSector, plan.lastSector, stream);
     if (ok && !m_aborted && !canceled())
         stream.finish();
     return ok && !m_aborted;
@@ -672,14 +678,14 @@ bool RipEngine::emitCopy(const Copy &copy, Stream &stream)
 // ---------------------------------------------------------------------------
 // Fast mode
 
-bool RipEngine::extractFast(const ReadPlan &plan, Stream &stream)
+bool RipEngine::extractFast(int first, int last, Stream &stream)
 {
-    int s = plan.firstSector;
-    while (s <= plan.lastSector) {
+    int s = first;
+    while (s <= last) {
         if (canceled())
             return false;
 
-        const int n = std::min(m_burst, plan.lastSector - s + 1);
+        const int n = std::min(m_burst, last - s + 1);
         Copy c = acquire(s, n);
 
         for (int i = 0; i < n && !canceled(); ++i) {
@@ -747,17 +753,48 @@ void RipEngine::recoverFast(int lba, Copy &copy, int index)
     }
 }
 
+// verifyFirst: read once what the checksums of the run cover. No database can
+// confirm the rest, it is read securely: the first and last sectors of the
+// disc, which AccurateRip and the CTDB leave out, a pre-gap in front of the
+// first track of the run, and what a shifted window leaves out at its ends.
+bool RipEngine::extractToConfirm(const QList<int> &segmentIndices, const ReadPlan &plan, Stream &stream)
+{
+    constexpr int AccurateRipSkip = 5 * Cdda::SamplesPerSector;
+    int maxShift = 0;
+    for (int shift : std::as_const(m_options.accurateRipShifts))
+        maxShift = std::max(maxShift, std::abs(shift));
+    const auto uncovered = [&](bool discEdge, int ctdbSkip) { // sectors
+        const int samples = (discEdge ? std::max(AccurateRipSkip, ctdbSkip) : 0) + maxShift;
+        return (samples + Cdda::SamplesPerSector - 1) / Cdda::SamplesPerSector;
+    };
+    const Segment &first = m_segments.at(segmentIndices.first());
+    const Segment &last = m_segments.at(segmentIndices.last());
+    const int coveredFirst = first.checksumFirst() + uncovered(first.accurateRipFirst, first.ctdbSkipFirst);
+    const int coveredLast = last.checksumLast() - uncovered(last.accurateRipLast, last.ctdbSkipLast);
+
+    int onceFirst = plan.firstSector;
+    int onceLast = plan.lastSector;
+    if (coveredFirst > first.firstLba)
+        onceFirst = std::min(makeReadPlan(first.firstLba, coveredFirst - 1, m_options.readOffset).lastSector + 1, plan.lastSector + 1);
+    if (coveredLast < last.lastLba)
+        onceLast = makeReadPlan(coveredLast + 1, last.lastLba, m_options.readOffset).firstSector - 1;
+    onceLast = std::max(onceLast, onceFirst - 1);
+
+    return extractSecure(plan.firstSector, onceFirst - 1, stream) && extractFast(onceFirst, onceLast, stream)
+        && extractSecure(onceLast + 1, plan.lastSector, stream);
+}
+
 // ---------------------------------------------------------------------------
 // Secure mode
 
-bool RipEngine::extractSecure(const ReadPlan &plan, Stream &stream)
+bool RipEngine::extractSecure(int first, int last, Stream &stream)
 {
-    int w = plan.firstSector;
-    while (w <= plan.lastSector) {
+    int w = first;
+    while (w <= last) {
         if (canceled())
             return false;
 
-        const int n = std::min(m_options.secureWindow, plan.lastSector - w + 1);
+        const int n = std::min(m_options.secureWindow, last - w + 1);
 
         Copy a = acquire(w, n);
         // the rest of the window was not read: no verdict on it
