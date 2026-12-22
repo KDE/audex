@@ -31,4 +31,9 @@ QByteArray fetchBlocking(const QUrl &url,
                          const QList<std::pair<QByteArray, QByteArray>> &headers = {},
                          const std::function<bool(const QUrl &)> &allowRedirect = {});
 
+// For tests: answers fetchBlocking() instead of the network, in the calling
+// thread; {} goes back to the network. Not while a request is running.
+using Fetcher = std::function<QByteArray(const QUrl &url, Text *error, bool *notFound)>;
+void setFetcher(Fetcher fetcher);
+
 }

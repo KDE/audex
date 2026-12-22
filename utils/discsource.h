@@ -92,6 +92,9 @@ inline constexpr int ReadOffset = 6;
 Cdda::Toc toc();
 Cdda::CdText cdText();
 std::unique_ptr<Rip::SectorReader> reader();
+// For tests: openReader() opens this simulated drive instead; {} = the demo
+// drive again. Not while a drive is being opened.
+void setReader(std::function<std::unique_ptr<Rip::SectorReader>()> create);
 QByteArray expectedAudio(int firstLba, int lastLba, int correctionOffset);
 }
 

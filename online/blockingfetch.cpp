@@ -20,6 +20,20 @@ using namespace Qt::StringLiterals;
 namespace Audex::Online
 {
 
+namespace
+{
+Fetcher &testFetcher()
+{
+    static Fetcher fetcher;
+    return fetcher;
+}
+}
+
+void setFetcher(Fetcher fetcher)
+{
+    testFetcher() = std::move(fetcher);
+}
+
 QString userAgent()
 {
     return u"Audex/%1 ( https://apps.kde.org/audex/ )"_s.arg(QCoreApplication::applicationVersion());
@@ -37,6 +51,8 @@ QByteArray fetchBlocking(const QUrl &url,
         *notFound = false;
     if (error)
         *error = {};
+    if (testFetcher())
+        return testFetcher()(url, error, notFound);
 
     QNetworkAccessManager network;
     QElapsedTimer elapsed;

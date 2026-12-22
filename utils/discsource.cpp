@@ -364,8 +364,24 @@ Cdda::CdText cdText()
     return cdText;
 }
 
+namespace
+{
+std::function<std::unique_ptr<Rip::SectorReader>()> &testReader()
+{
+    static std::function<std::unique_ptr<Rip::SectorReader>()> create;
+    return create;
+}
+}
+
+void setReader(std::function<std::unique_ptr<Rip::SectorReader>()> create)
+{
+    testReader() = std::move(create);
+}
+
 std::unique_ptr<Rip::SectorReader> reader()
 {
+    if (testReader())
+        return testReader()();
     auto reader = std::make_unique<Sim::SimulatedSectorReader>(demoDisc(), demoDrive());
     reader->addDefect(DemoNoisySector, Sim::Defect{Sim::DefectKind::Noisy, 0.3, 0});
     return reader;
