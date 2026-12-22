@@ -340,7 +340,8 @@ private:
     int m_fileLastSector = -1; // without the margin of the shifted checksums
     QList<int> m_retry; // verifyFirst: segments to extract again securely
     // verifyFirst: segments whose file holds audio another segment's
-    // checksums did not confirm (a pre-gap); they are extracted again as well
+    // checksums did not confirm (a pre-gap, the border of a shifted window);
+    // they are extracted again as well
     QSet<int> m_forceRetry;
     RipResult m_result;
     qint64 m_totalSectors = 0;

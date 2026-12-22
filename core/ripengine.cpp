@@ -463,12 +463,21 @@ void RipEngine::segmentComplete(int index)
     if (verified)
         return;
 
-    // Other files holding part of this checksum range (a pre-gap kept with
-    // its own track) are not confirmed either: read them again as well
+    // Other files holding part of this checksum range are not confirmed
+    // either: read them again as well. It is a pre-gap kept with its own
+    // track, or the samples a window moved to another pressing takes from the
+    // next or the previous track.
     const Segment &s = r.segment;
+    int first = s.checksumFirst();
+    int last = s.checksumLast();
+    for (int shift : std::as_const(m_options.accurateRipShifts)) {
+        const ReadPlan window = makeReadPlan(s.checksumFirst(), s.checksumLast(), shift);
+        first = std::min(first, window.firstSector);
+        last = std::max(last, window.lastSector);
+    }
     for (int other : std::as_const(m_currentRun)) {
         const Segment &o = m_segments.at(other);
-        if (other == index || m_retry.contains(other) || o.lastLba < s.checksumFirst() || o.firstLba > s.checksumLast())
+        if (other == index || m_retry.contains(other) || o.lastLba < first || o.firstLba > last)
             continue;
         SegmentResult &confirmed = m_result.segments[other];
         if (!confirmed.acceptedAfterOnePass) {

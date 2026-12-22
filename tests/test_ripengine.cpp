@@ -1072,6 +1072,17 @@ QList<Segment> threeTracks()
 // pre-gaps: 2 s before track 2, 1 s before track 3
 const QMap<int, int> Index00{{2, 850}, {3, 1925}};
 
+// What the CTDB knows of a track: the CRC of its window, for another pressing
+// moved by RipOptions::accurateRipShifts.first()
+bool ctdbConfirms(const SimulatedDisc &disc, const SegmentResult &r, int shift)
+{
+    const Segment &s = r.segment;
+    const qint64 from = qint64(s.checksumFirst()) * Cdda::SamplesPerSector + s.ctdbSkipFirst + shift;
+    const qint64 to = qint64(s.checksumLast() + 1) * Cdda::SamplesPerSector - s.ctdbSkipLast + shift;
+    const quint32 crc = Crc32::compute(QByteArrayView(disc.audio).sliced(from * Cdda::BytesPerSample, (to - from) * Cdda::BytesPerSample));
+    return crc == (shift != 0 ? r.accurateRipShifted.at(0).ctdb : r.ctdbCrc);
+}
+
 }
 
 AUDEX_TEST("pregaps with their own track: the files move, the checksums stay")
@@ -1290,15 +1301,6 @@ AUDEX_TEST("verifyFirst reads what no checksum covers securely")
             keepPregapsWithTrack(segments, Index00, 1);
         }
 
-        // what the CTDB knows: the CRC of the window, moved by the shift
-        const auto confirms = [&](const SegmentResult &r) {
-            const Segment &s = r.segment;
-            const qint64 from = qint64(s.checksumFirst()) * Cdda::SamplesPerSector + s.ctdbSkipFirst + c.shift;
-            const qint64 to = qint64(s.checksumLast() + 1) * Cdda::SamplesPerSector - s.ctdbSkipLast + c.shift;
-            const quint32 crc = Crc32::compute(QByteArrayView(disc.audio).sliced(from * Cdda::BytesPerSample, (to - from) * Cdda::BytesPerSample));
-            return crc == (c.shift != 0 ? r.accurateRipShifted.at(0).ctdb : r.ctdbCrc);
-        };
-
         RipCapture capture;
         capture.segments.resize(segments.size());
         QList<int> discarded;
@@ -1308,7 +1310,7 @@ AUDEX_TEST("verifyFirst reads what no checksum covers securely")
             return true;
         };
         callbacks.verify = [&](int, const SegmentResult &r) {
-            return confirms(r);
+            return ctdbConfirms(disc, r, c.shift);
         };
         callbacks.discard = [&](int index) {
             discarded << index;
@@ -1322,6 +1324,71 @@ AUDEX_TEST("verifyFirst reads what no checksum covers securely")
         AUDEX_CHECK_MSG(t, result.completed, where);
         AUDEX_CHECK_MSG(t, discarded.isEmpty() == c.kept, where);
         AUDEX_CHECK_MSG(t, !result.hasSuspiciousPositions(), where);
+        for (qsizetype i = 0; i < segments.size(); ++i)
+            AUDEX_CHECK_MSG(t, capture.segments.at(i) == expected(reader, segments.at(i), options, area), where);
+    }
+}
+
+AUDEX_TEST("verifyFirst for another pressing: an error at a track border is not kept")
+{
+    // The windows of another pressing start 1000 samples later or earlier than
+    // the tracks. An error in the first samples of track 2 (or the last ones
+    // of track 1) then fails the checksums of its neighbour alone.
+    const auto disc = SimulatedDisc::generate({1000, 1000, 1000}, 0, 46);
+    const ReadableArea area{0, 3000};
+
+    struct Case {
+        int shift;
+        int badLba;
+        QList<int> again; // segments read again, in this order
+    };
+    const QList<Case> cases{
+        {1000, 1000, {0, 1}}, // in the file of track 2, in the window of track 1
+        {1000, 999, {0, 1}},
+        {1000, 1500, {1, 2}}, // the track that is not confirmed and the next one
+        {-1000, 999, {1, 0}}, // in the file of track 1, in the window of track 2
+        {-1000, 1000, {1, 0}},
+        {-1000, 1500, {1, 0}},
+        {0, 1000, {1}}, // the windows are the tracks: no other file is concerned
+    };
+    for (const Case &c : cases) {
+        DriveModel model;
+        SimulatedSectorReader reader(disc, model);
+        reader.addDefect(c.badLba, Defect{DefectKind::Noisy, 1.0, 0, {true, false, false, false, false, false}});
+
+        RipOptions options;
+        options.mode = ReadMode::Secure;
+        options.verifyFirst = true;
+        options.cacheDefeat = false;
+        if (c.shift != 0)
+            options.accurateRipShifts = {c.shift};
+
+        QList<Segment> segments = threeTracks();
+        segments[0].ctdbSkipFirst = 10 * Cdda::SamplesPerSector;
+        segments[2].ctdbSkipLast = 15 * Cdda::SamplesPerSector;
+
+        RipCapture capture;
+        capture.segments.resize(segments.size());
+        QList<int> discarded;
+        RipCallbacks callbacks;
+        callbacks.write = [&capture](int index, QByteArrayView data) {
+            capture.segments[index].append(data.data(), data.size());
+            return true;
+        };
+        callbacks.verify = [&](int, const SegmentResult &r) {
+            return ctdbConfirms(disc, r, c.shift);
+        };
+        callbacks.discard = [&](int index) {
+            discarded << index;
+            capture.segments[index].clear();
+            return true;
+        };
+        RipEngine engine(reader, area, options, std::move(callbacks));
+        const RipResult result = engine.run(segments);
+
+        const QString where = QStringLiteral("LBA %1, shift %2").arg(c.badLba).arg(c.shift);
+        AUDEX_CHECK_MSG(t, result.completed, where);
+        AUDEX_CHECK_MSG(t, discarded == c.again, where);
         for (qsizetype i = 0; i < segments.size(); ++i)
             AUDEX_CHECK_MSG(t, capture.segments.at(i) == expected(reader, segments.at(i), options, area), where);
     }
