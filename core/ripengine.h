@@ -336,6 +336,8 @@ private:
     QList<Segment> m_segments;
     QList<SegmentState> m_segmentStates;
     QList<int> m_currentRun;
+    int m_fileFirstSector = 0; // drive sectors the files of the run need,
+    int m_fileLastSector = -1; // without the margin of the shifted checksums
     QList<int> m_retry; // verifyFirst: segments to extract again securely
     // verifyFirst: segments whose file holds audio another segment's
     // checksums did not confirm (a pre-gap); they are extracted again as well

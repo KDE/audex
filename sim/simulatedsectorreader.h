@@ -83,6 +83,7 @@ struct DriveModel {
     int jitterSamples = 0; // no accurate stream: reads after a seek are shifted
     bool leadInReadable = false;
     bool leadOutReadable = false;
+    int overreadSectors = 1000; // how far into the lead-in and lead-out it gets
     int cacheSectors = 0; // 0 = no audio cache
     int cacheSegments = 1; // cache segments, least recently used one is replaced
     int maxSectorsPerRead = 27;

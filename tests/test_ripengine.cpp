@@ -454,6 +454,39 @@ AUDEX_TEST("lead-in overread supplies the offset margin")
     AUDEX_EQUAL(t, result.segments.at(0).paddedSectors, 0);
 }
 
+AUDEX_TEST("overread stops where the files end")
+{
+    // The CTDB needs the PCM around the checksum windows: the read margin is
+    // ten sectors, the files need the offset's one or two outside the disc.
+    // A drive that gets no further delivers them, and the side the offset
+    // does not need is not read at all.
+    const auto disc = SimulatedDisc::generate({100}, 0, 17);
+    for (const int offset : {667, 6, -667}) {
+        DriveModel model;
+        model.readOffset = offset;
+        model.leadInReadable = offset < 0;
+        model.leadOutReadable = offset > 0;
+        model.overreadSectors = std::abs(offset) > Cdda::SamplesPerSector ? 2 : 1;
+        SimulatedSectorReader reader(disc, model);
+
+        RipOptions options;
+        options.mode = ReadMode::Secure;
+        options.readOffset = offset;
+        options.overread = true;
+        options.ctdbShiftRange = 10 * Cdda::SamplesPerSector - 1;
+        options.cacheDefeat = false;
+
+        const Segment segment = makeSegment(1, 0, 99);
+        RipCapture capture;
+        const RipResult result = runRip(reader, ReadableArea{0, 100}, options, {segment}, capture);
+
+        AUDEX_CHECK_MSG(t, result.completed, result.error.toEnglish());
+        AUDEX_CHECK_MSG(t, capture.segments.at(0) == disc.audio, QString::number(offset));
+        AUDEX_EQUAL(t, result.segments.at(0).paddedSectors, 0);
+        AUDEX_CHECK_MSG(t, capture.log.filter(QStringLiteral("silence")).isEmpty(), capture.log.join(u'\n'));
+    }
+}
+
 AUDEX_TEST("HDCD: whole tracks in any chunks, and no false alarm on noise")
 {
     // the rip feeds every track to the detector in the chunks the engine

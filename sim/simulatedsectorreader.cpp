@@ -175,9 +175,9 @@ bool SimulatedSectorReader::isReadable(int lba) const
 {
     const int audioEnd = m_disc.toc.audioEndLba();
     if (lba < 0)
-        return m_model.leadInReadable && lba >= -1000;
+        return m_model.leadInReadable && lba >= -m_model.overreadSectors;
     if (lba >= audioEnd)
-        return m_model.leadOutReadable && lba < audioEnd + 6750;
+        return m_model.leadOutReadable && lba < audioEnd + m_model.overreadSectors;
     return true;
 }
 

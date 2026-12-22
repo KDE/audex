@@ -337,6 +337,9 @@ bool RipEngine::extractRun(const QList<int> &segmentIndices, ReadMode mode)
     const Segment &last = m_segments.at(segmentIndices.last());
     const auto [from, to] = runRange(segmentIndices);
     const ReadPlan plan = makeReadPlan(from, to, m_options.readOffset);
+    const ReadPlan files = makeReadPlan(first.firstLba, last.lastLba, m_options.readOffset);
+    m_fileFirstSector = files.firstSector;
+    m_fileLastSector = files.lastSector;
 
     log(LogLevel::Debug,
         u"Run LBA %1..%2 -> drive sectors %3..%4, skip %5 bytes, %6 bytes output"_s.arg(first.firstLba)
@@ -499,7 +502,10 @@ RipEngine::SectorKind RipEngine::kindOf(int lba) const
 {
     if (m_area.contains(lba))
         return SectorKind::Readable;
-    if (!m_options.overread)
+    // The margin of the shifted checksums reaches beyond the disc, but their
+    // windows do not: only what the files need is worth an overread. A drive
+    // that gets a sector or two far may fail on the rest.
+    if (!m_options.overread || lba < m_fileFirstSector || lba > m_fileLastSector)
         return SectorKind::Padding;
     if (lba < m_area.firstLba)
         return m_leadInUnreadable ? SectorKind::Padding : SectorKind::Overread;
