@@ -536,6 +536,7 @@ void RipJob::run()
         if (!files.error().isEmpty() && !result.driveStalled && !result.driveLost)
             result.error = files.error(); // more precise than the engine's message
     }
+    rereads.clear(); // in the image now; a repair needs the space for another copy
 
     {
         std::lock_guard lock(m_outputsMutex);
