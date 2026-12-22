@@ -7,6 +7,8 @@
 
 #include "disccontroller.h"
 
+#include "utils/devicesettings.h"
+
 #include <QDBusConnection>
 #include <QDBusMessage>
 #include <QDBusObjectPath>
@@ -146,6 +148,13 @@ void DiscController::adoptScan(const QList<DriveInfo> &scan)
         m_drives = scan;
         Q_EMIT drivesChanged();
     }
+}
+
+Audex::DriveEntry DiscController::currentDrive() const
+{
+    Audex::DriveEntry drive = m_drive;
+    drive.burstSectors = DeviceSettings::features(m_driveUdi).burstSectors;
+    return drive;
 }
 
 QString DiscController::volumeUdiFor(const QString &driveUdi) const
@@ -330,7 +339,7 @@ void DiscController::startRead(const QString &udi)
     m_drive = Audex::DriveEntry{block->device(), name};
     m_driveUdi = drive.udi();
 
-    const Audex::DriveEntry driveEntry = m_drive;
+    const Audex::DriveEntry driveEntry = currentDrive();
     m_watcher.setFuture(QtConcurrent::run(Audex::driveThreadPool(), [driveEntry] {
         return Audex::readDisc(driveEntry);
     }));

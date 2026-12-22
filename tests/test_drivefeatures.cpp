@@ -5,7 +5,10 @@
 
 #include "test_framework.h"
 
+#include "core/cacheprobe.h"
 #include "core/drivefeatures.h"
+#include "device/mmcsectorreader.h"
+#include "online/accuraterip.h"
 #include "sim/simulatedsectorreader.h"
 
 using namespace Audex;
@@ -211,6 +214,65 @@ AUDEX_TEST("drive features: a read size the drive cannot do is not retried secto
     // 57 commands (positions, cache defeat, blocks, comparisons); splitting
     // the failed blocks into single reads added about 150 more
     AUDEX_CHECK_MSG(t, commands < 80, QString::number(commands));
+}
+
+AUDEX_TEST("the measured read size holds for every read")
+{
+    // the MMC reader asks for 27 sectors until it knows better; the bridge
+    // does 8, a larger command fails or is not answered at all
+    const auto disc = SimulatedDisc::generate({3000, 3000, 3000}, 0, 32);
+    DriveModel model;
+    model.cacheSectors = 64;
+    model.maxSectorsPerRead = 8;
+    model.assumedSectorsPerRead = 27;
+
+    // the assistant: only the check of the read size itself sends more
+    SimulatedSectorReader tested(disc, model);
+    qint64 oversized = -1;
+    FeatureCallbacks cb;
+    cb.finished = [&](const FeatureCheck &check) {
+        if (check.id == QStringLiteral("burst"))
+            oversized = tested.statistics().oversized;
+    };
+    const DriveFeatures features = detectDriveFeatures(tested, disc.toc, cb);
+    AUDEX_EQUAL(t, features.burstSectors, 8);
+    AUDEX_CHECK(t, features.caching == Feature::Yes);
+    AUDEX_CHECK(t, oversized > 0);
+    AUDEX_EQUAL(t, tested.statistics().oversized, oversized);
+
+    // a rip: the reads before the extraction
+    SimulatedSectorReader reader(disc, model);
+    reader.limitSectorsPerRead(features.burstSectors);
+    const ReadableArea area{0, 9000};
+    AUDEX_CHECK(t, calibrateCacheDefeat(reader, area, 1500).cachingDetected);
+    AUDEX_EQUAL(t, AccurateRip::probeFrame450(reader, disc.toc, 0, 3).size(), qsizetype(3));
+    AUDEX_EQUAL(t, reader.statistics().oversized, 0LL);
+}
+
+AUDEX_TEST("the MMC reader keeps to the measured read size")
+{
+    Scsi::Device device; // not opened: no command is sent
+    Mmc::MmcSectorReader reader(device, true, QString());
+    AUDEX_EQUAL(t, reader.maxSectorsPerRead(), 27); // 64 KiB
+    reader.setC2Enabled(true);
+    AUDEX_EQUAL(t, reader.maxSectorsPerRead(), 24);
+
+    reader.limitSectorsPerRead(8);
+    AUDEX_EQUAL(t, reader.maxSectorsPerRead(), 7); // the bytes of 8 sectors, C2 pointers included
+    reader.setC2Enabled(false);
+    AUDEX_EQUAL(t, reader.maxSectorsPerRead(), 8);
+    reader.limitSectorsPerRead(1);
+    reader.setC2Enabled(true);
+    AUDEX_EQUAL(t, reader.maxSectorsPerRead(), 1);
+
+    // no limit found, or not measured
+    for (const int sectors : {27, 0}) {
+        reader.limitSectorsPerRead(sectors);
+        reader.setC2Enabled(true);
+        AUDEX_EQUAL(t, reader.maxSectorsPerRead(), 24);
+        reader.setC2Enabled(false);
+        AUDEX_EQUAL(t, reader.maxSectorsPerRead(), 27);
+    }
 }
 
 AUDEX_TEST("drive features: the raw sub-channel and its shift")

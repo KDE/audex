@@ -57,6 +57,14 @@ public:
 
     virtual int maxSectorsPerRead() const = 0;
 
+    // The largest read command the drive or its USB bridge was measured to do
+    // (drive assistant), in sectors without C2 pointers: maxSectorsPerRead()
+    // and the sub-channel reads keep to it from now on. 0 = not measured.
+    virtual void limitSectorsPerRead(int sectors)
+    {
+        Q_UNUSED(sectors)
+    }
+
     virtual bool supportsC2() const
     {
         return false;

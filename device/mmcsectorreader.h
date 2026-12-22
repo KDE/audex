@@ -21,6 +21,7 @@ public:
 
     Rip::SectorReadResult read(int lba, int count) override;
     int maxSectorsPerRead() const override;
+    void limitSectorsPerRead(int sectors) override;
     bool supportsC2() const override;
     void setC2Enabled(bool enabled) override;
     void setProbeMode(bool enabled) override;
@@ -43,6 +44,7 @@ private:
     bool m_c2Capable;
     bool m_c2Enabled = false;
     QString m_description;
+    int m_defaultTransferBytes;
     int m_maxTransferBytes;
     int m_timeouts = 0;
     bool m_deviceLost = false;

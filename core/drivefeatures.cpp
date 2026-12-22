@@ -243,6 +243,7 @@ FeatureCheck checkBurst(Context &ctx, DriveFeatures &f)
         c.details << Tr::tr("%1 sectors per command: ok").arg(sectors);
         f.burstSectors = sectors;
         ctx.burst = sectors;
+        ctx.reader.limitSectorsPerRead(sectors); // for the checks that follow
         c.verdict = sectors >= BurstCandidates.constFirst() ? Feature::Yes : Feature::No;
         c.summary = sectors >= BurstCandidates.constFirst() ? Tr::tr("up to %n sector(s) per command (no limit found)", nullptr, sectors)
                                                             : Tr::tr("up to %n sector(s) per command", nullptr, sectors);
@@ -628,6 +629,7 @@ DriveFeatures detectDriveFeatures(SectorReader &reader, const Cdda::Toc &toc, co
     steps.append({u"overread"_s, Tr::tr("Overread"), &checkOverread});
     steps.append({u"c2"_s, Tr::tr("C2 error pointers"), &checkC2});
 
+    reader.limitSectorsPerRead(0); // measured anew
     DriveFeatures features;
     Context ctx{reader, ReadableArea{toc.audioStartLba(), toc.audioEndLba()}, callbacks.isCanceled, ProbeSectors, 4};
     QString lastTimeout; // the check that last ran into a timeout

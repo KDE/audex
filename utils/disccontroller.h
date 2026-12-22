@@ -57,10 +57,7 @@ public:
         return m_drives;
     }
 
-    Audex::DriveEntry currentDrive() const
-    {
-        return m_drive;
-    }
+    Audex::DriveEntry currentDrive() const; // with what the drive assistant measured
     QString currentDriveUdi() const
     {
         return m_driveUdi;

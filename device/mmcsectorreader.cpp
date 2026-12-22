@@ -37,7 +37,8 @@ MmcSectorReader::MmcSectorReader(Scsi::Device &device, bool c2Capable, QString d
     : m_device(device)
     , m_c2Capable(c2Capable)
     , m_description(std::move(description))
-    , m_maxTransferBytes(std::max(maxTransferBytes, SectorBytes + C2Bytes))
+    , m_defaultTransferBytes(std::max(maxTransferBytes, SectorBytes + C2Bytes))
+    , m_maxTransferBytes(m_defaultTransferBytes)
 {
 }
 
@@ -49,6 +50,14 @@ int MmcSectorReader::bytesPerSector() const
 int MmcSectorReader::maxSectorsPerRead() const
 {
     return std::max(1, m_maxTransferBytes / bytesPerSector());
+}
+
+// It is the bytes of a transfer that a bridge limits: with C2 pointers or
+// sub-channel data fewer sectors fit into them.
+void MmcSectorReader::limitSectorsPerRead(int sectors)
+{
+    const bool limited = sectors > 0 && sectors < m_defaultTransferBytes / SectorBytes;
+    m_maxTransferBytes = limited ? sectors * SectorBytes : m_defaultTransferBytes;
 }
 
 bool MmcSectorReader::supportsC2() const

@@ -77,7 +77,14 @@ void SimulatedSectorReader::addDefect(int driveLba, Defect defect)
 
 int SimulatedSectorReader::maxSectorsPerRead() const
 {
-    return m_model.maxSectorsPerRead;
+    if (m_sectorsPerRead > 0)
+        return m_sectorsPerRead;
+    return m_model.assumedSectorsPerRead > 0 ? m_model.assumedSectorsPerRead : m_model.maxSectorsPerRead;
+}
+
+void SimulatedSectorReader::limitSectorsPerRead(int sectors)
+{
+    m_sectorsPerRead = sectors;
 }
 
 bool SimulatedSectorReader::supportsC2() const
@@ -298,6 +305,7 @@ Rip::SectorReadResult SimulatedSectorReader::read(int lba, int count)
 
     // A transfer the drive or its USB bridge cannot do fails as a whole.
     if (count > m_model.maxSectorsPerRead) {
+        ++m_stats.oversized;
         const QString error = u"ILLEGAL REQUEST: transfer length of %1 sectors is too large"_s.arg(count);
         return m_probeMode ? commandFailed(count, error, 0) : splitIntoSingleReads(lba, count, error, 0);
     }

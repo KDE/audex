@@ -30,6 +30,7 @@ inline constexpr auto DemoDriveId = "sim:demo";
 struct DriveEntry {
     QString id; // device node or DemoDriveId
     QString displayName;
+    int burstSectors = 0; // largest read command the drive assistant measured, 0 = not measured
 
     bool isSimulated() const
     {

@@ -271,6 +271,7 @@ DiscReadResult readDisc(const DriveEntry &drive)
 
     if (toc->htoaSectorCount() > 0) {
         Mmc::MmcSectorReader reader(device, false, result.driveName);
+        reader.limitSectorsPerRead(drive.burstSectors);
         result.htoaSilent = isHtoaSilent(reader, *toc);
     }
     result.ok = true;
@@ -310,6 +311,7 @@ OpenedReader openReader(const DriveEntry &drive)
     const bool c2 = id.capabilities && id.capabilities->c2Pointers;
     const bool locked = Mmc::preventMediumRemoval(*device, true).ok();
     auto reader = std::make_unique<OwningMmcReader>(std::move(device), std::move(lock), c2, id.name.isEmpty() ? drive.id : id.name);
+    reader->limitSectorsPerRead(drive.burstSectors);
     OwningMmcReader *raw = reader.get();
     opened.driveName = reader->description();
     opened.release = [raw, locked, node = drive.id] {

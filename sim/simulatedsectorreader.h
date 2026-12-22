@@ -87,6 +87,7 @@ struct DriveModel {
     int cacheSectors = 0; // 0 = no audio cache
     int cacheSegments = 1; // cache segments, least recently used one is replaced
     int maxSectorsPerRead = 27;
+    int assumedSectorsPerRead = 0; // what the reader takes for it until limitSectorsPerRead(), 0 = the same
     bool c2Capable = false;
     bool c2ReadsFail = false; // advertises C2 pointers, but every read with them fails
     // Commands the drive does not answer: they fail after the SCSI timeout.
@@ -113,6 +114,7 @@ struct DriveModel {
 
 struct SimulatedStatistics {
     qint64 commands = 0;
+    qint64 oversized = 0; // of them larger than DriveModel::maxSectorsPerRead
     qint64 physicalSectors = 0;
     qint64 cacheHits = 0;
     qint64 speedChanges = 0;
@@ -130,6 +132,7 @@ public:
 
     Rip::SectorReadResult read(int lba, int count) override;
     int maxSectorsPerRead() const override;
+    void limitSectorsPerRead(int sectors) override;
     bool supportsC2() const override;
     void setC2Enabled(bool enabled) override;
     void setProbeMode(bool enabled) override;
@@ -178,6 +181,7 @@ private:
     bool m_c2Enabled = false;
     bool m_probeMode = false;
     int m_speed = 0;
+    int m_sectorsPerRead = 0; // limitSectorsPerRead()
     int m_head = 0;
 
     struct CacheSegment {

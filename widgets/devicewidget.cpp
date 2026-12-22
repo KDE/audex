@@ -85,9 +85,13 @@ deviceWidget::~deviceWidget()
 
 Audex::DriveEntry deviceWidget::currentDrive() const
 {
-    for (const DiscController::DriveInfo &d : m_discController->drives())
-        if (d.udi == currentUdi())
-            return d.entry;
+    for (const DiscController::DriveInfo &d : m_discController->drives()) {
+        if (d.udi != currentUdi())
+            continue;
+        Audex::DriveEntry drive = d.entry;
+        drive.burstSectors = (m_measured.contains(d.udi) ? m_measured.value(d.udi) : DeviceSettings::features(d.udi)).burstSectors;
+        return drive;
+    }
     return {};
 }
 
