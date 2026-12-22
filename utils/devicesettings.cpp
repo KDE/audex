@@ -11,6 +11,7 @@
 #include <KSharedConfig>
 
 #include "preferences.h"
+#include "utils/configsync.h"
 
 namespace
 {
@@ -120,7 +121,7 @@ void DeviceSettings::save(const QString &udi, const Values &values)
     group.writeEntry(KEY_SAMPLE_SHIFT, values.sampleShift);
     group.writeEntry(KEY_READ_SPEED, values.readSpeed);
     group.writeEntry(KEY_ERROR_READ_SPEED, values.errorReadSpeed);
-    group.sync();
+    Audex::syncConfig(group);
 }
 
 int DeviceSettings::cacheDefeatReads(const QString &udi)
@@ -136,7 +137,7 @@ void DeviceSettings::setCacheDefeatReads(const QString &udi, int reads)
         return;
     KConfigGroup group(KSharedConfig::openConfig(), groupName(udi));
     group.writeEntry(KEY_CACHE_DEFEAT_READS, reads);
-    group.sync();
+    Audex::syncConfig(group);
 }
 
 Audex::Rip::DriveFeatures DeviceSettings::features(const QString &udi)
@@ -182,5 +183,5 @@ void DeviceSettings::setFeatures(const QString &udi, const Audex::Rip::DriveFeat
     group.writeEntry(KEY_RW_SHIFT, features.rwShift);
     if (features.caching == Audex::Rip::Feature::Yes)
         group.writeEntry(KEY_CACHE_DEFEAT_READS, features.cacheDefeatReads);
-    group.sync();
+    Audex::syncConfig(group);
 }

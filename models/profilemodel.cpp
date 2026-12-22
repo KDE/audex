@@ -8,6 +8,7 @@
 #include "profilemodel.h"
 
 // #include "utils/schemeparser.h"
+#include "utils/configsync.h"
 
 #include <KLocalizedString>
 #include <KSharedConfig>
@@ -577,7 +578,7 @@ void ProfileModel::setCurrentProfileIndex(int profile_index)
         // object would leave all other KSharedConfig users with stale data.
         KConfigGroup profilesGroup(KSharedConfig::openConfig(), QStringLiteral("Profiles"));
         profilesGroup.writeEntry("Standard", pi);
-        profilesGroup.sync();
+        Audex::syncConfig(profilesGroup);
         Q_EMIT currentProfileIndexChanged(pi);
     }
 }
@@ -595,7 +596,7 @@ int ProfileModel::setRowAsCurrentProfileIndex(int row)
         KConfigGroup fallbackGroup(KSharedConfig::openConfig(), QStringLiteral("ProfileFallback"));
         if (fallbackGroup.hasKey("Preferred")) {
             fallbackGroup.deleteEntry("Preferred");
-            fallbackGroup.sync();
+            Audex::syncConfig(fallbackGroup);
         }
     }
     setCurrentProfileIndex(i);
@@ -646,7 +647,7 @@ void ProfileModel::ensureAvailableCurrentProfile()
         const int row = getRowByIndex(preferred);
         if (row == -1 || isAvailable(row)) {
             fallbackGroup.deleteEntry("Preferred");
-            fallbackGroup.sync();
+            Audex::syncConfig(fallbackGroup);
             if (row != -1) {
                 setCurrentProfileIndex(preferred);
                 return;
@@ -663,7 +664,7 @@ void ProfileModel::ensureAvailableCurrentProfile()
             continue;
         if (!fallbackGroup.hasKey("Preferred")) {
             fallbackGroup.writeEntry("Preferred", p_current_profile_index);
-            fallbackGroup.sync();
+            Audex::syncConfig(fallbackGroup);
         }
         setCurrentProfileIndex(p_cache.at(row)[PROFILE_MODEL_PROFILEINDEX_KEY].toInt());
         return;
@@ -1034,7 +1035,7 @@ bool ProfileModel::saveProfilesToFile(const QString &filename)
     p_error.clear();
     KConfig config(path, KConfig::SimpleConfig);
     p_save(config);
-    if (!config.sync()) {
+    if (!Audex::syncConfig(config)) {
         p_error = Error(i18n("Cannot save the profiles."), i18n("The file %1 cannot be written.", path), Error::ERROR, this);
         return false;
     }
@@ -1135,7 +1136,7 @@ void ProfileModel::p_save(KConfig &config)
     // Always flush. The shared config lives until the application quits,
     // so there is no destructor that would write pending changes later
     // (e.g. after the last profile has been removed).
-    config.sync();
+    Audex::syncConfig(config);
 }
 
 int ProfileModel::p_load(KConfig &config)
@@ -1339,5 +1340,5 @@ void ProfileModel::p_migrateImageSettings()
 
     for (const char *key : {"imageMode", "imageNamePattern", "cueSheet", "cueNamePattern", "cueAddMcnIsrc", "ctdbRepair", "ctdbRepairKeepOriginal"})
         general.deleteEntry(key);
-    general.sync();
+    Audex::syncConfig(general);
 }
