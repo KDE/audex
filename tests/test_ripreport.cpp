@@ -8,6 +8,7 @@
 #include "core/discid.h"
 #include "core/ripreport.h"
 #include "core/toc.h"
+#include "sim/simulatedsectorreader.h"
 
 #include <QRegularExpression>
 
@@ -35,6 +36,33 @@ AUDEX_TEST("rip log: how each track was read")
     Rip::RipOptions fast;
     fast.mode = Rip::ReadMode::Fast;
     AUDEX_EQUAL(t, Rip::readDescription(fast, clean), u"Read once"_s);
+}
+
+AUDEX_TEST("rip log: C2 error pointers the drive does not have")
+{
+    // the engine reads twice then, and the log has to say so
+    const auto disc = Sim::SimulatedDisc::generate({100}, 0, 18);
+    for (const bool capable : {false, true}) {
+        Sim::DriveModel model;
+        model.c2Capable = capable;
+        Sim::SimulatedSectorReader reader(disc, model);
+        Rip::ReportContext ctx;
+        ctx.options.mode = Rip::ReadMode::Secure;
+        ctx.options.useC2 = true;
+        ctx.options.cacheDefeat = false;
+        Rip::Segment segment;
+        segment.trackNumber = 1;
+        segment.lastLba = 99;
+        Rip::RipEngine engine(reader, Rip::ReadableArea{0, 100}, ctx.options, {});
+        const Rip::RipResult result = engine.run({segment});
+        AUDEX_EQUAL(t, result.c2Used, capable);
+
+        const QString log = Rip::formatReport(ctx, result).join(u'\n');
+        AUDEX_CHECK_MSG(t, log.contains(u"Read once, checked with C2 error pointers"_s) == capable, log);
+        AUDEX_CHECK_MSG(t, log.contains(u"Read twice and compared: no differences"_s) != capable, log);
+        AUDEX_CHECK_MSG(t, log.contains(u"Secure with C2 ("_s) == capable, log);
+        AUDEX_CHECK_MSG(t, log.contains(capable ? u"Use C2 error pointers   : Yes"_s : u"Use C2 error pointers   : No (not supported by the drive)"_s), log);
+    }
 }
 
 AUDEX_TEST("rip log: the read line stands before the copy CRC")

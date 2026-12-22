@@ -184,6 +184,7 @@ struct RipResult {
     bool canceled = false;
     bool driveStalled = false; // aborted: the drive stopped answering
     bool driveLost = false; // aborted: the drive was unplugged or switched off
+    bool c2Used = false; // RipOptions::useC2, and the drive has C2 error pointers
     Text error;
     QList<SegmentResult> segments; // same order as passed to run()
     RipStatistics statistics;

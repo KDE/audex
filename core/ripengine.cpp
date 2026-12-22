@@ -266,6 +266,7 @@ RipResult RipEngine::run(const QList<Segment> &segments)
     if (m_options.useC2 && !m_c2)
         log(LogLevel::Warning, Tr::tr("C2 error pointers requested, but not supported by the drive. Ignoring."));
     m_reader.setC2Enabled(m_c2);
+    m_result.c2Used = m_c2;
 
     // C2 data enlarges each sector, so ask for the burst size afterwards
     const int maxBurst = std::max(1, m_reader.maxSectorsPerRead());

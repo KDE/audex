@@ -59,7 +59,9 @@ QString readDescription(const Rip::RipOptions &o, const Rip::SegmentResult &s, c
 
 QStringList formatReport(const ReportContext &ctx, const Rip::RipResult &result)
 {
-    const Rip::RipOptions &o = ctx.options;
+    Rip::RipOptions o = ctx.options;
+    const bool c2Missing = o.useC2 && !result.c2Used;
+    o.useC2 = result.c2Used; // without C2 pointers secure mode read everything twice
     QStringList l;
 
     l << ctx.application % RipLogFormat::HeaderMark % QDateTime::currentDateTime().toString(Qt::ISODate);
@@ -74,7 +76,7 @@ QStringList formatReport(const ReportContext &ctx, const Rip::RipResult &result)
     if (!ctx.gapHandling.isEmpty())
         l << u"Gap handling            : %1"_s.arg(ctx.gapHandling);
     l << u"Overread lead-in/out    : %1"_s.arg(yesNo(o.overread));
-    l << u"Use C2 error pointers   : %1"_s.arg(yesNo(o.useC2));
+    l << u"Use C2 error pointers   : %1"_s.arg(c2Missing ? u"No (not supported by the drive)"_s : yesNo(o.useC2));
     l << u"Defeat audio cache      : %1"_s.arg(o.cacheDefeat ? u"Yes (distance %1 sectors, %2 far read(s))"_s.arg(o.cacheDefeatDistance).arg(o.cacheDefeatReads)
                                                              : u"No"_s);
     l << u"Read speed              : %1"_s.arg(o.readSpeed > 0 ? u"%1x"_s.arg(o.readSpeed) : u"maximum"_s);
