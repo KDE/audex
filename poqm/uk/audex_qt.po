@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-20 11:43+0200\n"
+"PO-Revision-Date: 2026-12-21 20:07+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -2988,7 +2988,7 @@ msgstr ""
 #: utils/ripjob.cpp:640
 msgctxt "Audex::RipJob|"
 msgid "Repairing the image with the CUETools database..."
-msgstr ""
+msgstr "Відновлення образу за допомогою бази даних CUETools..."
 
 #: utils/ripjob.cpp:661
 #, qt-format
@@ -3005,7 +3005,7 @@ msgstr[3] ""
 #: utils/ripjob.cpp:664
 msgctxt "Audex::RipJob|"
 msgid "Verifying the repaired image..."
-msgstr ""
+msgstr "Перевірка відновленого образу..."
 
 #: utils/ripjob.cpp:708
 #, qt-format
@@ -3023,24 +3023,24 @@ msgstr "Не вдалося відновити образ: %1"
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the rip log %1: %2"
-msgstr ""
+msgstr "Не вдалося записати журнал видобування %1: %2"
 
 #: utils/ripverify.cpp:166
 msgctxt "Audex::Verify|"
 msgid ""
 "This is not a rip log of Audex: it has no table of contents of the disc."
-msgstr ""
+msgstr "Це не журнал видобування Audex: у ньому немає таблиці змісту диска."
 
 #: utils/ripverify.cpp:170
 msgctxt "Audex::Verify|"
 msgid "The rip log lists no tracks."
-msgstr ""
+msgstr "У журналі видобування немає доріжок."
 
 #: utils/ripverify.cpp:175
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "The rip log is incomplete: track %1 has no file or no range."
-msgstr ""
+msgstr "Журнал видобування є неповним: у доріжки %1 немає файла бо діапазону."
 
 #: utils/ripverify.cpp:209
 #, qt-format
@@ -3052,7 +3052,7 @@ msgstr "Не вдалося виконати читання %1: %2"
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "The file %1 was not found."
-msgstr ""
+msgstr "Файла %1 не знайдено."
 
 #: utils/ripverify.cpp:247
 #, qt-format
@@ -3061,6 +3061,8 @@ msgid ""
 "%1 files cannot be read back; only lossless files (FLAC, WAVE, AIFF) can be "
 "checked."
 msgstr ""
+"%1 файлів не вдалося знову прочитати; перевіряти можна лише файли без втрати "
+"якості даних (FLAC, WAVE, AIFF)."
 
 #: utils/ripverify.cpp:291
 msgctxt "Audex::Verify|"
@@ -3070,7 +3072,7 @@ msgstr "Шукаємо диск у базі даних AccurateRip..."
 #: utils/ripverify.cpp:313
 msgctxt "Audex::Verify|"
 msgid "Looking up the disc in the CUETools database..."
-msgstr ""
+msgstr "Шукаємо диск у базі даних CUETools…"
 
 #: utils/ripverify.cpp:325
 msgctxt "Audex::Verify|"
@@ -3080,7 +3082,7 @@ msgstr "скасовано"
 #: utils/ripverify.cpp:345
 msgctxt "Audex::Verify|"
 msgid "Not checked with the databases: the file next to it is missing."
-msgstr ""
+msgstr "Не перевірено у базах даних: немає паралельного файла."
 
 #: utils/ripverify.cpp:351
 #, qt-format
@@ -3093,10 +3095,10 @@ msgstr "Читання %1..."
 msgctxt "Audex::Verify|"
 msgid "Reading %n file(s)..."
 msgid_plural "Reading %n file(s)..."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Читання %n файла..."
+msgstr[1] "Читання %n файлів..."
+msgstr[2] "Читання %n файлів..."
+msgstr[3] "Читання %n файла..."
 
 #: utils/ripverify.cpp:358
 #, qt-format
@@ -3108,13 +3110,13 @@ msgstr "Не вдалося прочитати файл: %1"
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Verification of the rip log %1"
-msgstr ""
+msgstr "Перевірка журналу видобування %1"
 
 #: utils/ripverify.cpp:382
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Checked on %1, the log was written by %2"
-msgstr ""
+msgstr "Перевірено у %1, журнал було записано %2"
 
 #: utils/ripverify.cpp:385
 msgctxt "Audex::Verify|"
@@ -3131,52 +3133,52 @@ msgstr "Доріжка %1"
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "File %1"
-msgstr ""
+msgstr "Файл %1"
 
 #: utils/ripverify.cpp:390
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Copy CRC %1, CHANGED (the log says %2)"
-msgstr ""
+msgstr "CRC копії %1, ЗМІНЕНО (журнал повідомляє про %2)"
 
 #: utils/ripverify.cpp:391
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Copy CRC %1, unchanged"
-msgstr ""
+msgstr "CRC копії %1, без змін"
 
 #: utils/ripverify.cpp:393
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Copy CRC %1 (none in the log)"
-msgstr ""
+msgstr "CRC копії %1 (немає у журналі)"
 
 #: utils/ripverify.cpp:400
 msgctxt "Audex::Verify|"
 msgid "AccurateRip verification"
-msgstr ""
+msgstr "Перевірка за допомогою AccurateRip"
 
 #: utils/ripverify.cpp:400 utils/ripverify.cpp:405
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Lookup failed: %1"
-msgstr ""
+msgstr "Не вдалося виконати пошук: %1"
 
 #: utils/ripverify.cpp:405
 msgctxt "Audex::Verify|"
 msgid "CUETools database (CTDB) verification"
-msgstr ""
+msgstr "Перевірка у базі даних CUETools (CTDB)"
 
 #: utils/ripverify.cpp:433
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "The databases could not be asked: %1"
-msgstr ""
+msgstr "Не вдалося опитати бази даних: %1"
 
 #: utils/ripverify.cpp:438
 msgctxt "Audex::Verify|"
 msgid "Not every track could be checked."
-msgstr ""
+msgstr "Перевірити вдалося не усі доріжки."
 
 #: utils/ripverify.cpp:442
 msgctxt "Audex::Verify|"
