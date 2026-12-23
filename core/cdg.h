@@ -64,7 +64,8 @@ struct CdgExtraction {
     bool shiftMeasured = false;
     bool deinterleavedByDrive = false;
     int rereadSectors = 0; // the first two reads differed or failed
-    int unresolvedSectors = 0; // no two reads agreed; empty packs if none succeeded
+    int unresolvedSectors = 0; // ... and were read, but no two reads agreed
+    int unreadableSectors = 0; // ... and could never be read: their packs are empty
     QString error; // the sub-channel could not be read (completely)
 };
 

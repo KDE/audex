@@ -322,10 +322,11 @@ CdgExtraction extractCdg(Rip::SectorReader &reader,
             differing << j;
     result.rereadSectors = int(differing.size());
     if (!differing.isEmpty()) {
-        say(Tr::tr("Reading %n sector(s) of the CD+G sub-channel again: the two reads differ...", nullptr, int(differing.size())));
+        say(Tr::tr("Reading %n sector(s) of the CD+G sub-channel again...", nullptr, int(differing.size())));
         where.total = 2 * qint64(sectors) + differing.size();
     }
     qint64 reread = 0;
+    int agreedSectors = 0;
     for (const int j : std::as_const(differing)) {
         if (stop())
             break;
@@ -349,11 +350,14 @@ CdgExtraction extractCdg(Rip::SectorReader &reader,
             }
             reads << again;
         }
-        if (!agreed)
-            ++result.unresolvedSectors;
-        if (!first.valid.at(j) && !reads.isEmpty())
+        if (agreed)
+            ++agreedSectors;
+        else if (!first.valid.at(j) && !reads.isEmpty())
             first.set(j, reads.first());
     }
+    for (const int j : std::as_const(differing))
+        result.unreadableSectors += first.valid.at(j) ? 0 : 1;
+    result.unresolvedSectors = int(differing.size()) - agreedSectors - result.unreadableSectors;
     if (!canceled())
         report(differing.isEmpty() ? 2 : 3, readEnd, where.total);
 

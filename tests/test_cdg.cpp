@@ -154,7 +154,8 @@ AUDEX_TEST("CD+G: unreadable sectors cost their own packs only")
             AUDEX_CHECK(t, x.found && x.deinterleavedByDrive == deinterleaved);
             AUDEX_EQUAL(t, x.shift, shift);
             AUDEX_EQUAL(t, x.rereadSectors, int(unreadable.size()) + 1);
-            AUDEX_EQUAL(t, x.unresolvedSectors, int(unreadable.size()));
+            AUDEX_EQUAL(t, x.unreadableSectors, int(unreadable.size()));
+            AUDEX_EQUAL(t, x.unresolvedSectors, 0);
             AUDEX_EQUAL_DATA(t, x.packs, slice(expected, 10, last - 10));
         }
     }
@@ -168,7 +169,7 @@ AUDEX_TEST("CD+G: an unreadable sector beside the range is no loss")
     model.rwUnreadable = {{track->firstLba - 2, -1}, {track->lastLba + 5, -1}};
     SimulatedSectorReader reader(disc, model);
     const Cdda::CdgExtraction x = Cdda::extractCdg(reader, disc.toc, track->firstLba, track->lastLba);
-    AUDEX_CHECK(t, x.found && x.error.isEmpty() && x.unresolvedSectors == 0);
+    AUDEX_CHECK(t, x.found && x.error.isEmpty() && x.rereadSectors == 0);
     AUDEX_EQUAL_DATA(t, x.packs, slice(disc.cdg, track->firstLba, track->lastLba));
 }
 

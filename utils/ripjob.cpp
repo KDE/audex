@@ -465,14 +465,17 @@ void RipJob::run()
         cdg = Cdda::extractCdg(*opened.reader, toc, segments.first().firstLba, segments.last().lastLba, cdgMessage, readCanceled, reportCdg);
         if (!cdg.error.isEmpty())
             say(Rip::LogLevel::Warning, tr("CD+G: %1").arg(cdg.error));
+        if (cdg.unreadableSectors > 0)
+            say(Rip::LogLevel::Warning, tr("CD+G: %n sector(s) could not be read; the graphics stored there are missing.", nullptr, cdg.unreadableSectors));
         if (cdg.found) {
             say(Rip::LogLevel::Info,
                 (cdg.deinterleavedByDrive
                      ? tr("CD+G: %n graphics pack(s), the sub-channel is %1 sector(s) off and de-interleaved by the drive.", nullptr, cdg.graphicsPacks)
                      : tr("CD+G: %n graphics pack(s), the sub-channel is %1 sector(s) off and not de-interleaved by the drive.", nullptr, cdg.graphicsPacks))
                     .arg(cdg.shift));
-            if (cdg.rereadSectors > 0)
-                say(Rip::LogLevel::Info, tr("CD+G: %n sector(s) read again, %1 without agreement.", nullptr, cdg.rereadSectors).arg(cdg.unresolvedSectors));
+            const int readAgain = cdg.rereadSectors - cdg.unreadableSectors;
+            if (readAgain > 0)
+                say(Rip::LogLevel::Info, tr("CD+G: %n sector(s) read again, %1 without agreement.", nullptr, readAgain).arg(cdg.unresolvedSectors));
         } else if (cdg.error.isEmpty() && !m_cancel) {
             say(Rip::LogLevel::Info, tr("The disc carries no CD+G graphics; no .cdg files are written."));
         }
@@ -741,7 +744,7 @@ void RipJob::run()
     if (!settingsText.isEmpty())
         ctx.encoder += u", "_s + settingsText.join(u", "_s);
     ctx.outputNotes = toEnglish(files.warnings());
-    outputWarning = outputWarning || !ctx.outputNotes.isEmpty() || !cdg.error.isEmpty() || cdg.unresolvedSectors > 0;
+    outputWarning = outputWarning || !ctx.outputNotes.isEmpty() || !cdg.error.isEmpty() || cdg.unresolvedSectors > 0 || cdg.unreadableSectors > 0;
     ctx.accurateRip = accurateRipLines;
     ctx.ctdb = ctdbLines;
     ctx.subchannel = subchannelLines;
