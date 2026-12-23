@@ -1005,7 +1005,7 @@ msgstr[3] "أُسقطت %n حزم CD-Text بسبب أخطاء CRC"
 msgstr[4] "أُسقطت %n حزمة CD-Text بسبب أخطاء CRC"
 msgstr[5] "أُسقطت %n حزمة CD-Text بسبب أخطاء CRC"
 
-#: core/drivefeatures.cpp:189 core/drivefeatures.cpp:265
+#: core/drivefeatures.cpp:189 core/drivefeatures.cpp:266
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: the drive did not answer in time"
 msgstr "لم يُختبر: لم يستجب المشغّل في الوقت المحدد"
@@ -1027,7 +1027,7 @@ msgctxt "Audex::DriveFeatures|"
 msgid "%1 sectors per command: ok"
 msgstr "%1 قطاعًا لكل أمر: ناجح"
 
-#: core/drivefeatures.cpp:247
+#: core/drivefeatures.cpp:248
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "up to %n sector(s) per command (no limit found)"
@@ -1039,7 +1039,7 @@ msgstr[3] "حتى %n قطاعات لكل أمر (لم يُعثر على حد)"
 msgstr[4] "حتى %n قطاعًا لكل أمر (لم يُعثر على حد)"
 msgstr[5] "حتى %n قطاع لكل أمر (لم يُعثر على حد)"
 
-#: core/drivefeatures.cpp:248
+#: core/drivefeatures.cpp:249
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "up to %n sector(s) per command"
@@ -1051,23 +1051,23 @@ msgstr[3] "حتى %n قطاعات لكل أمر"
 msgstr[4] "حتى %n قطاعًا لكل أمر"
 msgstr[5] "حتى %n قطاع لكل أمر"
 
-#: core/drivefeatures.cpp:251
+#: core/drivefeatures.cpp:252
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested"
 msgstr "لم يُختبر"
 
-#: core/drivefeatures.cpp:261 core/drivefeatures.cpp:400
-#: core/drivefeatures.cpp:654
+#: core/drivefeatures.cpp:262 core/drivefeatures.cpp:401
+#: core/drivefeatures.cpp:656
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: stopped"
 msgstr "لم يُختبر: أُوقف"
 
-#: core/drivefeatures.cpp:272
+#: core/drivefeatures.cpp:273
 msgctxt "Audex::DriveFeatures|"
 msgid "none: every read reaches the disc"
 msgstr "لا شيء: كل قراءة تصل إلى القرص"
 
-#: core/drivefeatures.cpp:277
+#: core/drivefeatures.cpp:278
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "caches audio, %n far read(s) flush it"
@@ -1079,7 +1079,7 @@ msgstr[3] "يخبّئ الصوت، و%n قراءات بعيدة تفرغ الخ�
 msgstr[4] "يخبّئ الصوت، و%n قراءة بعيدة تفرغ الخبيئة"
 msgstr[5] "يخبّئ الصوت، و%n قراءة بعيدة تفرغ الخبيئة"
 
-#: core/drivefeatures.cpp:278
+#: core/drivefeatures.cpp:279
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "caches audio, %n far read(s) did not flush it"
@@ -1091,20 +1091,20 @@ msgstr[3] "يخبّئ الصوت، و%n قراءات بعيدة لم تفرغ ا
 msgstr[4] "يخبّئ الصوت، و%n قراءة بعيدة لم تفرغ الخبيئة"
 msgstr[5] "يخبّئ الصوت، و%n قراءة بعيدة لم تفرغ الخبيئة"
 
-#: core/drivefeatures.cpp:309
+#: core/drivefeatures.cpp:310
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: the two reads have no samples in common"
 msgstr "LBA %1: لا تشترك القراءتان في أي عينات"
 
-#: core/drivefeatures.cpp:312
+#: core/drivefeatures.cpp:313
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: both reads deliver the same samples"
 msgstr "LBA %1: تقدم كلتا القراءتين العينات نفسها"
 
 #. %1 is a sector address, %2 a number of samples, possibly negative
-#: core/drivefeatures.cpp:317
+#: core/drivefeatures.cpp:318
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: the second read is shifted by %2 sample(s)"
@@ -1116,7 +1116,7 @@ msgstr[3] "LBA %1: القراءة الثانية مُزاحة بمقدار %2 ع
 msgstr[4] "LBA %1: القراءة الثانية مُزاحة بمقدار %2 عينة"
 msgstr[5] "LBA %1: القراءة الثانية مُزاحة بمقدار %2 عينة"
 
-#: core/drivefeatures.cpp:323
+#: core/drivefeatures.cpp:324
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid ""
@@ -1144,33 +1144,33 @@ msgstr[5] ""
 "لا: تنحرف القراءات حتى %n عينة بعد البحث؛ لا يستطيع Audex تعويض ذلك، "
 "والاستخراج بهذا المشغّل غير موثوق"
 
-#: core/drivefeatures.cpp:328
+#: core/drivefeatures.cpp:329
 msgctxt "Audex::DriveFeatures|"
 msgid "yes: repeated reads line up exactly"
 msgstr "نعم: تتطابق القراءات المتكررة تمامًا"
 
-#: core/drivefeatures.cpp:330
+#: core/drivefeatures.cpp:331
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: %1 of %2 positions could not be compared"
 msgstr "لم يُختبر: تعذّرت مقارنة %1 من %2 موضعًا"
 
-#: core/drivefeatures.cpp:345
+#: core/drivefeatures.cpp:346
 msgctxt "Audex::DriveFeatures|"
 msgid "not supported by this drive"
 msgstr "غير مدعوم من هذا المشغّل"
 
-#: core/drivefeatures.cpp:380
+#: core/drivefeatures.cpp:381
 msgctxt "Audex::DriveFeatures|"
 msgid "advertised by the drive, but reads with C2 pointers get no answer"
 msgstr "يعلن المشغّل دعمه، لكن القراءات بمؤشرات C2 لا تتلقى ردًا"
 
-#: core/drivefeatures.cpp:381
+#: core/drivefeatures.cpp:382
 msgctxt "Audex::DriveFeatures|"
 msgid "advertised by the drive, but reads with C2 pointers fail"
 msgstr "يعلن المشغّل دعمه، لكن القراءات بمؤشرات C2 تفشل"
 
-#: core/drivefeatures.cpp:382
+#: core/drivefeatures.cpp:383
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: read of %n sector(s) with C2 pointers: %2"
@@ -1182,23 +1182,23 @@ msgstr[3] "LBA %1: قراءة %n قطاعات بمؤشرات C2: %2"
 msgstr[4] "LBA %1: قراءة %n قطاعًا بمؤشرات C2: %2"
 msgstr[5] "LBA %1: قراءة %n قطاع بمؤشرات C2: %2"
 
-#: core/drivefeatures.cpp:384 core/drivefeatures.cpp:390
+#: core/drivefeatures.cpp:385 core/drivefeatures.cpp:391
 msgctxt "Audex::DriveFeatures|"
 msgid "no data"
 msgstr "لا يوجد بيانات"
 
-#: core/drivefeatures.cpp:390
+#: core/drivefeatures.cpp:391
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: read with C2 pointers failed: %2"
 msgstr "LBA %1: فشلت القراءة بمؤشرات C2: %2"
 
-#: core/drivefeatures.cpp:400
+#: core/drivefeatures.cpp:401
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: the block could not be read repeatedly"
 msgstr "لم يُختبر: تعذّرت قراءة الكتلة بشكل متكرر"
 
-#: core/drivefeatures.cpp:425
+#: core/drivefeatures.cpp:426
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%n read(s) of LBA %1: %2 faulty, %3 of them flagged by C2"
@@ -1210,7 +1210,7 @@ msgstr[3] "%n قراءات لـ LBA %1: %2 معيبة، و%3 منها موسوم
 msgstr[4] "%n قراءة لـ LBA %1: %2 معيبة، و%3 منها موسومة بـ C2"
 msgstr[5] "%n قراءة لـ LBA %1: %2 معيبة، و%3 منها موسومة بـ C2"
 
-#: core/drivefeatures.cpp:427
+#: core/drivefeatures.cpp:428
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%n read(s) carried C2 pointers although the data was correct"
@@ -1222,233 +1222,233 @@ msgstr[3] "%n قراءات حملت مؤشرات C2 رغم أن البيانات
 msgstr[4] "%n قراءة حملت مؤشرات C2 رغم أن البيانات كانت صحيحة"
 msgstr[5] "%n قراءة حملت مؤشرات C2 رغم أن البيانات كانت صحيحة"
 
-#: core/drivefeatures.cpp:430
+#: core/drivefeatures.cpp:431
 msgctxt "Audex::DriveFeatures|"
 msgid "supported, but C2 errors are reported for correct data"
 msgstr "مدعوم، لكن أخطاء C2 تُبلَّغ عن بيانات صحيحة"
 
-#: core/drivefeatures.cpp:431
+#: core/drivefeatures.cpp:432
 msgctxt "Audex::DriveFeatures|"
 msgid ""
 "supported; this disc produced no read errors, so nothing could be checked"
 msgstr "مدعوم؛ لم ينتج هذا القرص أي أخطاء قراءة، لذا تعذّر التحقق من أي شيء"
 
-#: core/drivefeatures.cpp:434
+#: core/drivefeatures.cpp:435
 msgctxt "Audex::DriveFeatures|"
 msgid "supported and reliable: every faulty read was flagged"
 msgstr "مدعوم وموثوق: وُسمت كل قراءة معيبة"
 
-#: core/drivefeatures.cpp:437
+#: core/drivefeatures.cpp:438
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "unreliable: %1 of %2 faulty reads were not flagged"
 msgstr "غير موثوق: لم تُوسم %1 من %2 قراءة معيبة"
 
-#: core/drivefeatures.cpp:454
+#: core/drivefeatures.cpp:455
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in (LBA %1): %2"
 msgstr "المقدمة (LBA %1): %2"
 
-#: core/drivefeatures.cpp:454
+#: core/drivefeatures.cpp:455
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out (LBA %1): %2"
 msgstr "الخاتمة (LBA %1): %2"
 
-#: core/drivefeatures.cpp:456
+#: core/drivefeatures.cpp:457
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in (LBA %1): readable, digital silence"
 msgstr "المقدمة (LBA %1): قابلة للقراءة، صمت رقمي"
 
-#: core/drivefeatures.cpp:456
+#: core/drivefeatures.cpp:457
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out (LBA %1): readable, digital silence"
 msgstr "الخاتمة (LBA %1): قابلة للقراءة، صمت رقمي"
 
-#: core/drivefeatures.cpp:458
+#: core/drivefeatures.cpp:459
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in (LBA %1): readable"
 msgstr "المقدمة (LBA %1): قابلة للقراءة"
 
-#: core/drivefeatures.cpp:458
+#: core/drivefeatures.cpp:459
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out (LBA %1): readable"
 msgstr "الخاتمة (LBA %1): قابلة للقراءة"
 
-#: core/drivefeatures.cpp:465
+#: core/drivefeatures.cpp:466
 msgctxt "Audex::DriveFeatures|"
 msgid ""
 "lead-in not tested: the audio area does not start at the beginning of the "
 "disc"
 msgstr "لم تُختبر المقدمة: لا تبدأ منطقة الصوت من بداية القرص"
 
-#: core/drivefeatures.cpp:471
+#: core/drivefeatures.cpp:472
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out not tested: the drive stopped answering after the lead-in read"
 msgstr "لم تُختبر الخاتمة: توقف المشغّل عن الاستجابة بعد قراءة المقدمة"
 
-#: core/drivefeatures.cpp:475
+#: core/drivefeatures.cpp:476
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in and lead-out can be read"
 msgstr "يمكن قراءة المقدمة والخاتمة"
 
-#: core/drivefeatures.cpp:478
+#: core/drivefeatures.cpp:479
 msgctxt "Audex::DriveFeatures|"
 msgid "only the lead-out can be read"
 msgstr "يمكن قراءة الخاتمة فقط"
 
-#: core/drivefeatures.cpp:481
+#: core/drivefeatures.cpp:482
 msgctxt "Audex::DriveFeatures|"
 msgid "only the lead-in can be read"
 msgstr "يمكن قراءة المقدمة فقط"
 
-#: core/drivefeatures.cpp:484
+#: core/drivefeatures.cpp:485
 msgctxt "Audex::DriveFeatures|"
 msgid "not possible: the drive refuses to read outside the audio area"
 msgstr "غير ممكن: يرفض المشغّل القراءة خارج منطقة الصوت"
 
-#: core/drivefeatures.cpp:508
+#: core/drivefeatures.cpp:509
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered: the drive does not answer reads of the Q sub-channel"
 msgstr "غير مُسلَّم: لا يستجيب المشغّل لقراءات القناة الفرعية Q"
 
-#: core/drivefeatures.cpp:509
+#: core/drivefeatures.cpp:510
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with formatted Q sub-channel: no answer in time (timeout)"
 msgstr "READ CD مع القناة الفرعية Q المنسّقة: لا استجابة في الوقت المحدد (مهلة)"
 
-#: core/drivefeatures.cpp:511
+#: core/drivefeatures.cpp:512
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered by this drive"
 msgstr "غير مُسلَّم من هذا المشغّل"
 
-#: core/drivefeatures.cpp:512
+#: core/drivefeatures.cpp:513
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with formatted Q sub-channel returned no data"
 msgstr "READ CD مع القناة الفرعية Q المنسّقة لم يُرجع أي بيانات"
 
-#: core/drivefeatures.cpp:527
+#: core/drivefeatures.cpp:528
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%1 of %2 frames valid, %3 with the requested position"
 msgstr "%1 من %2 إطارًا صالح، %3 بالموضع المطلوب"
 
-#: core/drivefeatures.cpp:530
+#: core/drivefeatures.cpp:531
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered: pregaps, indexes and ISRCs can be read"
 msgstr "مُسلَّم: يمكن قراءة الفجوات المسبقة والفهارس وISRCs"
 
-#: core/drivefeatures.cpp:530
+#: core/drivefeatures.cpp:531
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, but the frames are unusable"
 msgstr "مُسلَّم، لكن الإطارات غير قابلة للاستخدام"
 
-#: core/drivefeatures.cpp:555
+#: core/drivefeatures.cpp:556
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered: the drive does not answer reads of the raw sub-channel"
 msgstr "غير مُسلَّم: لا يستجيب المشغّل لقراءات القناة الفرعية الخام"
 
-#: core/drivefeatures.cpp:556
+#: core/drivefeatures.cpp:557
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with raw P-W sub-channel: no answer in time (timeout)"
 msgstr "READ CD مع القناة الفرعية P-W الخام: لا استجابة في الوقت المحدد (مهلة)"
 
-#: core/drivefeatures.cpp:558
+#: core/drivefeatures.cpp:559
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered by this drive: CD+G graphics cannot be read"
 msgstr "غير مُسلَّم من هذا المشغّل: لا يمكن قراءة رسوم CD+G"
 
-#: core/drivefeatures.cpp:559
+#: core/drivefeatures.cpp:560
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with raw P-W sub-channel returned no data"
 msgstr "READ CD مع القناة الفرعية P-W الخام لم يُرجع أي بيانات"
 
-#: core/drivefeatures.cpp:577
+#: core/drivefeatures.cpp:578
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, but unusable: no valid Q frame in it"
 msgstr "مُسلَّم، لكنه غير قابل للاستخدام: لا إطار Q صالح فيه"
 
-#: core/drivefeatures.cpp:587
+#: core/drivefeatures.cpp:588
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid ""
 "%1 of %2 blocks with a valid Q frame, the sub-channel is %3 sector(s) off"
 msgstr "%1 من %2 كتلة بإطار Q صالح، القناة الفرعية منزاحة بمقدار %3 قطاع"
 
-#: core/drivefeatures.cpp:593
+#: core/drivefeatures.cpp:594
 msgctxt "Audex::DriveFeatures|"
 msgid "No CD+G graphics at this position of the disc."
 msgstr "لا توجد رسوم CD+G في هذا الموضع من القرص."
 
-#: core/drivefeatures.cpp:595
+#: core/drivefeatures.cpp:596
 msgctxt "Audex::DriveFeatures|"
 msgid "CD+G graphics on this disc, delivered already de-interleaved."
 msgstr "رسوم CD+G على هذا القرص، مُسلَّمة بعد فك التشابك."
 
-#: core/drivefeatures.cpp:597
+#: core/drivefeatures.cpp:598
 msgctxt "Audex::DriveFeatures|"
 msgid ""
 "CD+G graphics on this disc, delivered as on the disc (de-interleaved by "
 "Audex)."
 msgstr "رسوم CD+G على هذا القرص، مُسلَّمة كما على القرص (فكّ Audex تشابكها)."
 
-#: core/drivefeatures.cpp:599
+#: core/drivefeatures.cpp:600
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered: CD+G graphics can be read"
 msgstr "مُسلَّم: يمكن قراءة رسوم CD+G"
 
-#: core/drivefeatures.cpp:599
+#: core/drivefeatures.cpp:600
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, %1 sector(s) off (corrected): CD+G graphics can be read"
 msgstr "مُسلَّم، منزاح بمقدار %1 قطاع (مُصحَّح): يمكن قراءة رسوم CD+G"
 
-#: core/drivefeatures.cpp:619
+#: core/drivefeatures.cpp:620
 msgctxt "Audex::DriveFeatures|"
 msgid "Read command size"
 msgstr "حجم أمر القراءة"
 
-#: core/drivefeatures.cpp:620
+#: core/drivefeatures.cpp:621
 msgctxt "Audex::DriveFeatures|"
 msgid "Audio cache"
 msgstr "خبيئة الصوت"
 
-#: core/drivefeatures.cpp:621
+#: core/drivefeatures.cpp:622
 msgctxt "Audex::DriveFeatures|"
 msgid "Accurate stream"
 msgstr "تدفق دقيق"
 
-#: core/drivefeatures.cpp:622
+#: core/drivefeatures.cpp:623
 msgctxt "Audex::DriveFeatures|"
 msgid "Q sub-channel"
 msgstr "القناة الفرعية Q"
 
-#: core/drivefeatures.cpp:624
+#: core/drivefeatures.cpp:625
 msgctxt "Audex::DriveFeatures|"
 msgid "Read offset"
 msgstr "إزاحة القراءة"
 
-#: core/drivefeatures.cpp:627
+#: core/drivefeatures.cpp:628
 msgctxt "Audex::DriveFeatures|"
 msgid "R-W sub-channel"
 msgstr "القناة الفرعية R-W"
 
-#: core/drivefeatures.cpp:628
+#: core/drivefeatures.cpp:629
 msgctxt "Audex::DriveFeatures|"
 msgid "Overread"
 msgstr "القراءة الزائدة"
 
-#: core/drivefeatures.cpp:629
+#: core/drivefeatures.cpp:630
 msgctxt "Audex::DriveFeatures|"
 msgid "C2 error pointers"
 msgstr "مؤشرات أخطاء C2"
 
-#: core/drivefeatures.cpp:654
+#: core/drivefeatures.cpp:656
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: the drive stopped answering after a timeout"
 msgstr "لم يُختبر: توقف المشغّل عن الاستجابة بعد مهلة"
@@ -1458,25 +1458,25 @@ msgctxt "Audex::RipEngine|"
 msgid "C2 error pointers requested, but not supported by the drive. Ignoring."
 msgstr "طُلبت مؤشرات أخطاء C2، لكن المشغّل لا يدعمها. تجاهل."
 
-#: core/ripengine.cpp:276
+#: core/ripengine.cpp:277
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Unable to set read speed to %1x."
 msgstr "تعذّر ضبط سرعة القراءة على %1x."
 
-#: core/ripengine.cpp:438
+#: core/ripengine.cpp:448
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Track %1 confirmed after one read."
 msgstr "تأكد المقطع %1 بعد قراءة واحدة."
 
-#: core/ripengine.cpp:444 core/ripengine.cpp:472
+#: core/ripengine.cpp:454 core/ripengine.cpp:491
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Track %1 could not be discarded for a secure extraction"
 msgstr "تعذر استبعاد المقطع %1 لاستخراج آمن"
 
-#: core/ripengine.cpp:449
+#: core/ripengine.cpp:459
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
@@ -1486,14 +1486,14 @@ msgstr ""
 "يحتوي المقطع %1 على صوت لم تؤكده مجاميع تحقق مقطع آخر؛ يُستخرج مجددًا في الوضع "
 "الآمن."
 
-#: core/ripengine.cpp:451
+#: core/ripengine.cpp:461
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
 "Track %1 not confirmed after one read; it is extracted again in secure mode."
 msgstr "لم يتأكد المقطع %1 بعد قراءة واحدة؛ يُستخرج مجددًا في الوضع الآمن."
 
-#: core/ripengine.cpp:477
+#: core/ripengine.cpp:496
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
@@ -1503,30 +1503,30 @@ msgstr ""
 "يحتوي المقطع %1 على صوت لم تؤكده مجاميع تحقق المقطع %2؛ يُستخرج مجددًا في "
 "الوضع الآمن."
 
-#: core/ripengine.cpp:530
+#: core/ripengine.cpp:552
 msgctxt "Audex::RipEngine|"
 msgid "The drive was disconnected while reading"
 msgstr "فُصل المشغّل أثناء القراءة"
 
-#: core/ripengine.cpp:543
+#: core/ripengine.cpp:565
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "The drive stopped answering: %1 read commands in a row timed out"
 msgstr "توقف المشغّل عن الاستجابة: انتهت مهلة %1 أمر قراءة متتالية"
 
-#: core/ripengine.cpp:607
+#: core/ripengine.cpp:629
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Drive cannot read into the lead-in (%1). Using silence instead."
 msgstr "لا يستطيع المشغّل القراءة في المقدمة (%1). يُستخدم الصمت بدلًا من ذلك."
 
-#: core/ripengine.cpp:608
+#: core/ripengine.cpp:630
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Drive cannot read into the lead-out (%1). Using silence instead."
 msgstr "لا يستطيع المشغّل القراءة في الخاتمة (%1). يُستخدم الصمت بدلًا من ذلك."
 
-#: core/ripengine.cpp:630
+#: core/ripengine.cpp:652
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
@@ -1536,22 +1536,22 @@ msgstr ""
 "منطقة الصوت قصيرة جدًا لـ %1 قراءات لتجاوز الخبيئة تفصل بينها %2 قطاع؛ قد "
 "تُخدم إعادة القراءات من خبيئة المشغّل."
 
-#: core/ripengine.cpp:665
+#: core/ripengine.cpp:687
 msgctxt "Audex::RipEngine|"
 msgid "Writing the extracted audio failed"
 msgstr "فشلت كتابة الصوت المستخرج"
 
-#: core/ripengine.cpp:689 core/ripengine.cpp:801
+#: core/ripengine.cpp:711 core/ripengine.cpp:854
 msgctxt "Audex::RipEngine|"
 msgid "C2 errors"
 msgstr "أخطاء C2"
 
-#: core/ripengine.cpp:716
+#: core/ripengine.cpp:738
 msgctxt "Audex::RipEngine|"
 msgid "read error"
 msgstr "خطأ قراءة"
 
-#: core/ripengine.cpp:730
+#: core/ripengine.cpp:752
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Sector %1 recovered after %n retry(s)."
@@ -1563,37 +1563,37 @@ msgstr[3] "استُعيد القطاع %1 بعد %n إعادات محاولة."
 msgstr[4] "استُعيد القطاع %1 بعد %n إعادة محاولة."
 msgstr[5] "استُعيد القطاع %1 بعد %n إعادة محاولة."
 
-#: core/ripengine.cpp:742
+#: core/ripengine.cpp:764
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "C2 errors reported in every copy (best: %1 bytes)"
 msgstr "أُبلغ عن أخطاء C2 في كل نسخة (الأفضل: %1 بايت)"
 
-#: core/ripengine.cpp:746
+#: core/ripengine.cpp:768
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "unreadable after %1 retries (%2)"
 msgstr "غير قابل للقراءة بعد %1 إعادة محاولة (%2)"
 
-#: core/ripengine.cpp:801
+#: core/ripengine.cpp:854
 msgctxt "Audex::RipEngine|"
 msgid "copies differ"
 msgstr "النسخ مختلفة"
 
-#: core/ripengine.cpp:963
+#: core/ripengine.cpp:1016
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "unreadable in %1 attempts"
 msgstr "غير قابل للقراءة في %1 محاولة"
 
-#: core/ripengine.cpp:974
+#: core/ripengine.cpp:1027
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
 "no reliable copy: best copy seen %1 times in %2 reads, %3 different copies"
 msgstr "لا نسخة موثوقة: ظهرت أفضل نسخة %1 مرة في %2 قراءة، %3 نسخ مختلفة"
 
-#: core/ripengine.cpp:980
+#: core/ripengine.cpp:1033
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
@@ -1603,19 +1603,19 @@ msgstr ""
 "استرداد الأخطاء للقطاعات %1..%2: حُلّ %3 من %4 بعد %5 قراءة، وتُخلي عن %6 (لا "
 "بيانات على الإطلاق)"
 
-#: core/ripengine.cpp:981
+#: core/ripengine.cpp:1034
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Error recovery for sectors %1..%2: %3 of %4 resolved after %5 reads"
 msgstr "استرداد الأخطاء للقطاعات %1..%2: حُلّ %3 من %4 بعد %5 قراءة"
 
-#: core/ripengine.cpp:1026
+#: core/ripengine.cpp:1079
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Suspicious position at LBA %1 (drive sector %2): %3"
 msgstr "موضع مشبوه عند LBA %1 (قطاع المشغّل %2): %3"
 
-#: core/ripengine.cpp:1028
+#: core/ripengine.cpp:1081
 msgctxt "Audex::RipEngine|"
 msgid ""
 "More suspicious positions follow; they are not logged one by one, the rip "
@@ -2080,18 +2080,18 @@ msgctxt "Audex::AccurateRip|"
 msgid "Not found on the server (404)."
 msgstr "غير موجود على الخادم (404)."
 
-#: online/blockingfetch.cpp:50 online/blockingfetch.cpp:84
+#: online/blockingfetch.cpp:66 online/blockingfetch.cpp:100
 #, qt-format
 msgctxt "Audex::Online|"
 msgid "timeout after %1 s"
 msgstr "انتهت المهلة بعد %1 ث"
 
-#: online/blockingfetch.cpp:82
+#: online/blockingfetch.cpp:98
 msgctxt "Audex::Online|"
 msgid "canceled"
 msgstr "أُلغي"
 
-#: online/blockingfetch.cpp:92
+#: online/blockingfetch.cpp:108
 msgctxt "Audex::Online|"
 msgid "redirect not allowed"
 msgstr "إعادة التوجيه غير مسموحة"
@@ -3071,25 +3071,25 @@ msgstr ""
 "تعذّرت كتابة المقاطع المقروءة مجددًا في الصورة (%1). ما زالت تحتوي قراءتها "
 "الأولى."
 
-#: utils/ripjob.cpp:554
+#: utils/ripjob.cpp:555
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the HDCD tag into %1: %2"
 msgstr "تعذّرت كتابة وسم HDCD في %1: %2"
 
-#: utils/ripjob.cpp:581
+#: utils/ripjob.cpp:582
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write %1: %2"
 msgstr "تعذّرت كتابة %1: %2"
 
-#: utils/ripjob.cpp:587
+#: utils/ripjob.cpp:588
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G graphics saved to %1."
 msgstr "حُفظت رسوم CD+G في %1."
 
-#: utils/ripjob.cpp:588
+#: utils/ripjob.cpp:589
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G graphics saved as %n .cdg file(s) next to the tracks."
@@ -3101,18 +3101,18 @@ msgstr[3] "حُفظت رسوم CD+G كـ%n ملفات ‎.cdg بجوار الم�
 msgstr[4] "حُفظت رسوم CD+G كـ%n ملفًا ‎.cdg بجوار المقاطع."
 msgstr[5] "حُفظت رسوم CD+G كـ%n ملف ‎.cdg بجوار المقاطع."
 
-#: utils/ripjob.cpp:614
+#: utils/ripjob.cpp:615
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "AccurateRip verification not performed: %1"
 msgstr "لم يُجرَ استيثاق AccurateRip: %1"
 
-#: utils/ripjob.cpp:640
+#: utils/ripjob.cpp:641
 msgctxt "Audex::RipJob|"
 msgid "Repairing the image with the CUETools database..."
 msgstr "إصلاح الصورة بقاعدة بيانات CUETools..."
 
-#: utils/ripjob.cpp:661
+#: utils/ripjob.cpp:662
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -3126,24 +3126,24 @@ msgstr[3] "أُصلحت الصورة بقاعدة بيانات CUETools (صُح�
 msgstr[4] "أُصلحت الصورة بقاعدة بيانات CUETools (صُحّحت %n قيمة)."
 msgstr[5] "أُصلحت الصورة بقاعدة بيانات CUETools (صُحّحت %n قيمة)."
 
-#: utils/ripjob.cpp:664
+#: utils/ripjob.cpp:665
 msgctxt "Audex::RipJob|"
 msgid "Verifying the repaired image..."
 msgstr "استيثاق الصورة المُصلحة..."
 
-#: utils/ripjob.cpp:708
+#: utils/ripjob.cpp:709
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "The repaired image could not be verified: %1"
 msgstr "تعذّر استيثاق الصورة المُصلحة: %1"
 
-#: utils/ripjob.cpp:711
+#: utils/ripjob.cpp:712
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "The image could not be repaired: %1"
 msgstr "تعذّر إصلاح الصورة: %1"
 
-#: utils/ripjob.cpp:765
+#: utils/ripjob.cpp:766
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the rip log %1: %2"

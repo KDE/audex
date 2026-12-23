@@ -1,12 +1,16 @@
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: cs\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-22 22:23+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
+"Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: Lokalize 26.12.0\n"
 "X-Qt-Contexts: true\n"
 
 #. %1 is a read offset with its sign, e.g. +6 or -1164; %n is its absolute value. The result is put in for %1 in other strings, e.g. "%1, measured with %n disc(s)"
@@ -15,38 +19,42 @@ msgstr ""
 msgctxt "Audex::Cli|"
 msgid "%1 sample(s)"
 msgid_plural "%1 sample(s)"
-msgstr[0] ""
+msgstr[0] "%1 vzorek"
+msgstr[1] "%1 vzorky"
+msgstr[2] "%1 vzorků"
 
 #: cli/common.cpp:111
 msgctxt "Audex::Cli|"
 msgid "No optical drive found; name one with --device."
 msgstr ""
+"Nebyla nalezena žádná optická mechanika; zadejte název pomocí --device."
 
 #: cli/common.cpp:112
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Several drives found (%1); choose one with --device."
 msgstr ""
+"Bylo nalezeno několik mechanik (%1); vyberte jednu pomocí příkazu --device."
 
 #: cli/common.cpp:119
 msgctxt "Audex::Cli|"
 msgid "The drive, e.g. /dev/sr0 (default: the only one)."
-msgstr ""
+msgstr "Mechanika, např. /dev/sr0 (výchozí: jediná)."
 
 #: cli/common.cpp:119
 msgctxt "Audex::Cli|value of --device"
 msgid "node"
-msgstr ""
+msgstr "uzel"
 
 #: cli/disc.cpp:35
 msgctxt "Audex::Cli|"
 msgid "unknown drive model"
-msgstr ""
+msgstr "neznámý model mechaniky"
 
 #: cli/disc.cpp:38
 msgctxt "Audex::Cli|"
 msgid "none (measure it with \"audex-cli offset\")"
-msgstr ""
+msgstr "žádný (změřte to pomocí příkazu \"audex-cli offset\")"
 
 #. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %n counts the discs
 #: cli/disc.cpp:40
@@ -54,17 +62,19 @@ msgstr ""
 msgctxt "Audex::Cli|"
 msgid "%1, measured with %n disc(s)"
 msgid_plural "%1, measured with %n disc(s)"
-msgstr[0] ""
+msgstr[0] "%1, měřeno pomocí %n disku"
+msgstr[1] "%1, měřeno pomocí %n disků"
+msgstr[2] "%1, měřeno pomocí %n disků"
 
 #: cli/disc.cpp:45
 msgctxt "Audex::Cli|HDCD flag"
 msgid "on"
-msgstr ""
+msgstr "zapnuto"
 
 #: cli/disc.cpp:45
 msgctxt "Audex::Cli|HDCD flag"
 msgid "off"
-msgstr ""
+msgstr "vypnuto"
 
 #: cli/disc.cpp:53
 msgctxt "Audex::Cli|"
@@ -72,134 +82,140 @@ msgid ""
 "Shows the drive and the disc in it: tracks, lengths, data tracks, hidden "
 "track, CD-Text, HDCD and CD+G graphics."
 msgstr ""
+"Zobrazuje mechaniku a disk v ní: stopy, délky, datové stopy, skrytou stopu, "
+"CD-Text, HDCD a grafiku CD+G."
 
 #: cli/disc.cpp:55 cli/disc.cpp:133 cli/main.cpp:121 cli/rip.cpp:129
 msgctxt "Audex::Cli|"
 msgid "The command."
-msgstr ""
+msgstr "Příkaz."
 
 #: cli/disc.cpp:57
 msgctxt "Audex::Cli|"
 msgid "Skip the HDCD and CD+G checks (they read a few seconds of the disc)."
 msgstr ""
+"Přeskočit kontrolu formátů HDCD a CD+G (přečte se při nich několik sekund "
+"obsahu disku)."
 
 #: cli/disc.cpp:72 cli/disc.cpp:181
 msgctxt "Audex::Cli|"
 msgid "Drive"
-msgstr ""
+msgstr "Mechanika"
 
 #: cli/disc.cpp:73 cli/disc.cpp:182
 msgctxt "Audex::Cli|"
 msgid "Read offset"
-msgstr ""
+msgstr "Posun čtení"
 
 #: cli/disc.cpp:74
 msgctxt "Audex::Cli|"
 msgid "Medium"
-msgstr ""
+msgstr "Střední"
 
 #: cli/disc.cpp:75
 msgctxt "Audex::Cli|"
 msgid "Audio"
-msgstr ""
+msgstr "Zvuk"
 
 #: cli/disc.cpp:75
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%n track(s), %1"
 msgid_plural "%n track(s), %1"
-msgstr[0] ""
+msgstr[0] "%n stopa, %1"
+msgstr[1] "%n stopy, %1"
+msgstr[2] "%n stop, %1"
 
 #: cli/disc.cpp:76
 msgctxt "Audex::Cli|"
 msgid "Disc IDs"
-msgstr ""
+msgstr "ID disků"
 
 #. %1 is the CDDB disc ID, %2 the MusicBrainz disc ID
 #: cli/disc.cpp:78
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "CDDB %1, MusicBrainz %2"
-msgstr ""
+msgstr "CDDB %1, MusicBrainz %2"
 
 #. %1 is the artist, %2 the album, as the CD-Text gives them
 #: cli/disc.cpp:82
 #, qt-format
 msgctxt "Audex::Cli|artist / album"
 msgid "%1 / %2"
-msgstr ""
+msgstr "%1 / %2"
 
 #: cli/disc.cpp:84
 msgctxt "Audex::Cli|CD-Text"
 msgid "none"
-msgstr ""
+msgstr "žádný"
 
 #: cli/disc.cpp:89
 msgctxt "Audex::Cli|"
 msgid "Checking for HDCD and CD+G graphics..."
-msgstr ""
+msgstr "Kontrola grafických prvků HDCD a CD+G..."
 
 #: cli/disc.cpp:92
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "not checked (%1)"
-msgstr ""
+msgstr "nekontrolováno (%1)"
 
 #: cli/disc.cpp:92
 msgctxt "Audex::Cli|"
 msgid "not checked"
-msgstr ""
+msgstr "nekontrolováno"
 
 #: cli/disc.cpp:100
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "yes (peak extend %1, transient filter %2)"
-msgstr ""
+msgstr "ano (prodloužení špičky %1, filtr přechodových jevů %2)"
 
 #: cli/disc.cpp:101 cli/disc.cpp:102
 msgctxt "Audex::Cli|"
 msgid "no"
-msgstr ""
+msgstr "ne"
 
 #: cli/disc.cpp:102
 msgctxt "Audex::Cli|"
 msgid "yes (rip with --cdg for .cdg files)"
-msgstr ""
+msgstr "ano (ripovat s parametrem --cdg pro soubory .cdg)"
 
 #: cli/disc.cpp:105
 msgctxt "Audex::Cli|"
 msgid "Track"
-msgstr ""
+msgstr "Stopa"
 
 #: cli/disc.cpp:105
 msgctxt "Audex::Cli|"
 msgid "Start"
-msgstr ""
+msgstr "Spustit"
 
 #: cli/disc.cpp:105
 msgctxt "Audex::Cli|"
 msgid "Length"
-msgstr ""
+msgstr "Délka"
 
 #: cli/disc.cpp:110
 msgctxt "Audex::Cli|"
 msgid "hidden track one audio (digital silence)"
-msgstr ""
+msgstr "jedna skrytá zvuková stopa (digitální ticho)"
 
 #: cli/disc.cpp:110
 msgctxt "Audex::Cli|"
 msgid "hidden track one audio"
-msgstr ""
+msgstr "jedna skrytá zvuková stopa"
 
 #: cli/disc.cpp:114
 msgctxt "Audex::Cli|"
 msgid "data"
-msgstr ""
+msgstr "data"
 
 #: cli/disc.cpp:116
 msgctxt "Audex::Cli|"
 msgid "pre-emphasis"
-msgstr ""
+msgstr "pre-emphasis"
 
 #: cli/disc.cpp:129
 #, qt-format
@@ -209,73 +225,76 @@ msgid ""
 "the AccurateRip database, and saves it for the drive model in %1. Confirm it "
 "with one or two other discs."
 msgstr ""
+"Změří odchylku čtení mechaniky s vloženým diskem, který musí být v databázi "
+"AccurateRip, a uloží ji pro daný model mechaniky do proměnné %1. Ověřte to "
+"pomocí jednoho nebo dvou dalších disků."
 
 #: cli/disc.cpp:145 cli/rip.cpp:179
 msgctxt "Audex::Cli|"
 msgid "The disc has no audio tracks."
-msgstr ""
+msgstr "Disk neobsahuje žádné zvukové stopy."
 
 #: cli/disc.cpp:149
 msgctxt "Audex::Cli|"
 msgid "Looking up the disc in the AccurateRip database..."
-msgstr ""
+msgstr "Vyhledávání disku v databázi AccurateRip..."
 
 #: cli/disc.cpp:157
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "AccurateRip lookup failed: %1"
-msgstr ""
+msgstr "Vyhledávání v AccurateRip selhalo: %1"
 
 #: cli/disc.cpp:160
 msgctxt "Audex::Cli|"
 msgid "This disc is not in the AccurateRip database. Try a more common one."
-msgstr ""
+msgstr "Tento disk není v databázi AccurateRip. Zkuste nějaký běžnější."
 
 #: cli/disc.cpp:164
 msgctxt "Audex::Cli|"
 msgid "Measuring the read offset..."
-msgstr ""
+msgstr "Měření posunu čtení..."
 
 #: cli/disc.cpp:175
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "The read offset could not be measured with this disc. %1"
-msgstr ""
+msgstr "U tohoto disku se nepodařilo změřit posun čtení. %1"
 
 #: cli/disc.cpp:191 cli/disc.cpp:193 cli/disc.cpp:200
 msgctxt "Audex::Cli|"
 msgid "Drive list"
-msgstr ""
+msgstr "Seznam mechanik"
 
 #: cli/disc.cpp:191
 msgctxt "Audex::Cli|"
 msgid "not reachable"
-msgstr ""
+msgstr "nedostupný"
 
 #: cli/disc.cpp:191
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "not reachable (%1)"
-msgstr ""
+msgstr "nedostupný (%1)"
 
 #: cli/disc.cpp:193
 msgctxt "Audex::Cli|"
 msgid "this model is not listed at AccurateRip"
-msgstr ""
+msgstr "tento model není uveden v databázi AccurateRip"
 
 #. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model
 #: cli/disc.cpp:197
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\" (agrees)"
-msgstr ""
+msgstr "%1 pro \"%2\" (souhlasí)"
 
 #. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model
 #: cli/disc.cpp:199
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\" (differs)"
-msgstr ""
+msgstr "%1 pro \"%2\" (liší se)"
 
 #. %1 is the read offset with its unit, e.g. "+6 samples"
 #: cli/disc.cpp:203
@@ -283,6 +302,8 @@ msgstr ""
 msgctxt "Audex::Cli|"
 msgid "AccurateRip lists %1 for this model. Measure again with another disc."
 msgstr ""
+"AccurateRip uvádí pro tento model hodnotu %1. Zkuste to změřit znovu s jiným "
+"diskem."
 
 #: cli/disc.cpp:207
 msgctxt "Audex::Cli|"
@@ -290,17 +311,19 @@ msgid ""
 "The drive did not tell its model; the offset is not saved. Pass it to "
 "\"audex-cli rip\" with --offset."
 msgstr ""
+"Disk neoznámil svůj model; posun není uložen. Zadejte jej do příkazu \"audex-"
+"cli rip\" s parametrem --offset."
 
 #: cli/disc.cpp:221
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Cannot save %1: %2"
-msgstr ""
+msgstr "Nelze uložit %1: %2"
 
 #: cli/disc.cpp:224
 msgctxt "Audex::Cli|"
 msgid "Saved"
-msgstr ""
+msgstr "Uloženo"
 
 #. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model; %n counts the discs
 #: cli/disc.cpp:227
@@ -308,13 +331,15 @@ msgstr ""
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\", measured with %n disc(s)"
 msgid_plural "%1 for \"%2\", measured with %n disc(s)"
-msgstr[0] ""
+msgstr[0] "%1 pro \"%2\", měřeno na %n disku"
+msgstr[1] "%1 pro \"%2\", měřeno na %n discích"
+msgstr[2] "%1 pro \"%2\", měřeno na %n discích"
 
 #: cli/disc.cpp:228
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "in %1"
-msgstr ""
+msgstr "v %1"
 
 #. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit, saved before; %n counts the discs
 #: cli/disc.cpp:231
@@ -329,43 +354,57 @@ msgid_plural ""
 "database entries come from another pressing gives a different result; "
 "measure again with another disc."
 msgstr[0] ""
+"Dříve činil uložený posun %1 (změřený pomocí %n disku). Disk, jehož záznamy "
+"v databázi pocházejí z jiného lisování, poskytuje odlišný výsledek; proveďte "
+"měření znovu s jiným diskem."
+msgstr[1] ""
+"Dříve činil uložený posun %1 (změřený pomocí %n disků). Disk, jehož záznamy "
+"v databázi pocházejí z jiného lisování, poskytuje odlišný výsledek; proveďte "
+"měření znovu s jiným diskem."
+msgstr[2] ""
+"Dříve činil uložený posun %1 (změřený pomocí %n disků). Disk, jehož záznamy "
+"v databázi pocházejí z jiného lisování, poskytuje odlišný výsledek; proveďte "
+"měření znovu s jiným diskem."
 
 #: cli/disc.cpp:238
 msgctxt "Audex::Cli|"
 msgid "Measured with one disc so far. Confirm it with one or two other discs."
 msgstr ""
+"Zatím změřeno s jedním diskem. Ověřte to s jedním nebo dvěma dalšími disky."
 
 #: cli/disc.cpp:243
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Note: %1"
-msgstr ""
+msgstr "Poznámka: %1"
 
 #: cli/main.cpp:43
 msgctxt "Audex::Cli|"
 msgid "Usage: audex-cli <command> [options]"
-msgstr ""
+msgstr "Použití: audex-cli <příkaz> [volby]"
 
 #: cli/main.cpp:45
 msgctxt "Audex::Cli|"
 msgid "Commands:"
-msgstr ""
+msgstr "Příkazy:"
 
 #: cli/main.cpp:46
 msgctxt "Audex::Cli|"
 msgid "Show information about the drive and the inserted disc"
-msgstr ""
+msgstr "Zobrazit informace o mechanice a vloženém disku"
 
 #: cli/main.cpp:47
 msgctxt "Audex::Cli|"
 msgid "Measure the read offset of the drive with AccurateRip and save it"
-msgstr ""
+msgstr "Změřit pomocí AccurateRip odchylku čtení disku a uložit ji"
 
 #: cli/main.cpp:48
 msgctxt "Audex::Cli|"
 msgid ""
 "Rip the disc as WAV files with cue sheet and log, verified with AccurateRip"
 msgstr ""
+"Ripovat disk do formátu WAV včetně souboru CUE a záznamu, ověřeného pomocí "
+"AccurateRip"
 
 #: cli/main.cpp:49
 msgctxt "Audex::Cli|"
@@ -373,12 +412,16 @@ msgid ""
 "Check finished rips against their rip log, AccurateRip and the CUETools "
 "database"
 msgstr ""
+"Porovnejte hotové ripy s jejich ripovacím záznamem, AccurateRip a databází "
+"CUETools"
 
 #: cli/main.cpp:51
 msgctxt "Audex::Cli|"
 msgid ""
 "Use 'audex-cli <command> --help' to show options for a specific command."
 msgstr ""
+"Chcete-li zobrazit možnosti konkrétního příkazu, zadejte \"audex-cli "
+"<příkaz> --help\"."
 
 #: cli/main.cpp:118
 msgctxt "Audex::Cli|"
@@ -386,36 +429,42 @@ msgid ""
 "Checks finished rips: the files are read back and compared with the copy "
 "CRCs of the rip log. AccurateRip and the CUETools database are checked again."
 msgstr ""
+"Kontrola dokončených ripů: soubory se znovu načtou a porovnají s kontrolními "
+"součty (CRC) ze záznamu ripování. Znovu se zkontrolují s AccurateRip a "
+"databází CUETools."
 
 #: cli/main.cpp:122
 msgctxt "Audex::Cli|"
 msgid "Rip log(s) of Audex."
-msgstr ""
+msgstr "Záznamy ripování z Audexu."
 
 #: cli/main.cpp:123
 msgctxt "Audex::Cli|"
 msgid "Only compare the files with the log without querying online databases."
 msgstr ""
+"Soubory porovnávat pouze se záznamem, aniž byste dotazovali online databáze."
 
 #: cli/main.cpp:124
 msgctxt "Audex::Cli|"
 msgid "Look for the files in <folder> (one log only)."
-msgstr ""
+msgstr "Soubory najdete ve složce <folder> (pouze jeden záznam)."
 
 #: cli/main.cpp:125
 msgctxt "Audex::Cli|"
 msgid "Minimum database confidence required for a track (default: 2)."
 msgstr ""
+"Minimální počet potvrzení v databázi požadovaný pro danou stopu (výchozí "
+"hodnota: 2)."
 
 #: cli/main.cpp:126
 msgctxt "Audex::Cli|"
 msgid "Print the results as JSON."
-msgstr ""
+msgstr "Tisknout výsledek jako JSON."
 
 #: cli/main.cpp:127
 msgctxt "Audex::Cli|"
 msgid "Print only the result of each log."
-msgstr ""
+msgstr "Tisknout pouze výsledek každého záznamu."
 
 #: cli/rip.cpp:39
 msgctxt "Audex::Cli|"
@@ -423,53 +472,55 @@ msgid ""
 "AccurateRip is turned off (--no-accuraterip): nothing confirms that this rip "
 "is correct."
 msgstr ""
+"AccurateRip je vypnutý (--no-accuraterip): nic nepotvrzuje, že je tento rip "
+"správný."
 
 #: cli/rip.cpp:71
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Empty entry in the track list \"%1\"."
-msgstr ""
+msgstr "Prázdný záznam v seznamu stop \"%1\"."
 
 #: cli/rip.cpp:79
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "\"%1\" is not a track number."
-msgstr ""
+msgstr "\"%1\" není číslo stopy."
 
 #: cli/rip.cpp:83
 msgctxt "Audex::Cli|"
 msgid "The disc has no hidden track (0)."
-msgstr ""
+msgstr "Disk neobsahuje žádnou skrytou stopu (0)."
 
 #: cli/rip.cpp:83
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "The disc has no track %1."
-msgstr ""
+msgstr "Na disku není stopa %1."
 
 #: cli/rip.cpp:87
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Track %1 is a data track."
-msgstr ""
+msgstr "Stopa %1 je datová stopa."
 
 #: cli/rip.cpp:95
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "\"%1\" is not a range of tracks."
-msgstr ""
+msgstr "\"%1\" není rozsah stop."
 
 #: cli/rip.cpp:99
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "The range %1 goes beyond the tracks of the disc."
-msgstr ""
+msgstr "Rozsah %1 přesahuje hranice stop na disku."
 
 #: cli/rip.cpp:109
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "The track list \"%1\" contains no audio track."
-msgstr ""
+msgstr "Seznam stop \"%1\" neobsahuje žádnou zvukovou stopu."
 
 #: cli/rip.cpp:126
 msgctxt "Audex::Cli|"
@@ -478,27 +529,32 @@ msgid ""
 "and verifies them with AccurateRip. Pregaps, indexes, ISRCs and the catalog "
 "number are read from the Q sub-channel."
 msgstr ""
+"Ripuje disk do souborů ve formátu WAVE, po jednom souboru na každou stopu, "
+"včetně souboru cue a záznamu ripování, a ověřuje je pomocí AccurateRip. "
+"Pregapy, indexy, kódy ISRC a katalogové číslo se načtou z podkanálu Q."
 
 #: cli/rip.cpp:132
 msgctxt "Audex::Cli|"
 msgid ""
 "Tracks to rip, e.g. 1,2,5-7,9 or 3- (default: all; 0 is the hidden track)."
 msgstr ""
+"Stopy k zkopírování, např. 1, 2, 5–7, 9 nebo 3– (výchozí nastavení: všechny; "
+"0 označuje skrytou stopu)."
 
 #: cli/rip.cpp:133
 msgctxt "Audex::Cli|value of --tracks"
 msgid "list"
-msgstr ""
+msgstr "seznam"
 
 #: cli/rip.cpp:135
 msgctxt "Audex::Cli|"
 msgid "Folder for the files (default: the current one)."
-msgstr ""
+msgstr "Složka pro soubory (výchozí: aktuální složka)."
 
 #: cli/rip.cpp:136
 msgctxt "Audex::Cli|value of --output"
 msgid "folder"
-msgstr ""
+msgstr "složka"
 
 #: cli/rip.cpp:139
 msgctxt "Audex::Cli|"
@@ -506,36 +562,39 @@ msgid ""
 "Read offset of the drive in samples (default: the one \"audex-cli offset\" "
 "saved for the drive model)."
 msgstr ""
+"Načíst posun mechaniky v jednotkách vzorků (výchozí hodnota: hodnota \"audex-"
+"cli offset\" uložená pro daný model mechaniky)."
 
 #: cli/rip.cpp:140
 msgctxt "Audex::Cli|value of --offset"
 msgid "samples"
-msgstr ""
+msgstr "vzorky"
 
 #: cli/rip.cpp:141
 msgctxt "Audex::Cli|"
 msgid "Do not verify with AccurateRip (not recommended)."
-msgstr ""
+msgstr "Neověřovat pomocí AccurateRip (nedoporučuje se)."
 
 #: cli/rip.cpp:142
 msgctxt "Audex::Cli|"
 msgid "Read every sector once instead of securely."
-msgstr ""
+msgstr "Načíst každý sektor jednou, místo zabezpečeně."
 
 #: cli/rip.cpp:143
 msgctxt "Audex::Cli|"
 msgid "Use the C2 error pointers of the drive (only if they are reliable)."
 msgstr ""
+"Použít chybové ukazatele C2 dané mechaniky (pouze pokud jsou spolehlivé)."
 
 #: cli/rip.cpp:144
 msgctxt "Audex::Cli|"
 msgid "Read into the lead-in and lead-out (if the drive can)."
-msgstr ""
+msgstr "Načíst lead-in a lead-out (pokud to mechanika umožňuje)."
 
 #: cli/rip.cpp:145
 msgctxt "Audex::Cli|"
 msgid "Read speed (default: the maximum)."
-msgstr ""
+msgstr "Rychlost čtení (výchozí: maximální)."
 
 #: cli/rip.cpp:147
 msgctxt "Audex::Cli|"
@@ -543,39 +602,42 @@ msgid ""
 "Put each pregap at the start of its own track's file (default: at the end of "
 "the previous one)."
 msgstr ""
+"Umístit každý pregap na začátek souboru příslušné stopy (výchozí nastavení: "
+"na konec předchozí stopy)."
 
 #: cli/rip.cpp:148
 msgctxt "Audex::Cli|"
 msgid ""
 "Save CD+G graphics as .cdg files next to the tracks, if the disc has them."
 msgstr ""
+"Uložit grafiku CD+G jako soubory .cdg vedle stop, pokud je disk obsahuje."
 
 #: cli/rip.cpp:149
 msgctxt "Audex::Cli|"
 msgid "Overwrite existing files."
-msgstr ""
+msgstr "Přepsat stávající soubory."
 
 #: cli/rip.cpp:150
 msgctxt "Audex::Cli|"
 msgid "No progress and no messages, only warnings and the result."
-msgstr ""
+msgstr "Žádný průběh ani zprávy, pouze upozornění a výsledek."
 
 #: cli/rip.cpp:157
 msgctxt "Audex::Cli|"
 msgid "--speed needs a number (0 = the maximum)."
-msgstr ""
+msgstr "--speed vyžaduje zadání čísla (0 = maximum)."
 
 #: cli/rip.cpp:164
 msgctxt "Audex::Cli|"
 msgid "--offset needs a number of samples, e.g. +6 or -1164."
-msgstr ""
+msgstr "--offset vyžaduje zadání počtu vzorků, např. +6 nebo -1164."
 
 #. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
 #: cli/rip.cpp:189
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Read offset %1, saved for \"%2\"."
-msgstr ""
+msgstr "Načten posun %1, uloženo pro \"%2\"."
 
 #: cli/rip.cpp:194
 msgctxt "Audex::Cli|"
@@ -583,17 +645,20 @@ msgid ""
 "The read offset of this drive is not known. Measure it with \"audex-cli "
 "offset\" (saved for the drive model) or pass it with --offset."
 msgstr ""
+"Posun čtení této mechaniky není znám. Změřte jej pomocí příkazu \"audex-cli "
+"offset\" (uložen pro daný model mechaniky) nebo jej zadejte pomocí parametru "
+"--offset."
 
 #: cli/rip.cpp:198
 msgctxt "Audex::Cli|"
 msgid "The drive reports no C2 error pointers; --c2 cannot be used."
-msgstr ""
+msgstr "Mechanika nehlásí žádné ukazatele chyb C2; nelze použít volbu --c2."
 
 #: cli/rip.cpp:222
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Cannot create the folder %1."
-msgstr ""
+msgstr "Nelze vytvořit složku %1."
 
 #: cli/rip.cpp:240
 #, qt-format
@@ -602,160 +667,180 @@ msgid ""
 "These files exist already (--overwrite replaces them):\n"
 "  %1"
 msgstr ""
+"Tyto soubory již existují (parametr --overwrite je přepíše):\n"
+"  %1"
 
 #: cli/rip.cpp:268
 msgctxt "Audex::Cli|"
 msgid ""
 "turned off with --no-accuraterip; nothing confirms that this rip is correct"
 msgstr ""
+"spuštěno s parametrem --no-accuraterip; nic nepotvrzuje, že je tento rip "
+"správný"
 
 #: cli/rip.cpp:280
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "WARNING: %1"
-msgstr ""
+msgstr "VAROVÁNÍ: %1"
 
 #: cli/rip.cpp:283
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Ripping %n track(s) from %1 to %2 (secure)..."
 msgid_plural "Ripping %n track(s) from %1 to %2 (secure)..."
-msgstr[0] ""
+msgstr[0] "Ripování %n stopy z %1 do %2 (zabezpečeně) ..."
+msgstr[1] "Ripování %n stop z %1 do %2 (zabezpečeně) ..."
+msgstr[2] "Ripování %n stop z %1 do %2 (zabezpečeně) ..."
 
 #: cli/rip.cpp:284
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Ripping %n track(s) from %1 to %2 (fast)..."
 msgid_plural "Ripping %n track(s) from %1 to %2 (fast)..."
-msgstr[0] ""
+msgstr[0] "Ripování %n stopy z %1 do %2 (rychle) ..."
+msgstr[1] "Ripování %n stop z %1 do %2 (rychle) ..."
+msgstr[2] "Ripování %n stop z %1 do %2 (rychle) ..."
 
 #: cli/rip.cpp:303
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Track %1 of %2, %3 %"
-msgstr ""
+msgstr "Stopa %1 z %2, %3 %"
 
 #: cli/rip.cpp:313
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "CD+G graphics, pass %1, %2 %"
-msgstr ""
+msgstr "Grafika CD+G, průchod %1, %2 %"
 
 #: cli/rip.cpp:320
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Error: %1"
-msgstr ""
+msgstr "Chyba: %1"
 
 #: cli/rip.cpp:320
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Warning: %1"
-msgstr ""
+msgstr "Varování: %1"
 
 #: cli/rip.cpp:341
 msgctxt "Audex::Cli|"
 msgid "Canceled. Finished tracks are kept; the log tells what was done."
 msgstr ""
+"Zrušeno. Dokončené stopy zůstávají zachovány; záznam uvádí, co bylo "
+"provedeno."
 
 #: cli/rip.cpp:345
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "The rip failed: %1"
-msgstr ""
+msgstr "Ripování se nezdařilo: %1"
 
 #: cli/rip.cpp:365
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Warning: cannot write %1: %2"
-msgstr ""
+msgstr "Varování: Nelze zapsat %1: %2"
 
 #: cli/rip.cpp:372
 msgctxt "Audex::Cli|"
 msgid "Tracks"
-msgstr ""
+msgstr "Stopy"
 
 #: cli/rip.cpp:372
 #, qt-format
 msgctxt "Audex::Cli|tracks"
 msgid "%n written to %1"
 msgid_plural "%n written to %1"
-msgstr[0] ""
+msgstr[0] "%n zapsán do %1"
+msgstr[1] "%n zapsány do %1"
+msgstr[2] "%n zapsáno do %1"
 
 #: cli/rip.cpp:373
 msgctxt "Audex::Cli|"
 msgid "Cue sheet"
-msgstr ""
+msgstr "Soubor CUE"
 
 #: cli/rip.cpp:375
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 (no pregaps: the drive gave no Q sub-channel)"
-msgstr ""
+msgstr "%1 (bez pregapů: mechanika neposkytla žádný podkanál Q)"
 
 #: cli/rip.cpp:378
 msgctxt "Audex::Cli|"
 msgid "no graphics on the disc, no .cdg files"
-msgstr ""
+msgstr "na disku nejsou žádné grafické soubory, nejsou tam žádné soubory .cdg"
 
 #: cli/rip.cpp:379
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%n .cdg file(s) next to the tracks"
 msgid_plural "%n .cdg file(s) next to the tracks"
-msgstr[0] ""
+msgstr[0] "%n soubor .cdg vedle stop"
+msgstr[1] "%n soubory .cdg vedle stop"
+msgstr[2] "%n souborů .cdg vedle stop"
 
 #: cli/rip.cpp:380
 msgctxt "Audex::Cli|"
 msgid "Log"
-msgstr ""
+msgstr "Záznam"
 
 #: cli/rip.cpp:380
 msgctxt "Audex::Cli|"
 msgid "not written"
-msgstr ""
+msgstr "nezapsáno"
 
 #: cli/rip.cpp:381
 msgctxt "Audex::Cli|"
 msgid "Reading"
-msgstr ""
+msgstr "Čtení"
 
 #: cli/rip.cpp:382
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%n suspicious position(s), see the log"
 msgid_plural "%n suspicious position(s), see the log"
-msgstr[0] ""
+msgstr[0] "%n podezřelá pozice, viz záznam"
+msgstr[1] "%n podezřelé pozice, viz záznam"
+msgstr[2] "%n podezřelých pozic, viz záznam"
 
 #: cli/rip.cpp:383
 msgctxt "Audex::Cli|"
 msgid "no errors"
-msgstr ""
+msgstr "žádná chyba"
 
 #: cli/rip.cpp:386
 msgctxt "Audex::Cli|"
 msgid "NOT CHECKED (--no-accuraterip)"
-msgstr ""
+msgstr "NEOVĚŘENO (--no-accuraterip)"
 
 #: cli/rip.cpp:389
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "not checked, the lookup failed (%1)"
-msgstr ""
+msgstr "neověřeno, vyhledávání se nezdařilo (%1)"
 
 #: cli/rip.cpp:392
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%n track(s) NOT accurate"
 msgid_plural "%n track(s) NOT accurate"
-msgstr[0] ""
+msgstr[0] "%n stopa NENÍ přesná"
+msgstr[1] "%n stopy NEJSOU přesné"
+msgstr[2] "%n stop NENÍ přesných"
 
 #: cli/rip.cpp:395
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "all %n track(s) accurately ripped"
 msgid_plural "all %n track(s) accurately ripped"
-msgstr[0] ""
+msgstr[0] "%n stopa byla přesně ripována"
+msgstr[1] "všechny %n stopy byly přesně ripovány"
+msgstr[2] "všech %n stop bylo přesně ripováno"
 
 #: cli/rip.cpp:397
 #, qt-format
@@ -767,69 +852,84 @@ msgid_plural ""
 "all %n track(s) accurately ripped; the hidden track is not in the database "
 "(it never is)"
 msgstr[0] ""
+"%n stopa byla přesně ripována; skrytá stopa v databázi není (tam nikdy není)"
+msgstr[1] ""
+"všechny %n stopy byly přesně ripovány; skrytá stopa v databázi není (tam "
+"nikdy není)"
+msgstr[2] ""
+"všech %n stop bylo přesně ripováno; skrytá stopa v databázi není (tam nikdy "
+"není)"
 
 #: cli/rip.cpp:401
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 of %n track(s) confirmed, the others are not in the database"
 msgid_plural "%1 of %n track(s) confirmed, the others are not in the database"
-msgstr[0] ""
+msgstr[0] "%1 z %n stop potvrzena, ostatní nejsou v databázi"
+msgstr[1] "%1 z %n stop potvrzeny, ostatní nejsou v databázi"
+msgstr[2] "%1 z %n stop potvrzeno, ostatní nejsou v databázi"
 
 #: cli/rip.cpp:410
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "WARNING: %1 \"audex-cli verify %2\" can check it later."
-msgstr ""
+msgstr "VAROVÁNÍ: %1 \"audex-cli verify %2\" – můžete to zkontrolovat později."
 
 #: core/cacheprobe.cpp:69
 msgctxt "Audex::CacheProbe|"
 msgid "The drive did not answer a read in time; measurement stopped."
-msgstr ""
+msgstr "Mechanika neodpověděla včas na příkaz ke čtení; měření bylo zastaveno."
 
 #: core/cacheprobe.cpp:103
 #, qt-format
 msgctxt "Audex::CacheProbe|"
 msgid "Block of %1 sectors at LBA %2: first read %3 us, re-read %4 us (cached)"
 msgstr ""
+"Blok %1 sektorů na adrese LBA %2: první čtení trvalo %3 us, opakované čtení "
+"%4 us (z mezipaměti)"
 
 #: core/cacheprobe.cpp:104
 #, qt-format
 msgctxt "Audex::CacheProbe|"
 msgid "Block of %1 sectors at LBA %2: first read %3 us, re-read %4 us"
 msgstr ""
+"Blok %1 sektorů na adrese LBA %2: první čtení trvalo %3 us, opakované čtení "
+"%4 us"
 
 #: core/cacheprobe.cpp:126
 #, qt-format
 msgctxt "Audex::CacheProbe|"
 msgid "Re-read after %n far read(s): %1 us"
 msgid_plural "Re-read after %n far read(s): %1 us"
-msgstr[0] ""
+msgstr[0] "Znovu přečteno po %n čtení: %1 us"
+msgstr[1] "Znovu přečteno po %n čteních: %1 us"
+msgstr[2] "Znovu přečteno po %n čteních: %1 us"
 
 #: core/cdg.cpp:219
 msgctxt "Audex::Cdg|"
 msgid "Reading the CD+G sub-channel (1 of 2)..."
-msgstr ""
+msgstr "Načtení podkanálu CD+G (1 ze 2)..."
 
 #: core/cdg.cpp:225
 msgctxt "Audex::Cdg|"
 msgid "the drive did not answer a read of the raw sub-channel in time"
-msgstr ""
+msgstr "mechanika neodpověděla včas na požadavek na čtení surového podkanálu"
 
 #: core/cdg.cpp:229
 msgctxt "Audex::Cdg|"
 msgid "the drive does not deliver the raw sub-channel"
-msgstr ""
+msgstr "mechanika neposkytuje surový podkanál"
 
 #: core/cdg.cpp:234
 msgctxt "Audex::Cdg|"
 msgid "Reading the CD+G sub-channel (2 of 2)..."
-msgstr ""
+msgstr "Načtení podkanálu CD+G (2 ze 2)..."
 
 #: core/cdg.cpp:241
 #, qt-format
 msgctxt "Audex::Cdg|"
 msgid "the sub-channel could be read up to LBA %1 only"
-msgstr ""
+msgstr "z podkanálu bylo možné číst pouze do LBA %1"
 
 #: core/cdg.cpp:263
 #, qt-format
@@ -839,117 +939,138 @@ msgid ""
 msgid_plural ""
 "Reading %n sector(s) of the CD+G sub-channel again: the two reads differ..."
 msgstr[0] ""
+"Opětovné čtení %n sektoru z podkanálu CD+G: výsledky obou čtení se liší..."
+msgstr[1] ""
+"Opětovné čtení %n sektorů z podkanálu CD+G: výsledky obou čtení se liší..."
+msgstr[2] ""
+"Opětovné čtení %n sektorů z podkanálu CD+G: výsledky obou čtení se liší..."
 
 #: core/cdtext.cpp:55
 msgctxt "Audex::CdText|"
 msgid "MS-JIS (Shift_JIS) text cannot be decoded: no codec available"
 msgstr ""
+"Text v kódování MS-JIS (Shift_JIS) nelze dekódovat: není k dispozici žádný "
+"kodek"
 
 #: core/cdtext.cpp:57
 #, qt-format
 msgctxt "Audex::CdText|"
 msgid "Unsupported CD-Text character code 0x%1, text ignored"
-msgstr ""
+msgstr "Nepodporovaný znakový kód CD-Text 0x%1, text byl ignorován"
 
 #: core/cdtext.cpp:194
 msgctxt "Audex::CdText|"
 msgid "The drive delivered no valid CD-Text checksums; data used unchecked"
 msgstr ""
+"Mechanika nevrátila žádné platné kontrolní součty CD-Text; data byla použita "
+"bez kontroly"
 
 #: core/cdtext.cpp:205
 #, qt-format
 msgctxt "Audex::CdText|"
 msgid "%n CD-Text pack(s) dropped because of CRC errors"
 msgid_plural "%n CD-Text pack(s) dropped because of CRC errors"
-msgstr[0] ""
+msgstr[0] "%n balíček CD-Text byl vyřazen kvůli chybám CRC"
+msgstr[1] "%n balíčky CD-Text byly vyřazeny kvůli chybám CRC"
+msgstr[2] "%n balíčků CD-Text bylo vyřazeno kvůli chybám CRC"
 
-#: core/drivefeatures.cpp:189 core/drivefeatures.cpp:265
+#: core/drivefeatures.cpp:189 core/drivefeatures.cpp:266
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: the drive did not answer in time"
-msgstr ""
+msgstr "netestováno: mechanika neodpověděla včas"
 
 #: core/drivefeatures.cpp:189
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: no usable position on this disc"
-msgstr ""
+msgstr "netestováno: na tomto disku není žádná použitelná pozice"
 
 #: core/drivefeatures.cpp:240
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%1 sectors per command: failed"
-msgstr ""
+msgstr "%1 sektorů na jeden příkaz: selhalo"
 
 #: core/drivefeatures.cpp:243
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%1 sectors per command: ok"
-msgstr ""
-
-#: core/drivefeatures.cpp:247
-#, qt-format
-msgctxt "Audex::DriveFeatures|"
-msgid "up to %n sector(s) per command (no limit found)"
-msgid_plural "up to %n sector(s) per command (no limit found)"
-msgstr[0] ""
+msgstr "%1 sektorů na jeden příkaz: v pořádku"
 
 #: core/drivefeatures.cpp:248
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
-msgid "up to %n sector(s) per command"
-msgid_plural "up to %n sector(s) per command"
-msgstr[0] ""
+msgid "up to %n sector(s) per command (no limit found)"
+msgid_plural "up to %n sector(s) per command (no limit found)"
+msgstr[0] "až %n sektor na jeden příkaz (nebylo zjištěno žádné omezení)"
+msgstr[1] "až %n sektory na jeden příkaz (nebylo zjištěno žádné omezení)"
+msgstr[2] "až %n sektorů na jeden příkaz (nebylo zjištěno žádné omezení)"
 
-#: core/drivefeatures.cpp:251
-msgctxt "Audex::DriveFeatures|"
-msgid "not tested"
-msgstr ""
-
-#: core/drivefeatures.cpp:261 core/drivefeatures.cpp:400
-#: core/drivefeatures.cpp:654
-msgctxt "Audex::DriveFeatures|"
-msgid "not tested: stopped"
-msgstr ""
-
-#: core/drivefeatures.cpp:272
-msgctxt "Audex::DriveFeatures|"
-msgid "none: every read reaches the disc"
-msgstr ""
-
-#: core/drivefeatures.cpp:277
+#: core/drivefeatures.cpp:249
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
-msgid "caches audio, %n far read(s) flush it"
-msgid_plural "caches audio, %n far read(s) flush it"
-msgstr[0] ""
+msgid "up to %n sector(s) per command"
+msgid_plural "up to %n sector(s) per command"
+msgstr[0] "až %n sektor na příkaz"
+msgstr[1] "až %n sektory na příkaz"
+msgstr[2] "až %n sektorů na příkaz"
+
+#: core/drivefeatures.cpp:252
+msgctxt "Audex::DriveFeatures|"
+msgid "not tested"
+msgstr "netestováno"
+
+#: core/drivefeatures.cpp:262 core/drivefeatures.cpp:401
+#: core/drivefeatures.cpp:656
+msgctxt "Audex::DriveFeatures|"
+msgid "not tested: stopped"
+msgstr "netestováno: zastaveno"
+
+#: core/drivefeatures.cpp:273
+msgctxt "Audex::DriveFeatures|"
+msgid "none: every read reaches the disc"
+msgstr "žádný: při každém načtení dochází k přístupu na disk"
 
 #: core/drivefeatures.cpp:278
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
+msgid "caches audio, %n far read(s) flush it"
+msgid_plural "caches audio, %n far read(s) flush it"
+msgstr[0] "ukládá zvuk do mezipaměti; po %n načtení ji vyprázdní"
+msgstr[1] "ukládá zvuk do mezipaměti; po %n načteních ji vyprázdní"
+msgstr[2] "ukládá zvuk do mezipaměti; po %n načteních ji vyprázdní"
+
+#: core/drivefeatures.cpp:279
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
 msgid "caches audio, %n far read(s) did not flush it"
 msgid_plural "caches audio, %n far read(s) did not flush it"
-msgstr[0] ""
+msgstr[0] "ukládá zvuk do mezipaměti; po %n načtení ji nevyprázdní"
+msgstr[1] "ukládá zvuk do mezipaměti; po %n načteních ji nevyprázdní"
+msgstr[2] "ukládá zvuk do mezipaměti; po %n načteních ji nevyprázdní"
 
-#: core/drivefeatures.cpp:309
+#: core/drivefeatures.cpp:310
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: the two reads have no samples in common"
-msgstr ""
+msgstr "LBA %1: tyto dvě načtení nemají žádné společné vzorky"
 
-#: core/drivefeatures.cpp:312
+#: core/drivefeatures.cpp:313
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: both reads deliver the same samples"
-msgstr ""
+msgstr "LBA %1: obě načtení poskytují stejné vzorky"
 
 #. %1 is a sector address, %2 a number of samples, possibly negative
-#: core/drivefeatures.cpp:317
+#: core/drivefeatures.cpp:318
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: the second read is shifted by %2 sample(s)"
 msgid_plural "LBA %1: the second read is shifted by %2 sample(s)"
-msgstr[0] ""
+msgstr[0] "LBA %1: druhé načtení je posunuto o %2 vzorek"
+msgstr[1] "LBA %1: druhé načtení je posunuto o %2 vzorky"
+msgstr[2] "LBA %1: druhé načtení je posunuto o %2 vzorků"
 
-#: core/drivefeatures.cpp:323
+#: core/drivefeatures.cpp:324
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid ""
@@ -959,588 +1080,633 @@ msgid_plural ""
 "no: reads are up to %n sample(s) off after a seek; Audex cannot compensate "
 "for this, rips with this drive are not reliable"
 msgstr[0] ""
+"ne: po přesunu se načtení liší až o %n vzorek; Audex to nedokáže "
+"kompenzovat, ripování z této mechaniky není spolehlivé"
+msgstr[1] ""
+"ne: po přesunu se načtení liší až o %n vzorky; Audex to nedokáže "
+"kompenzovat, ripování z této mechaniky není spolehlivé"
+msgstr[2] ""
+"ne: po přesunu se načtení liší až o %n vzorků; Audex to nedokáže "
+"kompenzovat, ripování z této mechaniky není spolehlivé"
 
-#: core/drivefeatures.cpp:328
+#: core/drivefeatures.cpp:329
 msgctxt "Audex::DriveFeatures|"
 msgid "yes: repeated reads line up exactly"
-msgstr ""
+msgstr "ano: opakovaná načtení se přesně shodují"
 
-#: core/drivefeatures.cpp:330
+#: core/drivefeatures.cpp:331
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: %1 of %2 positions could not be compared"
-msgstr ""
+msgstr "netestováno: %1 z %2 pozic nebylo možné porovnat"
 
-#: core/drivefeatures.cpp:345
+#: core/drivefeatures.cpp:346
 msgctxt "Audex::DriveFeatures|"
 msgid "not supported by this drive"
-msgstr ""
-
-#: core/drivefeatures.cpp:380
-msgctxt "Audex::DriveFeatures|"
-msgid "advertised by the drive, but reads with C2 pointers get no answer"
-msgstr ""
+msgstr "není podporováno touto mechanikou"
 
 #: core/drivefeatures.cpp:381
 msgctxt "Audex::DriveFeatures|"
-msgid "advertised by the drive, but reads with C2 pointers fail"
+msgid "advertised by the drive, but reads with C2 pointers get no answer"
 msgstr ""
+"inzerováno mechanikou, ale při načtení pomocí ukazatelů C2 se nevrací žádná "
+"odpověď"
 
 #: core/drivefeatures.cpp:382
+msgctxt "Audex::DriveFeatures|"
+msgid "advertised by the drive, but reads with C2 pointers fail"
+msgstr "inzerováno mechanikou, ale načtení pomocí ukazatelů C2 selhává"
+
+#: core/drivefeatures.cpp:383
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: read of %n sector(s) with C2 pointers: %2"
 msgid_plural "LBA %1: read of %n sector(s) with C2 pointers: %2"
-msgstr[0] ""
+msgstr[0] "LBA %1: načtení %n sektoru s ukazateli C2: %2"
+msgstr[1] "LBA %1: načtení %n sektorů s ukazateli C2: %2"
+msgstr[2] "LBA %1: načtení %n sektorů s ukazateli C2: %2"
 
-#: core/drivefeatures.cpp:384 core/drivefeatures.cpp:390
+#: core/drivefeatures.cpp:385 core/drivefeatures.cpp:391
 msgctxt "Audex::DriveFeatures|"
 msgid "no data"
-msgstr ""
+msgstr "žádná data"
 
-#: core/drivefeatures.cpp:390
+#: core/drivefeatures.cpp:391
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: read with C2 pointers failed: %2"
-msgstr ""
+msgstr "LBA %1: načtení pomocí ukazatelů C2 se nezdařilo: %2"
 
-#: core/drivefeatures.cpp:400
+#: core/drivefeatures.cpp:401
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: the block could not be read repeatedly"
-msgstr ""
+msgstr "netestováno: blok se nepodařilo opakovaně načíst"
 
-#: core/drivefeatures.cpp:425
+#: core/drivefeatures.cpp:426
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%n read(s) of LBA %1: %2 faulty, %3 of them flagged by C2"
 msgid_plural "%n read(s) of LBA %1: %2 faulty, %3 of them flagged by C2"
-msgstr[0] ""
+msgstr[0] "%n načtení z LBA %1: %2 chybné, z toho %3 označené C2"
+msgstr[1] "%n načtení z LBA %1: %2 chybné, z toho %3 označené C2"
+msgstr[2] "%n načtení z LBA %1: %2 chybných, z toho %3 označených C2"
 
-#: core/drivefeatures.cpp:427
+#: core/drivefeatures.cpp:428
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%n read(s) carried C2 pointers although the data was correct"
 msgid_plural "%n read(s) carried C2 pointers although the data was correct"
-msgstr[0] ""
-
-#: core/drivefeatures.cpp:430
-msgctxt "Audex::DriveFeatures|"
-msgid "supported, but C2 errors are reported for correct data"
-msgstr ""
+msgstr[0] "%n načtení obsahovalo ukazatele C2, ačkoli data byla správná"
+msgstr[1] "%n načtení obsahovala ukazatele C2, ačkoli data byla správná"
+msgstr[2] "%n načtení obsahovalo ukazatele C2, ačkoli data byla správná"
 
 #: core/drivefeatures.cpp:431
+msgctxt "Audex::DriveFeatures|"
+msgid "supported, but C2 errors are reported for correct data"
+msgstr "podporováno, avšak u správných dat se hlásí chyby C2"
+
+#: core/drivefeatures.cpp:432
 msgctxt "Audex::DriveFeatures|"
 msgid ""
 "supported; this disc produced no read errors, so nothing could be checked"
 msgstr ""
+"podporováno; tento disk nevykazoval žádné chyby čtení, takže nebylo možné "
+"nic zkontrolovat"
 
-#: core/drivefeatures.cpp:434
+#: core/drivefeatures.cpp:435
 msgctxt "Audex::DriveFeatures|"
 msgid "supported and reliable: every faulty read was flagged"
-msgstr ""
+msgstr "podporované a spolehlivé: každé chybné čtení bylo označeno"
 
-#: core/drivefeatures.cpp:437
+#: core/drivefeatures.cpp:438
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "unreliable: %1 of %2 faulty reads were not flagged"
-msgstr ""
+msgstr "nespolehlivé: %1 z %2 chybných čtení nebylo označeno"
 
-#: core/drivefeatures.cpp:454
+#: core/drivefeatures.cpp:455
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in (LBA %1): %2"
-msgstr ""
+msgstr "lead-in (LBA %1): %2"
 
-#: core/drivefeatures.cpp:454
+#: core/drivefeatures.cpp:455
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out (LBA %1): %2"
-msgstr ""
+msgstr "lead-out (LBA %1): %2"
 
-#: core/drivefeatures.cpp:456
+#: core/drivefeatures.cpp:457
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in (LBA %1): readable, digital silence"
-msgstr ""
+msgstr "lead-in (LBA %1): čitelné, digitální ticho"
 
-#: core/drivefeatures.cpp:456
+#: core/drivefeatures.cpp:457
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out (LBA %1): readable, digital silence"
-msgstr ""
+msgstr "lead-out (LBA %1): čitelné, digitální ticho"
 
-#: core/drivefeatures.cpp:458
+#: core/drivefeatures.cpp:459
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in (LBA %1): readable"
-msgstr ""
+msgstr "lead-in (LBA %1): čitelné"
 
-#: core/drivefeatures.cpp:458
+#: core/drivefeatures.cpp:459
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out (LBA %1): readable"
-msgstr ""
+msgstr "lead-out (LBA %1): čitelné"
 
-#: core/drivefeatures.cpp:465
+#: core/drivefeatures.cpp:466
 msgctxt "Audex::DriveFeatures|"
 msgid ""
 "lead-in not tested: the audio area does not start at the beginning of the "
 "disc"
-msgstr ""
+msgstr "lead-in nebyl otestován: zvuková stopa nezačíná na začátku disku"
 
-#: core/drivefeatures.cpp:471
+#: core/drivefeatures.cpp:472
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out not tested: the drive stopped answering after the lead-in read"
-msgstr ""
+msgstr "lead-out nebyl otestován: mechanika přestala reagovat po načtení"
 
-#: core/drivefeatures.cpp:475
+#: core/drivefeatures.cpp:476
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in and lead-out can be read"
-msgstr ""
+msgstr "lead-in a lead-out lze přečíst"
 
-#: core/drivefeatures.cpp:478
+#: core/drivefeatures.cpp:479
 msgctxt "Audex::DriveFeatures|"
 msgid "only the lead-out can be read"
-msgstr ""
+msgstr "pouze lead-out lze přečíst"
 
-#: core/drivefeatures.cpp:481
+#: core/drivefeatures.cpp:482
 msgctxt "Audex::DriveFeatures|"
 msgid "only the lead-in can be read"
-msgstr ""
+msgstr "pouze lead-in lze přečíst"
 
-#: core/drivefeatures.cpp:484
+#: core/drivefeatures.cpp:485
 msgctxt "Audex::DriveFeatures|"
 msgid "not possible: the drive refuses to read outside the audio area"
-msgstr ""
-
-#: core/drivefeatures.cpp:508
-msgctxt "Audex::DriveFeatures|"
-msgid "not delivered: the drive does not answer reads of the Q sub-channel"
-msgstr ""
+msgstr "není možné: disk odmítá číst data mimo zvukovou oblast"
 
 #: core/drivefeatures.cpp:509
 msgctxt "Audex::DriveFeatures|"
+msgid "not delivered: the drive does not answer reads of the Q sub-channel"
+msgstr "neposkytnuto: disk nereaguje na požadavky na čtení z podkanálu Q"
+
+#: core/drivefeatures.cpp:510
+msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with formatted Q sub-channel: no answer in time (timeout)"
 msgstr ""
-
-#: core/drivefeatures.cpp:511
-msgctxt "Audex::DriveFeatures|"
-msgid "not delivered by this drive"
-msgstr ""
+"NAČTENÍ CD s naformátovaným podkanálem Q: žádná odpověď včas (zpoždění)"
 
 #: core/drivefeatures.cpp:512
 msgctxt "Audex::DriveFeatures|"
-msgid "READ CD with formatted Q sub-channel returned no data"
-msgstr ""
+msgid "not delivered by this drive"
+msgstr "není poskytováno tímto diskem"
 
-#: core/drivefeatures.cpp:527
+#: core/drivefeatures.cpp:513
+msgctxt "Audex::DriveFeatures|"
+msgid "READ CD with formatted Q sub-channel returned no data"
+msgstr "Načtení CD s naformátovaným podkanálem Q nevrátilo žádná data"
+
+#: core/drivefeatures.cpp:528
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%1 of %2 frames valid, %3 with the requested position"
-msgstr ""
+msgstr "%1 z %2 snímků je platných, %3 z nich má požadovanou pozici"
 
-#: core/drivefeatures.cpp:530
+#: core/drivefeatures.cpp:531
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered: pregaps, indexes and ISRCs can be read"
-msgstr ""
+msgstr "poskytnuto: lze načíst údaje o pregapech, indexech a kódech ISRC"
 
-#: core/drivefeatures.cpp:530
+#: core/drivefeatures.cpp:531
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, but the frames are unusable"
-msgstr ""
-
-#: core/drivefeatures.cpp:555
-msgctxt "Audex::DriveFeatures|"
-msgid "not delivered: the drive does not answer reads of the raw sub-channel"
-msgstr ""
+msgstr "poskytnuto ale snímky jsou nepoužitelné"
 
 #: core/drivefeatures.cpp:556
 msgctxt "Audex::DriveFeatures|"
+msgid "not delivered: the drive does not answer reads of the raw sub-channel"
+msgstr ""
+"neposkytnuto: mechanika nereaguje na požadavky na čtení v surovém podkanálu"
+
+#: core/drivefeatures.cpp:557
+msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with raw P-W sub-channel: no answer in time (timeout)"
 msgstr ""
-
-#: core/drivefeatures.cpp:558
-msgctxt "Audex::DriveFeatures|"
-msgid "not delivered by this drive: CD+G graphics cannot be read"
-msgstr ""
+"Načtení z CD s nekomprimovaným subkanálem P-W: žádná odpověď včas (zpoždění)"
 
 #: core/drivefeatures.cpp:559
 msgctxt "Audex::DriveFeatures|"
-msgid "READ CD with raw P-W sub-channel returned no data"
+msgid "not delivered by this drive: CD+G graphics cannot be read"
 msgstr ""
+"tato mechanika tuto funkci nepodporuje: grafiku ve formátu CD+G nelze přečíst"
 
-#: core/drivefeatures.cpp:577
+#: core/drivefeatures.cpp:560
+msgctxt "Audex::DriveFeatures|"
+msgid "READ CD with raw P-W sub-channel returned no data"
+msgstr "Načtení CD se surovým podkanálem P-W nevrátilo žádná data"
+
+#: core/drivefeatures.cpp:578
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, but unusable: no valid Q frame in it"
-msgstr ""
+msgstr "poskytnuto, ale nepoužitelné: neobsahuje žádný platný Q-snímek"
 
-#: core/drivefeatures.cpp:587
+#: core/drivefeatures.cpp:588
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid ""
 "%1 of %2 blocks with a valid Q frame, the sub-channel is %3 sector(s) off"
-msgstr ""
+msgstr "%1 z %2 bloků s platným Q-snímkem, podkanál je posunut o %3 sektor(ů)"
 
-#: core/drivefeatures.cpp:593
+#: core/drivefeatures.cpp:594
 msgctxt "Audex::DriveFeatures|"
 msgid "No CD+G graphics at this position of the disc."
-msgstr ""
+msgstr "Na tomto místě disku se nenachází žádná grafika ve formátu CD+G."
 
-#: core/drivefeatures.cpp:595
+#: core/drivefeatures.cpp:596
 msgctxt "Audex::DriveFeatures|"
 msgid "CD+G graphics on this disc, delivered already de-interleaved."
 msgstr ""
+"Grafika ve formátu CD+G na tomto disku je poskytována již v neprokládané "
+"podobě."
 
-#: core/drivefeatures.cpp:597
+#: core/drivefeatures.cpp:598
 msgctxt "Audex::DriveFeatures|"
 msgid ""
 "CD+G graphics on this disc, delivered as on the disc (de-interleaved by "
 "Audex)."
 msgstr ""
+"Grafika ve formátu CD+G na tomto disku, poskytovaná v původní podobě "
+"(odprokládaná pomocí Audexu)."
 
-#: core/drivefeatures.cpp:599
+#: core/drivefeatures.cpp:600
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered: CD+G graphics can be read"
-msgstr ""
+msgstr "poskytováno: grafiku CD+G lze načíst"
 
-#: core/drivefeatures.cpp:599
+#: core/drivefeatures.cpp:600
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, %1 sector(s) off (corrected): CD+G graphics can be read"
-msgstr ""
-
-#: core/drivefeatures.cpp:619
-msgctxt "Audex::DriveFeatures|"
-msgid "Read command size"
-msgstr ""
+msgstr "poskytováno, %1 sektor(ů) chybí (opraveno): grafiku CD+G lze načíst"
 
 #: core/drivefeatures.cpp:620
 msgctxt "Audex::DriveFeatures|"
-msgid "Audio cache"
-msgstr ""
+msgid "Read command size"
+msgstr "Načíst velikost příkazu"
 
 #: core/drivefeatures.cpp:621
 msgctxt "Audex::DriveFeatures|"
-msgid "Accurate stream"
-msgstr ""
+msgid "Audio cache"
+msgstr "Zvuková mezipaměť"
 
 #: core/drivefeatures.cpp:622
 msgctxt "Audex::DriveFeatures|"
-msgid "Q sub-channel"
-msgstr ""
+msgid "Accurate stream"
+msgstr "Přesný proud"
 
-#: core/drivefeatures.cpp:624
+#: core/drivefeatures.cpp:623
+msgctxt "Audex::DriveFeatures|"
+msgid "Q sub-channel"
+msgstr "Podkanál Q"
+
+#: core/drivefeatures.cpp:625
 msgctxt "Audex::DriveFeatures|"
 msgid "Read offset"
-msgstr ""
-
-#: core/drivefeatures.cpp:627
-msgctxt "Audex::DriveFeatures|"
-msgid "R-W sub-channel"
-msgstr ""
+msgstr "Posun čtení"
 
 #: core/drivefeatures.cpp:628
 msgctxt "Audex::DriveFeatures|"
-msgid "Overread"
-msgstr ""
+msgid "R-W sub-channel"
+msgstr "Podkanál R-W"
 
 #: core/drivefeatures.cpp:629
 msgctxt "Audex::DriveFeatures|"
-msgid "C2 error pointers"
-msgstr ""
+msgid "Overread"
+msgstr "Přečteno vícekrát"
 
-#: core/drivefeatures.cpp:654
+#: core/drivefeatures.cpp:630
+msgctxt "Audex::DriveFeatures|"
+msgid "C2 error pointers"
+msgstr "Chybové ukazatele C2"
+
+#: core/drivefeatures.cpp:656
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: the drive stopped answering after a timeout"
-msgstr ""
+msgstr "netestováno: mechanika přestala reagovat po uplynutí časového limitu"
 
 #: core/ripengine.cpp:267
 msgctxt "Audex::RipEngine|"
 msgid "C2 error pointers requested, but not supported by the drive. Ignoring."
 msgstr ""
+"Požadovány ukazatele chyb C2, které však jednotka nepodporuje. Ignorováno."
 
-#: core/ripengine.cpp:276
+#: core/ripengine.cpp:277
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Unable to set read speed to %1x."
-msgstr ""
+msgstr "Nelze nastavit rychlost čtení na %1x."
 
-#: core/ripengine.cpp:438
+#: core/ripengine.cpp:448
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Track %1 confirmed after one read."
-msgstr ""
+msgstr "Stopa %1 potvrzena po jednom přečtení."
 
-#: core/ripengine.cpp:444 core/ripengine.cpp:472
+#: core/ripengine.cpp:454 core/ripengine.cpp:491
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Track %1 could not be discarded for a secure extraction"
-msgstr ""
+msgstr "Stopu %1 nebylo možné vyřadit z důvodu bezpečného extrahování"
 
-#: core/ripengine.cpp:449
+#: core/ripengine.cpp:459
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
 "Track %1 holds audio the checksums of another track did not confirm; it is "
 "extracted again in secure mode."
 msgstr ""
+"Stopa %1 obsahuje zvuk, jehož kontrolní součty nebyly u jiné stopy "
+"potvrzeny; je znovu extrahována v zabezpečeném režimu."
 
-#: core/ripengine.cpp:451
+#: core/ripengine.cpp:461
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
 "Track %1 not confirmed after one read; it is extracted again in secure mode."
 msgstr ""
+"Stopa %1 nebyla po jednom čtení potvrzena; v zabezpečeném režimu se "
+"extrahuje znovu."
 
-#: core/ripengine.cpp:477
+#: core/ripengine.cpp:496
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
 "Track %1 holds audio the checksums of track %2 did not confirm; it is "
 "extracted again in secure mode."
 msgstr ""
+"Stopa %1 obsahuje zvukový záznam, jehož kontrolní součty u stopy %2 nebyly "
+"ověřeny; je znovu extrahována v zabezpečeném režimu."
 
-#: core/ripengine.cpp:530
+#: core/ripengine.cpp:552
 msgctxt "Audex::RipEngine|"
 msgid "The drive was disconnected while reading"
-msgstr ""
+msgstr "Během čtení došlo k odpojení mechaniky"
 
-#: core/ripengine.cpp:543
+#: core/ripengine.cpp:565
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "The drive stopped answering: %1 read commands in a row timed out"
 msgstr ""
+"Mechanika přestala reagovat: vypršel časový limit u %1 čtení příkazů za sebou"
 
-#: core/ripengine.cpp:607
+#: core/ripengine.cpp:629
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Drive cannot read into the lead-in (%1). Using silence instead."
-msgstr ""
+msgstr "Mechanika nedokáže načíst lead-in (%1). Místo toho se použije ticho."
 
-#: core/ripengine.cpp:608
+#: core/ripengine.cpp:630
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Drive cannot read into the lead-out (%1). Using silence instead."
-msgstr ""
+msgstr "Mechanika nedokáže načíst lead-out (%1). Místo toho se použije ticho."
 
-#: core/ripengine.cpp:630
+#: core/ripengine.cpp:652
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
 "Audio area is too short for %1 cache defeat reads %2 sectors apart; re-reads "
 "may be served from the drive cache."
 msgstr ""
+"Oblast zvuku je příliš krátká na to, aby %1 mezipaměť překonala načtení "
+"sektorů vzdálených od sebe o %2; opakované čtení může být obslouženo z "
+"mezipaměti mechaniky."
 
-#: core/ripengine.cpp:665
+#: core/ripengine.cpp:687
 msgctxt "Audex::RipEngine|"
 msgid "Writing the extracted audio failed"
-msgstr ""
+msgstr "Zápis extrahovaného zvuku se nezdařil"
 
-#: core/ripengine.cpp:689 core/ripengine.cpp:801
+#: core/ripengine.cpp:711 core/ripengine.cpp:854
 msgctxt "Audex::RipEngine|"
 msgid "C2 errors"
-msgstr ""
+msgstr "Chyby C2"
 
-#: core/ripengine.cpp:716
+#: core/ripengine.cpp:738
 msgctxt "Audex::RipEngine|"
 msgid "read error"
-msgstr ""
+msgstr "chyba při čtení"
 
-#: core/ripengine.cpp:730
+#: core/ripengine.cpp:752
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Sector %1 recovered after %n retry(s)."
 msgid_plural "Sector %1 recovered after %n retry(s)."
-msgstr[0] ""
+msgstr[0] "Sektor %1 byl obnoven po %n pokusu."
+msgstr[1] "Sektor %1 byl obnoven po %n pokusech."
+msgstr[2] "Sektor %1 byl obnoven po %n pokusech."
 
-#: core/ripengine.cpp:742
+#: core/ripengine.cpp:764
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "C2 errors reported in every copy (best: %1 bytes)"
-msgstr ""
+msgstr "Chyby C2 hlášené v každém exempláři (nejlepší výsledek: %1 bajtů)"
 
-#: core/ripengine.cpp:746
+#: core/ripengine.cpp:768
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "unreadable after %1 retries (%2)"
-msgstr ""
+msgstr "nelze načíst po %1 pokusech (%2)"
 
-#: core/ripengine.cpp:801
+#: core/ripengine.cpp:854
 msgctxt "Audex::RipEngine|"
 msgid "copies differ"
-msgstr ""
+msgstr "kopie se liší"
 
-#: core/ripengine.cpp:963
+#: core/ripengine.cpp:1016
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "unreadable in %1 attempts"
-msgstr ""
+msgstr "nečitelné po %1 pokusech"
 
-#: core/ripengine.cpp:974
+#: core/ripengine.cpp:1027
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
 "no reliable copy: best copy seen %1 times in %2 reads, %3 different copies"
 msgstr ""
+"není k dispozici spolehlivá kopie: nejlepší kopie byla nalezena %1-krát z %2 "
+"načtení, %3 odlišné kopie"
 
-#: core/ripengine.cpp:980
+#: core/ripengine.cpp:1033
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
 "Error recovery for sectors %1..%2: %3 of %4 resolved after %5 reads, %6 "
 "given up (no data at all)"
 msgstr ""
+"Obnova chyb u sektorů %1..%2: %3 z %4 vyřešeno po %5 čteních, %6 bylo vzdáno "
+"(žádná data)"
 
-#: core/ripengine.cpp:981
+#: core/ripengine.cpp:1034
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Error recovery for sectors %1..%2: %3 of %4 resolved after %5 reads"
-msgstr ""
+msgstr "Obnova chyb u sektorů %1..%2: %3 z %4 vyřešeno po %5 čteních"
 
-#: core/ripengine.cpp:1026
+#: core/ripengine.cpp:1079
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Suspicious position at LBA %1 (drive sector %2): %3"
-msgstr ""
+msgstr "Podezřelá poloha na LBA %1 (sektor mechaniky %2): %3"
 
-#: core/ripengine.cpp:1028
+#: core/ripengine.cpp:1081
 msgctxt "Audex::RipEngine|"
 msgid ""
 "More suspicious positions follow; they are not logged one by one, the rip "
 "log lists them."
 msgstr ""
+"Následují další podezřelé polohy; nejsou zaznamenávány jednotlivě, ale jsou "
+"uvedeny v seznamu záznamů ripování."
 
 #: device/drivelock.cpp:91
 #, qt-format
 msgctxt "Audex::DriveLock|"
 msgid "Cannot open %1: %2"
-msgstr ""
+msgstr "Nelze otevřít %1: %2"
 
 #: device/drivelock.cpp:98
 #, qt-format
 msgctxt "Audex::DriveLock|"
 msgid "%1 is in use by another Audex program (Audex or audex-cli)."
-msgstr ""
+msgstr "%1 je právě používán jiným programem Audex (Audex nebo audex-cli)."
 
 #: device/drivelock.cpp:99
 #, qt-format
 msgctxt "Audex::DriveLock|"
 msgid "Cannot lock %1: %2"
-msgstr ""
+msgstr "Nelze uzamknout %1: %2"
 
 #: encoding/encodedoutputs.cpp:267
 #, qt-format
 msgctxt "Audex::EncodedOutputs|"
 msgid "the encoder did not create %1"
-msgstr ""
+msgstr "kodér nevytvořil %1"
 
 #: encoding/encodedoutputs.cpp:278
 #, qt-format
 msgctxt "Audex::EncodedOutputs|"
 msgid "cannot rename %1"
-msgstr ""
+msgstr "nelze přejmenovat %1"
 
 #: encoding/encodedoutputs.cpp:384 encoding/encodedoutputs.cpp:393
 msgctxt "Audex::EncodedOutputs|"
 msgid "Encoding was aborted."
-msgstr ""
+msgstr "Kódování bylo přerušeno."
 
 #: encoding/encodedoutputs.cpp:391
 #, qt-format
 msgctxt "Audex::EncodedOutputs|"
 msgid "%1 is already complete; segments of one file must be consecutive."
-msgstr ""
+msgstr "%1 je již dokončeno; segmenty jednoho souboru musí na sebe navazovat."
 
 #: encoding/registry.cpp:134
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1 is not a WAVE file."
-msgstr ""
+msgstr "%1 není soubor ve formátu WAVE."
 
 #: encoding/registry.cpp:139
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1 contains no audio data."
-msgstr ""
+msgstr "%1 neobsahuje žádná zvuková data."
 
 #: encoding/registry.cpp:147
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1 is not 16 bit stereo PCM at 44.1 kHz."
-msgstr ""
+msgstr "%1 není 16bitový stereofonní formát PCM s frekvencí 44,1 kHz."
 
 #: encoding/registry.cpp:238
 msgctxt "Audex::Encoding|"
 msgid "No encoder command configured."
-msgstr ""
+msgstr "Není nastaven žádný příkaz pro kodér."
 
 #: encoding/registry.cpp:240
 msgctxt "Audex::Encoding|"
 msgid "The encoder command must contain $o for the output file."
-msgstr ""
+msgstr "Příkaz pro kodér musí obsahovat proměnnou $o pro výstupní soubor."
 
 #: encoding/registry.cpp:249
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "Cannot start \"%1\": %2"
-msgstr ""
+msgstr "Nelze spustit \"%1\": %2"
 
 #: encoding/registry.cpp:261
 msgctxt "Audex::Encoding|"
 msgid "The encoder is not running."
-msgstr ""
+msgstr "Kodér není spuštěn."
 
 #: encoding/registry.cpp:266 encoding/registry.cpp:300
 msgctxt "Audex::Encoding|"
 msgid "Encoding was aborted."
-msgstr ""
+msgstr "Kódování bylo přerušeno."
 
 #: encoding/registry.cpp:272
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "The encoder failed (exit code %1): %2"
-msgstr ""
+msgstr "Došlo k selhání kodéru (výstupní kód %1): %2"
 
 #: encoding/registry.cpp:297
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "Cannot send data to the encoder: %1"
-msgstr ""
+msgstr "Nelze odeslat data do kodéru: %1"
 
 #: encoding/registry.cpp:304
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "The encoder stopped accepting data: %1 %2"
-msgstr ""
+msgstr "Kodér přestal přijímat data: %1 %2"
 
 #: encoding/registry.cpp:350
 msgctxt "Audex::Encoding|"
 msgid "File suffix"
-msgstr ""
+msgstr "Přípona souboru"
 
 #: encoding/registry.cpp:413
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1: not an Audex encoder plugin"
-msgstr ""
+msgstr "%1: nejedná se o modul kodéru Audex"
 
 #: encoding/registry.cpp:419
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1: cannot be loaded (%2)"
-msgstr ""
+msgstr "%1: nelze načíst (%2)"
 
 #: encoding/registry.cpp:423
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1: \"%2\" already loaded, skipped"
-msgstr ""
+msgstr "%1: \"%2\" již bylo načteno, přeskočeno"
 
 #: encoding/registry.cpp:428
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1: %2 (%3)"
-msgstr ""
+msgstr "%1: %2 (%3)"
 
 #: encoding/tagwriter.cpp:250
 msgctxt "Audex::TagWriter|"
@@ -1576,7 +1742,7 @@ msgstr ""
 #: metadata/cdinfo.cpp:83
 msgctxt "Audex::CDInfo|medium"
 msgid "unknown"
-msgstr ""
+msgstr "neznámý"
 
 #: metadata/gnudb.cpp:220 metadata/gnudb.cpp:435
 msgctxt "Audex::Gnudb|"
@@ -1620,19 +1786,19 @@ msgstr ""
 #: models/cdinfomodel.cpp:115
 msgctxt "Audex::CDInfoModel|"
 msgid "Hidden track"
-msgstr ""
+msgstr "Skrytá stopa"
 
 #: models/cdinfomodel.cpp:117
 #, qt-format
 msgctxt "Audex::CDInfoModel|"
 msgid "Data track %1"
-msgstr ""
+msgstr "Datová stopa %1"
 
 #: models/cdinfomodel.cpp:118
 #, qt-format
 msgctxt "Audex::CDInfoModel|"
 msgid "Track %1"
-msgstr ""
+msgstr "Stopa %1"
 
 #: models/cdinfomodel.cpp:174
 msgctxt "Audex::CDInfoModel|"
@@ -1655,22 +1821,22 @@ msgstr[0] ""
 #: models/cdinfomodel.cpp:181
 msgctxt "Audex::CDInfoModel|"
 msgid "Composer"
-msgstr ""
+msgstr "Skladatel"
 
 #: models/cdinfomodel.cpp:182
 msgctxt "Audex::CDInfoModel|"
 msgid "Songwriter"
-msgstr ""
+msgstr "Autor skladby:"
 
 #: models/cdinfomodel.cpp:183
 msgctxt "Audex::CDInfoModel|"
 msgid "ISRC"
-msgstr ""
+msgstr "ISRC"
 
 #: models/cdinfomodel.cpp:184
 msgctxt "Audex::CDInfoModel|"
 msgid "Comment"
-msgstr ""
+msgstr "Komentář"
 
 #: models/cdinfomodel.cpp:188
 #, qt-format
@@ -1681,7 +1847,7 @@ msgstr ""
 #: models/cdinfomodel.cpp:249
 msgctxt "Audex::CDInfoModel|"
 msgid "Rip"
-msgstr ""
+msgstr "Ripovat"
 
 #: models/cdinfomodel.cpp:251
 msgctxt "Audex::CDInfoModel|"
@@ -1691,17 +1857,17 @@ msgstr ""
 #: models/cdinfomodel.cpp:253
 msgctxt "Audex::CDInfoModel|"
 msgid "Artist"
-msgstr ""
+msgstr "Umělec"
 
 #: models/cdinfomodel.cpp:255
 msgctxt "Audex::CDInfoModel|"
 msgid "Title"
-msgstr ""
+msgstr "Název"
 
 #: models/cdinfomodel.cpp:257
 msgctxt "Audex::CDInfoModel|"
 msgid "Length"
-msgstr ""
+msgstr "Délka"
 
 #: online/accuraterip.cpp:296
 #, qt-format
@@ -1759,7 +1925,7 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "Track %1"
-msgstr ""
+msgstr "Stopa %1"
 
 #: online/accuraterip.cpp:415
 #, qt-format
@@ -1816,18 +1982,18 @@ msgctxt "Audex::AccurateRip|"
 msgid "Not found on the server (404)."
 msgstr ""
 
-#: online/blockingfetch.cpp:50 online/blockingfetch.cpp:84
+#: online/blockingfetch.cpp:66 online/blockingfetch.cpp:100
 #, qt-format
 msgctxt "Audex::Online|"
 msgid "timeout after %1 s"
 msgstr ""
 
-#: online/blockingfetch.cpp:82
+#: online/blockingfetch.cpp:98
 msgctxt "Audex::Online|"
 msgid "canceled"
-msgstr ""
+msgstr "zrušeno"
 
-#: online/blockingfetch.cpp:92
+#: online/blockingfetch.cpp:108
 msgctxt "Audex::Online|"
 msgid "redirect not allowed"
 msgstr ""
@@ -1884,7 +2050,7 @@ msgstr ""
 #: online/ctdb.cpp:187
 msgctxt "Audex::Ctdb|"
 msgid "unexpected response"
-msgstr ""
+msgstr "neočekávaná odpověď"
 
 #: online/ctdb.cpp:212
 msgctxt "Audex::Ctdb|"
@@ -1926,7 +2092,7 @@ msgstr ""
 #: online/ctdb.cpp:387
 msgctxt "Audex::Ctdb|"
 msgid "no match"
-msgstr ""
+msgstr "žádná shoda"
 
 #: online/ctdb.cpp:389
 msgctxt "Audex::Ctdb|"
@@ -1943,7 +2109,7 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "Track %1"
-msgstr ""
+msgstr "Stopa %1"
 
 #: online/ctdb.cpp:432
 #, qt-format
@@ -2023,7 +2189,7 @@ msgstr ""
 #: plugins/flac/flacencoder.cpp:33
 msgctxt "FlacEncoder|"
 msgid "Compression level"
-msgstr ""
+msgstr "Úroveň komprese"
 
 #: plugins/flac/flacencoder.cpp:38
 msgctxt "FlacEncoder|"
@@ -2115,22 +2281,22 @@ msgstr ""
 #: plugins/mp3/lameencoder.cpp:31
 msgctxt "LameEncoder|"
 msgid "Mode"
-msgstr ""
+msgstr "Režim"
 
 #: plugins/mp3/lameencoder.cpp:34
 msgctxt "LameEncoder|"
 msgid "Variable bitrate"
-msgstr ""
+msgstr "Proměnný datový tok"
 
 #: plugins/mp3/lameencoder.cpp:34
 msgctxt "LameEncoder|"
 msgid "Average bitrate"
-msgstr ""
+msgstr "Průměrný datový tok"
 
 #: plugins/mp3/lameencoder.cpp:34
 msgctxt "LameEncoder|"
 msgid "Constant bitrate"
-msgstr ""
+msgstr "Konstantní datový tok"
 
 #: plugins/mp3/lameencoder.cpp:39
 msgctxt "LameEncoder|"
@@ -2191,7 +2357,7 @@ msgstr ""
 #: plugins/opus/opusencoder.cpp:40
 msgctxt "OpusEncoder|"
 msgid "Complexity"
-msgstr ""
+msgstr "Komplexita"
 
 #: plugins/opus/opusencoder.cpp:67
 msgctxt "OpusEncoder|"
@@ -2248,7 +2414,7 @@ msgstr ""
 #: utils/imagerepair.cpp:66 utils/imagerepair.cpp:589
 msgctxt "Audex::ImageRepair|"
 msgid "canceled"
-msgstr ""
+msgstr "zrušeno"
 
 #: utils/imagerepair.cpp:186
 msgctxt "Audex::ImageRepair|"
@@ -2290,7 +2456,7 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "[%1] (confidence %2)"
-msgstr ""
+msgstr "[%1] (jistota %2)"
 
 #: utils/imagerepair.cpp:251
 #, qt-format
@@ -2319,7 +2485,7 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "%1: download failed (%2)"
-msgstr ""
+msgstr "%1: stažení selhalo (%2)"
 
 #: utils/imagerepair.cpp:273
 #, qt-format
@@ -2427,7 +2593,7 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "The output format \"%1\" is not available."
-msgstr ""
+msgstr "Výstupní formát \"%1\" není k dispozici."
 
 #: utils/ripjob.cpp:131
 #, qt-format
@@ -2458,19 +2624,19 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot create the output folder %1."
-msgstr ""
+msgstr "Nelze vytvořit výstupní složku %1."
 
 #: utils/ripjob.cpp:185
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cover: %1"
-msgstr ""
+msgstr "Obal: %1"
 
 #: utils/ripjob.cpp:188
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Opening %1..."
-msgstr ""
+msgstr "Otevírání %1..."
 
 #: utils/ripjob.cpp:191
 #, qt-format
@@ -2629,7 +2795,7 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G: %1"
-msgstr ""
+msgstr "CD+G: %1"
 
 #: utils/ripjob.cpp:471
 #, qt-format
@@ -2698,43 +2864,43 @@ msgid ""
 "contains their first read."
 msgstr ""
 
-#: utils/ripjob.cpp:554
+#: utils/ripjob.cpp:555
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the HDCD tag into %1: %2"
 msgstr ""
 
-#: utils/ripjob.cpp:581
+#: utils/ripjob.cpp:582
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write %1: %2"
-msgstr ""
+msgstr "Nelze zapsat %1: %2"
 
-#: utils/ripjob.cpp:587
+#: utils/ripjob.cpp:588
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G graphics saved to %1."
 msgstr ""
 
-#: utils/ripjob.cpp:588
+#: utils/ripjob.cpp:589
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G graphics saved as %n .cdg file(s) next to the tracks."
 msgid_plural "CD+G graphics saved as %n .cdg file(s) next to the tracks."
 msgstr[0] ""
 
-#: utils/ripjob.cpp:614
+#: utils/ripjob.cpp:615
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "AccurateRip verification not performed: %1"
 msgstr ""
 
-#: utils/ripjob.cpp:640
+#: utils/ripjob.cpp:641
 msgctxt "Audex::RipJob|"
 msgid "Repairing the image with the CUETools database..."
 msgstr ""
 
-#: utils/ripjob.cpp:661
+#: utils/ripjob.cpp:662
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -2743,24 +2909,24 @@ msgid_plural ""
 "The image was repaired with the CUETools database (%n value(s) corrected)."
 msgstr[0] ""
 
-#: utils/ripjob.cpp:664
+#: utils/ripjob.cpp:665
 msgctxt "Audex::RipJob|"
 msgid "Verifying the repaired image..."
 msgstr ""
 
-#: utils/ripjob.cpp:708
+#: utils/ripjob.cpp:709
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "The repaired image could not be verified: %1"
-msgstr ""
+msgstr "Opravený obraz se nepodařilo ověřit: %1"
 
-#: utils/ripjob.cpp:711
+#: utils/ripjob.cpp:712
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "The image could not be repaired: %1"
 msgstr ""
 
-#: utils/ripjob.cpp:765
+#: utils/ripjob.cpp:766
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the rip log %1: %2"
@@ -2787,7 +2953,7 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Cannot read %1: %2"
-msgstr ""
+msgstr "Nelze načíst %1: %2"
 
 #: utils/ripverify.cpp:245
 #, qt-format
@@ -2816,7 +2982,7 @@ msgstr ""
 #: utils/ripverify.cpp:325
 msgctxt "Audex::Verify|"
 msgid "canceled"
-msgstr ""
+msgstr "zrušeno"
 
 #: utils/ripverify.cpp:345
 msgctxt "Audex::Verify|"
@@ -2827,7 +2993,7 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Reading %1..."
-msgstr ""
+msgstr "Načítání %1..."
 
 #: utils/ripverify.cpp:352
 #, qt-format
@@ -2840,7 +3006,7 @@ msgstr[0] ""
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "The file could not be read: %1"
-msgstr ""
+msgstr "Soubor se nepodařilo načíst: %1"
 
 #: utils/ripverify.cpp:381
 #, qt-format
@@ -2863,13 +3029,13 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Track %1"
-msgstr ""
+msgstr "Stopa %1"
 
 #: utils/ripverify.cpp:387
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "File %1"
-msgstr ""
+msgstr "Soubor %1"
 
 #: utils/ripverify.cpp:390
 #, qt-format
@@ -2941,4 +3107,4 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Result: %1"
-msgstr ""
+msgstr "Výsledek: %1"
