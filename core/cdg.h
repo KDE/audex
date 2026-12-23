@@ -63,8 +63,8 @@ struct CdgExtraction {
     int shift = 0; // the drive delivers the sub-channel of sector n + shift with sector n
     bool shiftMeasured = false;
     bool deinterleavedByDrive = false;
-    int rereadSectors = 0; // the first two reads differed
-    int unresolvedSectors = 0; // no two reads agreed
+    int rereadSectors = 0; // the first two reads differed or failed
+    int unresolvedSectors = 0; // no two reads agreed; empty packs if none succeeded
     QString error; // the sub-channel could not be read (completely)
 };
 
@@ -78,7 +78,7 @@ struct CdgProgress {
 };
 
 // Reads the sub-channel of [firstLba, lastLba] twice at full speed, reads
-// sectors again whose R-W data differed until two reads agree, corrects the
+// sectors again that failed or whose R-W data differed until two reads agree, corrects the
 // drive's sub-channel shift (measured with the Q channel of the same data) and
 // de-interleaves the packs if the drive did not.
 CdgExtraction extractCdg(Rip::SectorReader &reader,

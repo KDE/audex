@@ -463,6 +463,16 @@ QByteArray SimulatedSectorReader::readSubchannelRaw(int lba, int count)
 
     QByteArray out;
     for (int requested = lba; requested < lba + count; ++requested) {
+        if ((requested - lba) % m_model.maxSectorsPerRead == 0) { // the next command
+            const int end = std::min(requested + m_model.maxSectorsPerRead, lba + count);
+            for (int sector = requested; sector < end; ++sector) {
+                const int failures = m_model.rwUnreadable.value(sector);
+                if (failures > 0)
+                    --m_model.rwUnreadable[sector];
+                if (failures != 0)
+                    return out;
+            }
+        }
         const int s = requested + m_model.subchannelShift;
         if (!isReadable(s))
             break;

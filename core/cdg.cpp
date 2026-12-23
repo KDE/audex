@@ -35,6 +35,7 @@ constexpr int InterleaveDepth = 8; // packs
 constexpr int ReadMargin = 10; // sectors around a range: shift of the sub-channel, interleave
 constexpr int ChunkSectors = 64;
 constexpr int ExtraReads = 3; // after two reads that differ
+constexpr int GiveUpSectors = 300; // unreadable in a row (4 s): no disc, or the rest of it is gone
 
 void swapPairs(char *pack)
 {
@@ -63,27 +64,67 @@ bool isGraphicsPack(const char *pack)
     }
 }
 
-// Raw sub-channel of [first, end): what the drive delivers, stops at the
-// first command that fails. read: after every command, with the next LBA.
-QByteArray readRange(Rip::SectorReader &reader, int first, int end, const std::function<bool()> &canceled, const std::function<void(int)> &read = {})
-{
-    QByteArray out;
-    for (int lba = first; lba < end && !canceled();) {
-        const int n = std::min(ChunkSectors, end - lba);
-        const QByteArray part = reader.readSubchannelRaw(lba, n);
-        out += part.left(qsizetype(part.size() / SubcodeBytes) * SubcodeBytes);
-        if (part.size() < qsizetype(n) * SubcodeBytes)
-            break;
-        lba += n;
-        if (read)
-            read(lba);
-    }
-    return out;
-}
+// Raw sub-channel of some sectors, zeros for those that could not be read
+struct RawBlocks {
+    QByteArray data;
+    QList<bool> valid;
+    int complete = 0; // sectors covered: all, unless reading had to stop
 
-QByteArrayView block(const QByteArray &data, int index)
+    explicit RawBlocks(int sectors)
+        : data(qsizetype(sectors) * SubcodeBytes, '\0')
+        , valid(sectors, false)
+    {
+    }
+    QByteArrayView block(int index) const
+    {
+        return QByteArrayView(data).sliced(qsizetype(index) * SubcodeBytes, SubcodeBytes);
+    }
+    void set(int index, QByteArrayView block)
+    {
+        std::memcpy(data.data() + qsizetype(index) * SubcodeBytes, block.data(), SubcodeBytes);
+        valid[index] = true;
+    }
+};
+
+// Reads `sectors` sectors from `first` on, without those marked in `skip`. One
+// unreadable sector can fail the whole command: what it did not deliver is
+// then read sector by sector. read: after every command, with the next LBA.
+RawBlocks readRange(Rip::SectorReader &reader,
+                    int first,
+                    int sectors,
+                    const std::function<bool()> &stop,
+                    const std::function<void(int)> &read,
+                    const QList<bool> &skip = {})
 {
-    return QByteArrayView(data).sliced(qsizetype(index) * SubcodeBytes, SubcodeBytes);
+    RawBlocks out(sectors);
+    int singleUntil = 0;
+    int failed = 0; // in a row
+    int j = 0;
+    while (j < sectors && failed < GiveUpSectors && !stop()) {
+        if (skip.value(j)) {
+            ++j;
+            continue;
+        }
+        int n = 1;
+        while (j >= singleUntil && n < ChunkSectors && j + n < sectors && !skip.value(j + n))
+            ++n;
+        const QByteArray part = reader.readSubchannelRaw(first + j, n);
+        const int delivered = std::min(n, int(part.size() / SubcodeBytes));
+        for (int i = 0; i < delivered; ++i)
+            out.set(j + i, QByteArrayView(part).sliced(qsizetype(i) * SubcodeBytes, SubcodeBytes));
+        if (delivered > 0)
+            failed = 0;
+        if (delivered < n && n > 1) {
+            singleUntil = j + n;
+            j += delivered;
+        } else {
+            failed += delivered == 0 ? 1 : 0;
+            j += n;
+        }
+        read(first + j);
+    }
+    out.complete = j >= sectors ? sectors : int(out.valid.lastIndexOf(true)) + 1;
+    return out;
 }
 
 bool sameRw(QByteArrayView a, QByteArrayView b)
@@ -218,14 +259,17 @@ CdgExtraction extractCdg(Rip::SectorReader &reader,
 
     say(Tr::tr("Reading the CD+G sub-channel (1 of 2)..."));
     report(1, readFirst, 0);
-    QByteArray first = readRange(reader, readFirst, readEnd, canceled, [&](int lba) {
+    const auto stop = [&] {
+        return canceled() || timedOut() || reader.deviceLost();
+    };
+    RawBlocks first = readRange(reader, readFirst, sectors, stop, [&](int lba) {
         report(1, lba, lba - readFirst);
     });
     if (timedOut()) {
         result.error = Tr::tr("the drive did not answer a read of the raw sub-channel in time");
         return result;
     }
-    if (first.isEmpty()) {
+    if (!first.valid.contains(true)) {
         result.error = Tr::tr("the drive does not deliver the raw sub-channel");
         return result;
     }
@@ -233,17 +277,29 @@ CdgExtraction extractCdg(Rip::SectorReader &reader,
         return result;
     say(Tr::tr("Reading the CD+G sub-channel (2 of 2)..."));
     report(2, readFirst, sectors);
-    const QByteArray second = readRange(reader, readFirst, readEnd, canceled, [&](int lba) {
-        report(2, lba, qint64(sectors) + lba - readFirst);
-    });
-    const int complete = int(std::min(first.size(), second.size()) / SubcodeBytes);
+    // what failed now is read again below
+    QList<bool> skip(first.complete);
+    for (int j = 0; j < first.complete; ++j)
+        skip[j] = !first.valid.at(j);
+    const RawBlocks second = readRange(
+        reader,
+        readFirst,
+        first.complete,
+        stop,
+        [&](int lba) {
+            report(2, lba, qint64(sectors) + lba - readFirst);
+        },
+        skip);
+    const int complete = second.complete;
     if (complete < sectors)
         result.error = Tr::tr("the sub-channel could be read up to LBA %1 only").arg(readFirst + complete - 1);
 
     // --- the drive's shift: the Q channel of the same data tells where a block belongs ---
     QHash<int, int> shifts;
     for (int j = 0; j < complete; ++j) {
-        const std::optional<SubQ> q = parseSubQ(qFrameFromSubcode(block(first, j)));
+        if (!first.valid.at(j))
+            continue;
+        const std::optional<SubQ> q = parseSubQ(qFrameFromSubcode(first.block(j)));
         if (q && q->adr == 1)
             ++shifts[q->absoluteLba - (readFirst + j)];
     }
@@ -253,10 +309,16 @@ CdgExtraction extractCdg(Rip::SectorReader &reader,
             result.shiftMeasured = true;
         }
 
-    // --- sectors whose two reads differ: read again until two reads agree ---
+    // the R-W stream of [firstLba, lastLba + 2] starts here: requested with the drive's shift
+    const int streamStart = firstLba - result.shift - readFirst;
+    const int streamSectors = lastLba - firstLba + 1 + 2; // the interleave reaches 7 packs ahead
+
+    // --- sectors whose two reads differ or failed: read again until two reads agree ---
+    // (only what the stream needs and the disc has)
+    const int neededEnd = std::min({complete, streamStart + streamSectors, toc.audioEndLba() - result.shift - readFirst});
     QList<int> differing;
-    for (int j = 0; j < complete; ++j)
-        if (!sameRw(block(first, j), block(second, j)))
+    for (int j = std::max(0, streamStart); j < neededEnd; ++j)
+        if (!first.valid.at(j) || !second.valid.at(j) || !sameRw(first.block(j), second.block(j)))
             differing << j;
     result.rereadSectors = int(differing.size());
     if (!differing.isEmpty()) {
@@ -265,10 +327,14 @@ CdgExtraction extractCdg(Rip::SectorReader &reader,
     }
     qint64 reread = 0;
     for (const int j : std::as_const(differing)) {
-        if (canceled() || timedOut())
+        if (stop())
             break;
         report(3, readFirst + j, 2 * qint64(sectors) + reread++);
-        QList<QByteArray> reads{block(first, j).toByteArray(), block(second, j).toByteArray()};
+        QList<QByteArray> reads;
+        if (first.valid.at(j))
+            reads << first.block(j).toByteArray();
+        if (second.valid.at(j))
+            reads << second.block(j).toByteArray();
         bool agreed = false;
         for (int attempt = 0; attempt < ExtraReads && !agreed; ++attempt) {
             const QByteArray again = reader.readSubchannelRaw(readFirst + j, 1);
@@ -276,7 +342,7 @@ CdgExtraction extractCdg(Rip::SectorReader &reader,
                 break;
             for (const QByteArray &earlier : std::as_const(reads)) {
                 if (sameRw(earlier, again)) {
-                    std::memcpy(first.data() + qsizetype(j) * SubcodeBytes, again.constData(), SubcodeBytes);
+                    first.set(j, again);
                     agreed = true;
                     break;
                 }
@@ -285,27 +351,39 @@ CdgExtraction extractCdg(Rip::SectorReader &reader,
         }
         if (!agreed)
             ++result.unresolvedSectors;
+        if (!first.valid.at(j) && !reads.isEmpty())
+            first.set(j, reads.first());
     }
     if (!canceled())
         report(differing.isEmpty() ? 2 : 3, readEnd, where.total);
 
-    // --- the R-W stream of [firstLba, lastLba + 2], in disc order ---
-    const int streamSectors = lastLba - firstLba + 1 + 2; // the interleave reaches 7 packs ahead
+    // --- the stream in disc order ---
     QByteArray stream(qsizetype(streamSectors) * SubcodeBytes, '\0');
+    QList<int> missing;
     for (int s = 0; s < streamSectors; ++s) {
-        const int j = firstLba + s - result.shift - readFirst; // requested with the drive's shift
-        if (j >= 0 && j < complete)
-            std::memcpy(stream.data() + qsizetype(s) * SubcodeBytes, first.constData() + qsizetype(j) * SubcodeBytes, SubcodeBytes);
+        const int j = streamStart + s;
+        if (j < 0 || j >= complete)
+            continue;
+        if (first.valid.at(j))
+            std::memcpy(stream.data() + qsizetype(s) * SubcodeBytes, first.block(j).data(), SubcodeBytes);
+        else
+            missing << s;
     }
     stream = rwFromSubcode(stream);
 
     // most drives deliver the packs as on the disc, a few de-interleave them
-    const QByteArray deinterleaved = deinterleaveCdg(stream);
-    const int asDelivered = cdgGraphicsPacks(stream);
-    const int afterDeinterleaving = cdgGraphicsPacks(deinterleaved);
-    result.deinterleavedByDrive = asDelivered > afterDeinterleaving;
-    const QByteArray &packs = result.deinterleavedByDrive ? stream : deinterleaved;
-    result.graphicsPacks = std::max(asDelivered, afterDeinterleaving);
+    QByteArray packs = deinterleaveCdg(stream);
+    result.deinterleavedByDrive = cdgGraphicsPacks(stream) > cdgGraphicsPacks(packs);
+    if (result.deinterleavedByDrive)
+        packs = stream;
+    // a pack has symbols from 8 packs on the disc: better none than one with a part missing
+    const int spread = result.deinterleavedByDrive ? 0 : InterleaveDepth - 1;
+    for (const int s : std::as_const(missing)) {
+        const qsizetype from = std::max(0, s * CdgPacksPerSector - spread);
+        const qsizetype to = qsizetype(s + 1) * CdgPacksPerSector;
+        std::memset(packs.data() + from * CdgPackBytes, 0, (to - from) * CdgPackBytes);
+    }
+    result.graphicsPacks = cdgGraphicsPacks(packs);
     result.found = result.graphicsPacks > 0;
     result.packs = packs.first(qsizetype(lastLba - firstLba + 1) * SubcodeBytes);
     return result;

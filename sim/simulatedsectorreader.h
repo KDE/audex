@@ -108,6 +108,7 @@ struct DriveModel {
     bool rwSubchannel = true; // delivers the raw P-W sub-channel
     bool rwDeinterleaved = false; // ... with the R-W packs already de-interleaved
     double rwErrorRate = 0.0; // raw blocks with a wrong R-W symbol, per read
+    QHash<int, int> rwUnreadable; // requested sector -> raw reads that fail with it, as a whole command (-1: all)
     bool speedControl = true;
     quint32 seed = 42;
 };
