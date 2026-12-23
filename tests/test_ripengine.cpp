@@ -1467,6 +1467,42 @@ AUDEX_TEST("verifyFirst: a track read again corrects the checksums of its neighb
     }
 }
 
+AUDEX_TEST("verifyFirst reads the margin around a selection of tracks securely")
+{
+    // Only track 2 is ripped. What the checksums for other pressings need of
+    // tracks 1 and 3 is in no file and in no checksum that could confirm it.
+    const auto disc = SimulatedDisc::generate({200, 200, 200}, 0, 47);
+    constexpr int range = 10 * Cdda::SamplesPerSector - 1;
+    const auto around = [&disc](int lba) {
+        return disc.audio.mid((qsizetype(lba) * Cdda::SamplesPerSector - range) * Cdda::BytesPerSample, qsizetype(2) * range * Cdda::BytesPerSample);
+    };
+    for (const int badLba : {190, 199, 400, 409}) {
+        SimulatedSectorReader reader(disc, DriveModel{});
+        reader.addDefect(badLba, Defect{DefectKind::Noisy, 1.0, 0, {true, false, false, false, false, false}});
+
+        RipOptions options;
+        options.mode = ReadMode::Secure;
+        options.verifyFirst = true;
+        options.cacheDefeat = false;
+        options.ctdbShiftRange = range;
+        RipCallbacks callbacks;
+        callbacks.verify = [&](int, const SegmentResult &r) {
+            return ctdbConfirms(disc, r, 0);
+        };
+        callbacks.discard = [](int) {
+            return true;
+        };
+        RipEngine engine(reader, {0, 600}, options, std::move(callbacks));
+        const RipResult result = engine.run({threeTracks(200).at(1)});
+
+        const QString where = QStringLiteral("LBA %1").arg(badLba);
+        AUDEX_CHECK_MSG(t, result.completed, where);
+        AUDEX_CHECK_MSG(t, result.segments.at(0).acceptedAfterOnePass, where);
+        AUDEX_CHECK_MSG(t, result.segments.at(0).ctdbHead == around(200), where);
+        AUDEX_CHECK_MSG(t, result.segments.at(0).ctdbTail == around(400), where);
+    }
+}
+
 AUDEX_TEST("an unplugged drive ends the rip at once")
 {
     // every command fails at once after the unplug; without noticing it the

@@ -831,7 +831,8 @@ void RipEngine::recoverFast(int lba, Copy &copy, int index)
 // verifyFirst: read once what the checksums of the run cover. No database can
 // confirm the rest, it is read securely: the first and last sectors of the
 // disc, which AccurateRip and the CTDB leave out, a pre-gap in front of the
-// first track of the run, and what a shifted window leaves out at its ends.
+// first track of the run, what a shifted window leaves out at its ends, and
+// the margin around the run that is only there for other pressings.
 bool RipEngine::extractToConfirm(const QList<int> &segmentIndices, const ReadPlan &plan, Stream &stream)
 {
     constexpr int AccurateRipSkip = 5 * Cdda::SamplesPerSector;
@@ -847,12 +848,13 @@ bool RipEngine::extractToConfirm(const QList<int> &segmentIndices, const ReadPla
     const int coveredFirst = first.checksumFirst() + uncovered(first.accurateRipFirst, first.ctdbSkipFirst);
     const int coveredLast = last.checksumLast() - uncovered(last.accurateRipLast, last.ctdbSkipLast);
 
+    const auto [from, to] = runRange(segmentIndices);
     int onceFirst = plan.firstSector;
     int onceLast = plan.lastSector;
-    if (coveredFirst > first.firstLba)
-        onceFirst = std::min(makeReadPlan(first.firstLba, coveredFirst - 1, m_options.readOffset).lastSector + 1, plan.lastSector + 1);
-    if (coveredLast < last.lastLba)
-        onceLast = makeReadPlan(coveredLast + 1, last.lastLba, m_options.readOffset).firstSector - 1;
+    if (coveredFirst > from)
+        onceFirst = std::min(makeReadPlan(from, coveredFirst - 1, m_options.readOffset).lastSector + 1, plan.lastSector + 1);
+    if (coveredLast < to)
+        onceLast = makeReadPlan(coveredLast + 1, to, m_options.readOffset).firstSector - 1;
     onceLast = std::max(onceLast, onceFirst - 1);
 
     return extractSecure(plan.firstSector, onceFirst - 1, stream) && extractFast(onceFirst, onceLast, stream)
