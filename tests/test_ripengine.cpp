@@ -1396,6 +1396,77 @@ AUDEX_TEST("verifyFirst for another pressing: an error at a track border is not 
     }
 }
 
+AUDEX_TEST("verifyFirst: a track read again corrects the checksums of its neighbours for other pressings")
+{
+    // An error at a track border does not fail the neighbour, but it is in
+    // the checksums of the neighbour for other pressings. They have to be
+    // those of a rip without the error once the track has been read again.
+    const auto disc = SimulatedDisc::generate({200, 200, 200}, 0, 46);
+    const ReadableArea area{0, 600};
+
+    struct Case {
+        int pressing;
+        int shift; // confirms the tracks: this disc (0) or the pressing
+        bool pregaps;
+        int badLba;
+        QList<int> again; // segments read again, in this order
+    };
+    const QList<Case> cases{
+        {1000, 0, false, 200, {1, 2}}, // in the window of track 1 for the pressing
+        {-1000, 0, false, 399, {1, 0}}, // in the one of track 3
+        {1000, 0, false, 300, {1, 2}}, // in none
+        {-1000, -1000, true, 399, {2}}, // in the file of track 3, but in the range of track 2
+    };
+    for (const Case &c : cases) {
+        const QString where = QStringLiteral("LBA %1, pressing %2, shift %3").arg(c.badLba).arg(c.pressing).arg(c.shift);
+        RipOptions options;
+        options.mode = ReadMode::Secure;
+        options.verifyFirst = true;
+        options.cacheDefeat = false;
+        options.accurateRipShifts = {c.pressing};
+        options.ctdbShiftRange = 10 * Cdda::SamplesPerSector - 1;
+
+        QList<Segment> segments = threeTracks(200);
+        segments[0].ctdbSkipFirst = 10 * Cdda::SamplesPerSector;
+        segments[2].ctdbSkipLast = 15 * Cdda::SamplesPerSector;
+        if (c.pregaps)
+            keepPregapsWithTrack(segments, {{2, 170}, {3, 385}}, 1);
+
+        QList<int> discarded;
+        const auto rip = [&](bool damaged) {
+            SimulatedSectorReader reader(disc, DriveModel{});
+            if (damaged)
+                reader.addDefect(c.badLba, Defect{DefectKind::Noisy, 1.0, 0, {true, false, false, false, false, false}});
+            discarded.clear();
+            RipCallbacks callbacks;
+            callbacks.verify = [&](int, const SegmentResult &r) {
+                return ctdbConfirms(disc, r, c.shift);
+            };
+            callbacks.discard = [&](int index) {
+                discarded << index;
+                return true;
+            };
+            RipEngine engine(reader, area, options, std::move(callbacks));
+            return engine.run(segments);
+        };
+        const RipResult clean = rip(false);
+        AUDEX_CHECK_MSG(t, clean.completed && discarded.isEmpty(), where);
+        const RipResult result = rip(true);
+        AUDEX_CHECK_MSG(t, result.completed, where);
+        AUDEX_CHECK_MSG(t, discarded == c.again, where);
+        for (qsizetype i = 0; i < segments.size(); ++i) {
+            const QString track = where + QStringLiteral(", track %1").arg(i + 1);
+            const SegmentResult &a = clean.segments.at(i);
+            const SegmentResult &b = result.segments.at(i);
+            AUDEX_CHECK_MSG(t, b.accurateRipV1 == a.accurateRipV1 && b.accurateRipV2 == a.accurateRipV2 && b.ctdbCrc == a.ctdbCrc, track);
+            const ShiftedChecksums &x = a.accurateRipShifted.at(0);
+            const ShiftedChecksums &y = b.accurateRipShifted.at(0);
+            AUDEX_CHECK_MSG(t, y.v1 == x.v1 && y.v2 == x.v2 && y.ctdb == x.ctdb, track);
+            AUDEX_CHECK_MSG(t, b.ctdbHead == a.ctdbHead && b.ctdbTail == a.ctdbTail, track);
+        }
+    }
+}
+
 AUDEX_TEST("an unplugged drive ends the rip at once")
 {
     // every command fails at once after the unplug; without noticing it the

@@ -31,6 +31,10 @@ public:
         return ~m_crc;
     }
 
+    // As if `delta` had been XORed into the data, which went on for `following`
+    // bytes after it
+    void applyXor(QByteArrayView delta, qint64 following);
+
     static quint32 compute(QByteArrayView data);
 
 private:
@@ -46,6 +50,8 @@ public:
     ClippedCrc32(qint64 samples, qint64 skipFirst, qint64 skipLast);
 
     void update(QByteArrayView data);
+    // Once complete: the track holds `now` instead of `before` at byte `position`
+    void replace(qint64 position, QByteArrayView before, QByteArrayView now);
     quint32 value() const
     {
         return m_crc.value();
@@ -110,6 +116,9 @@ public:
     AccurateRipChecksum(qint64 trackSamples, bool firstTrack, bool lastTrack);
 
     void update(QByteArrayView data);
+    // Once complete: the track holds `now` instead of `before` at byte
+    // `position` (whole samples)
+    void replace(qint64 position, QByteArrayView before, QByteArrayView now);
 
     quint32 v1() const
     {

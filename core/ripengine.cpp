@@ -98,6 +98,10 @@ public:
                 }
             }
 
+            const qint64 margin = st.head.size() / 2;
+            copyOverlap(st.head, sumStart - margin, begin, data);
+            copyOverlap(st.tail, sumStart + sumBytes - margin, begin, data);
+
             SegmentResult &r = m_engine.m_result.segments[index];
             if (!r.ctdbHead.isEmpty()) {
                 const qint64 range = qint64(m_engine.m_options.ctdbShiftRange) * Cdda::BytesPerSample;
@@ -127,6 +131,8 @@ public:
             st.crcNoNull.update(chunk);
             st.peak.update(chunk);
             r.bytesWritten += chunk.size();
+            if (m_engine.m_retry.contains(index) && !m_engine.m_verifying)
+                m_engine.correctNeighbours(index, qint64(segment.firstLba) * SectorBytes + (from - m_starts.at(k)), chunk);
 
             if (m_engine.m_callbacks.write && !m_engine.m_callbacks.write(index, chunk))
                 return false;
@@ -396,6 +402,13 @@ void RipEngine::resetSegment(int index)
             st.shifted.append(AccurateRipChecksum(samples, s.accurateRipFirst, s.accurateRipLast));
             st.ctdbShifted.append(st.ctdb);
         }
+        if (m_options.verifyFirst && !st.shifted.isEmpty()) {
+            int maxShift = 0;
+            for (int shift : std::as_const(m_options.accurateRipShifts))
+                maxShift = std::max(maxShift, std::abs(shift));
+            st.head = QByteArray(qsizetype(2) * maxShift * Cdda::BytesPerSample, '\0');
+            st.tail = st.head;
+        }
     }
     m_segmentStates[index] = st;
     SegmentResult r;
@@ -424,6 +437,52 @@ void RipEngine::updateChecksums(int index)
     for (qsizetype j = 0; j < st.shifted.size(); ++j)
         r.accurateRipShifted.append(
             ShiftedChecksums{m_options.accurateRipShifts.at(j), st.shifted.at(j).v1(), st.shifted.at(j).v2(), st.ctdbShifted.at(j).value()});
+}
+
+void RipEngine::correctNeighbours(int index, qint64 position, QByteArrayView data)
+{
+    for (int i = 0; i < m_segments.size(); ++i) {
+        const Segment &s = m_segments.at(i);
+        if (i == index || !s.accurateRip)
+            continue;
+        SegmentState &st = m_segmentStates[i];
+        SegmentResult &r = m_result.segments[i];
+        const qint64 start = qint64(s.checksumFirst()) * SectorBytes;
+        const qint64 end = start + s.checksumByteCount();
+
+        const qint64 range = r.ctdbHead.size() / 2;
+        copyOverlap(r.ctdbHead, start + qint64(s.ctdbSkipFirst) * Cdda::BytesPerSample - range, position, data);
+        copyOverlap(r.ctdbTail, end - qint64(s.ctdbSkipLast) * Cdda::BytesPerSample - range, position, data);
+
+        const qint64 margin = st.head.size() / 2;
+        for (const bool atStart : {true, false}) {
+            const QByteArray &known = atStart ? st.head : st.tail;
+            const qint64 knownAt = (atStart ? start : end) - margin;
+            const qint64 from = std::max(position, knownAt);
+            const qint64 to = std::min(position + data.size(), knownAt + known.size());
+            if (from >= to)
+                continue;
+            const QByteArray before = known.mid(from - knownAt, to - from);
+            const QByteArrayView now = data.sliced(from - position, to - from);
+            if (now == before)
+                continue;
+            const auto replace = [&](int shift, AccurateRipChecksum &accurateRip, ClippedCrc32 &ctdb) {
+                const qint64 windowStart = start + qint64(shift) * Cdda::BytesPerSample;
+                const qint64 a = std::max(from, windowStart);
+                const qint64 b = std::min(to, windowStart + s.checksumByteCount());
+                if (a >= b)
+                    return;
+                accurateRip.replace(a - windowStart, QByteArrayView(before).sliced(a - from, b - a), now.sliced(a - from, b - a));
+                ctdb.replace(a - windowStart, QByteArrayView(before).sliced(a - from, b - a), now.sliced(a - from, b - a));
+            };
+            replace(0, st.accurateRip, st.ctdb);
+            for (qsizetype j = 0; j < st.shifted.size(); ++j)
+                replace(m_options.accurateRipShifts.at(j), st.shifted[j], st.ctdbShifted[j]);
+            // both: they overlap in a very short track
+            copyOverlap(st.head, start - margin, from, now);
+            copyOverlap(st.tail, end - margin, from, now);
+        }
+    }
 }
 
 void RipEngine::segmentComplete(int index)

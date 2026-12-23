@@ -274,6 +274,10 @@ private:
         ClippedCrc32 ctdb;
         QList<AccurateRipChecksum> shifted; // RipOptions::accurateRipShifts
         QList<ClippedCrc32> ctdbShifted;
+        // verifyFirst: the PCM that went into them around the start and the
+        // end of the checksum range, as far as the shifts reach
+        QByteArray head;
+        QByteArray tail;
     };
 
     enum class SectorKind {
@@ -290,6 +294,9 @@ private:
     void scheduleRetry(int index); // verifyFirst: extract again securely after the first pass
     void resetSegment(int index);
     void updateChecksums(int index);
+    // verifyFirst: audio of a segment read again (disc position in bytes) that
+    // the checksums of others for another pressing hold as it was read first
+    void correctNeighbours(int index, qint64 position, QByteArrayView data);
     void segmentComplete(int index);
     // drive sectors [first, last]: the next ones of the run
     bool extractFast(int first, int last, Stream &stream);

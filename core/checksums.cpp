@@ -75,6 +75,18 @@ void ClippedCrc32::update(QByteArrayView data)
         m_crc.update(data.sliced(from - begin, to - from));
 }
 
+void ClippedCrc32::replace(qint64 position, QByteArrayView before, QByteArrayView now)
+{
+    const qint64 from = std::max(position, m_from);
+    const qint64 to = std::min(position + now.size(), m_to);
+    if (from >= to)
+        return;
+    QByteArray delta = now.sliced(from - position, to - from).toByteArray();
+    for (qsizetype i = 0; i < delta.size(); ++i)
+        delta[i] = char(delta.at(i) ^ before.at(from - position + i));
+    m_crc.applyXor(delta, m_to - to);
+}
+
 namespace
 {
 
@@ -116,6 +128,11 @@ quint32 crc32Xor(quint32 crc, qint64 length, qint64 position, QByteArrayView del
     // is its register value from zero, moved over the bytes that follow
     const quint32 change = crc32Update(0, reinterpret_cast<const uchar *>(delta.constData()), delta.size());
     return crc ^ multModP(shiftBytes(length - position - delta.size()), change);
+}
+
+void Crc32::applyXor(QByteArrayView delta, qint64 following)
+{
+    m_crc = ~crc32Xor(value(), delta.size() + following, 0, delta);
 }
 
 QList<quint32> slidingCrc32(quint32 crc, qint64 length, QByteArrayView head, QByteArrayView tail, int range)
@@ -236,6 +253,24 @@ void AccurateRipChecksum::update(QByteArrayView data)
         std::memcpy(m_pending, p, n);
         m_pendingLength = static_cast<int>(n);
     }
+}
+
+void AccurateRipChecksum::replace(qint64 position, QByteArrayView before, QByteArrayView now)
+{
+    // sums over the samples: take out the old ones, add the new ones
+    const auto part = [&](QByteArrayView data) {
+        AccurateRipChecksum c;
+        c.m_checkFrom = m_checkFrom;
+        c.m_checkTo = m_checkTo;
+        c.m_multiplier = position / Cdda::BytesPerSample + 1;
+        c.update(data);
+        return c;
+    };
+    const AccurateRipChecksum a = part(before);
+    const AccurateRipChecksum b = part(now);
+    m_v1 += b.m_v1 - a.m_v1;
+    m_v2 += b.m_v2 - a.m_v2;
+    m_frame450 += b.m_frame450 - a.m_frame450;
 }
 
 QList<quint32> frame450Checksums(QByteArrayView pcm, int range)
