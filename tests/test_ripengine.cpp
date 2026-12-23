@@ -1061,9 +1061,11 @@ AUDEX_TEST("a rip stopped before the lead-out has no overread warning")
 namespace
 {
 
-QList<Segment> threeTracks()
+QList<Segment> threeTracks(int sectors = 1000)
 {
-    QList<Segment> segments{makeSegment(1, 0, 999), makeSegment(2, 1000, 1999), makeSegment(3, 2000, 2999)};
+    QList<Segment> segments;
+    for (int i = 0; i < 3; ++i)
+        segments << makeSegment(i + 1, i * sectors, (i + 1) * sectors - 1);
     segments[0].accurateRipFirst = true;
     segments[2].accurateRipLast = true;
     return segments;
@@ -1258,8 +1260,8 @@ AUDEX_TEST("verifyFirst reads what no checksum covers securely")
     // The first read of one sector is wrong. Inside the checksums the track is
     // not confirmed and read again; where no checksum looks, the error must
     // not reach the file of a track that is kept after one read.
-    const auto disc = SimulatedDisc::generate({1000, 1000, 1000}, 0, 45);
-    const ReadableArea area{0, 3000};
+    const auto disc = SimulatedDisc::generate({200, 200, 200}, 0, 45);
+    const ReadableArea area{0, 600};
 
     struct Case {
         int badLba;
@@ -1271,15 +1273,15 @@ AUDEX_TEST("verifyFirst reads what no checksum covers securely")
         {0, false, 0, true}, // AccurateRip leaves out 5 sectors at both ends of the disc,
         {4, false, 0, true},
         {9, false, 0, true}, // the CTDB 10 (and more at the end)
-        {2985, false, 0, true},
-        {2999, false, 0, true},
-        {500, false, 0, false},
-        {1500, false, 0, false},
-        {850, true, 0, true}, // the pre-gap lies in the checksums of track 1
-        {999, true, 0, true},
-        {1000, true, 1000, true}, // a window 1000 samples later starts in sector 1001
-        {1999, true, -1000, true},
-        {1500, true, 1000, false},
+        {585, false, 0, true},
+        {599, false, 0, true},
+        {100, false, 0, false},
+        {300, false, 0, false},
+        {170, true, 0, true}, // the pre-gap lies in the checksums of track 1
+        {199, true, 0, true},
+        {200, true, 1000, true}, // a window 1000 samples later starts in sector 201
+        {399, true, -1000, true},
+        {300, true, 1000, false},
     };
     for (const Case &c : cases) {
         DriveModel model;
@@ -1293,12 +1295,12 @@ AUDEX_TEST("verifyFirst reads what no checksum covers securely")
         if (c.shift != 0)
             options.accurateRipShifts = {c.shift};
 
-        QList<Segment> segments = threeTracks();
+        QList<Segment> segments = threeTracks(200);
         segments[0].ctdbSkipFirst = 10 * Cdda::SamplesPerSector;
         segments[2].ctdbSkipLast = 15 * Cdda::SamplesPerSector;
         if (c.pregapAlone) {
             segments = {segments.at(1)};
-            keepPregapsWithTrack(segments, Index00, 1);
+            keepPregapsWithTrack(segments, {{2, 170}}, 1);
         }
 
         RipCapture capture;
@@ -1334,8 +1336,8 @@ AUDEX_TEST("verifyFirst for another pressing: an error at a track border is not 
     // The windows of another pressing start 1000 samples later or earlier than
     // the tracks. An error in the first samples of track 2 (or the last ones
     // of track 1) then fails the checksums of its neighbour alone.
-    const auto disc = SimulatedDisc::generate({1000, 1000, 1000}, 0, 46);
-    const ReadableArea area{0, 3000};
+    const auto disc = SimulatedDisc::generate({200, 200, 200}, 0, 46);
+    const ReadableArea area{0, 600};
 
     struct Case {
         int shift;
@@ -1343,13 +1345,13 @@ AUDEX_TEST("verifyFirst for another pressing: an error at a track border is not 
         QList<int> again; // segments read again, in this order
     };
     const QList<Case> cases{
-        {1000, 1000, {0, 1}}, // in the file of track 2, in the window of track 1
-        {1000, 999, {0, 1}},
-        {1000, 1500, {1, 2}}, // the track that is not confirmed and the next one
-        {-1000, 999, {1, 0}}, // in the file of track 1, in the window of track 2
-        {-1000, 1000, {1, 0}},
-        {-1000, 1500, {1, 0}},
-        {0, 1000, {1}}, // the windows are the tracks: no other file is concerned
+        {1000, 200, {0, 1}}, // in the file of track 2, in the window of track 1
+        {1000, 199, {0, 1}},
+        {1000, 300, {1, 2}}, // the track that is not confirmed and the next one
+        {-1000, 199, {1, 0}}, // in the file of track 1, in the window of track 2
+        {-1000, 200, {1, 0}},
+        {-1000, 300, {1, 0}},
+        {0, 200, {1}}, // the windows are the tracks: no other file is concerned
     };
     for (const Case &c : cases) {
         DriveModel model;
@@ -1363,7 +1365,7 @@ AUDEX_TEST("verifyFirst for another pressing: an error at a track border is not 
         if (c.shift != 0)
             options.accurateRipShifts = {c.shift};
 
-        QList<Segment> segments = threeTracks();
+        QList<Segment> segments = threeTracks(200);
         segments[0].ctdbSkipFirst = 10 * Cdda::SamplesPerSector;
         segments[2].ctdbSkipLast = 15 * Cdda::SamplesPerSector;
 

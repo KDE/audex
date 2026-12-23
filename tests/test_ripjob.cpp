@@ -33,11 +33,26 @@ namespace
 
 constexpr int Htoa = 40;
 constexpr int DriveOffset = 30;
-constexpr int BadLba = Htoa + 600 + 100; // in track 2, not where the pressing is looked up
+constexpr int TrackSectors = 480; // tracks 1 and 2: long enough to look up the pressing
+constexpr int BadLba = Htoa + TrackSectors + 100; // in track 2, not where the pressing is looked up
 
-SimulatedDisc testDisc()
+// The audio is made only once: that takes its time in a debug build with sanitizers
+const SimulatedDisc &testDisc()
 {
-    return SimulatedDisc::generate({600, 700, 800}, Htoa, 56);
+    static const SimulatedDisc disc = SimulatedDisc::generate({TrackSectors, TrackSectors, 200}, Htoa, 56);
+    return disc;
+}
+
+// A perfect rip of it
+const QByteArray &testAudio()
+{
+    static const QByteArray audio = [] {
+        DriveModel model;
+        model.readOffset = DriveOffset;
+        const int end = testDisc().toc.audioEndLba();
+        return expectedAudio(SimulatedSectorReader(testDisc(), model), 0, end - 1, DriveOffset, false, {0, end});
+    }();
+    return audio;
 }
 
 // The audio of another pressing: its sample i is sample i + shift of `audio`
@@ -136,17 +151,14 @@ public:
 class Drive
 {
 public:
-    explicit Drive(const SimulatedDisc &disc, DriveModel model = {})
-        : m_toc(disc.toc)
+    explicit Drive(DriveModel model = {})
     {
         model.readOffset = DriveOffset;
-        Demo::setReader([disc, model] {
-            auto reader = std::make_unique<SimulatedSectorReader>(disc, model);
+        Demo::setReader([model] {
+            auto reader = std::make_unique<SimulatedSectorReader>(testDisc(), model);
             reader->addDefect(BadLba, Defect{DefectKind::Noisy, 1.0, 0, {true, false, false, false, false, false, false, false}});
             return reader;
         });
-        const SimulatedSectorReader reader(disc, model);
-        m_audio = expectedAudio(reader, 0, m_toc.audioEndLba() - 1, DriveOffset, false, {0, m_toc.audioEndLba()});
     }
     ~Drive()
     {
@@ -157,18 +169,11 @@ public:
 
     QByteArray audio(int track) const // 0: the hidden track
     {
-        const int first = track == 0 ? 0 : m_toc.track(track)->firstLba;
-        const int last = track == 0 ? m_toc.track(1)->firstLba - 1 : m_toc.track(track)->lastLba;
-        return m_audio.mid(qsizetype(first) * Cdda::SectorBytes, qsizetype(last - first + 1) * Cdda::SectorBytes);
+        const Cdda::Toc &toc = testDisc().toc;
+        const int first = track == 0 ? 0 : toc.track(track)->firstLba;
+        const int last = track == 0 ? toc.track(1)->firstLba - 1 : toc.track(track)->lastLba;
+        return testAudio().mid(qsizetype(first) * Cdda::SectorBytes, qsizetype(last - first + 1) * Cdda::SectorBytes);
     }
-    const QByteArray &audio() const
-    {
-        return m_audio;
-    }
-
-private:
-    Cdda::Toc m_toc;
-    QByteArray m_audio; // a perfect rip
 };
 
 const Encoding::WavEncoderFactory Wave;
@@ -251,12 +256,12 @@ Outcome run(const RipRequest &rq, const Hooks &hooks = {}, const std::function<v
         o.summary = summary;
         loop.quit();
     });
-    QTimer::singleShot(60000, &loop, &QEventLoop::quit);
+    QTimer::singleShot(20000, &loop, &QEventLoop::quit); // it hangs
     if (prepare)
         prepare(job);
     job.start();
     loop.exec();
-    job.cancel(); // only if it hangs
+    job.cancel(); // no effect on a finished one
     job.wait();
 
     QFile log(rq.logFilePath);
@@ -289,8 +294,8 @@ const auto BothDatabases = u"Read once, confirmed by AccurateRip and the CUETool
 
 AUDEX_TEST("rip job: tracks a database confirms are kept, the others read again")
 {
-    const SimulatedDisc disc = testDisc();
-    const Drive drive(disc);
+    const SimulatedDisc &disc = testDisc();
+    const Drive drive;
     // the databases know this pressing, or only another one of the disc
     for (const int shift : {0, 300, -300}) {
         const Databases db(disc.toc, pressingOf(disc.audio, shift));
@@ -327,14 +332,14 @@ AUDEX_TEST("rip job: tracks a database confirms are kept, the others read again"
 
 AUDEX_TEST("rip job: a track read again replaces its first read in the image")
 {
-    const SimulatedDisc disc = testDisc();
-    const Drive drive(disc);
+    const SimulatedDisc &disc = testDisc();
+    const Drive drive;
     const Databases db(disc.toc, disc.audio);
     const QTemporaryDir dir;
     const Outcome o = run(request(disc, dir, true));
 
     AUDEX_CHECK_MSG(t, o.summary.completed, o.summary.error);
-    AUDEX_EQUAL_DATA(t, audioOf(dir, u"disc.wav"_s), drive.audio());
+    AUDEX_EQUAL_DATA(t, audioOf(dir, u"disc.wav"_s), testAudio());
     AUDEX_EQUAL(t, o.files, QStringList({u"disc.wav"_s, u"rip.log"_s})); // no raw PCM left
     AUDEX_CHECK_MSG(t, o.messages.contains(u"Tracks 2 were replaced in the image by their secure extraction."_s), o.messages.join(u'\n'));
     AUDEX_EQUAL(t, o.summary.verifiedTracks, 3);
@@ -344,13 +349,13 @@ AUDEX_TEST("rip job: a track read again replaces its first read in the image")
 AUDEX_TEST("rip job: an image the CTDB contradicts is repaired")
 {
     // what the databases know differs from the disc in track 2, for good
-    const SimulatedDisc disc = testDisc();
-    const Drive drive(disc);
+    const SimulatedDisc &disc = testDisc();
+    const Drive drive;
     QByteArray known = disc.audio;
-    constexpr qsizetype Damaged = qsizetype(Htoa + 600 + 400) * Cdda::SectorBytes + 100;
+    constexpr qsizetype Damaged = qsizetype(Htoa + TrackSectors + 400) * Cdda::SectorBytes + 100;
     for (qsizetype i = 0; i < 5000; ++i)
         known[Damaged + i] = char(known.at(Damaged + i) ^ 0x5a);
-    QByteArray repaired = drive.audio();
+    QByteArray repaired = testAudio();
     repaired.replace(Damaged, 5000, known.mid(Damaged, 5000));
 
     for (const bool repair : {true, false}) {
@@ -363,7 +368,7 @@ AUDEX_TEST("rip job: an image the CTDB contradicts is repaired")
 
         AUDEX_CHECK_MSG(t, o.summary.completed, o.summary.error);
         AUDEX_CHECK_MSG(t, o.statuses.contains(u"2:rereading"_s), o.statuses.join(u' '));
-        AUDEX_EQUAL_DATA(t, audioOf(dir, u"disc.wav"_s), repair ? repaired : drive.audio());
+        AUDEX_EQUAL_DATA(t, audioOf(dir, u"disc.wav"_s), repair ? repaired : testAudio());
         AUDEX_EQUAL(t, o.summary.ctdbMismatches, repair ? 0 : 1);
         AUDEX_EQUAL(t, o.summary.accurateRipMismatches, repair ? 0 : 1);
         AUDEX_EQUAL(t, o.summary.verifiedTracks, repair ? 3 : 2);
@@ -373,7 +378,7 @@ AUDEX_TEST("rip job: an image the CTDB contradicts is repaired")
         if (repair) {
             AUDEX_EQUAL(t, o.summary.ctdbCorrections, 2500);
             AUDEX_EQUAL(t, o.files, QStringList({u"disc.unrepaired.wav"_s, u"disc.wav"_s, u"rip.log"_s}));
-            AUDEX_EQUAL_DATA(t, audioOf(dir, u"disc.unrepaired.wav"_s), drive.audio());
+            AUDEX_EQUAL_DATA(t, audioOf(dir, u"disc.unrepaired.wav"_s), testAudio());
         } else {
             AUDEX_EQUAL(t, o.files, QStringList({u"disc.wav"_s, u"rip.log"_s}));
         }
@@ -382,8 +387,8 @@ AUDEX_TEST("rip job: an image the CTDB contradicts is repaired")
 
 AUDEX_TEST("rip job: without an answer of the databases every track is read securely")
 {
-    const SimulatedDisc disc = testDisc();
-    const Drive drive(disc);
+    const SimulatedDisc &disc = testDisc();
+    const Drive drive;
     for (const bool failure : {true, false}) { // no connection, or a disc nobody submitted
         Databases db(disc.toc, disc.audio);
         db.accurateRip.clear();
@@ -408,8 +413,9 @@ AUDEX_TEST("rip job: without an answer of the databases every track is read secu
 
 AUDEX_TEST("rip job: canceled at any point, no broken file is left")
 {
-    const SimulatedDisc disc = testDisc();
-    const Drive drive(disc);
+    const SimulatedDisc &disc = testDisc();
+    const Drive drive;
+    Databases db(disc.toc, disc.audio);
     enum class Point {
         Lookup,
         FirstRead,
@@ -427,7 +433,8 @@ AUDEX_TEST("rip job: canceled at any point, no broken file is left")
                           Case{Point::SecondRead, true},
                           Case{Point::ImagePatch, true}}) {
         const QString where = u"point %1, %2"_s.arg(int(c.point)).arg(c.image ? u"image"_s : u"tracks"_s);
-        Databases db(disc.toc, disc.audio);
+        db.requests.clear();
+        db.onRequest = {};
         const QTemporaryDir dir;
         bool reached = false;
         const auto cancel = [&reached](RipJob &job) {
@@ -465,7 +472,7 @@ AUDEX_TEST("rip job: canceled at any point, no broken file is left")
             if (c.image) {
                 // the image with the first read of track 2, as the error says
                 AUDEX_CHECK_MSG(t, c.point == Point::ImagePatch && name == u"disc.wav", where + u": "_s + name);
-                AUDEX_CHECK_MSG(t, audioOf(dir, name).size() == drive.audio().size(), where);
+                AUDEX_CHECK_MSG(t, audioOf(dir, name).size() == testAudio().size(), where);
                 AUDEX_CHECK_MSG(t, o.summary.error.contains(u"still contains their first read"_s), o.summary.error);
             } else {
                 const int track = name.section(u'.', 0, 0).toInt();
@@ -480,16 +487,16 @@ AUDEX_TEST("rip job: canceled at any point, no broken file is left")
 
 AUDEX_TEST("rip job: a drive that is gone or stops answering ends the rip")
 {
-    const SimulatedDisc disc = testDisc();
+    const SimulatedDisc &disc = testDisc();
     for (const bool unplugged : {true, false}) {
         DriveModel model;
         if (unplugged)
-            model.unpluggedAfterCommands = 60;
+            model.unpluggedAfterCommands = 40;
         else {
             model.stallsAfterTimeouts = 1;
             model.overreadTimesOut = true;
         }
-        const Drive drive(disc, model);
+        const Drive drive(model);
         const Databases db(disc.toc, disc.audio);
         const QTemporaryDir dir;
         RipRequest rq = request(disc, dir, false);

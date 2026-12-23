@@ -36,7 +36,6 @@ add_executable(
   test_ripreport.cpp
   test_ripverify.cpp
   test_ripstatus.cpp
-  test_ripjob.cpp
   test_text.cpp)
 
 target_include_directories(audex_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/..)
@@ -46,6 +45,13 @@ add_dependencies(audex_tests audex_aiff)
 target_compile_definitions(audex_tests PRIVATE AUDEX_TEST_PLUGIN_DIR="${AUDEX_ENCODER_PLUGIN_BUILD_DIR}")
 
 add_test(NAME audex_tests COMMAND audex_tests)
+
+# Whole rips. The CI limits the time of each test program, and its builds
+# without optimization, with sanitizers and coverage, are slow.
+add_executable(audex_ripjob_tests test_main.cpp test_ripjob.cpp)
+target_include_directories(audex_ripjob_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/..)
+target_link_libraries(audex_ripjob_tests PRIVATE audexengine)
+add_test(NAME audex_ripjob_tests COMMAND audex_ripjob_tests)
 
 # audex-cli with the simulated drive
 add_test(NAME audex_cli_rip COMMAND ${CMAKE_COMMAND} -DCLI=$<TARGET_FILE:audex-cli> -DWORK=${CMAKE_CURRENT_BINARY_DIR}/cli_rip
