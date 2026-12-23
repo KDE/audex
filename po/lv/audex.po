@@ -1,0 +1,4467 @@
+# Latvian translation for audex.
+# This file is distributed under the same license as the audex package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: audex\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-23 01:06+0000\n"
+"PO-Revision-Date: 2026-12-20 13:07+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#. i18n: ectx: Menu (file)
+#: audexui.rc:6
+#, kde-format
+msgid "&Audex"
+msgstr "&Audex"
+
+#. i18n: ectx: Menu (metadata)
+#: audexui.rc:15
+#, kde-format
+msgid "&Metadata"
+msgstr "&Metadati"
+
+#. i18n: ectx: Menu (fetch)
+#: audexui.rc:17
+#, kde-format
+msgctxt "@title:menu"
+msgid "Fetch"
+msgstr "Ielādēt"
+
+#. i18n: ectx: Menu (titlecorrectiontools)
+#: audexui.rc:27
+#, kde-format
+msgctxt "@title:menu"
+msgid "Title Correction Tools"
+msgstr "Nosaukumu labošanas rīki"
+
+#. i18n: ectx: Menu (settings)
+#: audexui.rc:35
+#, kde-format
+msgid "&Settings"
+msgstr "&Iestatījumi"
+
+#: dialogs/cddaheaderdatadialog.cpp:31
+#, kde-format
+msgid "Edit Data"
+msgstr "Rediģēt datus"
+
+#: dialogs/cddaheaderdatadialog.cpp:55
+#, kde-format
+msgid ""
+"No genre list found: genres.json is not installed, or not where Audex looks "
+"for its data. Type the genre."
+msgstr ""
+"Žanru saraksts nav atrasts: genres.json nav instalēts vai neatrodas vietā, "
+"kur Audex meklē savus datus. Ievadiet žanru."
+
+#: dialogs/cddaheaderdatadialog.cpp:69
+#, kde-format
+msgid "Not checked: the HDCD detection is turned off or has not finished yet."
+msgstr "Nav pārbaudīts: HDCD noteikšana ir izslēgta vai vēl nav pabeigta."
+
+#: dialogs/cddaheaderdatadialog.cpp:71 widgets/cddaheaderwidget.cpp:739
+#, kde-format
+msgid ""
+"HDCD encoded disc. The bit-perfect rip preserves all HDCD information; see "
+"the README for decoding with FFmpeg."
+msgstr ""
+"HDCD kodēts disks. Bitu precīzā kopija saglabā visu HDCD informāciju; "
+"dekodēšanu ar FFmpeg skatiet README datnē."
+
+#: dialogs/cddaheaderdatadialog.cpp:73
+#, kde-format
+msgid "No HDCD encoding found on this disc."
+msgstr "Šajā diskā HDCD kodējums nav atrasts."
+
+#: dialogs/cddaheaderdatadialog.cpp:84
+#, kde-format
+msgid "No track is flagged with pre-emphasis."
+msgstr "Nevienam celiņam nav atzīmēts priekšuzsvars."
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_various)
+#: dialogs/cddaheaderdatawidgetUI.ui:21
+#, kde-format
+msgid "Various Artists"
+msgstr "Dažādi izpildītāji"
+
+#. i18n: the disc is part of a set of several CDs
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_multicd)
+#: dialogs/cddaheaderdatawidgetUI.ui:28
+#, kde-format
+msgid "Multi CD"
+msgstr "Vairāki CD"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_hdcd)
+#: dialogs/cddaheaderdatawidgetUI.ui:37
+#, kde-format
+msgid "HDCD"
+msgstr "HDCD"
+
+#. i18n: CD term: the treble was raised at mastering and has to be lowered for playback
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_preemphasis)
+#: dialogs/cddaheaderdatawidgetUI.ui:44
+#, kde-format
+msgid "Pre-emphasis"
+msgstr "Priekšuzsvars"
+
+#. i18n: ectx: property (text), widget (QLabel, label_artist)
+#: dialogs/cddaheaderdatawidgetUI.ui:59
+#, kde-format
+msgid "Artist:"
+msgstr "Izpildītājs:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_title)
+#: dialogs/cddaheaderdatawidgetUI.ui:75
+#, kde-format
+msgid "Title:"
+msgstr "Nosaukums:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_cdnum)
+#: dialogs/cddaheaderdatawidgetUI.ui:85
+#, kde-format
+msgid "CD Number:"
+msgstr "CD numurs:"
+
+#. i18n: added to the track numbers, e.g. 12 when a second disc continues the numbering; not the read offset
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: dialogs/cddaheaderdatawidgetUI.ui:99
+#, kde-format
+msgid "Track Offset:"
+msgstr "Celiņu nobīde:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_genre)
+#: dialogs/cddaheaderdatawidgetUI.ui:119
+#, kde-format
+msgid "Genre:"
+msgstr "Žanrs:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_year)
+#: dialogs/cddaheaderdatawidgetUI.ui:142
+#, kde-format
+msgid "Year:"
+msgstr "Gads:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_extdata)
+#: dialogs/cddaheaderdatawidgetUI.ui:169
+#, kde-format
+msgid ""
+"Additional\n"
+"Information:"
+msgstr ""
+"Papildu\n"
+"informācija:"
+
+#. i18n: the identifier of the disc in CDDB databases such as gnudb
+#. i18n: ectx: property (text), widget (QLabel, label_discid)
+#: dialogs/cddaheaderdatawidgetUI.ui:185
+#, kde-format
+msgid "CDDB disc ID:"
+msgstr "CDDB diska ID:"
+
+#: dialogs/coverchooserdialog.cpp:36
+#, kde-format
+msgctxt "@item cover art type"
+msgid "Front"
+msgstr "Priekšpuse"
+
+#: dialogs/coverchooserdialog.cpp:38
+#, kde-format
+msgctxt "@item cover art type"
+msgid "Back"
+msgstr "Aizmugure"
+
+#: dialogs/coverchooserdialog.cpp:40
+#, kde-format
+msgctxt "@item cover art type"
+msgid "Booklet"
+msgstr "Buklets"
+
+#. i18n: the disc itself
+#: dialogs/coverchooserdialog.cpp:43
+#, kde-format
+msgctxt "@item cover art type"
+msgid "Medium"
+msgstr "Disks"
+
+#. i18n: the inlay behind the disc in a jewel case
+#: dialogs/coverchooserdialog.cpp:46
+#, kde-format
+msgctxt "@item cover art type"
+msgid "Tray"
+msgstr "Paliktnis"
+
+#. i18n: the paper strip around Japanese releases
+#: dialogs/coverchooserdialog.cpp:49
+#, kde-format
+msgctxt "@item cover art type"
+msgid "Obi"
+msgstr "Obi josla"
+
+#. i18n: the narrow side of the case
+#: dialogs/coverchooserdialog.cpp:52
+#, kde-format
+msgctxt "@item cover art type"
+msgid "Spine"
+msgstr "Muguriņa"
+
+#. i18n: the image for a single track
+#: dialogs/coverchooserdialog.cpp:55
+#, kde-format
+msgctxt "@item cover art type"
+msgid "Track"
+msgstr "Celiņš"
+
+#. i18n: an inner sleeve
+#: dialogs/coverchooserdialog.cpp:58
+#, kde-format
+msgctxt "@item cover art type"
+msgid "Liner"
+msgstr "Iekšējā aploksne"
+
+#: dialogs/coverchooserdialog.cpp:60
+#, kde-format
+msgctxt "@item cover art type"
+msgid "Sticker"
+msgstr "Uzlīme"
+
+#: dialogs/coverchooserdialog.cpp:62
+#, kde-format
+msgctxt "@item cover art type"
+msgid "Poster"
+msgstr "Plakāts"
+
+#. i18n: the inscription in the inner ring of the disc
+#: dialogs/coverchooserdialog.cpp:65
+#, kde-format
+msgctxt "@item cover art type"
+msgid "Matrix/Runout"
+msgstr "Matrica/izejas zona"
+
+#: dialogs/coverchooserdialog.cpp:67
+#, kde-format
+msgctxt "@item cover art type"
+msgid "Top"
+msgstr "Augša"
+
+#: dialogs/coverchooserdialog.cpp:69
+#, kde-format
+msgctxt "@item cover art type"
+msgid "Bottom"
+msgstr "Apakša"
+
+#. i18n: a panel of a fold-out package such as a digipak
+#: dialogs/coverchooserdialog.cpp:72
+#, kde-format
+msgctxt "@item cover art type"
+msgid "Panel"
+msgstr "Panelis"
+
+#. i18n: a scan with a watermark
+#: dialogs/coverchooserdialog.cpp:75
+#, kde-format
+msgctxt "@item cover art type"
+msgid "Watermark"
+msgstr "Ūdenszīme"
+
+#. i18n: a scan that has not been edited
+#: dialogs/coverchooserdialog.cpp:78
+#, kde-format
+msgctxt "@item cover art type"
+msgid "Raw/Unedited"
+msgstr "Neapstrādāts"
+
+#: dialogs/coverchooserdialog.cpp:80
+#, kde-format
+msgctxt "@item cover art type"
+msgid "Other"
+msgstr "Cits"
+
+#: dialogs/coverchooserdialog.cpp:89
+#, kde-format
+msgctxt "@item separator in a list of cover art types"
+msgid ", "
+msgstr ", "
+
+#: dialogs/coverchooserdialog.cpp:141
+#, kde-format
+msgid "Choose Cover"
+msgstr "Izvēlēties vāciņu"
+
+#: dialogs/coverchooserdialog.cpp:162
+#, kde-format
+msgid ""
+"Images from the <a href=\"https://coverartarchive.org/\">Cover Art Archive</"
+"a>, for this release and, marked as such, for the release chosen for all "
+"releases of the album."
+msgstr ""
+"Attēli no <a href=\"https://coverartarchive.org/\">Cover Art Archive</a> — "
+"šim izdevumam un (ar atzīmi) izdevumam, kas izvēlēts visiem albuma "
+"izdevumiem."
+
+#: dialogs/coverchooserdialog.cpp:169
+#, kde-format
+msgid "Use Cover"
+msgstr "Izmantot vāciņu"
+
+#. i18n: %1 is the artist, %2 the album
+#: dialogs/coverchooserdialog.cpp:188 dialogs/extractingprogressdialog.cpp:76
+#, kde-format
+msgctxt "artist – album"
+msgid "%1 – %2"
+msgstr "%1 – %2"
+
+#. i18n: a cover image without a type
+#: dialogs/coverchooserdialog.cpp:223
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Image"
+msgstr "Attēls"
+
+#: dialogs/coverchooserdialog.cpp:225
+#, kde-format
+msgid "(other release)"
+msgstr "(cits izdevums)"
+
+#: dialogs/coverchooserdialog.cpp:231
+#, kde-format
+msgid "From the release chosen for all releases of this album."
+msgstr "No izdevuma, kas izvēlēts visiem šī albuma izdevumiem."
+
+#: dialogs/coverchooserdialog.cpp:231
+#, kde-format
+msgid "From this release."
+msgstr "No šī izdevuma."
+
+#: dialogs/coverchooserdialog.cpp:248
+#, kde-format
+msgid "The image is no longer available."
+msgstr "Attēls vairs nav pieejams."
+
+#: dialogs/coverchooserdialog.cpp:290
+#, kde-format
+msgid "Downloading the cover..."
+msgstr "Lejupielādē vāciņu..."
+
+#: dialogs/coverchooserdialog.cpp:292
+#, kde-format
+msgid "Looking up the covers at the Cover Art Archive..."
+msgstr "Uzmeklē vāciņus Cover Art Archive..."
+
+#: dialogs/coverchooserdialog.cpp:294
+#, kde-format
+msgid "The Cover Art Archive has no covers for this album."
+msgstr "Cover Art Archive šim albumam vāciņu nav."
+
+#: dialogs/coverchooserdialog.cpp:296
+#, kde-format
+msgid "One image. Pick it to use it as the cover."
+msgid_plural "%1 images. Pick one to use it as the cover."
+msgstr[0] "%1 attēls. Izvēlieties to, lai izmantotu kā vāciņu."
+msgstr[1] "%1 attēli. Izvēlieties vienu, ko izmantot kā vāciņu."
+msgstr[2] "%1 attēlu. Izvēlieties vienu, ko izmantot kā vāciņu."
+
+#: dialogs/coverchooserdialog.cpp:306
+#, kde-format
+msgid "Cover Art Archive: image of another release of “%1”."
+msgstr "Cover Art Archive: „%1“ cita izdevuma attēls."
+
+#: dialogs/coverchooserdialog.cpp:307
+#, kde-format
+msgid "Cover Art Archive: image of the release “%1”."
+msgstr "Cover Art Archive: izdevuma „%1“ attēls."
+
+#. i18n: %2 is the list of image types, e.g. "Front, Booklet"
+#: dialogs/coverchooserdialog.cpp:311
+#, kde-format
+msgid "Cover Art Archive: image of another release of “%1” (%2)."
+msgstr "Cover Art Archive: „%1“ cita izdevuma attēls (%2)."
+
+#. i18n: %2 is the list of image types, e.g. "Front, Booklet"
+#: dialogs/coverchooserdialog.cpp:313
+#, kde-format
+msgid "Cover Art Archive: image of the release “%1” (%2)."
+msgstr "Cover Art Archive: izdevuma „%1“ attēls (%2)."
+
+#. i18n: how many sectors the drive delivers per read command
+#: dialogs/driveassistantdialog.cpp:34
+#, kde-format
+msgid "Read command size"
+msgstr "Lasīšanas komandas lielums"
+
+#. i18n: a cache in the drive that holds audio it has read; secure re-reads have to bypass it
+#: dialogs/driveassistantdialog.cpp:37
+#, kde-format
+msgid "Audio cache"
+msgstr "Audio kešatmiņa"
+
+#. i18n: accurate stream: CD drive term, the drive delivers the same audio at the same position after a seek
+#: dialogs/driveassistantdialog.cpp:40 widgets/devicewidget.cpp:170
+#, kde-format
+msgid "Accurate stream"
+msgstr "Precīzā plūsma"
+
+#. i18n: C2 error pointers: CD drive term, flags the drive sets for bytes it could not correct
+#: dialogs/driveassistantdialog.cpp:43
+#, kde-format
+msgid "C2 error pointers"
+msgstr "C2 kļūdu norādes"
+
+#. i18n: reading into the lead-in or lead-out, the areas before the first and after the last track
+#: dialogs/driveassistantdialog.cpp:46
+#, kde-format
+msgid "Overread"
+msgstr "Ārpusrobežu lasīšana"
+
+#. i18n: CD term: the sub-channel that carries positions, pregaps and ISRCs
+#: dialogs/driveassistantdialog.cpp:49
+#, kde-format
+msgid "Q sub-channel"
+msgstr "Q apakškanāls"
+
+#. i18n: read offset: the shift, in samples, by which a drive model delivers the audio too early or too late
+#. i18n: read offset: the shift, in samples, by which a drive model delivers the audio too early or too late
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_offset)
+#: dialogs/driveassistantdialog.cpp:52 widgets/devicewidgetUI.ui:199
+#, kde-format
+msgid "Read offset"
+msgstr "Lasīšanas nobīde"
+
+#. i18n: CD term: the sub-channels R to W, which carry the CD+G graphics
+#: dialogs/driveassistantdialog.cpp:55
+#, kde-format
+msgid "R-W sub-channel (CD+G)"
+msgstr "R-W apakškanāls (CD+G)"
+
+#: dialogs/driveassistantdialog.cpp:78
+#, kde-format
+msgid "Drive Assistant"
+msgstr "Diskdziņa palīgs"
+
+#: dialogs/driveassistantdialog.cpp:87 dialogs/driveassistantdialog.cpp:262
+#, kde-format
+msgid "Start Test"
+msgstr "Sākt pārbaudi"
+
+#: dialogs/driveassistantdialog.cpp:90
+#, kde-format
+msgid ""
+"Stores the results for this drive and fills in the settings that follow from "
+"them."
+msgstr ""
+"Saglabā šī diskdziņa rezultātus un aizpilda no tiem izrietošos iestatījumus."
+
+#. i18n: %1 is the name of the drive
+#: dialogs/driveassistantdialog.cpp:100
+#, kde-format
+msgid "Drive: %1"
+msgstr "Diskdzinis: %1"
+
+#: dialogs/driveassistantdialog.cpp:101
+#, kde-format
+msgid "Check"
+msgstr "Pārbaude"
+
+#: dialogs/driveassistantdialog.cpp:101
+#, kde-format
+msgid "Result"
+msgstr "Rezultāts"
+
+#: dialogs/driveassistantdialog.cpp:135
+#, kde-format
+msgid "Stopping the test..."
+msgstr "Aptur pārbaudi..."
+
+#: dialogs/driveassistantdialog.cpp:181
+#, kde-format
+msgid "The disc in the drive has no audio tracks."
+msgstr "Diskdzinī esošajam diskam nav audio celiņu."
+
+#: dialogs/driveassistantdialog.cpp:199
+#, kde-format
+msgid "not measured: this disc is not in the AccurateRip database"
+msgstr "nav izmērīts: šī diska nav AccurateRip datubāzē"
+
+#: dialogs/driveassistantdialog.cpp:200
+#, kde-format
+msgctxt "@info %1 is the reason"
+msgid "not measured: %1"
+msgstr "nav izmērīts: %1"
+
+#: dialogs/driveassistantdialog.cpp:208
+#, kde-format
+msgid "%1 sample"
+msgid_plural "%1 samples"
+msgstr[0] "%1 iztverse"
+msgstr[1] "%1 iztverses"
+msgstr[2] "%1 iztveršu"
+
+#: dialogs/driveassistantdialog.cpp:208
+#, kde-format
+msgid "not measured"
+msgstr "nav izmērīts"
+
+#. i18n: %1 is the name of a check, e.g. Audio cache
+#: dialogs/driveassistantdialog.cpp:232
+#, kde-format
+msgid "Measuring: %1..."
+msgstr "Mēra: %1..."
+
+#: dialogs/driveassistantdialog.cpp:236
+#, kde-format
+msgid "running..."
+msgstr "darbojas..."
+
+#. i18n: %1 is the name of a drive check, %2 its result
+#: dialogs/driveassistantdialog.cpp:249
+#, kde-format
+msgctxt "drive check: result"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: dialogs/driveassistantdialog.cpp:256
+#, kde-format
+msgid "Finishing the test and releasing the drive..."
+msgstr "Pabeidz pārbaudi un atbrīvo diskdzini..."
+
+#: dialogs/driveassistantdialog.cpp:262
+#, kde-format
+msgid "Stop"
+msgstr "Apturēt"
+
+#: dialogs/driveassistantdialog.cpp:268
+#, kde-format
+msgid "Measuring..."
+msgstr "Mēra..."
+
+#: dialogs/driveassistantdialog.cpp:278
+#, kde-format
+msgid "The drive could not be tested: %1"
+msgstr "Diskdzini neizdevās pārbaudīt: %1"
+
+#: dialogs/driveassistantdialog.cpp:282
+#, kde-format
+msgid "Stopped. Nothing has been changed."
+msgstr "Apturēts. Nekas nav mainīts."
+
+#: dialogs/driveassistantdialog.cpp:290
+#, kde-format
+msgid ""
+"The drive stopped answering after a command timed out. Switch it off and on "
+"again (a USB drive: unplug it) before using it. Apply stores what was "
+"measured."
+msgstr ""
+"Diskdzinis pārstāja atbildēt pēc komandas noildzes. Pirms lietošanas "
+"izslēdziet un atkal ieslēdziet to (USB diskdzini atvienojiet). „Lietot“ "
+"saglabā izmērīto."
+
+#: dialogs/driveassistantdialog.cpp:292
+#, kde-format
+msgid ""
+"The drive stopped answering during the check \"%1\". Switch it off and on "
+"again (a USB drive: unplug it) before using it. Apply stores what was "
+"measured."
+msgstr ""
+"Diskdzinis pārstāja atbildēt pārbaudes „%1“ laikā. Pirms lietošanas "
+"izslēdziet un atkal ieslēdziet to (USB diskdzini atvienojiet). „Lietot“ "
+"saglabā izmērīto."
+
+#. i18n: Apply is the button of this dialog; use its usual translation
+#: dialogs/driveassistantdialog.cpp:300
+#, kde-format
+msgid ""
+"Done. Apply stores the results for this drive, fills in the settings that "
+"follow from them and enters the read offset %1."
+msgstr ""
+"Gatavs. „Lietot“ saglabā šī diskdziņa rezultātus, aizpilda no tiem "
+"izrietošos iestatījumus un ievada lasīšanas nobīdi %1."
+
+#. i18n: Apply is the button of this dialog; use its usual translation
+#: dialogs/driveassistantdialog.cpp:302
+#, kde-format
+msgid ""
+"Done. Apply stores the results for this drive and fills in the settings that "
+"follow from them."
+msgstr ""
+"Gatavs. „Lietot“ saglabā šī diskdziņa rezultātus un aizpilda no tiem "
+"izrietošos iestatījumus."
+
+#. i18n: ectx: property (text), widget (QLabel, label_intro)
+#: dialogs/driveassistantwidgetUI.ui:28
+#, kde-format
+msgid ""
+"Audex reads a few short passages of the disc that is in the drive and "
+"measures how the drive behaves. Nothing is written to the disc. Use a clean "
+"audio CD; it takes about two minutes."
+msgstr ""
+"Audex nolasa dažus īsus diskdzinī esošā diska fragmentus un mēra, kā "
+"diskdzinis uzvedas. Diskā nekas netiek ierakstīts. Izmantojiet tīru audio "
+"CD; tas aizņem apmēram divas minūtes."
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_offset)
+#: dialogs/driveassistantwidgetUI.ui:38
+#, kde-format
+msgid ""
+"<html><head/><body><p>Compares the disc with the AccurateRip database to "
+"measure the read offset of the drive. Needs a disc that the database knows "
+"and an internet connection.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Salīdzina disku ar AccurateRip datubāzi, lai izmērītu "
+"diskdziņa lasīšanas nobīdi. Vajadzīgs disks, kas ir datubāzē, un interneta "
+"savienojums.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_offset)
+#: dialogs/driveassistantwidgetUI.ui:41
+#, kde-format
+msgid "Also measure the read offset (needs the AccurateRip database)"
+msgstr "Izmērīt arī lasīšanas nobīdi (vajadzīga AccurateRip datubāze)"
+
+#. i18n: ectx: property (toolTip), widget (KBusyIndicatorWidget, busyIndicator)
+#: dialogs/driveassistantwidgetUI.ui:81
+#, kde-format
+msgid "The test is running."
+msgstr "Pārbaude notiek."
+
+#. i18n: ectx: property (text), widget (QLabel, label_status)
+#: dialogs/driveassistantwidgetUI.ui:94
+#, kde-format
+msgid "Insert an audio CD and start the test."
+msgstr "Ievietojiet audio CD un sāciet pārbaudi."
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_details)
+#: dialogs/driveassistantwidgetUI.ui:106 widgets/discplaceholder.cpp:27
+#, kde-format
+msgid "Details"
+msgstr "Sīkāka informācija"
+
+#: dialogs/errordialog.cpp:33 dialogs/errordialog.cpp:100
+#, kde-format
+msgid "Warning"
+msgstr "Brīdinājums"
+
+#: dialogs/errordialog.cpp:33 dialogs/errordialog.cpp:100
+#, kde-format
+msgid "Error"
+msgstr "Kļūda"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_copy)
+#: dialogs/errordialog.cpp:71 dialogs/errordialog.cpp:84
+#: widgets/profilewidgetUI.ui:47
+#, kde-format
+msgid "Copy"
+msgstr "Kopēt"
+
+#: dialogs/errordialog.cpp:73
+#, kde-format
+msgid "Copy to clipboard"
+msgstr "Kopēt starpliktuvē"
+
+#: dialogs/errordialog.cpp:81
+#, kde-format
+msgid "Copied"
+msgstr "Nokopēts"
+
+#: dialogs/errordialog.cpp:97
+#, kde-format
+msgid "Unknown error."
+msgstr "Nezināma kļūda."
+
+#: dialogs/extractingprogressdialog.cpp:45
+#, kde-format
+msgid "Rip And Encode"
+msgstr "Kopēt un kodēt"
+
+#: dialogs/extractingprogressdialog.cpp:80
+#, kde-format
+msgid "Ripping..."
+msgstr "Kopē..."
+
+#: dialogs/extractingprogressdialog.cpp:82
+#: dialogs/extractingprogressdialog.cpp:205
+#, kde-format
+msgid "Starting..."
+msgstr "Sāk..."
+
+#: dialogs/extractingprogressdialog.cpp:139
+#, kde-format
+msgid "Cannot Start Ripping"
+msgstr "Nevar sākt kopēšanu"
+
+#: dialogs/extractingprogressdialog.cpp:148
+#, kde-format
+msgid ""
+"The drive test found that this drive does not read accurately: after every "
+"jump to another position on the disc, its reads are off by up to %1 sample "
+"(no \"accurate stream\").\n"
+"\n"
+"Audex cannot compensate for this. In secure mode almost every sector will be "
+"reported as suspicious and the rip takes many hours; in fast mode the audio "
+"is shifted and AccurateRip will not confirm it. Neither gives a usable "
+"copy.\n"
+"\n"
+"Please use another drive."
+msgid_plural ""
+"The drive test found that this drive does not read accurately: after every "
+"jump to another position on the disc, its reads are off by up to %1 samples "
+"(no \"accurate stream\").\n"
+"\n"
+"Audex cannot compensate for this. In secure mode almost every sector will be "
+"reported as suspicious and the rip takes many hours; in fast mode the audio "
+"is shifted and AccurateRip will not confirm it. Neither gives a usable "
+"copy.\n"
+"\n"
+"Please use another drive."
+msgstr[0] ""
+"Diskdziņa pārbaude atklāja, ka šis diskdzinis nelasa precīzi: pēc katras "
+"pārlēkšanas uz citu diska pozīciju tā nolasītais atšķiras līdz pat %1 "
+"iztversei (nav „precīzās plūsmas“).\n"
+"\n"
+"Audex to nevar kompensēt. Drošajā režīmā gandrīz katrs sektors tiks uzrādīts "
+"kā aizdomīgs un kopēšana ilgs daudzas stundas; ātrajā režīmā audio būs "
+"nobīdīts un AccurateRip to neapstiprinās. Neviens no tiem nedos lietojamu "
+"kopiju.\n"
+"\n"
+"Lūdzu, izmantojiet citu diskdzini."
+msgstr[1] ""
+"Diskdziņa pārbaude atklāja, ka šis diskdzinis nelasa precīzi: pēc katras "
+"pārlēkšanas uz citu diska pozīciju tā nolasītais atšķiras līdz pat %1 "
+"iztversēm (nav „precīzās plūsmas“).\n"
+"\n"
+"Audex to nevar kompensēt. Drošajā režīmā gandrīz katrs sektors tiks uzrādīts "
+"kā aizdomīgs un kopēšana ilgs daudzas stundas; ātrajā režīmā audio būs "
+"nobīdīts un AccurateRip to neapstiprinās. Neviens no tiem nedos lietojamu "
+"kopiju.\n"
+"\n"
+"Lūdzu, izmantojiet citu diskdzini."
+msgstr[2] ""
+"Diskdziņa pārbaude atklāja, ka šis diskdzinis nelasa precīzi: pēc katras "
+"pārlēkšanas uz citu diska pozīciju tā nolasītais atšķiras līdz pat %1 "
+"iztveršu (nav „precīzās plūsmas“).\n"
+"\n"
+"Audex to nevar kompensēt. Drošajā režīmā gandrīz katrs sektors tiks uzrādīts "
+"kā aizdomīgs un kopēšana ilgs daudzas stundas; ātrajā režīmā audio būs "
+"nobīdīts un AccurateRip to neapstiprinās. Neviens no tiem nedos lietojamu "
+"kopiju.\n"
+"\n"
+"Lūdzu, izmantojiet citu diskdzini."
+
+#: dialogs/extractingprogressdialog.cpp:160
+#, kde-format
+msgid ""
+"This drive reports that it does not read accurately (no \"accurate stream"
+"\"). If that is true, secure mode will report almost every sector as "
+"suspicious and fast mode will deliver shifted audio.\n"
+"\n"
+"The drive has not been tested yet. The drive test in the device settings "
+"measures it in about two minutes."
+msgstr ""
+"Šis diskdzinis ziņo, ka tas nelasa precīzi (nav „precīzās plūsmas“). Ja tā "
+"ir, drošais režīms gandrīz katru sektoru uzrādīs kā aizdomīgu, bet ātrais "
+"režīms piegādās nobīdītu audio.\n"
+"\n"
+"Diskdzinis vēl nav pārbaudīts. Diskdziņa pārbaude ierīces iestatījumos to "
+"izmēra apmēram divās minūtēs."
+
+#: dialogs/extractingprogressdialog.cpp:165
+#, kde-format
+msgid "Drive Does Not Read Accurately"
+msgstr "Diskdzinis nelasa precīzi"
+
+#: dialogs/extractingprogressdialog.cpp:166
+#, kde-format
+msgid "Rip Anyway"
+msgstr "Tomēr kopēt"
+
+#: dialogs/extractingprogressdialog.cpp:176
+#, kde-format
+msgid "The following files already exist. Do you want to overwrite them?"
+msgstr "Šādas datnes jau eksistē. Vai vēlaties tās pārrakstīt?"
+
+#: dialogs/extractingprogressdialog.cpp:178
+#, kde-format
+msgid "Files Already Exist"
+msgstr "Datnes jau eksistē"
+
+#. i18n: %1 is a folder, %2 and %3 are data sizes such as 1.2 GB
+#: dialogs/extractingprogressdialog.cpp:191
+#, kde-format
+msgid ""
+"The output folder %1 has %2 free, but the rip needs about %3. Start it "
+"anyway?"
+msgstr ""
+"Izvades mapē %1 ir brīvi %2, bet kopēšanai vajag apmēram %3. Tomēr sākt?"
+
+#: dialogs/extractingprogressdialog.cpp:195
+#, kde-format
+msgid "Not Enough Disk Space"
+msgstr "Nepietiek vietas diskā"
+
+#: dialogs/extractingprogressdialog.cpp:196
+#, kde-format
+msgid "Start Anyway"
+msgstr "Tomēr sākt"
+
+#: dialogs/extractingprogressdialog.cpp:279
+#, kde-format
+msgid "Do you really want to cancel the extraction?"
+msgstr "Vai tiešām vēlaties atcelt nolasīšanu?"
+
+#: dialogs/extractingprogressdialog.cpp:280
+#: dialogs/extractingprogressdialog.cpp:281
+#, kde-format
+msgid "Cancel Extraction"
+msgstr "Atcelt nolasīšanu"
+
+#: dialogs/extractingprogressdialog.cpp:290
+#: dialogs/extractingprogressdialog.cpp:291
+#, kde-format
+msgid "Canceling..."
+msgstr "Atceļ..."
+
+#: dialogs/extractingprogressdialog.cpp:306
+#, kde-format
+msgid "Whole CD as image file"
+msgstr "Viss CD kā tēla datne"
+
+#: dialogs/extractingprogressdialog.cpp:308
+#, kde-format
+msgid "Track %1 again in secure mode"
+msgstr "Celiņš %1 vēlreiz drošajā režīmā"
+
+#: dialogs/extractingprogressdialog.cpp:310
+#, kde-format
+msgid "Track %1 of %2"
+msgstr "Celiņš %1 no %2"
+
+#: dialogs/extractingprogressdialog.cpp:321
+#: dialogs/extractingprogressdialog.cpp:416
+#, kde-format
+msgid "Sector %1 of %2"
+msgstr "Sektors %1 no %2"
+
+#: dialogs/extractingprogressdialog.cpp:322
+#: dialogs/extractingprogressdialog.cpp:417
+#, kde-format
+msgid "%1 read error"
+msgid_plural "%1 read errors"
+msgstr[0] "%1 lasīšanas kļūda"
+msgstr[1] "%1 lasīšanas kļūdas"
+msgstr[2] "%1 lasīšanas kļūdu"
+
+#: dialogs/extractingprogressdialog.cpp:324
+#, kde-format
+msgctxt "sector, re-read, read errors"
+msgid "%1 · re-read %2 of %3 · %4"
+msgstr "%1 · atkārtota lasīšana %2 no %3 · %4"
+
+#: dialogs/extractingprogressdialog.cpp:326
+#: dialogs/extractingprogressdialog.cpp:418
+#, kde-format
+msgctxt "sector, read errors"
+msgid "%1 · %2"
+msgstr "%1 · %2"
+
+#: dialogs/extractingprogressdialog.cpp:395
+#, kde-format
+msgid "Finishing..."
+msgstr "Pabeidz..."
+
+#: dialogs/extractingprogressdialog.cpp:402
+#, kde-format
+msgctxt "caption before the percentage on the disc map"
+msgid "CD+G"
+msgstr "CD+G"
+
+#: dialogs/extractingprogressdialog.cpp:404
+#, kde-format
+msgid "Differing sectors of the CD+G graphics again"
+msgstr "Atšķirīgie CD+G grafikas sektori vēlreiz"
+
+#: dialogs/extractingprogressdialog.cpp:406
+#, kde-format
+msgid "CD+G graphics, pass %1 of 2"
+msgstr "CD+G grafika, %1. gājiens no 2"
+
+#: dialogs/extractingprogressdialog.cpp:461
+#, kde-format
+msgid "Ripping canceled."
+msgstr "Kopēšana atcelta."
+
+#: dialogs/extractingprogressdialog.cpp:463
+#, kde-format
+msgid "Ripping failed."
+msgstr "Kopēšana neizdevās."
+
+#: dialogs/extractingprogressdialog.cpp:466
+#, kde-format
+msgid "%1 position could not be read reliably; the audio may contain errors."
+msgid_plural ""
+"%1 positions could not be read reliably; the audio may contain errors."
+msgstr[0] "%1 pozīciju neizdevās droši nolasīt; audio var saturēt kļūdas."
+msgstr[1] "%1 pozīcijas neizdevās droši nolasīt; audio var saturēt kļūdas."
+msgstr[2] "%1 pozīciju neizdevās droši nolasīt; audio var saturēt kļūdas."
+
+#: dialogs/extractingprogressdialog.cpp:471
+#, kde-format
+msgid "%1 track does not match the AccurateRip database."
+msgid_plural "%1 tracks do not match the AccurateRip database."
+msgstr[0] "%1 celiņš neatbilst AccurateRip datubāzei."
+msgstr[1] "%1 celiņi neatbilst AccurateRip datubāzei."
+msgstr[2] "%1 celiņu neatbilst AccurateRip datubāzei."
+
+#: dialogs/extractingprogressdialog.cpp:473
+#, kde-format
+msgid "%1 track does not match the CUETools database."
+msgid_plural "%1 tracks do not match the CUETools database."
+msgstr[0] "%1 celiņš neatbilst CUETools datubāzei."
+msgstr[1] "%1 celiņi neatbilst CUETools datubāzei."
+msgstr[2] "%1 celiņu neatbilst CUETools datubāzei."
+
+#: dialogs/extractingprogressdialog.cpp:494
+#: dialogs/extractingprogressdialog.cpp:582
+#, kde-format
+msgid "Canceled"
+msgstr "Atcelts"
+
+#: dialogs/extractingprogressdialog.cpp:496
+#: dialogs/extractingprogressdialog.cpp:510
+#, kde-format
+msgid "Not performed"
+msgstr "Nav veikts"
+
+#: dialogs/extractingprogressdialog.cpp:502
+#, kde-format
+msgid "%1 track extracted without read errors"
+msgid_plural "%1 tracks extracted without read errors"
+msgstr[0] "%1 celiņš nolasīts bez lasīšanas kļūdām"
+msgstr[1] "%1 celiņi nolasīti bez lasīšanas kļūdām"
+msgstr[2] "%1 celiņu nolasīts bez lasīšanas kļūdām"
+
+#: dialogs/extractingprogressdialog.cpp:504
+#, kde-format
+msgid "Extracted with %1 unreliable position"
+msgid_plural "Extracted with %1 unreliable positions"
+msgstr[0] "Nolasīts ar %1 neuzticamu pozīciju"
+msgstr[1] "Nolasīts ar %1 neuzticamām pozīcijām"
+msgstr[2] "Nolasīts ar %1 neuzticamu pozīciju"
+
+#: dialogs/extractingprogressdialog.cpp:505
+#, kde-format
+msgid "Extracted with warnings, see rip log"
+msgstr "Nolasīts ar brīdinājumiem, skatiet kopēšanas žurnālu"
+
+#: dialogs/extractingprogressdialog.cpp:506
+#, kde-format
+msgid "Extraction failed"
+msgstr "Nolasīšana neizdevās"
+
+#: dialogs/extractingprogressdialog.cpp:510
+#: dialogs/extractingprogressdialog.cpp:686
+#, kde-format
+msgid "Not requested"
+msgstr "Nav pieprasīts"
+
+#: dialogs/extractingprogressdialog.cpp:512
+#, kde-format
+msgid "The repaired image could not be verified"
+msgstr "Salaboto tēlu neizdevās pārbaudīt"
+
+#. i18n: AccurateRip and CTDB (CUETools database) are names of online databases
+#: dialogs/extractingprogressdialog.cpp:515
+#, kde-format
+msgid "%1 track confirmed by AccurateRip or CTDB"
+msgid_plural "%1 tracks confirmed by AccurateRip or CTDB"
+msgstr[0] "%1 celiņu apstiprināja AccurateRip vai CTDB"
+msgstr[1] "%1 celiņus apstiprināja AccurateRip vai CTDB"
+msgstr[2] "%1 celiņu apstiprināja AccurateRip vai CTDB"
+
+#: dialogs/extractingprogressdialog.cpp:519
+#, kde-format
+msgid "%2 of %1 track confirmed"
+msgid_plural "%2 of %1 tracks confirmed"
+msgstr[0] "Apstiprināts %2 no %1 celiņa"
+msgstr[1] "Apstiprināti %2 no %1 celiņiem"
+msgstr[2] "Apstiprināti %2 no %1 celiņiem"
+
+#: dialogs/extractingprogressdialog.cpp:521
+#, kde-format
+msgid "Database mismatches detected"
+msgstr "Konstatētas neatbilstības datubāzei"
+
+#: dialogs/extractingprogressdialog.cpp:523
+#, kde-format
+msgid "Database lookup failed"
+msgstr "Uzmeklēšana datubāzē neizdevās"
+
+#: dialogs/extractingprogressdialog.cpp:525
+#, kde-format
+msgid "Verification incomplete, see rip log"
+msgstr "Pārbaude nav pabeigta, skatiet kopēšanas žurnālu"
+
+#: dialogs/extractingprogressdialog.cpp:532
+#, kde-format
+msgid "%1 optional output task failed"
+msgid_plural "%1 optional output tasks failed"
+msgstr[0] "Neizdevās %1 neobligāts izvades uzdevums"
+msgstr[1] "Neizdevās %1 neobligāti izvades uzdevumi"
+msgstr[2] "Neizdevās %1 neobligātu izvades uzdevumu"
+
+#. i18n: %1 is the folder the audio files were written to
+#: dialogs/extractingprogressdialog.cpp:536
+#, kde-format
+msgid "Saved to %1"
+msgstr "Saglabāts mapē %1"
+
+#: dialogs/extractingprogressdialog.cpp:537
+#, kde-format
+msgid "Audio saved, but some output operations failed, see rip log"
+msgstr ""
+"Audio saglabāts, bet dažas izvades darbības neizdevās, skatiet kopēšanas "
+"žurnālu"
+
+#: dialogs/extractingprogressdialog.cpp:538
+#, kde-format
+msgid "Audio output failed"
+msgstr "Audio izvade neizdevās"
+
+#: dialogs/extractingprogressdialog.cpp:541
+#, kde-format
+msgid "External command running separately, result pending"
+msgstr "Ārējā komanda darbojas atsevišķi, rezultāts gaidāms"
+
+#: dialogs/extractingprogressdialog.cpp:555
+#, kde-format
+msgid "Show Rip Log..."
+msgstr "Rādīt kopēšanas žurnālu..."
+
+#: dialogs/extractingprogressdialog.cpp:560
+#, kde-format
+msgid "Open Folder"
+msgstr "Atvērt mapi"
+
+#: dialogs/extractingprogressdialog.cpp:574
+#, kde-format
+msgid "Finished"
+msgstr "Pabeigts"
+
+#: dialogs/extractingprogressdialog.cpp:578
+#, kde-format
+msgid "Finished with warnings"
+msgstr "Pabeigts ar brīdinājumiem"
+
+#: dialogs/extractingprogressdialog.cpp:586
+#, kde-format
+msgid "Failed"
+msgstr "Neizdevās"
+
+#. i18n: %1 is what is being read, %2 the read speed as a multiple of the normal playback speed of a CD
+#: dialogs/extractingprogressdialog.cpp:679
+#, kde-format
+msgctxt "what is read, read speed"
+msgid "%1 · %2×"
+msgstr "%1 · %2×"
+
+#: dialogs/extractingprogressdialog.cpp:690
+#, kde-format
+msgid "Waiting for the first track"
+msgstr "Gaida pirmo celiņu"
+
+#: dialogs/extractingprogressdialog.cpp:695
+#, kde-format
+msgid "%2 of %1 track confirmed so far"
+msgid_plural "%2 of %1 tracks confirmed so far"
+msgstr[0] "Pagaidām apstiprināts %2 no %1 celiņa"
+msgstr[1] "Pagaidām apstiprināti %2 no %1 celiņiem"
+msgstr[2] "Pagaidām apstiprināti %2 no %1 celiņiem"
+
+#: dialogs/extractingprogressdialog.cpp:747
+#, kde-format
+msgid "Ripping log"
+msgstr "Kopēšanas žurnāls"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, details_button)
+#: dialogs/extractingprogresswidgetUI.ui:33
+#, kde-format
+msgid "Show/hide details"
+msgstr "Rādīt/slēpt sīkāku informāciju"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_time)
+#: dialogs/extractingprogresswidgetUI.ui:117
+#, kde-format
+msgid "Time since the rip started"
+msgstr "Laiks kopš kopēšanas sākuma"
+
+#. i18n: ectx: property (text), widget (QLabel, stage_extraction_name)
+#: dialogs/extractingprogresswidgetUI.ui:171
+#, kde-format
+msgid "Extraction"
+msgstr "Nolasīšana"
+
+#. i18n: ectx: property (text), widget (QLabel, stage_verification_name)
+#: dialogs/extractingprogresswidgetUI.ui:209
+#, kde-format
+msgid "Verification"
+msgstr "Pārbaude"
+
+#. i18n: ectx: property (text), widget (QLabel, stage_output_name)
+#: dialogs/extractingprogresswidgetUI.ui:247
+#, kde-format
+msgid "Output"
+msgstr "Izvade"
+
+#: dialogs/logviewdialog.cpp:56 dialogs/logviewdialog.cpp:69
+#, kde-format
+msgctxt "@title:window"
+msgid "Save Log"
+msgstr "Saglabāt žurnālu"
+
+#: dialogs/logviewdialog.cpp:69
+#, kde-format
+msgid "The log could not be saved to %1."
+msgstr "Žurnālu neizdevās saglabāt %1."
+
+#: dialogs/metadatacandidatedialog.cpp:21
+#, kde-format
+msgid "Select Album Information"
+msgstr "Izvēlēties albuma informāciju"
+
+#. i18n: %1 is where the candidate comes from (MusicBrainz, gnudb, CD-Text), %2 describes the candidate
+#: dialogs/metadatacandidatedialog.cpp:29
+#, kde-format
+msgctxt "metadata source: candidate"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#. i18n: %1 is a number from 0 to 100; write the percent sign as usual in your language
+#: dialogs/metadatacandidatedialog.cpp:32
+#, kde-format
+msgid "Match quality: %1%"
+msgstr "Atbilstības kvalitāte: %1%"
+
+#: dialogs/profiledatacoverdialog.cpp:11
+#, kde-format
+msgid "Cover Settings"
+msgstr "Vāciņa iestatījumi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_scale)
+#: dialogs/profiledatacoverwidgetUI.ui:27
+#, kde-format
+msgid "Scale before store:"
+msgstr "Mērogot pirms saglabāšanas:"
+
+#. i18n: multiplication sign between two spinboxes
+#. i18n: ectx: property (text), widget (QLabel, label_x)
+#: dialogs/profiledatacoverwidgetUI.ui:53
+#, kde-format
+msgid "×"
+msgstr "×"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_png)
+#: dialogs/profiledatacoverwidgetUI.ui:73
+#, kde-format
+msgid "Store as PNG instead of JPEG"
+msgstr "Saglabāt kā PNG, nevis JPEG"
+
+#. i18n: ectx: property (text), widget (QLabel, label_scheme)
+#: dialogs/profiledatacoverwidgetUI.ui:86
+#, kde-format
+msgid "Cover scheme:"
+msgstr "Vāciņa shēma:"
+
+#: dialogs/profiledatacuedialog.cpp:11
+#, kde-format
+msgid "Cue Sheet Settings"
+msgstr "CUE datnes iestatījumi"
+
+#. i18n: a file name, or a pattern with placeholders such as $artist
+#. i18n: ectx: property (text), widget (QLabel, label_scheme)
+#: dialogs/profiledatacuewidgetUI.ui:27
+#: dialogs/profiledatalogfilewidgetUI.ui:34
+#: dialogs/profiledataplaylistwidgetUI.ui:27
+#, kde-format
+msgid "Name/Scheme:"
+msgstr "Nosaukums/shēma:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_mcn_isrc)
+#: dialogs/profiledatacuewidgetUI.ui:41
+#, kde-format
+msgid ""
+"<html><head/><body><p>Write Media Catalog Number (MCN) and International "
+"Standard Recording Codes (ISRC, ISO 3901) of the tracks into the cue sheet "
+"(if your drive have the capability).</p><p>Depending on your drive it could "
+"take a few seconds at the end of your ripping process.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Ierakstīt CUE datnē celiņu multivides kataloga numuru "
+"(MCN) un starptautiskos standarta ierakstu kodus (ISRC, ISO 3901), ja "
+"diskdzinis to spēj.</p><p>Atkarībā no diskdziņa kopēšanas beigās tas var "
+"aizņemt dažas sekundes.</p></body></html>"
+
+#. i18n: MCN: media catalog number (the barcode of the disc); ISRC: International Standard Recording Code
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_mcn_isrc)
+#: dialogs/profiledatacuewidgetUI.ui:44
+#, kde-format
+msgid "Add MCN and ISRC values (if available)"
+msgstr "Pievienot MCN un ISRC vērtības (ja pieejamas)"
+
+#: dialogs/profiledatadialog.cpp:99
+#, kde-format
+msgid "One file per track"
+msgstr "Viena datne katram celiņam"
+
+#: dialogs/profiledatadialog.cpp:100
+#, kde-format
+msgid "Whole disc as one image file"
+msgstr "Viss disks kā viena tēla datne"
+
+#: dialogs/profiledatadialog.cpp:132
+#, kde-format
+msgid "Modify Profile"
+msgstr "Mainīt profilu"
+
+#: dialogs/profiledatadialog.cpp:203
+#, kde-format
+msgid "Create Profile"
+msgstr "Izveidot profilu"
+
+#: dialogs/profiledatadialog.cpp:214
+#, kde-format
+msgid "New Profile"
+msgstr "Jauns profils"
+
+#: dialogs/profiledatadialog.cpp:314
+#, kde-format
+msgid "Only used when ripping one file per track"
+msgstr "Izmanto tikai, kopējot katru celiņu savā datnē"
+
+#: dialogs/profiledatadialog.cpp:316
+#, kde-format
+msgid "Only used when ripping the whole disc as one image file"
+msgstr "Izmanto tikai, kopējot visu disku vienā tēla datnē"
+
+#: dialogs/profiledatadialog.cpp:333
+#, kde-format
+msgctxt "@item encoder"
+msgid "%1 (not installed)"
+msgstr "%1 (nav instalēts)"
+
+#: dialogs/profiledatadialog.cpp:334 models/profilemodel.cpp:522
+#, kde-format
+msgid "An image requires a lossless encoder."
+msgstr "Tēlam vajadzīgs bezzudumu kodētājs."
+
+#. i18n: %1 is a sentence naming the missing plugin
+#: dialogs/profiledatadialog.cpp:347
+#, kde-format
+msgid ""
+"%1 The settings are kept, but the profile cannot be used until the plugin is "
+"installed."
+msgstr ""
+"%1 Iestatījumi tiek saglabāti, bet profilu nevar izmantot, kamēr spraudnis "
+"nav instalēts."
+
+#: dialogs/profiledatahookdialog.cpp:11
+#, kde-format
+msgid "Command Settings"
+msgstr "Komandas iestatījumi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_command)
+#: dialogs/profiledatahookwidgetUI.ui:27
+#, kde-format
+msgid "Command:"
+msgstr "Komanda:"
+
+#. i18n: ectx: property (placeholderText), widget (SchemeEdit, schemeedit_command)
+#: dialogs/profiledatahookwidgetUI.ui:37 widgets/schemeedit.cpp:113
+#, kde-format
+msgid "Please set a command"
+msgstr "Lūdzu, iestatiet komandu"
+
+#: dialogs/profiledatalogfiledialog.cpp:11
+#, kde-format
+msgid "Log Files Settings"
+msgstr "Žurnāla datņu iestatījumi"
+
+#: dialogs/profiledataplaylistdialog.cpp:11
+#, kde-format
+msgid "Playlist Settings"
+msgstr "Atskaņošanas saraksta iestatījumi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_abs_file_path)
+#: dialogs/profiledataplaylistwidgetUI.ui:41
+#, kde-format
+msgid "Use absolute file paths in playlist"
+msgstr "Atskaņošanas sarakstā izmantot absolūtus datņu ceļus"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_utf8)
+#: dialogs/profiledataplaylistwidgetUI.ui:48
+#, kde-format
+msgid "UTF-8 coding in playlist"
+msgstr "UTF-8 kodējums atskaņošanas sarakstā"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab)
+#: dialogs/profiledatawidgetUI.ui:42
+#, kde-format
+msgid "Encoder"
+msgstr "Kodētājs"
+
+#. i18n: ectx: property (text), widget (QLabel, label_output)
+#: dialogs/profiledatawidgetUI.ui:50
+#, kde-format
+msgid "Output:"
+msgstr "Izvade:"
+
+#. i18n: ectx: property (toolTip), widget (KComboBox, kcombobox_output)
+#: dialogs/profiledatawidgetUI.ui:60
+#, kde-format
+msgid ""
+"Rip one file per track, or the whole disc as one image file (lossless "
+"encoders only)"
+msgstr ""
+"Kopēt katru celiņu savā datnē vai visu disku vienā tēla datnē (tikai "
+"bezzudumu kodētājiem)"
+
+#. i18n: ectx: property (text), widget (QLabel, label_encoder)
+#: dialogs/profiledatawidgetUI.ui:67
+#, kde-format
+msgid "Encoder:"
+msgstr "Kodētājs:"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_3)
+#: dialogs/profiledatawidgetUI.ui:107
+#, kde-format
+msgid "Filenames"
+msgstr "Datņu nosaukumi"
+
+#. i18n: a scheme is a file name pattern with placeholders such as $artist
+#. i18n: ectx: property (text), widget (QLabel, label_scheme)
+#: dialogs/profiledatawidgetUI.ui:130
+#, kde-format
+msgid "Scheme:"
+msgstr "Shēma:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_fat32compatible)
+#: dialogs/profiledatawidgetUI.ui:158
+#, kde-format
+msgid "Create FAT32 compatible filenames"
+msgstr "Veidot ar FAT32 savietojamus datņu nosaukumus"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_underscore)
+#: dialogs/profiledatawidgetUI.ui:171
+#, kde-format
+msgid "Replace spaces with underscores"
+msgstr "Aizstāt atstarpes ar pasvītrām"
+
+#. i18n: keep ${trackno length=3} as it is
+#. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_2digitstracknum)
+#: dialogs/profiledatawidgetUI.ui:178
+#, kde-format
+msgid ""
+"A length parameter in the scheme, e.g. ${trackno length=3}, takes precedence."
+msgstr "Shēmas garuma parametram, piem., ${trackno length=3}, ir priekšroka."
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_2digitstracknum)
+#: dialogs/profiledatawidgetUI.ui:181
+#, kde-format
+msgid "Set 2 digits track number (e.g. 01, 02, 03)..."
+msgstr "Celiņa numurs ar 2 cipariem (piem., 01, 02, 03)..."
+
+#. i18n: the tab for ripping the whole disc into one image file, not a picture
+#. i18n: ectx: attribute (title), widget (QWidget, tab_image)
+#: dialogs/profiledatawidgetUI.ui:205
+#, kde-format
+msgctxt "@title:tab"
+msgid "Image"
+msgstr "Tēls"
+
+#. i18n: a scheme is a file name pattern with placeholders such as $artist
+#. i18n: ectx: property (text), widget (QLabel, label_image_scheme)
+#: dialogs/profiledatawidgetUI.ui:217
+#, kde-format
+msgid "Image scheme:"
+msgstr "Tēla shēma:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_ctdb_repair)
+#: dialogs/profiledatawidgetUI.ui:231
+#, kde-format
+msgid ""
+"<html><head/><body><p>If the CUETools database (CTDB) reports differences "
+"after the rip, Audex downloads its recovery data and repairs the image. The "
+"image is only replaced if it matches the database afterwards.</p><p>Enables "
+"the CTDB verification for image rips. Without differences nothing is "
+"downloaded or changed.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Ja CUETools datubāze (CTDB) pēc kopēšanas uzrāda "
+"atšķirības, Audex lejupielādē tās atkopšanas datus un salabo tēlu. Tēls tiek "
+"aizstāts tikai tad, ja pēc tam tas atbilst datubāzei.</p><p>Ieslēdz CTDB "
+"pārbaudi tēlu kopēšanai. Ja atšķirību nav, nekas netiek lejupielādēts vai "
+"mainīts.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_ctdb_repair)
+#: dialogs/profiledatawidgetUI.ui:234
+#, kde-format
+msgid "Repair with the CUETools database if differences are found"
+msgstr "Ja atrastas atšķirības, salabot ar CUETools datubāzi"
+
+#. i18n: keep &lt;name&gt;.unrepaired.&lt;suffix&gt; as it is
+#. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_ctdb_repair_keep_original)
+#: dialogs/profiledatawidgetUI.ui:259
+#, kde-format
+msgid ""
+"Keep the image as it was read next to the repaired one, as \"<name>."
+"unrepaired.<suffix>\"."
+msgstr ""
+"Blakus salabotajam tēlam saglabāt tēlu tādu, kāds tas tika nolasīts, kā "
+"„<name>.unrepaired.<suffix>“."
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_ctdb_repair_keep_original)
+#: dialogs/profiledatawidgetUI.ui:262
+#, kde-format
+msgid "Keep the unrepaired image file"
+msgstr "Saglabāt nesalaboto tēla datni"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
+#: dialogs/profiledatawidgetUI.ui:288
+#, kde-format
+msgid "Extra"
+msgstr "Papildus"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_cover)
+#: dialogs/profiledatawidgetUI.ui:319
+#, kde-format
+msgid "Store cover file"
+msgstr "Saglabāt vāciņa datni"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_playlist)
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_cover)
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_cue)
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_logfile)
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_hook)
+#: dialogs/profiledatawidgetUI.ui:332 dialogs/profiledatawidgetUI.ui:358
+#: dialogs/profiledatawidgetUI.ui:375 dialogs/profiledatawidgetUI.ui:382
+#: dialogs/profiledatawidgetUI.ui:403
+#, kde-format
+msgid "Settings..."
+msgstr "Iestatījumi..."
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_playlist)
+#: dialogs/profiledatawidgetUI.ui:345
+#, kde-format
+msgid "Create playlist"
+msgstr "Izveidot atskaņošanas sarakstu"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_cue)
+#: dialogs/profiledatawidgetUI.ui:365
+#, kde-format
+msgid ""
+"<html><head/><body><p>A cue sheet describes the disc: where its tracks, "
+"pregaps and indexes lie in the ripped files. With it a rip can be checked "
+"against AccurateRip and the CUETools database again later, or burned like "
+"the original.</p><p>For one file per track the pregaps are where &quot;"
+"Pregaps in track files&quot; (General settings) puts them. Without &quot;"
+"Read pregaps and indexes from the Q sub-channel&quot; the cue sheet has no "
+"pregaps.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>CUE datne apraksta disku: kur nokopētajās datnēs "
+"atrodas tā celiņi, priekšpauzes un indeksi. Ar to kopiju vēlāk var atkal "
+"pārbaudīt pret AccurateRip un CUETools datubāzi vai ierakstīt tāpat kā "
+"oriģinālu.</p><p>Ja katram celiņam ir sava datne, priekšpauzes atrodas tur, "
+"kur tās novieto iestatījums &quot;Priekšpauzes celiņu datnēs&quot; "
+"(Vispārīgi iestatījumi). Bez &quot;Nolasīt priekšpauzes un indeksus no Q "
+"apakškanāla&quot; CUE datnē priekšpauzu nav.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_cue)
+#: dialogs/profiledatawidgetUI.ui:368
+#, kde-format
+msgid "Create cue sheet"
+msgstr "Izveidot CUE datni"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_logfile)
+#: dialogs/profiledatawidgetUI.ui:389
+#, kde-format
+msgid "Save log file"
+msgstr "Saglabāt žurnāla datni"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_hook)
+#: dialogs/profiledatawidgetUI.ui:396
+#, kde-format
+msgid "Run command after rip"
+msgstr "Pēc kopēšanas palaist komandu"
+
+#: main.cpp:27
+#, kde-format
+msgid "Audex"
+msgstr "Audex"
+
+#: main.cpp:29
+#, kde-format
+msgctxt "@info"
+msgid "Audio ripping application"
+msgstr "Audio kopēšanas lietotne"
+
+#: main.cpp:31
+#, kde-format
+msgid "Copyright © 2007-2026 Marco Nelles"
+msgstr "Autortiesības © 2007-2026 Marco Nelles"
+
+#: main.cpp:34
+#, kde-format
+msgid "Marco Nelles"
+msgstr "Marco Nelles"
+
+#: main.cpp:34
+#, kde-format
+msgid "Current maintainer, main developer"
+msgstr "Pašreizējais uzturētājs, galvenais izstrādātājs"
+
+#: main.cpp:35
+#, kde-format
+msgid "Craig Drummond"
+msgstr "Craig Drummond"
+
+#: main.cpp:35
+#, kde-format
+msgid "GUI improvements, development"
+msgstr "GUI uzlabojumi, izstrāde"
+
+#: main.cpp:36
+#, kde-format
+msgid "Elson"
+msgstr "Elson"
+
+#: main.cpp:36
+#, kde-format
+msgid "development"
+msgstr "izstrāde"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_metadataProvider)
+#: main.cpp:37 mainwindow.cpp:296 widgets/generalsettingswidgetUI.ui:79
+#, kde-format
+msgid "MusicBrainz"
+msgstr "MusicBrainz"
+
+#: main.cpp:37
+#, kde-format
+msgid "Provides online disc lookup database"
+msgstr "Nodrošina tiešsaistes disku uzmeklēšanas datubāzi"
+
+#: main.cpp:38
+#, kde-format
+msgid "AccurateRip"
+msgstr "AccurateRip"
+
+#: main.cpp:38
+#, kde-format
+msgid "Provides CD ripping accuracy verification"
+msgstr "Nodrošina CD kopēšanas precizitātes pārbaudi"
+
+#: main.cpp:39
+#, kde-format
+msgid "CUETools database"
+msgstr "CUETools datubāze"
+
+#: main.cpp:40
+#, kde-format
+msgid "Provides rip verification and recovery data"
+msgstr "Nodrošina kopiju pārbaudes un atkopšanas datus"
+
+#: main.cpp:43
+#, kde-format
+msgid "Gregory S. Chudov"
+msgstr "Gregory S. Chudov"
+
+#: main.cpp:44
+#, kde-format
+msgid "CUETools; the CTDB verification and repair follow its implementation"
+msgstr "CUETools; CTDB pārbaude un labošana seko tā realizācijai"
+
+#: main.cpp:47
+#, kde-format
+msgid "René Mogensen"
+msgstr "René Mogensen"
+
+#: main.cpp:47
+#, kde-format
+msgid "gnudb.org; Provides online disc lookup database"
+msgstr "gnudb.org; nodrošina tiešsaistes disku uzmeklēšanas datubāzi"
+
+#: main.cpp:48
+#, kde-format
+msgid "Thomas Schmitt"
+msgstr "Thomas Schmitt"
+
+#: main.cpp:49
+#, kde-format
+msgid "libburn; the CD-R/RW manufacturer codes follow its table"
+msgstr "libburn; CD-R/RW ražotāju kodi ņemti no tā tabulas"
+
+#: main.cpp:52
+#, kde-format
+msgid "Chris Moeller"
+msgstr "Chris Moeller"
+
+#: main.cpp:53
+#, kde-format
+msgid "FFmpeg's HDCD filter; the HDCD detection is ported from it"
+msgstr "FFmpeg HDCD filtrs; HDCD noteikšana ir pārnesta no tā"
+
+#: main.cpp:56
+#, kde-format
+msgid "credativ GmbH"
+msgstr "credativ GmbH"
+
+#: main.cpp:56
+#, kde-format
+msgid "Special thanks to credativ GmbH (Germany)"
+msgstr "Īpaša pateicība credativ GmbH (Vācija)"
+
+#: main.cpp:57
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Rihards Priedītis"
+
+#: main.cpp:57
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "rprieditis@gmail.com"
+
+#. i18n: CD term: titles stored on the disc itself
+#. i18n: CD term: titles stored on the disc itself
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_metadataProvider)
+#: mainwindow.cpp:159 mainwindow.cpp:291 widgets/generalsettingswidgetUI.ui:84
+#, kde-format
+msgid "CD-Text"
+msgstr "CD-Text"
+
+#: mainwindow.cpp:239 widgets/discplaceholder.cpp:25
+#, kde-format
+msgid "Eject"
+msgstr "Izstumt"
+
+#: mainwindow.cpp:250
+#, kde-format
+msgid "Select the drive to rip from"
+msgstr "Izvēlieties diskdzini, no kura kopēt"
+
+#. i18n: the drive selection in the toolbar
+#: mainwindow.cpp:255
+#, kde-format
+msgid "Drive"
+msgstr "Diskdzinis"
+
+#: mainwindow.cpp:261
+#, kde-format
+msgid "Profile:"
+msgstr "Profils:"
+
+#: mainwindow.cpp:274
+#, kde-format
+msgid "&Profile:"
+msgstr "&Profils:"
+
+#. i18n: the profile selection in the toolbar
+#: mainwindow.cpp:281
+#, kde-format
+msgid "Profile"
+msgstr "Profils"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_metadataProvider)
+#: mainwindow.cpp:301 widgets/generalsettingswidgetUI.ui:89
+#, kde-format
+msgid "gnudb (CDDB)"
+msgstr "gnudb (CDDB)"
+
+#. i18n: look up the album information online
+#: mainwindow.cpp:311 mainwindow.cpp:323
+#, kde-format
+msgid "Fetch"
+msgstr "Ielādēt"
+
+#. i18n: edit the album information of the disc
+#: mainwindow.cpp:331
+#, kde-format
+msgid "Edit"
+msgstr "Rediģēt"
+
+#. i18n: remove artist, titles and cover of the disc
+#: mainwindow.cpp:339
+#, kde-format
+msgid "Clear"
+msgstr "Notīrīt"
+
+#: mainwindow.cpp:341
+#, kde-format
+msgid "Removes artist, titles and the cover of this disc"
+msgstr "Noņem šī diska izpildītāju, nosaukumus un vāciņu"
+
+#. i18n: rip: copy the audio of the CD into files
+#: mainwindow.cpp:347
+#, kde-format
+msgid "Rip..."
+msgstr "Kopēt..."
+
+#: mainwindow.cpp:354
+#, kde-format
+msgid "Check Rip..."
+msgstr "Pārbaudīt kopiju..."
+
+#: mainwindow.cpp:356
+#, kde-format
+msgid ""
+"Reads a finished rip back and checks it against its rip log, AccurateRip and "
+"the CUETools database"
+msgstr ""
+"Nolasa gatavu kopiju un pārbauda to pret tās kopēšanas žurnālu, AccurateRip "
+"un CUETools datubāzi"
+
+#: mainwindow.cpp:363
+#, kde-format
+msgid "Split Titles..."
+msgstr "Sadalīt nosaukumus..."
+
+#: mainwindow.cpp:368
+#, kde-format
+msgid "Swap Artists And Titles"
+msgstr "Samainīt vietām izpildītājus un nosaukumus"
+
+#: mainwindow.cpp:373
+#, kde-format
+msgid "Capitalize"
+msgstr "Lielie sākumburti"
+
+#: mainwindow.cpp:378
+#, kde-format
+msgid "Auto Fill Artists"
+msgstr "Automātiski aizpildīt izpildītājus"
+
+#: mainwindow.cpp:383
+#, kde-format
+msgid "Select All Tracks"
+msgstr "Atlasīt visus celiņus"
+
+#: mainwindow.cpp:388
+#, kde-format
+msgid "Deselect All Tracks"
+msgstr "Noņemt atlasi visiem celiņiem"
+
+#: mainwindow.cpp:393
+#, kde-format
+msgid "Invert Selection"
+msgstr "Invertēt atlasi"
+
+#. i18n: %1 is a list of folders, one per line; AUDEX_ENCODER_PLUGIN_PATH is the name of an environment variable
+#: mainwindow.cpp:425
+#, kde-format
+msgid ""
+"Encoder plugins are searched in:\n"
+"%1\n"
+"\n"
+"The environment variable AUDEX_ENCODER_PLUGIN_PATH adds further folders."
+msgstr ""
+"Kodētāju spraudņus meklē:\n"
+"%1\n"
+"\n"
+"Vides mainīgais AUDEX_ENCODER_PLUGIN_PATH pievieno citas mapes."
+
+#: mainwindow.cpp:505
+#, kde-format
+msgid "Do you really want to remove artist, titles and the cover of this disc?"
+msgstr "Vai tiešām vēlaties noņemt šī diska izpildītāju, nosaukumus un vāciņu?"
+
+#: mainwindow.cpp:506
+#, kde-format
+msgid "Clear Metadata"
+msgstr "Notīrīt metadatus"
+
+#: mainwindow.cpp:530
+#, kde-format
+msgid "No usable profile is selected."
+msgstr "Nav izvēlēts neviens lietojams profils."
+
+#: mainwindow.cpp:530
+#, kde-format
+msgid "Profile not available"
+msgstr "Profils nav pieejams"
+
+#: mainwindow.cpp:536
+#, kde-format
+msgid ""
+"The profile creates an image, which requires a lossless encoder (FLAC, WAVE "
+"or AIFF). Please change the profile."
+msgstr ""
+"Profils izveido tēlu, kam vajadzīgs bezzudumu kodētājs (FLAC, WAVE vai "
+"AIFF). Lūdzu, mainiet profilu."
+
+#. i18n: a rip of the whole disc into one image file
+#: mainwindow.cpp:538
+#, kde-format
+msgid "Image rip"
+msgstr "Tēla kopija"
+
+#: mainwindow.cpp:548
+#, kde-format
+msgid "No cover was set. Do you really want to continue?"
+msgstr "Vāciņš nav iestatīts. Vai tiešām vēlaties turpināt?"
+
+#: mainwindow.cpp:549
+#, kde-format
+msgid "Cover is empty"
+msgstr "Vāciņš ir tukšs"
+
+#: mainwindow.cpp:589 mainwindow.cpp:595 mainwindow.cpp:629
+#, kde-format
+msgid "Check Rip"
+msgstr "Pārbaudīt kopiju"
+
+#: mainwindow.cpp:589
+#, kde-format
+msgid "Rip logs (*.log);;All files (*)"
+msgstr "Kopēšanas žurnāli (*.log);;Visas datnes (*)"
+
+#: mainwindow.cpp:594
+#, kde-format
+msgid "Checking the rip..."
+msgstr "Pārbauda kopiju..."
+
+#: mainwindow.cpp:594
+#, kde-format
+msgid "Cancel"
+msgstr "Atcelt"
+
+#: mainwindow.cpp:629
+#, kde-format
+msgid "The rip cannot be checked."
+msgstr "Kopiju nevar pārbaudīt."
+
+#: mainwindow.cpp:635
+#, kde-format
+msgid "Check Rip: Everything Is Fine"
+msgstr "Kopijas pārbaude: viss kārtībā"
+
+#: mainwindow.cpp:638
+#, kde-format
+msgid "Check Rip: Not Confirmed"
+msgstr "Kopijas pārbaude: nav apstiprināta"
+
+#: mainwindow.cpp:641
+#, kde-format
+msgid "Check Rip: Not Correct"
+msgstr "Kopijas pārbaude: nav pareiza"
+
+#: mainwindow.cpp:644
+#, kde-format
+msgid "Check Rip: Not Checked Completely"
+msgstr "Kopijas pārbaude: nav pārbaudīta pilnībā"
+
+#: mainwindow.cpp:655
+#, kde-format
+msgid "General settings"
+msgstr "Vispārīgie iestatījumi"
+
+#: mainwindow.cpp:658
+#, kde-format
+msgid "Device settings"
+msgstr "Ierīces iestatījumi"
+
+#: mainwindow.cpp:661
+#, kde-format
+msgid "Profiles"
+msgstr "Profili"
+
+#: mainwindow.cpp:678
+#, kde-format
+msgid "Split titles"
+msgstr "Sadalīt nosaukumus"
+
+#. i18n: the divider splits each title into artist and title, e.g. " - "
+#: mainwindow.cpp:680
+#, kde-format
+msgid ""
+"Please set a divider string. Be aware of empty spaces.\n"
+"\n"
+"Divider:"
+msgstr ""
+"Lūdzu, iestatiet atdalītāja virkni. Pievērsiet uzmanību atstarpēm.\n"
+"\n"
+"Atdalītājs:"
+
+#: mainwindow.cpp:692
+#, kde-format
+msgid "Do you really want to swap all artists and titles?"
+msgstr "Vai tiešām vēlaties samainīt vietām visus izpildītājus un nosaukumus?"
+
+#: mainwindow.cpp:693
+#, kde-format
+msgid "Swap artists and titles"
+msgstr "Samainīt vietām izpildītājus un nosaukumus"
+
+#: mainwindow.cpp:707
+#, kde-format
+msgid "Do you really want to capitalize all artists and titles?"
+msgstr ""
+"Vai tiešām vēlaties visus izpildītājus un nosaukumus rakstīt ar lielajiem "
+"sākumburtiem?"
+
+#: mainwindow.cpp:708
+#, kde-format
+msgid "Capitalize artists and titles"
+msgstr "Rakstīt izpildītājus un nosaukumus ar lielajiem sākumburtiem"
+
+#: mainwindow.cpp:722
+#, kde-format
+msgid "Do you really want to autofill track artists?"
+msgstr "Vai tiešām vēlaties automātiski aizpildīt celiņu izpildītājus?"
+
+#: mainwindow.cpp:723
+#, kde-format
+msgid "Autofill artists"
+msgstr "Automātiski aizpildīt izpildītājus"
+
+#. i18n: %1 is the name of the drive, %2 its device; shown only when two drives of the same model are attached
+#: mainwindow.cpp:806
+#, kde-format
+msgctxt "@item:inlistbox drive name (device)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: mainwindow.cpp:809
+#, kde-format
+msgctxt "@item:inlistbox drive and its disc"
+msgid "%1 – audio CD"
+msgstr "%1 – audio CD"
+
+#: mainwindow.cpp:812
+#, kde-format
+msgctxt "@item:inlistbox drive and its disc"
+msgid "%1 – no audio CD"
+msgstr "%1 – nav audio CD"
+
+#: mainwindow.cpp:815
+#, kde-format
+msgctxt "@item:inlistbox drive and its disc"
+msgid "%1 – no disc"
+msgstr "%1 – nav diska"
+
+#: mainwindow.cpp:821 mainwindow.cpp:927 widgets/devicewidget.cpp:422
+#, kde-format
+msgid "No optical drive found"
+msgstr "Nav atrasts neviens optiskais diskdzinis"
+
+#: mainwindow.cpp:927
+#, kde-format
+msgid "Connect a CD drive or switch it on."
+msgstr "Pievienojiet CD diskdzini vai ieslēdziet to."
+
+#: mainwindow.cpp:930
+#, kde-format
+msgid "No disc in %1"
+msgstr "%1 nav diska"
+
+#: mainwindow.cpp:930
+#, kde-format
+msgid "Insert an audio CD to rip it."
+msgstr "Ievietojiet audio CD, lai to kopētu."
+
+#: mainwindow.cpp:934
+#, kde-format
+msgid "No audio CD in %1"
+msgstr "%1 nav audio CD"
+
+#: mainwindow.cpp:935
+#, kde-format
+msgid "The disc in this drive has no audio tracks."
+msgstr "Šajā diskdzinī esošajam diskam nav audio celiņu."
+
+#: mainwindow.cpp:939
+#, kde-format
+msgid "Reading the CD…"
+msgstr "Nolasa CD…"
+
+#: mainwindow.cpp:945
+#, kde-format
+msgid "The CD in %1 cannot be read"
+msgstr "CD diskdzinī %1 nevar nolasīt"
+
+#: mainwindow.cpp:1032
+#, kde-format
+msgid ""
+"gnudb requires an email address with every request. Please enter one in the "
+"settings."
+msgstr ""
+"gnudb katrā pieprasījumā prasa e-pasta adresi. Lūdzu, ievadiet to "
+"iestatījumos."
+
+#: mainwindow.cpp:1033 mainwindow.cpp:1053 mainwindow.cpp:1055
+#, kde-format
+msgid "Metadata Lookup"
+msgstr "Metadatu uzmeklēšana"
+
+#: mainwindow.cpp:1053
+#, kde-format
+msgid "The metadata lookup failed."
+msgstr "Metadatu uzmeklēšana neizdevās."
+
+#: mainwindow.cpp:1055
+#, kde-format
+msgid "No metadata found for this disc."
+msgstr "Šim diskam metadati nav atrasti."
+
+#: mainwindow.cpp:1103
+#, kde-format
+msgid ""
+"Cover Art Archive: the cover chosen for all releases of “%1”; this release "
+"has none of its own."
+msgstr ""
+"Cover Art Archive: vāciņš, kas izvēlēts visiem „%1“ izdevumiem; šim "
+"izdevumam pašam sava nav."
+
+#: mainwindow.cpp:1104
+#, kde-format
+msgid "Cover Art Archive: front cover of the release “%1”."
+msgstr "Cover Art Archive: izdevuma „%1“ priekšējais vāciņš."
+
+#. i18n: %1 is the name of a metadata service, e.g. MusicBrainz
+#: mainwindow.cpp:1111
+#, kde-format
+msgid "%1 offers no cover for this album."
+msgstr "%1 šim albumam vāciņu nepiedāvā."
+
+#: mainwindow.cpp:1112
+#, kde-format
+msgid ""
+"Only the release group has a cover, and its use is turned off in the "
+"settings."
+msgstr ""
+"Vāciņš ir tikai izdevumu grupai, un tās izmantošana iestatījumos ir izslēgta."
+
+#: mainwindow.cpp:1188
+#, kde-format
+msgid "No cover was found for “%1”."
+msgstr "„%1“ vāciņš netika atrasts."
+
+#. i18n: %1 is one sentence or more naming the missing plugins
+#: mainwindow.cpp:1300
+#, kde-format
+msgid "Profiles that need a missing encoder plugin are disabled. %1"
+msgstr "Profili, kam vajadzīgs trūkstošs kodētāja spraudnis, ir atspējoti. %1"
+
+#: models/profilemodel.cpp:134
+#, kde-format
+msgid "%1: the whole disc as one image file"
+msgstr "%1: viss disks kā viena tēla datne"
+
+#: models/profilemodel.cpp:135
+#, kde-format
+msgid "%1: one file per track"
+msgstr "%1: viena datne katram celiņam"
+
+#: models/profilemodel.cpp:302
+#, kde-format
+msgid "Unknown error. No index found in profile model."
+msgstr "Nezināma kļūda. Profilu modelī nav atrasts indekss."
+
+#: models/profilemodel.cpp:302 models/profilemodel.cpp:516
+#, kde-format
+msgid "This is an internal error. Please report."
+msgstr "Šī ir iekšēja kļūda. Lūdzu, ziņojiet par to."
+
+#: models/profilemodel.cpp:387
+#, kde-format
+msgid "Profile name must not be empty."
+msgstr "Profila nosaukumam jābūt norādītam."
+
+#: models/profilemodel.cpp:387
+#, kde-format
+msgid "You have given no name for the profile. Please set one."
+msgstr "Jūs neesat norādījis profila nosaukumu. Lūdzu, iestatiet to."
+
+#: models/profilemodel.cpp:401
+#, kde-format
+msgid "Profile name already exists."
+msgstr "Profila nosaukums jau eksistē."
+
+#: models/profilemodel.cpp:402
+#, kde-format
+msgid ""
+"Your profile name %1 already exists in the set of profiles. Please choose a "
+"unique one."
+msgstr ""
+"Jūsu profila nosaukums %1 jau eksistē profilu kopā. Lūdzu, izvēlieties "
+"unikālu."
+
+#: models/profilemodel.cpp:413
+#, kde-format
+msgid "Profile encoder is not defined."
+msgstr "Profila kodētājs nav definēts."
+
+#: models/profilemodel.cpp:413
+#, kde-format
+msgid "You have given no encoder for the profile. Please set one."
+msgstr "Jūs neesat norādījis profilam kodētāju. Lūdzu, iestatiet to."
+
+#: models/profilemodel.cpp:420
+#, kde-format
+msgid "Profile filename scheme is not defined."
+msgstr "Profila datņu nosaukumu shēma nav definēta."
+
+#: models/profilemodel.cpp:421
+#, kde-format
+msgid "You have given no filename scheme for the profile. Please set one."
+msgstr ""
+"Jūs neesat norādījis profilam datņu nosaukumu shēmu. Lūdzu, iestatiet to."
+
+#: models/profilemodel.cpp:448
+#, kde-format
+msgid "The image file format is unknown."
+msgstr "Attēla datnes formāts ir nezināms."
+
+#: models/profilemodel.cpp:449
+#, kde-format
+msgid ""
+"Your given image file format is unknown. Please choose one of these formats: "
+"JPEG or PNG."
+msgstr ""
+"Norādītais attēla datnes formāts ir nezināms. Lūdzu, izvēlieties kādu no "
+"šiem formātiem: JPEG vai PNG."
+
+#: models/profilemodel.cpp:458
+#, kde-format
+msgid "Cover name must not be empty."
+msgstr "Vāciņa nosaukumam jābūt norādītam."
+
+#: models/profilemodel.cpp:458
+#, kde-format
+msgid "You have given no name for the cover. Please set one."
+msgstr "Jūs neesat norādījis vāciņa nosaukumu. Lūdzu, iestatiet to."
+
+#: models/profilemodel.cpp:468
+#, kde-format
+msgid "Playlist name must not be empty."
+msgstr "Atskaņošanas saraksta nosaukumam jābūt norādītam."
+
+#: models/profilemodel.cpp:468
+#, kde-format
+msgid "You have given no name for the playlist. Please set one."
+msgstr ""
+"Jūs neesat norādījis atskaņošanas saraksta nosaukumu. Lūdzu, iestatiet to."
+
+#: models/profilemodel.cpp:484
+#, kde-format
+msgid "Log filename name must not be empty."
+msgstr "Žurnāla datnes nosaukumam jābūt norādītam."
+
+#: models/profilemodel.cpp:484
+#, kde-format
+msgid "You have given no name for the log file. Please set one."
+msgstr "Jūs neesat norādījis žurnāla datnes nosaukumu. Lūdzu, iestatiet to."
+
+#: models/profilemodel.cpp:516
+#, kde-format
+msgid "Unknown output type."
+msgstr "Nezināms izvades veids."
+
+#: models/profilemodel.cpp:523
+#, kde-format
+msgid "Please choose FLAC, WAVE or AIFF as encoder, or rip one file per track."
+msgstr ""
+"Lūdzu, izvēlieties kodētāju FLAC, WAVE vai AIFF vai kopējiet katru celiņu "
+"savā datnē."
+
+#: models/profilemodel.cpp:532
+#, kde-format
+msgid "Image filename scheme is not defined."
+msgstr "Tēla datnes nosaukuma shēma nav definēta."
+
+#: models/profilemodel.cpp:533
+#, kde-format
+msgid "You have given no filename scheme for the image file. Please set one."
+msgstr "Jūs neesat norādījis tēla datnes nosaukuma shēmu. Lūdzu, iestatiet to."
+
+#: models/profilemodel.cpp:545
+#, kde-format
+msgid "Cue sheet name must not be empty."
+msgstr "CUE datnes nosaukumam jābūt norādītam."
+
+#: models/profilemodel.cpp:545
+#, kde-format
+msgid "You have given no name for the cue sheet. Please set one."
+msgstr "Jūs neesat norādījis CUE datnes nosaukumu. Lūdzu, iestatiet to."
+
+#: models/profilemodel.cpp:968
+#, kde-format
+msgctxt "%1 is the encoder, e.g. FLAC"
+msgid "%1 Image (CUE)"
+msgstr "%1 tēls (CUE)"
+
+#: models/profilemodel.cpp:983
+#, kde-format
+msgctxt "@item name of a copied profile"
+msgid "%1 (Copy)"
+msgstr "%1 (kopija)"
+
+#: models/profilemodel.cpp:1039
+#, kde-format
+msgid "Cannot save the profiles."
+msgstr "Nevar saglabāt profilus."
+
+#: models/profilemodel.cpp:1039
+#, kde-format
+msgid "The file %1 cannot be written."
+msgstr "Datni %1 nevar ierakstīt."
+
+#: models/profilemodel.cpp:1054
+#, kde-format
+msgid "Profile file not found."
+msgstr "Profilu datne nav atrasta."
+
+#: models/profilemodel.cpp:1054
+#, kde-format
+msgid "The file %1 does not exist."
+msgstr "Datne %1 neeksistē."
+
+#: models/profilemodel.cpp:1062
+#, kde-format
+msgid "No profiles found."
+msgstr "Nav atrasts neviens profils."
+
+#: models/profilemodel.cpp:1062
+#, kde-format
+msgid "The file %1 does not contain any profiles."
+msgstr "Datnē %1 nav neviena profila."
+
+#: models/profilemodel.cpp:1076
+#, kde-format
+msgid "These profiles used a custom encoder and rip to WAVE now: %1"
+msgstr ""
+"Šie profili izmantoja pielāgotu kodētāju un tagad kopē WAVE formātā: %1"
+
+#: models/profilemodel.cpp:1078
+#, kde-format
+msgid "The command after the rip of these profiles is ignored: %1"
+msgstr "Šo profilu komanda pēc kopēšanas tiek ignorēta: %1"
+
+#: models/profilemodel.cpp:1079
+#, kde-format
+msgid "This version of Audex cannot start other programs."
+msgstr "Šī Audex versija nevar palaist citas programmas."
+
+#: utils/encoderassistant.cpp:130
+#, kde-format
+msgid "The MP3 encoder plugin is not installed (it requires %1)."
+msgstr "MP3 kodētāja spraudnis nav instalēts (tam vajag %1)."
+
+#: utils/encoderassistant.cpp:132
+#, kde-format
+msgid "The Opus encoder plugin is not installed (it requires %1)."
+msgstr "Opus kodētāja spraudnis nav instalēts (tam vajag %1)."
+
+#: utils/encoderassistant.cpp:134
+#, kde-format
+msgid "The FLAC encoder plugin is not installed (it requires %1)."
+msgstr "FLAC kodētāja spraudnis nav instalēts (tam vajag %1)."
+
+#: utils/encoderassistant.cpp:136
+#, kde-format
+msgid "The AIFF encoder plugin is not installed."
+msgstr "AIFF kodētāja spraudnis nav instalēts."
+
+#: utils/encoderassistant.cpp:138
+#, kde-format
+msgid "The encoder is not available."
+msgstr "Kodētājs nav pieejams."
+
+#: utils/encoderassistant.h:49
+#, kde-format
+msgid "MP3"
+msgstr "MP3"
+
+#: utils/encoderassistant.h:60
+#, kde-format
+msgid "Opus"
+msgstr "Opus"
+
+#: utils/encoderassistant.h:69
+#, kde-format
+msgid "FLAC (Lossless)"
+msgstr "FLAC (bezzudumu)"
+
+#: utils/encoderassistant.h:77
+#, kde-format
+msgid "WAVE (Raw Uncompressed)"
+msgstr "WAVE (neapstrādāts, nesaspiests)"
+
+#: utils/encoderassistant.h:82
+#, kde-format
+msgid "AIFF (Raw Uncompressed)"
+msgstr "AIFF (neapstrādāts, nesaspiests)"
+
+#: utils/encoderassistant.h:88
+#, kde-format
+msgid "Custom (External Encoder)"
+msgstr "Pielāgots (ārējs kodētājs)"
+
+#. i18n: ectx: property (text), widget (QRadioButton, radioButton_custom)
+#: utils/encoderassistant.h:89 widgets/lamewidgetUI.ui:134
+#, kde-format
+msgid "Custom"
+msgstr "Pielāgots"
+
+#: utils/parameters.cpp:52
+#, kde-format
+msgid "Invalid parameters at position %1."
+msgstr "Nederīgi parametri pozīcijā %1."
+
+#: utils/riprequestbuilder.cpp:278
+#, kde-format
+msgid "The name scheme results in an empty file name."
+msgstr "Nosaukuma shēmas rezultāts ir tukšs datnes nosaukums."
+
+#. i18n: title of audio hidden before track 1 (in its pregap), used when the disc names none
+#: utils/riprequestbuilder.cpp:358
+#, kde-format
+msgid "Hidden Track"
+msgstr "Slēptais celiņš"
+
+#. i18n: title of a track the disc names none for; %1 is its number
+#: utils/riprequestbuilder.cpp:360
+#, kde-format
+msgid "Track %1"
+msgstr "%1. celiņš"
+
+#: utils/riprequestbuilder.cpp:379
+#, kde-format
+msgid "No disc in drive."
+msgstr "Diskdzinī nav diska."
+
+#: utils/riprequestbuilder.cpp:383
+#, kde-format
+msgid "No tracks selected."
+msgstr "Nav izvēlēts neviens celiņš."
+
+#: utils/riprequestbuilder.cpp:391
+#, kde-format
+msgid "The output format \"%1\" is not available."
+msgstr "Izvades formāts „%1“ nav pieejams."
+
+#: utils/riprequestbuilder.cpp:401
+#, kde-format
+msgid ""
+"The encoder command cannot be used. Please edit the command in the profile."
+msgstr "Kodētāja komandu nevar izmantot. Lūdzu, rediģējiet komandu profilā."
+
+#: utils/riprequestbuilder.cpp:405
+#, kde-format
+msgid "No encoder command configured."
+msgstr "Nav konfigurēta kodētāja komanda."
+
+#: utils/riprequestbuilder.cpp:415
+#, kde-format
+msgid "Please set a file suffix for the custom encoder in the profile."
+msgstr "Lūdzu, profilā iestatiet pielāgotā kodētāja datnes sufiksu."
+
+#: utils/riprequestbuilder.cpp:423
+#, kde-format
+msgid "The file name scheme is invalid: %1"
+msgstr "Datnes nosaukuma shēma nav derīga: %1"
+
+#. i18n: %1 is the scheme, %2 the error in it
+#: utils/riprequestbuilder.cpp:441
+#, kde-format
+msgid "The name scheme \"%1\" is invalid: %2"
+msgstr "Nosaukuma shēma „%1“ nav derīga: %2"
+
+#: utils/riprequestbuilder.cpp:450
+#, kde-format
+msgid ""
+"Several tracks would be written to the same file. Use a file name scheme "
+"that contains the track number."
+msgstr ""
+"Vairāki celiņi tiktu ierakstīti vienā datnē. Izmantojiet datnes nosaukuma "
+"shēmu, kurā ir celiņa numurs."
+
+#: utils/riprequestbuilder.cpp:456
+#, kde-format
+msgid "Cannot create the output folder %1."
+msgstr "Nevar izveidot izvades mapi %1."
+
+#: utils/riprequestbuilder.cpp:463
+#, kde-format
+msgid "Cannot write to the output folder %1."
+msgstr "Nevar ierakstīt izvades mapē %1."
+
+#. i18n: %1 is a file, %2 the reason the system gives
+#: utils/riprequestbuilder.cpp:668 utils/riprequestbuilder.cpp:725
+#, kde-format
+msgid "Cannot write %1: %2"
+msgstr "Nevar ierakstīt %1: %2"
+
+#: utils/riprequestbuilder.cpp:679
+#, kde-format
+msgid "The cover cannot be decoded and is not saved."
+msgstr "Vāciņu nevar dekodēt, un tas netiek saglabāts."
+
+#: utils/riprequestbuilder.cpp:685
+#, kde-format
+msgid "Cover saved to %1."
+msgstr "Vāciņš saglabāts %1."
+
+#: utils/riprequestbuilder.cpp:688
+#, kde-format
+msgid "Cannot save the cover to %1."
+msgstr "Nevar saglabāt vāciņu %1."
+
+#: utils/riprequestbuilder.cpp:722
+#, kde-format
+msgid "Playlist saved to %1."
+msgstr "Atskaņošanas saraksts saglabāts %1."
+
+#: utils/riprequestbuilder.cpp:731
+#, kde-format
+msgid "Cannot write the playlist: no audio files were saved."
+msgstr ""
+"Nevar ierakstīt atskaņošanas sarakstu: neviena audio datne netika saglabāta."
+
+#: utils/riprequestbuilder.cpp:761
+#, kde-format
+msgid "Cannot write the CUE sheet: no audio files were saved."
+msgstr "Nevar ierakstīt CUE datni: neviena audio datne netika saglabāta."
+
+#: utils/riprequestbuilder.cpp:773 utils/riprequestbuilder.cpp:795
+#, kde-format
+msgid "Cannot start command: %1"
+msgstr "Nevar palaist komandu: %1"
+
+#: utils/riprequestbuilder.cpp:789
+#, kde-format
+msgid "Command started: %1"
+msgstr "Komanda palaista: %1"
+
+#: utils/riprequestbuilder.cpp:803
+#, kde-format
+msgid "Command finished: %1"
+msgstr "Komanda pabeigta: %1"
+
+#: utils/riprequestbuilder.cpp:805
+#, kde-format
+msgid "The command failed (exit code %1): %2"
+msgstr "Komanda neizdevās (izejas kods %1): %2"
+
+#. i18n: %2 is the command line, %3 what the command wrote as error output
+#: utils/riprequestbuilder.cpp:808
+#, kde-format
+msgid "The command failed (exit code %1): %2 — %3"
+msgstr "Komanda neizdevās (izejas kods %1): %2 — %3"
+
+#. i18n: %1 is the name of a placeholder
+#: utils/schemeparser.cpp:24
+#, kde-format
+msgid "%1 is not available in this scheme and is left out."
+msgstr "%1 šajā shēmā nav pieejams un tiek izlaists."
+
+#. i18n: %1 is a placeholder as written in the scheme, %2 the name of the parameter
+#: utils/schemeparser.cpp:27
+#, kde-format
+msgid "%1: the parameter %2 is unknown and ignored."
+msgstr "%1: parametrs %2 nav zināms un tiek ignorēts."
+
+#: utils/schemeparser.cpp:37
+#, kde-format
+msgid "Unclosed brace at position %1."
+msgstr "Neaizvērta figūriekava pozīcijā %1."
+
+#: utils/schemeparser.cpp:39
+#, kde-format
+msgid "Illegal character \"%1\" at position %2."
+msgstr "Neatļauta rakstzīme „%1“ pozīcijā %2."
+
+#: utils/schemeparser.cpp:41
+#, kde-format
+msgid "Unclosed quote at position %1."
+msgstr "Neaizvērtas pēdiņas pozīcijā %1."
+
+#: utils/schemeparser.cpp:43
+#, kde-format
+msgid "Parameter without a value at position %1."
+msgstr "Parametrs bez vērtības pozīcijā %1."
+
+#. i18n: replace_char_list_from and replace_char_list_to are parameter names, do not translate them
+#: utils/schemeparser.cpp:46
+#, kde-format
+msgid ""
+"Position %1: replace_char_list_from and replace_char_list_to must have the "
+"same number of characters."
+msgstr ""
+"Pozīcija %1: replace_char_list_from un replace_char_list_to jābūt vienādam "
+"rakstzīmju skaitam."
+
+#. i18n: %1 is a program, e.g. opusenc
+#: utils/schemeparser.cpp:56
+#, kde-format
+msgid "%1 was not found. Is it installed?"
+msgstr "%1 netika atrasts. Vai tas ir instalēts?"
+
+#. i18n: %1 is a placeholder as written, e.g. ${title lowercase=true}
+#: utils/schemeparser.cpp:64
+#, kde-format
+msgid "%1: parameters are not supported in a command."
+msgstr "%1: komandā parametri netiek atbalstīti."
+
+#. i18n: %1 is a placeholder as written in the command, e.g. $cover
+#: utils/schemeparser.cpp:67
+#, kde-format
+msgid ""
+"%1 cannot be filled in: Audex embeds the cover itself and does not write a "
+"cover file."
+msgstr ""
+"%1 nevar aizpildīt: Audex pats iegulda vāciņu un neraksta vāciņa datni."
+
+#. i18n: %1 is a placeholder as written, e.g. $tittle
+#: utils/schemeparser.cpp:74
+#, kde-format
+msgid "%1 is not a known placeholder."
+msgstr "%1 nav zināms vietturis."
+
+#. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
+#: utils/schemeparser.cpp:93
+#, kde-format
+msgid ""
+"<p>The following placeholders will be replaced with their particular meaning:"
+"</p><table><tr><th>Placeholder</th><th>Description</th></tr><tr><td><tt>"
+"$artist</tt></td><td>The artist of the CD. If your CD is a compilation then "
+"this tag represents the title in most cases.</td></tr><tr><td><tt>$title</"
+"tt></td><td>The title of the CD. If your CD is a compilation then this tag "
+"represents the subtitle in most cases.</td></tr><tr><td><tt>$date</tt></"
+"td><td>The release date of the CD. In almost all cases this is the year.</"
+"td></tr><tr><td><tt>$genre</tt></td><td>The genre of the CD.</td></"
+"tr><tr><td><tt>$cdno</tt></td><td>The CD number of a multi-CD album. Often "
+"compilations consist of several CDs. <i>Note:</i> If the multi-CD flag is "
+"<b>not</b> set for the current CD then this value will be empty.</td></"
+"tr><tr><td><tt>$nooftracks</tt></td><td>The total number of audio tracks of "
+"the CD.</td></tr><tr><td><tt>$encoder</tt></td><td>Encoder name and version."
+"</td></tr><tr><td><tt>$audex</tt></td><td>Audex name and version.</td></"
+"tr><tr><td><tt>$discid</tt>, <tt>$mcn</tt></td><td>The CDDB disc ID and the "
+"Media Catalog Number of the CD.</td></tr><tr><td><tt>$today</tt>, <tt>$now</"
+"tt></td><td>The current date (YYYY-MM-DD) and time (hh-mm-ss).</td></tr></"
+"table>"
+msgstr ""
+"<p>Šie vietturi tiks aizstāti ar to atbilstošo nozīmi:</"
+"p><table><tr><th>Vietturis</th><th>Apraksts</th></tr><tr><td><tt>$artist</"
+"tt></td><td>CD izpildītājs. Ja CD ir izlase, šī birka vairumā gadījumu "
+"apzīmē nosaukumu.</td></tr><tr><td><tt>$title</tt></td><td>CD nosaukums. Ja "
+"CD ir izlase, šī birka vairumā gadījumu apzīmē apakšvirsrakstu.</td></"
+"tr><tr><td><tt>$date</tt></td><td>CD izdošanas datums. Gandrīz vienmēr tas "
+"ir gads.</td></tr><tr><td><tt>$genre</tt></td><td>CD žanrs.</td></"
+"tr><tr><td><tt>$cdno</tt></td><td>CD numurs vairāku CD albumā. Izlases bieži "
+"sastāv no vairākiem CD. <i>Piezīme:</i> ja pašreizējam CD <b>nav</b> "
+"iestatīts vairāku CD karogs, šī vērtība būs tukša.</td></tr><tr><td><tt>"
+"$nooftracks</tt></td><td>Kopējais CD audio celiņu skaits.</td></"
+"tr><tr><td><tt>$encoder</tt></td><td>Kodētāja nosaukums un versija.</td></"
+"tr><tr><td><tt>$audex</tt></td><td>Audex nosaukums un versija.</td></"
+"tr><tr><td><tt>$discid</tt>, <tt>$mcn</tt></td><td>CD CDDB diska ID un "
+"multivides kataloga numurs.</td></tr><tr><td><tt>$today</tt>, <tt>$now</tt></"
+"td><td>Pašreizējais datums (GGGG-MM-DD) un laiks (hh-mm-ss).</td></tr></"
+"table>"
+
+#. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
+#: utils/schemeparser.cpp:115
+#, kde-format
+msgid ""
+"<p>Placeholders in Audex can have parameters in the form key=value. E.g. <tt>"
+"${title lowercase=true}</tt>. In this example the title will be lowercased. "
+"The parameters are applied in the order they are written, <tt>pre</tt> and "
+"<tt>post</tt> are added last. The following general parameters can be used "
+"with placeholders:</p><table><tr><th>Key</th><th>Value</th><th>Description</"
+"th></tr><tr><td><tt>lowercase</tt></td><td>true/false</td><td>The "
+"placeholder value will be lowercased.</td></tr><tr><td><tt>uppercase</tt></"
+"td><td>true/false</td><td>The placeholder value will be uppercased.</td></"
+"tr><tr><td><tt>underscores</tt></td><td>true/false</td><td>Replace the "
+"spaces of the placeholder value with underscores.</td></"
+"tr><tr><td><tt>fat32compatible</tt></td><td>true/false</td><td>Replace "
+"illegal filename characters of a FAT32 filesystem with underscores.</td></"
+"tr><tr><td><tt>replace_chars</tt></td><td>true/false</td><td>Replace "
+"characters. This parameter needs two additional keys of the same value size: "
+"<tt>replace_char_list_from</tt>, <tt>replace_char_list_to</tt>. These are "
+"lists of characters. The first character of <tt>replace_char_list_from</tt> "
+"will be replaced by the first character of <tt>replace_char_list_to</tt> and "
+"so on.</td></tr><tr><td><tt>left</tt></td><td>Number</td><td>Take nth "
+"characters from the left of the placeholder value.</td></"
+"tr><tr><td><tt>length</tt></td><td>Number</td><td>If the placeholder value "
+"is a number expand it to the given length (e.g. <tt>${trackno length=3}</"
+"tt>). Furthermore you can define a fill character with the additional key "
+"<tt>fillchar</tt>. Default fillchar is '0'.</td></tr><tr><td><tt>pre</tt></"
+"td><td>String</td><td>A string which will be placed <b>before</b> the value."
+"</td></tr><tr><td><tt>post</tt></td><td>String</td><td>A string which will "
+"be placed <b>after</b> the value.</td></tr><tr><td><tt>omit_if_empty</tt></"
+"td><td>true/false</td><td>The placeholder is left out completely, including "
+"<tt>pre</tt> and <tt>post</tt>, if its value is empty. E.g. <tt>${cdno "
+"omit_if_empty=true pre=\"CD \" post=\"/\"}</tt> adds a CD folder only when a "
+"CD number is set.</td></tr></table><p>Write <tt>$$</tt> for a dollar sign. A "
+"quote inside a quoted value is written twice, e.g. <tt>pre='it''s '</tt>.</p>"
+msgstr ""
+"<p>Audex vietturiem var būt parametri formā atslēga=vērtība, piem., <tt>"
+"${title lowercase=true}</tt>. Šajā piemērā nosaukums tiks pārveidots mazajos "
+"burtos. Parametri tiek piemēroti to uzrakstīšanas secībā, <tt>pre</tt> un "
+"<tt>post</tt> tiek pievienoti pēdējie. Ar vietturiem var izmantot šādus "
+"vispārīgos parametrus:</p><table><tr><th>Atslēga</th><th>Vērtība</"
+"th><th>Apraksts</th></tr><tr><td><tt>lowercase</tt></td><td>true/false</"
+"td><td>Viettura vērtība tiks pārveidota mazajos burtos.</td></"
+"tr><tr><td><tt>uppercase</tt></td><td>true/false</td><td>Viettura vērtība "
+"tiks pārveidota lielajos burtos.</td></tr><tr><td><tt>underscores</tt></"
+"td><td>true/false</td><td>Aizstāt viettura vērtībā atstarpes ar pasvītrām.</"
+"td></tr><tr><td><tt>fat32compatible</tt></td><td>true/false</td><td>Aizstāt "
+"FAT32 datņu sistēmā neatļautās datņu nosaukumu rakstzīmes ar pasvītrām.</"
+"td></tr><tr><td><tt>replace_chars</tt></td><td>true/false</td><td>Aizstāt "
+"rakstzīmes. Šim parametram vajag divas papildu atslēgas ar vienāda izmēra "
+"vērtībām: <tt>replace_char_list_from</tt>, <tt>replace_char_list_to</tt>. "
+"Tie ir rakstzīmju saraksti. Pirmā <tt>replace_char_list_from</tt> rakstzīme "
+"tiks aizstāta ar pirmo <tt>replace_char_list_to</tt> rakstzīmi un tā tālāk.</"
+"td></tr><tr><td><tt>left</tt></td><td>Skaitlis</td><td>Paņemt n rakstzīmes "
+"no viettura vērtības kreisās puses.</td></tr><tr><td><tt>length</tt></"
+"td><td>Skaitlis</td><td>Ja viettura vērtība ir skaitlis, papildināt to līdz "
+"norādītajam garumam (piem., <tt>${trackno length=3}</tt>). Turklāt ar "
+"papildu atslēgu <tt>fillchar</tt> var norādīt aizpildes rakstzīmi. "
+"Noklusējuma aizpildes rakstzīme ir '0'.</td></tr><tr><td><tt>pre</tt></"
+"td><td>Virkne</td><td>Virkne, kas tiks novietota <b>pirms</b> vērtības.</"
+"td></tr><tr><td><tt>post</tt></td><td>Virkne</td><td>Virkne, kas tiks "
+"novietota <b>aiz</b> vērtības.</td></tr><tr><td><tt>omit_if_empty</tt></"
+"td><td>true/false</td><td>Ja vērtība ir tukša, vietturis tiek pilnībā "
+"izlaists kopā ar <tt>pre</tt> un <tt>post</tt>. Piem., <tt>${cdno "
+"omit_if_empty=true pre=\"CD \" post=\"/\"}</tt> pievieno CD mapi tikai tad, "
+"ja ir iestatīts CD numurs.</td></tr></table><p>Dolāra zīmei rakstiet <tt>$$</"
+"tt>. Pēdiņas pēdiņās ietvertā vērtībā raksta divreiz, piem., <tt>pre='it''s "
+"'</tt>.</p>"
+
+#. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
+#: utils/schemeparser.cpp:142
+#, kde-format
+msgid ""
+"<table><tr><th>Placeholder</th><th>Description</th></tr><tr><td><tt>"
+"$tartist</tt></td><td>This is the artist of every track. It is especially "
+"useful on compilation CDs.</td></tr><tr><td><tt>$ttitle</tt></td><td>The "
+"track title. Normally each track on a CD has its own title, which is the "
+"name of the song.</td></tr><tr><td><tt>$trackno</tt></td><td>The track "
+"number. First track is 1.</td></tr><tr><td><tt>$isrc</tt></td><td>The "
+"International Standard Recording Code (ISRC) of the track (only available if "
+"supported by your device).</td></tr></table>"
+msgstr ""
+"<table><tr><th>Vietturis</th><th>Apraksts</th></tr><tr><td><tt>$tartist</"
+"tt></td><td>Katra celiņa izpildītājs. Īpaši noderīgi izlašu CD.</td></"
+"tr><tr><td><tt>$ttitle</tt></td><td>Celiņa nosaukums. Parasti katram CD "
+"celiņam ir savs nosaukums — dziesmas nosaukums.</td></tr><tr><td><tt>"
+"$trackno</tt></td><td>Celiņa numurs. Pirmais celiņš ir 1.</td></"
+"tr><tr><td><tt>$isrc</tt></td><td>Celiņa starptautiskais standarta ieraksta "
+"kods (ISRC) (pieejams tikai tad, ja ierīce to atbalsta).</td></tr></table>"
+
+#. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
+#: utils/schemeparser.cpp:155
+#, kde-format
+msgid ""
+"<table><tr><th>Placeholder</th><th>Description</th></tr><tr><td><tt>$o</tt></"
+"td><td>The file the command has to write.</td></tr><tr><td><tt>$tartist</"
+"tt>, <tt>$ttitle</tt>, <tt>$trackno</tt>, <tt>$isrc</tt></td><td>Track data. "
+"They are filled in when the file of that track is opened. A single file rip "
+"(disc image) has no track of its own and uses the album data.</td></tr></"
+"table><p>The command gets the audio as WAVE on standard input: most encoders "
+"read it with <tt>-</tt>, some with <tt>-i -</tt> or <tt>pipe:0</tt>.</p><p>A "
+"command is not run in a shell: it is split into arguments once, and the "
+"values are put into those arguments afterwards. A quote or a space in a "
+"track title can therefore not change the command line, and <tt>$$</tt> is a "
+"plain dollar sign. Parameters in placeholders (<tt>${title lowercase=true}</"
+"tt>) are not supported here, and <tt>$cover</tt> cannot be filled in because "
+"Audex embeds the cover itself instead of writing a file. A command that uses "
+"them is refused before the rip starts.</p>"
+msgstr ""
+"<table><tr><th>Vietturis</th><th>Apraksts</th></tr><tr><td><tt>$o</tt></"
+"td><td>Datne, kas komandai jāieraksta.</td></tr><tr><td><tt>$tartist</tt>, "
+"<tt>$ttitle</tt>, <tt>$trackno</tt>, <tt>$isrc</tt></td><td>Celiņa dati. Tie "
+"tiek aizpildīti, kad tiek atvērta attiecīgā celiņa datne. Vienas datnes "
+"kopijai (diska tēlam) nav sava celiņa, un tā izmanto albuma datus.</td></"
+"tr></table><p>Komanda saņem audio WAVE formātā standarta ievadē: vairums "
+"kodētāju to nolasa ar <tt>-</tt>, daži — ar <tt>-i -</tt> vai <tt>pipe:0</"
+"tt>.</p><p>Komanda netiek palaista čaulā: tā vienreiz tiek sadalīta "
+"argumentos, un vērtības tiek ievietotas šajos argumentos pēc tam. Tāpēc "
+"pēdiņas vai atstarpe celiņa nosaukumā nevar izmainīt komandrindu, un <tt>$$</"
+"tt> ir vienkārša dolāra zīme. Parametri vietturos (<tt>${title "
+"lowercase=true}</tt>) šeit netiek atbalstīti, un <tt>$cover</tt> nevar "
+"aizpildīt, jo Audex pats iegulda vāciņu, nevis raksta datni. Komanda, kas "
+"tos izmanto, tiek noraidīta pirms kopēšanas sākuma.</p>"
+
+#. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
+#: utils/schemeparser.cpp:172
+#, kde-format
+msgid ""
+"<table><tr><th>Placeholder</th><th>Description</th></tr><tr><td><tt>$files</"
+"tt></td><td>The list of the written audio files. As an argument of its own "
+"it becomes one argument per file, inside a longer argument the file names "
+"are joined with spaces.</td></tr><tr><td><tt>$dir</tt></td><td>The output "
+"directory the files were written to.</td></tr><tr><td><tt>$$</tt></td><td>A "
+"plain dollar sign.</td></tr></table><p>The command runs after a successfully "
+"finished rip. It is not run in a shell: it is split into arguments once, and "
+"the values are put into those arguments afterwards, so no quoting is needed "
+"for them. Only the album values above are available here — there is no "
+"single track and no <tt>$o</tt> — parameters in placeholders (<tt>${title "
+"lowercase=true}</tt>) are not supported, and a name Audex does not know is "
+"left in the command as it is.</p>"
+msgstr ""
+"<table><tr><th>Vietturis</th><th>Apraksts</th></tr><tr><td><tt>$files</tt></"
+"td><td>Ierakstīto audio datņu saraksts. Kā atsevišķs arguments tas kļūst par "
+"vienu argumentu katrai datnei, garākā argumentā datņu nosaukumi tiek "
+"savienoti ar atstarpēm.</td></tr><tr><td><tt>$dir</tt></td><td>Izvades mape, "
+"kurā datnes tika ierakstītas.</td></tr><tr><td><tt>$$</tt></td><td>Vienkārša "
+"dolāra zīme.</td></tr></table><p>Komanda tiek palaista pēc sekmīgi pabeigtas "
+"kopēšanas. Tā netiek palaista čaulā: tā vienreiz tiek sadalīta argumentos, "
+"un vērtības tiek ievietotas šajos argumentos pēc tam, tāpēc tām pēdiņas nav "
+"vajadzīgas. Šeit pieejamas tikai iepriekš minētās albuma vērtības — nav "
+"atsevišķa celiņa un nav <tt>$o</tt> —, parametri vietturos (<tt>${title "
+"lowercase=true}</tt>) netiek atbalstīti, un Audex nezināms nosaukums paliek "
+"komandā nemainīts.</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_suffix)
+#: widgets/aiffwidgetUI.ui:35 widgets/customwidgetUI.ui:103
+#: widgets/flacwidgetUI.ui:119 widgets/lamewidgetUI.ui:273
+#: widgets/opusencwidgetUI.ui:35 widgets/wavewidgetUI.ui:35
+#, kde-format
+msgid "Suffix:"
+msgstr "Sufikss:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_embedcover)
+#: widgets/aiffwidgetUI.ui:73
+#, kde-format
+msgid ""
+"The tags and the cover are written as ID3v2, as music players and DJ "
+"software read them from AIFF files."
+msgstr ""
+"Birkas un vāciņš tiek ierakstīti ID3v2 formātā, jo mūzikas atskaņotāji un DJ "
+"programmatūra tos nolasa no AIFF datnēm šādi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_embedcover)
+#: widgets/aiffwidgetUI.ui:76 widgets/customwidgetUI.ui:86
+#: widgets/flacwidgetUI.ui:170 widgets/lamewidgetUI.ui:258
+#: widgets/opusencwidgetUI.ui:73
+#, kde-format
+msgid "Embed cover in music file"
+msgstr "Iegult vāciņu mūzikas datnē"
+
+#: widgets/cddaheaderwidget.cpp:202 widgets/cddaheaderwidget.cpp:282
+#, kde-format
+msgid "Unknown Album"
+msgstr "Nezināms albums"
+
+#: widgets/cddaheaderwidget.cpp:205 widgets/cddaheaderwidget.cpp:283
+#, kde-format
+msgid "Unknown Artist"
+msgstr "Nezināms izpildītājs"
+
+#: widgets/cddaheaderwidget.cpp:251 widgets/cddaheaderwidget.cpp:278
+#, kde-format
+msgid "No audio CD detected"
+msgstr "Nav atrasts audio CD"
+
+#. i18n: CD term: the treble was raised at mastering; a short badge in capital letters
+#: widgets/cddaheaderwidget.cpp:264
+#, kde-format
+msgctxt "badge in the disc header"
+msgid "PRE-EMPHASIS"
+msgstr "PRIEKŠUZSVARS"
+
+#: widgets/cddaheaderwidget.cpp:284
+#, kde-format
+msgctxt "accessible name of the disc header: album, artist"
+msgid "%1 by %2"
+msgstr "%1 — %2"
+
+#: widgets/cddaheaderwidget.cpp:292
+#, kde-format
+msgid "No cover"
+msgstr "Nav vāciņa"
+
+#: widgets/cddaheaderwidget.cpp:292
+#, kde-format
+msgid "With cover"
+msgstr "Ar vāciņu"
+
+#: widgets/cddaheaderwidget.cpp:305
+#, kde-format
+msgctxt "disc number in the disc header"
+msgid "Disc %1 of %2"
+msgstr "%1. disks no %2"
+
+#: widgets/cddaheaderwidget.cpp:307
+#, kde-format
+msgctxt "disc number in the disc header"
+msgid "Disc %1"
+msgstr "%1. disks"
+
+#: widgets/cddaheaderwidget.cpp:319
+#, kde-format
+msgid "%1 track"
+msgid_plural "%1 tracks"
+msgstr[0] "%1 celiņš"
+msgstr[1] "%1 celiņi"
+msgstr[2] "%1 celiņu"
+
+#: widgets/cddaheaderwidget.cpp:372
+#, kde-format
+msgid "Looking for a cover..."
+msgstr "Meklē vāciņu..."
+
+#: widgets/cddaheaderwidget.cpp:375
+#, kde-format
+msgid "No cover found."
+msgstr "Vāciņš nav atrasts."
+
+#: widgets/cddaheaderwidget.cpp:376
+#, kde-format
+msgid "Click to set one from a file."
+msgstr "Noklikšķiniet, lai iestatītu to no datnes."
+
+#: widgets/cddaheaderwidget.cpp:379
+#, kde-format
+msgid "The cover could not be loaded: %1"
+msgstr "Vāciņu neizdevās ielādēt: %1"
+
+#: widgets/cddaheaderwidget.cpp:380
+#, kde-format
+msgid ""
+"Click to set one from a file, or use “Fetch Cover Again” in the context menu."
+msgstr ""
+"Noklikšķiniet, lai iestatītu to no datnes, vai konteksta izvēlnē izmantojiet "
+"„Ielādēt vāciņu vēlreiz“."
+
+#: widgets/cddaheaderwidget.cpp:382
+#, kde-format
+msgid "No cover. Click to set one from a file."
+msgstr "Nav vāciņa. Noklikšķiniet, lai iestatītu to no datnes."
+
+#: widgets/cddaheaderwidget.cpp:386
+#, kde-format
+msgid "From the file %1."
+msgstr "No datnes %1."
+
+#. i18n: %1 is where the cover comes from, e.g. a web address
+#: widgets/cddaheaderwidget.cpp:389
+#, kde-format
+msgid "From %1."
+msgstr "No %1."
+
+#: widgets/cddaheaderwidget.cpp:391
+#, kde-format
+msgid "Origin unknown."
+msgstr "Izcelsme nezināma."
+
+#. i18n: image format and file size of the cover, e.g. JPEG, 120 KB
+#: widgets/cddaheaderwidget.cpp:398
+#, kde-format
+msgid "%1, %2"
+msgstr "%1, %2"
+
+#. i18n: width, height, image format and file size of the cover
+#: widgets/cddaheaderwidget.cpp:400
+#, kde-format
+msgid "%1 × %2 pixels, %3, %4"
+msgstr "%1 × %2 pikseļi, %3, %4"
+
+#: widgets/cddaheaderwidget.cpp:488
+#, kde-format
+msgid "Load Cover"
+msgstr "Ielādēt vāciņu"
+
+#: widgets/cddaheaderwidget.cpp:488
+#, kde-format
+msgid "Images (*.jpg *.jpeg *.png *.gif *.webp *.bmp)"
+msgstr "Attēli (*.jpg *.jpeg *.png *.gif *.webp *.bmp)"
+
+#: widgets/cddaheaderwidget.cpp:492
+#, kde-format
+msgid "Cannot load the cover."
+msgstr "Nevar ielādēt vāciņu."
+
+#: widgets/cddaheaderwidget.cpp:507
+#, kde-format
+msgid "Save Cover"
+msgstr "Saglabāt vāciņu"
+
+#: widgets/cddaheaderwidget.cpp:511
+#, kde-format
+msgid "Cannot save the cover."
+msgstr "Nevar saglabāt vāciņu."
+
+#: widgets/cddaheaderwidget.cpp:559
+#, kde-format
+msgid ""
+"The audio was mastered with raised treble and has to be de-emphasized for "
+"playback. The rip keeps it unchanged; see the README for de-emphasis with "
+"FFmpeg."
+msgstr ""
+"Audio masterēšanā ir pastiprinātas augstās frekvences, un atskaņošanai no tā "
+"jānoņem uzsvērums. Kopija to saglabā nemainītu; uzsvēruma noņemšanu ar "
+"FFmpeg skatiet README datnē."
+
+#: widgets/cddaheaderwidget.cpp:562
+#, kde-format
+msgid "Pre-emphasis on all tracks."
+msgstr "Priekšuzsvars visiem celiņiem."
+
+#: widgets/cddaheaderwidget.cpp:566
+#, kde-format
+msgid "Pre-emphasis on track %2."
+msgid_plural "Pre-emphasis on tracks %2."
+msgstr[0] "Priekšuzsvars celiņiem %2."
+msgstr[1] "Priekšuzsvars celiņiem %2."
+msgstr[2] "Priekšuzsvars celiņiem %2."
+
+#: widgets/cddaheaderwidget.cpp:661
+#, kde-format
+msgid "No cover found"
+msgstr "Vāciņš nav atrasts"
+
+#: widgets/cddaheaderwidget.cpp:661
+#, kde-format
+msgid "Cover could not be loaded"
+msgstr "Vāciņu neizdevās ielādēt"
+
+#: widgets/cddaheaderwidget.cpp:690
+#, kde-format
+msgid "Choose Cover..."
+msgstr "Izvēlēties vāciņu..."
+
+#: widgets/cddaheaderwidget.cpp:691
+#, kde-format
+msgid ""
+"Shows all images the Cover Art Archive has for this album (needs MusicBrainz "
+"metadata)."
+msgstr ""
+"Rāda visus attēlus, kas Cover Art Archive ir šim albumam (vajadzīgi "
+"MusicBrainz metadati)."
+
+#: widgets/cddaheaderwidget.cpp:696
+#, kde-format
+msgid "Fetch Cover Again"
+msgstr "Ielādēt vāciņu vēlreiz"
+
+#: widgets/cddaheaderwidget.cpp:702
+#, kde-format
+msgid "Set Custom Cover..."
+msgstr "Iestatīt pielāgotu vāciņu..."
+
+#: widgets/cddaheaderwidget.cpp:707
+#, kde-format
+msgid "Save Cover To File..."
+msgstr "Saglabāt vāciņu datnē..."
+
+#: widgets/cddaheaderwidget.cpp:712
+#, kde-format
+msgid "Show Full Size Cover..."
+msgstr "Rādīt vāciņu pilnā izmērā..."
+
+#: widgets/cddaheaderwidget.cpp:717
+#, kde-format
+msgid "Show Cover Source"
+msgstr "Rādīt vāciņa avotu"
+
+#: widgets/cddaheaderwidget.cpp:718
+#, kde-format
+msgid ""
+"Opens the page the cover comes from, e.g. the cover art of the release at "
+"MusicBrainz."
+msgstr ""
+"Atver lapu, no kuras ņemts vāciņš, piem., izdevuma vāciņu attēlus "
+"MusicBrainz."
+
+#: widgets/cddaheaderwidget.cpp:723
+#, kde-format
+msgid "Remove Cover"
+msgstr "Noņemt vāciņu"
+
+#: widgets/cddaheaderwidget.cpp:741
+#, kde-format
+msgid ""
+"CD+G disc: graphics in the sub-channel. Turn on \"Save CD+G graphics as .cdg "
+"files\" in the general settings to keep them."
+msgstr ""
+"CD+G disks: grafika apakškanālā. Lai to saglabātu, vispārīgajos iestatījumos "
+"ieslēdziet „Saglabāt CD+G grafiku kā .cdg datnes“."
+
+#: widgets/cddaheaderwidget.cpp:745
+#, kde-format
+msgid "Recordable disc (%1)."
+msgstr "Ierakstāms disks (%1)."
+
+#. i18n: %1 is CD-R or CD-RW, %2 details of the disc such as its manufacturer
+#: widgets/cddaheaderwidget.cpp:747
+#, kde-format
+msgid "Recordable disc (%1, %2)."
+msgstr "Ierakstāms disks (%1, %2)."
+
+#: widgets/cddaheaderwidget.cpp:749
+#, kde-format
+msgid ""
+"Usually a copy: AccurateRip confirms it only if it was burned bit-exact from "
+"a pressing. Burned discs age and can be harder to read."
+msgstr ""
+"Parasti kopija: AccurateRip to apstiprina tikai tad, ja tā ierakstīta bitu "
+"precīzi no rūpnieciski ražota diska. Ierakstīti diski noveco, un tos var būt "
+"grūtāk nolasīt."
+
+#: widgets/customwidget.cpp:38
+#, kde-format
+msgid ""
+"<p>Puts the cover image into the music file, so that players show it without "
+"a separate image file.</p><p>This works for all formats listed under \"Write "
+"tags to music file\" that can hold a picture.</p>"
+msgstr ""
+"<p>Ievieto vāciņa attēlu mūzikas datnē, lai atskaņotāji to rādītu bez "
+"atsevišķas attēla datnes.</p><p>Tas darbojas visiem formātiem, kas "
+"uzskaitīti pie „Ierakstīt birkas mūzikas datnē“ un var saturēt attēlu.</p>"
+
+#: widgets/customwidget.cpp:42
+#, kde-format
+msgid ""
+"<p>Puts the cover image into the music file, so that players show it without "
+"a separate image file.</p><p>This works for MP3, FLAC, Ogg Vorbis, Opus and "
+"M4A. Other formats (e.g. WavPack or APE) get the tags, but no cover: this "
+"Audex is built with an older version of TagLib, the library it uses for "
+"tags. With TagLib 2 or newer, the cover goes into these files as well.</p>"
+msgstr ""
+"<p>Ievieto vāciņa attēlu mūzikas datnē, lai atskaņotāji to rādītu bez "
+"atsevišķas attēla datnes.</p><p>Tas darbojas MP3, FLAC, Ogg Vorbis, Opus un "
+"M4A. Citi formāti (piem., WavPack vai APE) saņem birkas, bet ne vāciņu: šis "
+"Audex ir būvēts ar vecāku TagLib versiju — bibliotēku, ko tas izmanto "
+"birkām. Ar TagLib 2 vai jaunāku vāciņš nonāk arī šajās datnēs.</p>"
+
+#: widgets/customwidget.cpp:64
+#, kde-format
+msgid ""
+"No encoder presets found: encoderpresets.json is not installed, or not where "
+"Audex looks for its data."
+msgstr ""
+"Kodētāja sagataves nav atrastas: encoderpresets.json nav instalēts vai "
+"neatrodas vietā, kur Audex meklē savus datus."
+
+#. i18n: the encoder command, with placeholders such as $o
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: widgets/customwidgetUI.ui:33
+#, kde-format
+msgid "Command Scheme:"
+msgstr "Komandu shēma:"
+
+#. i18n: ectx: property (text), widget (QPushButton, qpushbutton_preset)
+#: widgets/customwidgetUI.ui:62
+#, kde-format
+msgid "Load preset..."
+msgstr "Ielādēt sagatavi..."
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_tags)
+#: widgets/customwidgetUI.ui:71
+#, kde-format
+msgid ""
+"<p>After the encoder has finished, Audex writes title, artist, album and the "
+"other data of the CD into the file. It uses TagLib for this, the tagging "
+"library many music programs share.</p><p>TagLib knows MP3, FLAC, Ogg Vorbis, "
+"Opus, M4A (AAC, ALAC), WavPack, Monkey's Audio (APE), Musepack, TTA, WMA, "
+"AIFF and WAV. It recognizes the format mainly by the suffix, so the suffix "
+"has to match the format. Tags the encoder wrote itself are replaced. Files "
+"of other formats stay untagged, the log of the rip says so.</p><p>Without "
+"tags the files also lose the pre-emphasis and HDCD markers set in the "
+"General settings. Players need the pre-emphasis marker to play such "
+"recordings correctly.</p>"
+msgstr ""
+"<p>Kad kodētājs ir beidzis, Audex ieraksta datnē nosaukumu, izpildītāju, "
+"albumu un citus CD datus. Tam tiek izmantota TagLib — birku bibliotēka, ko "
+"lieto daudzas mūzikas programmas.</p><p>TagLib zina MP3, FLAC, Ogg Vorbis, "
+"Opus, M4A (AAC, ALAC), WavPack, Monkey's Audio (APE), Musepack, TTA, WMA, "
+"AIFF un WAV. Formātu tā atpazīst galvenokārt pēc sufiksa, tāpēc sufiksam "
+"jāatbilst formātam. Birkas, ko kodētājs ierakstījis pats, tiek aizstātas. "
+"Citu formātu datnes paliek bez birkām, un kopēšanas žurnālā tas ir norādīts."
+"</p><p>Bez birkām datnes zaudē arī vispārīgajos iestatījumos iestatītās "
+"priekšuzsvara un HDCD atzīmes. Atskaņotājiem priekšuzsvara atzīme ir "
+"vajadzīga, lai šādus ierakstus atskaņotu pareizi.</p>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_tags)
+#: widgets/customwidgetUI.ui:74
+#, kde-format
+msgid "Write tags to music file"
+msgstr "Ierakstīt birkas mūzikas datnē"
+
+#: widgets/devicewidget.cpp:152
+#, kde-format
+msgid ""
+"This drive does not read accurately (no accurate stream): its reads are off "
+"after every jump on the disc, and Audex cannot compensate for this. Rips "
+"with it are not usable: secure mode reports almost every sector as "
+"suspicious, fast mode delivers shifted audio. Please use another drive."
+msgstr ""
+"Šis diskdzinis nelasa precīzi (nav precīzās plūsmas): pēc katras pārlēkšanas "
+"diskā tā nolasītais ir nobīdīts, un Audex to nevar kompensēt. Ar to veiktās "
+"kopijas nav lietojamas: drošais režīms gandrīz katru sektoru uzrāda kā "
+"aizdomīgu, ātrais režīms piegādā nobīdītu audio. Lūdzu, izmantojiet citu "
+"diskdzini."
+
+#: widgets/devicewidget.cpp:161
+#, kde-format
+msgid ""
+"This drive has not been tested yet. The test needs an audio CD and takes "
+"about two minutes."
+msgstr ""
+"Šis diskdzinis vēl nav pārbaudīts. Pārbaudei vajadzīgs audio CD, un tā "
+"aizņem apmēram divas minūtes."
+
+#: widgets/devicewidget.cpp:168
+#, kde-format
+msgid "%1 sector per read command"
+msgid_plural "%1 sectors per read command"
+msgstr[0] "%1 sektors vienā lasīšanas komandā"
+msgstr[1] "%1 sektori vienā lasīšanas komandā"
+msgstr[2] "%1 sektoru vienā lasīšanas komandā"
+
+#. i18n: %1 is how many samples the reads of the drive are off
+#: widgets/devicewidget.cpp:172
+#, kde-format
+msgid "No accurate stream, %1 sample off"
+msgid_plural "No accurate stream, %1 samples off"
+msgstr[0] "Nav precīzās plūsmas, nobīde %1 iztverse"
+msgstr[1] "Nav precīzās plūsmas, nobīde %1 iztverses"
+msgstr[2] "Nav precīzās plūsmas, nobīde %1 iztveršu"
+
+#. i18n: %1 is how many reads far away on the disc empty the audio cache of the drive
+#: widgets/devicewidget.cpp:175
+#, kde-format
+msgid "Audio cache, %1 far read flushes it"
+msgid_plural "Audio cache, %1 far reads flush it"
+msgstr[0] "Audio kešatmiņa, to iztukšo %1 tāla lasīšana"
+msgstr[1] "Audio kešatmiņa, to iztukšo %1 tālas lasīšanas"
+msgstr[2] "Audio kešatmiņa, to iztukšo %1 tālu lasīšanu"
+
+#: widgets/devicewidget.cpp:177
+#, kde-format
+msgid "No audio cache"
+msgstr "Nav audio kešatmiņas"
+
+#: widgets/devicewidget.cpp:179
+#, kde-format
+msgid "No C2 error pointers"
+msgstr "Nav C2 kļūdu norāžu"
+
+#: widgets/devicewidget.cpp:181
+#, kde-format
+msgid "Reliable C2 error pointers"
+msgstr "Uzticamas C2 kļūdu norādes"
+
+#: widgets/devicewidget.cpp:183
+#, kde-format
+msgid "Unreliable C2 error pointers"
+msgstr "Neuzticamas C2 kļūdu norādes"
+
+#. i18n: lead-in, lead-out: CD terms for the areas before the first and after the last track
+#: widgets/devicewidget.cpp:186
+#, kde-format
+msgid "Reads the lead-in and the lead-out"
+msgstr "Nolasa ievadu un nobeigumu"
+
+#: widgets/devicewidget.cpp:188
+#, kde-format
+msgid "Reads the lead-out"
+msgstr "Nolasa nobeigumu"
+
+#: widgets/devicewidget.cpp:190
+#, kde-format
+msgid "Reads the lead-in"
+msgstr "Nolasa ievadu"
+
+#. i18n: the drive cannot read into the lead-in or the lead-out
+#: widgets/devicewidget.cpp:193
+#, kde-format
+msgid "Cannot overread"
+msgstr "Nevar veikt ārpusrobežu lasīšanu"
+
+#: widgets/devicewidget.cpp:195
+#, kde-format
+msgid "No Q sub-channel"
+msgstr "Nav Q apakškanāla"
+
+#: widgets/devicewidget.cpp:197
+#, kde-format
+msgid "No CD+G graphics (raw sub-channel)"
+msgstr "Nav CD+G grafikas (neapstrādāts apakškanāls)"
+
+#. i18n: %1 is the date and time of the drive test; the features of the drive follow, one per line
+#: widgets/devicewidget.cpp:200
+#, kde-format
+msgid "Tested on %1:"
+msgstr "Pārbaudīts %1:"
+
+#: widgets/devicewidget.cpp:216
+#, kde-format
+msgid "Detecting..."
+msgstr "Nosaka..."
+
+#. i18n: ectx: property (text), widget (QPushButton, pushButton_detectOffset)
+#: widgets/devicewidget.cpp:248 widgets/devicewidgetUI.ui:265
+#, kde-format
+msgid "Detect with inserted CD"
+msgstr "Noteikt ar ievietoto CD"
+
+#. i18n: %1 is a number of samples, %2 a sentence with details of the measurement
+#: widgets/devicewidget.cpp:257
+#, kde-format
+msgid ""
+"Read offset %1 detected and entered. %2 Confirm it with a second CD: a disc "
+"from another pressing can shift the result."
+msgstr ""
+"Lasīšanas nobīde %1 noteikta un ievadīta. %2 Apstipriniet to ar otru CD: "
+"cita tiražējuma disks var nobīdīt rezultātu."
+
+#: widgets/devicewidget.cpp:262
+#, kde-format
+msgid "This disc is not in the AccurateRip database; try another one."
+msgstr "Šī diska nav AccurateRip datubāzē; mēģiniet citu."
+
+#: widgets/devicewidget.cpp:263
+#, kde-format
+msgid "The read offset could not be detected: %1"
+msgstr "Lasīšanas nobīdi neizdevās noteikt: %1"
+
+#: widgets/devicewidget.cpp:282
+#, kde-format
+msgid "No drive is selected."
+msgstr "Nav izvēlēts neviens diskdzinis."
+
+#: widgets/devicewidget.cpp:297
+#, kde-format
+msgid "Fetching..."
+msgstr "Ielādē..."
+
+#: widgets/devicewidget.cpp:307
+#, kde-format
+msgid ""
+"This drive does not support C2 error pointers; the setting has no effect."
+msgstr ""
+"Šis diskdzinis neatbalsta C2 kļūdu norādes; iestatījumam nav nekādas "
+"ietekmes."
+
+#. i18n: ectx: property (text), widget (QPushButton, pushButton_fetchOffset)
+#: widgets/devicewidget.cpp:315 widgets/devicewidget.cpp:343
+#: widgets/devicewidgetUI.ui:249
+#, kde-format
+msgid "Fetch from AccurateRip"
+msgstr "Ielādēt no AccurateRip"
+
+#. i18n: %1 is the model name of the drive
+#: widgets/devicewidget.cpp:324
+#, kde-format
+msgid ""
+"The drive \"%1\" was not found in the AccurateRip drive database. Look up a "
+"similar model name via the link below and enter the offset manually."
+msgstr ""
+"Diskdzinis „%1“ AccurateRip diskdziņu datubāzē netika atrasts. Uzmeklējiet "
+"līdzīgu modeļa nosaukumu, izmantojot zemāk esošo saiti, un ievadiet nobīdi "
+"pašrocīgi."
+
+#. i18n: %1 is a number of samples, possibly negative, %2 the drive model
+#: widgets/devicewidget.cpp:333
+#, kde-format
+msgid ""
+"The read offset of \"%2\" is %1 sample (AccurateRip drive database). The "
+"value has been entered."
+msgid_plural ""
+"The read offset of \"%2\" is %1 samples (AccurateRip drive database). The "
+"value has been entered."
+msgstr[0] ""
+"„%2“ lasīšanas nobīde ir %1 iztverse (AccurateRip diskdziņu datubāze). "
+"Vērtība ir ievadīta."
+msgstr[1] ""
+"„%2“ lasīšanas nobīde ir %1 iztverses (AccurateRip diskdziņu datubāze). "
+"Vērtība ir ievadīta."
+msgstr[2] ""
+"„%2“ lasīšanas nobīde ir %1 iztveršu (AccurateRip diskdziņu datubāze). "
+"Vērtība ir ievadīta."
+
+#: widgets/devicewidget.cpp:347
+#, kde-format
+msgid "Could not fetch the AccurateRip drive database: %1"
+msgstr "Neizdevās ielādēt AccurateRip diskdziņu datubāzi: %1"
+
+#: widgets/devicewidget.cpp:456
+#, kde-format
+msgid "Insert an audio CD into this drive first."
+msgstr "Vispirms ievietojiet šajā diskdzinī audio CD."
+
+#. i18n: ectx: property (text), widget (QLabel, label_device)
+#: widgets/devicewidgetUI.ui:23
+#, kde-format
+msgid "Settings for drive:"
+msgstr "Diskdziņa iestatījumi:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_features)
+#: widgets/devicewidgetUI.ui:42
+#, kde-format
+msgid "Drive features"
+msgstr "Diskdziņa iespējas"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, pushButton_assistant)
+#: widgets/devicewidgetUI.ui:66
+#, kde-format
+msgid ""
+"<html><head/><body><p>Reads a few short passages of the CD in the drive and "
+"measures how the drive behaves: read command size, accurate stream, audio "
+"cache, C2 error pointers, overread, Q sub-channel and, on request, the read "
+"offset. The settings below are filled in from the result.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Nolasa dažus īsus diskdzinī esošā CD fragmentus un "
+"mēra, kā diskdzinis uzvedas: lasīšanas komandas lielumu, precīzo plūsmu, "
+"audio kešatmiņu, C2 kļūdu norādes, ārpusrobežu lasīšanu, Q apakškanālu un "
+"pēc pieprasījuma — lasīšanas nobīdi. Zemāk esošie iestatījumi tiek "
+"aizpildīti no rezultāta.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QPushButton, pushButton_assistant)
+#: widgets/devicewidgetUI.ui:69
+#, kde-format
+msgid "Test this drive..."
+msgstr "Pārbaudīt šo diskdzini..."
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_accuracy)
+#: widgets/devicewidgetUI.ui:94
+#, kde-format
+msgid "Reading accuracy"
+msgstr "Lasīšanas precizitāte"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_secureMode)
+#: widgets/devicewidgetUI.ui:100
+#, kde-format
+msgid ""
+"<html><head/><body><p>Reads every sector twice and reads again what differs "
+"until the copies agree. Slower, but reading errors do not go unnoticed. With "
+"AccurateRip or CTDB verification turned on, a track a database confirms "
+"after the first read is not read a second time (not for image profiles).</"
+"p></body></html>"
+msgstr ""
+"<html><head/><body><p>Nolasa katru sektoru divreiz un atšķirīgo lasa "
+"vēlreiz, līdz kopijas sakrīt. Lēnāk, taču lasīšanas kļūdas nepaliek "
+"nepamanītas. Ja ieslēgta AccurateRip vai CTDB pārbaude, celiņu, ko datubāze "
+"apstiprina pēc pirmās nolasīšanas, otrreiz nelasa (neattiecas uz tēlu "
+"profiliem).</p></body></html>"
+
+#. i18n: the reading mode that reads every sector at least twice; not a security feature
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_secureMode)
+#: widgets/devicewidgetUI.ui:103
+#, kde-format
+msgid "Secure mode"
+msgstr "Drošais režīms"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_useC2)
+#: widgets/devicewidgetUI.ui:128
+#, kde-format
+msgid ""
+"<html><head/><body><p>Use the C2 error pointers of the drive: a copy is only "
+"trusted if the drive reports no C2 errors. In secure mode this replaces the "
+"second pass. Not all drives support C2 pointers.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Izmantot diskdziņa C2 kļūdu norādes: kopijai uzticas "
+"tikai tad, ja diskdzinis neziņo par C2 kļūdām. Drošajā režīmā tas aizstāj "
+"otro gājienu. Ne visi diskdziņi atbalsta C2 norādes.</p></body></html>"
+
+#. i18n: C2 error pointers: CD drive term, flags the drive sets for bytes it could not correct
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_useC2)
+#: widgets/devicewidgetUI.ui:131
+#, kde-format
+msgid "Use C2 error pointers"
+msgstr "Izmantot C2 kļūdu norādes"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_cacheDefeat)
+#: widgets/devicewidgetUI.ui:138
+#, kde-format
+msgid ""
+"<html><head/><body><p>Force the drive to really re-read sectors instead of "
+"serving them from its cache: before every re-read a sector far away is read. "
+"Recommended for secure mode.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Piespiest diskdzini tiešām nolasīt sektorus no jauna, "
+"nevis izsniegt tos no kešatmiņas: pirms katras atkārtotas nolasīšanas tiek "
+"nolasīts tāls sektors. Ieteicams drošajam režīmam.</p></body></html>"
+
+#. i18n: make the drive read again instead of answering from its cache
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_cacheDefeat)
+#: widgets/devicewidgetUI.ui:141
+#, kde-format
+msgid "Defeat drive cache"
+msgstr "Apiet diskdziņa kešatmiņu"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_overread)
+#: widgets/devicewidgetUI.ui:150
+#, kde-format
+msgid ""
+"<html><head/><body><p>Try to read into the lead-in and lead-out areas. Only "
+"useful with a matching sample shift; most drives cannot overread.</p></"
+"body></html>"
+msgstr ""
+"<html><head/><body><p>Mēģināt lasīt ievada un nobeiguma apgabalos. Noderīgi "
+"tikai ar atbilstošu iztveršu nobīdi; vairums diskdziņu nespēj veikt "
+"ārpusrobežu lasīšanu.</p></body></html>"
+
+#. i18n: lead-in, lead-out: CD terms for the areas before the first and after the last track
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_overread)
+#: widgets/devicewidgetUI.ui:153
+#, kde-format
+msgid "Overread into lead-in and lead-out"
+msgstr "Lasīt arī ievadā un nobeigumā"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_retries)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, spinBox_retriesOnReadError)
+#: widgets/devicewidgetUI.ui:162 widgets/devicewidgetUI.ui:178
+#, kde-format
+msgid ""
+"<html><head/><body><p>How often a sector that the drive does not deliver at "
+"all is read again before Audex gives up on it. In secure mode this only ends "
+"the re-reads of sectors that never return any data; sectors that do return "
+"data are decided by the comparison rounds. Every attempt on a damaged sector "
+"can take seconds.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Cik reizes sektors, ko diskdzinis nemaz neizsniedz, "
+"tiek lasīts vēlreiz, pirms Audex no tā atsakās. Drošajā režīmā tas tikai "
+"beidz atkārtoti lasīt sektorus, kas nekad neatgriež datus; par sektoriem, "
+"kas datus atgriež, lemj salīdzināšanas kārtas. Katrs mēģinājums ar bojātu "
+"sektoru var aizņemt sekundes.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_retries)
+#: widgets/devicewidgetUI.ui:165
+#, kde-format
+msgid "Max. read retries:"
+msgstr "Maks. lasīšanas atkārtojumi:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_sampleShift)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, spinBox_sampleShift)
+#: widgets/devicewidgetUI.ui:207 widgets/devicewidgetUI.ui:223
+#, kde-format
+msgid ""
+"<html><head/><body><p>Some drives have a sample offset when reading audio "
+"CDs. To determine the correct offset for your drive model, you can check the "
+"<a href=\"https://www.accuraterip.com/driveoffsets.htm\"><span style=\" text-"
+"decoration: underline; color:#2980b9;\">Accuraterip</span></a> database.</"
+"p></body></html>"
+msgstr ""
+"<html><head/><body><p>Dažiem diskdziņiem, lasot audio CD, ir iztveršu "
+"nobīde. Lai noteiktu pareizo nobīdi savam diskdziņa modelim, varat "
+"ieskatīties <a href=\"https://www.accuraterip.com/driveoffsets.htm\"><span "
+"style=\" text-decoration: underline; color:#2980b9;\">Accuraterip</span></a> "
+"datubāzē.</p></body></html>"
+
+#. i18n: the read offset of the drive, in samples
+#. i18n: ectx: property (text), widget (QLabel, label_sampleShift)
+#: widgets/devicewidgetUI.ui:210
+#, kde-format
+msgid "Sample shift:"
+msgstr "Iztveršu nobīde:"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, pushButton_fetchOffset)
+#: widgets/devicewidgetUI.ui:246
+#, kde-format
+msgid ""
+"<html><head/><body><p>Looks up the read offset of this drive model in the "
+"AccurateRip drive database (accuraterip.com) and enters it into the spin box."
+"</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Uzmeklē šī diskdziņa modeļa lasīšanas nobīdi "
+"AccurateRip diskdziņu datubāzē (accuraterip.com) un ievada to skaitļa laukā."
+"</p></body></html>"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, pushButton_detectOffset)
+#: widgets/devicewidgetUI.ui:262
+#, kde-format
+msgid ""
+"<html><head/><body><p>Measures the read offset with the CD in the drive. "
+"Works with any disc that is in the AccurateRip database and takes about a "
+"minute.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Izmēra lasīšanas nobīdi ar diskdzinī esošo CD. "
+"Darbojas ar jebkuru disku, kas ir AccurateRip datubāzē, un aizņem apmēram "
+"minūti.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_offsetHint)
+#: widgets/devicewidgetUI.ui:287
+#, kde-format
+msgid ""
+"<html><head/><body><p><small>If the drive is not found automatically, detect "
+"the offset with a CD that is in the AccurateRip database, or look up the "
+"model in the <a href=\"https://www.accuraterip.com/driveoffsets.htm"
+"\">AccurateRip drive offset list</a> and enter the value manually.</small></"
+"p></body></html>"
+msgstr ""
+"<html><head/><body><p><small>Ja diskdzinis netiek atrasts automātiski, "
+"nosakiet nobīdi ar CD, kas ir AccurateRip datubāzē, vai uzmeklējiet modeli "
+"<a href=\"https://www.accuraterip.com/driveoffsets.htm\">AccurateRip "
+"diskdziņu nobīžu sarakstā</a> un ievadiet vērtību pašrocīgi.</small></p></"
+"body></html>"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_speed)
+#: widgets/devicewidgetUI.ui:303
+#, kde-format
+msgid "Speed"
+msgstr "Ātrums"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_readSpeed)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, spinBox_readSpeed)
+#: widgets/devicewidgetUI.ui:309 widgets/devicewidgetUI.ui:325
+#, kde-format
+msgid ""
+"<html><head/><body><p>Read speed in x (1x = 176.4 kB/s, 75 audio sectors per "
+"second). 0 lets the drive run at its maximum speed.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Lasīšanas ātrums reizēs x (1x = 176,4 kB/s, 75 audio "
+"sektori sekundē). 0 ļauj diskdzinim darboties ar maksimālo ātrumu.</p></"
+"body></html>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_readSpeed)
+#: widgets/devicewidgetUI.ui:312
+#, kde-format
+msgid "Read speed (0 = maximum):"
+msgstr "Lasīšanas ātrums (0 = maksimālais):"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_errorReadSpeed)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, spinBox_errorReadSpeed)
+#: widgets/devicewidgetUI.ui:338 widgets/devicewidgetUI.ui:354
+#, kde-format
+msgid ""
+"<html><head/><body><p>Read speed in x while recovering errors. 0 keeps the "
+"normal read speed.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Lasīšanas ātrums reizēs x kļūdu atkopšanas laikā. 0 "
+"saglabā parasto lasīšanas ātrumu.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_errorReadSpeed)
+#: widgets/devicewidgetUI.ui:341
+#, kde-format
+msgid "Read speed on errors (0 = unchanged):"
+msgstr "Lasīšanas ātrums kļūdu gadījumā (0 = nemainīts):"
+
+#: widgets/discmapwidget.cpp:30
+#, kde-format
+msgid ""
+"Blue: read · Green: confirmed by AccurateRip or the CUETools database · "
+"Yellow: not confirmed, read again in secure mode · Red: could not be read "
+"reliably"
+msgstr ""
+"Zils: nolasīts · Zaļš: apstiprinājusi AccurateRip vai CUETools datubāze · "
+"Dzeltens: nav apstiprināts, drošajā režīmā nolasīts vēlreiz · Sarkans: "
+"neizdevās droši nolasīt"
+
+#: widgets/discmapwidget.cpp:255
+#, kde-format
+msgctxt "Percent value"
+msgid "%1%"
+msgstr "%1%"
+
+#: widgets/discplaceholder.cpp:24
+#, kde-format
+msgid "Open Tray"
+msgstr "Atvērt paliktni"
+
+#: widgets/discplaceholder.cpp:26
+#, kde-format
+msgid "Try Again"
+msgstr "Mēģināt vēlreiz"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: widgets/flacwidgetUI.ui:33
+#, kde-format
+msgid "Compression"
+msgstr "Saspiešana"
+
+#. i18n: ectx: property (text), widget (QLabel, label_lowest)
+#: widgets/flacwidgetUI.ui:84 widgets/lamewidgetUI.ui:197
+#: widgets/opusencwidgetUI.ui:146
+#, kde-format
+msgid "Lowest"
+msgstr "Zemākā"
+
+#. i18n: ectx: property (text), widget (QLabel, label_highest)
+#: widgets/flacwidgetUI.ui:98 widgets/lamewidgetUI.ui:209
+#: widgets/opusencwidgetUI.ui:160
+#, kde-format
+msgid "Highest"
+msgstr "Augstākā"
+
+#. i18n: ectx: property (text), widget (QPushButton, pushButton_clearCache)
+#: widgets/generalsettingswidget.cpp:52 widgets/generalsettingswidgetUI.ui:196
+#, kde-format
+msgid "Clear Cache"
+msgstr "Notīrīt kešatmiņu"
+
+#. i18n: %1 is the size of the cache, e.g. 2.4 MB
+#: widgets/generalsettingswidget.cpp:52
+#, kde-format
+msgid "Clear Cache (%1)"
+msgstr "Notīrīt kešatmiņu (%1)"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_reading)
+#: widgets/generalsettingswidgetUI.ui:21
+#, kde-format
+msgid "Reading the CD"
+msgstr "CD nolasīšana"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_hdcdDetect)
+#: widgets/generalsettingswidgetUI.ui:27
+#, kde-format
+msgid ""
+"<html><head/><body><p>Scan a few seconds of audio for HDCD control "
+"information when a disc is detected and mark HDCD discs in the header.</p></"
+"body></html>"
+msgstr ""
+"<html><head/><body><p>Kad disks noteikts, skenēt dažas audio sekundes, "
+"meklējot HDCD vadības informāciju, un atzīmēt HDCD diskus galvenē.</p></"
+"body></html>"
+
+#. i18n: HDCD (High Definition Compatible Digital): an encoding hidden in the audio of some CDs
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_hdcdDetect)
+#: widgets/generalsettingswidgetUI.ui:30
+#, kde-format
+msgid "Detect HDCD encoded discs"
+msgstr "Noteikt HDCD kodētus diskus"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cdgDetect)
+#: widgets/generalsettingswidgetUI.ui:37
+#, kde-format
+msgid ""
+"<html><head/><body><p>Read a few seconds of the sub-channel when a disc is "
+"detected and mark discs with CD+G graphics (karaoke) in the header. Skipped "
+"for drives on which the drive test found no raw sub-channel.</p></body></"
+"html>"
+msgstr ""
+"<html><head/><body><p>Kad disks noteikts, nolasīt dažas apakškanāla sekundes "
+"un atzīmēt galvenē diskus ar CD+G grafiku (karaoke). Tiek izlaists "
+"diskdziņiem, kuros diskdziņa pārbaude neatrada neapstrādātu apakškanālu.</"
+"p></body></html>"
+
+#. i18n: CD+G: karaoke graphics stored in the sub-channel of a CD
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_cdgDetect)
+#: widgets/generalsettingswidgetUI.ui:40
+#, kde-format
+msgid "Detect CD+G graphics"
+msgstr "Noteikt CD+G grafiku"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_metadata)
+#: widgets/generalsettingswidgetUI.ui:50
+#, kde-format
+msgid "Metadata"
+msgstr "Metadati"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cddbLookupAuto)
+#: widgets/generalsettingswidgetUI.ui:56
+#, kde-format
+msgid ""
+"<html><head/><body><p>Look up artist, album and track titles when a disc is "
+"read: inserted, in the drive when Audex starts, or after switching the "
+"drive. Metadata that was cleared is not looked up again.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Uzmeklēt izpildītāju, albumu un celiņu nosaukumus, kad "
+"disks tiek nolasīts: ievietots, atrodas diskdzinī, kad Audex tiek palaists, "
+"vai pēc diskdziņa pārslēgšanas. Notīrītie metadati netiek uzmeklēti vēlreiz."
+"</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_cddbLookupAuto)
+#: widgets/generalsettingswidgetUI.ui:59
+#, kde-format
+msgid "Fetch metadata automatically"
+msgstr "Ielādēt metadatus automātiski"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_metadataProvider)
+#: widgets/generalsettingswidgetUI.ui:68
+#, kde-format
+msgid ""
+"<html><head/><body><p>The source Audex asks when a disc is looked up. CD-"
+"Text comes from the disc itself and needs no network. gnudb carries on the "
+"freedb database: it knows many old samplers and regional releases, but its "
+"entries are less consistent than MusicBrainz and it requires a contact "
+"address.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Avots, kam Audex jautā, kad disks tiek uzmeklēts. CD-"
+"Text nāk no paša diska, un tam tīkls nav vajadzīgs. gnudb turpina freedb "
+"datubāzi: tā zina daudzas vecas izlases un reģionālus izdevumus, taču tās "
+"ieraksti ir mazāk konsekventi nekā MusicBrainz, un tai vajadzīga "
+"kontaktadrese.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_metadataProvider)
+#: widgets/generalsettingswidgetUI.ui:71
+#, kde-format
+msgid "Preferred metadata provider:"
+msgstr "Vēlamais metadatu nodrošinātājs:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_gnudbEmail)
+#: widgets/generalsettingswidgetUI.ui:114
+#, kde-format
+msgid "Email address for gnudb:"
+msgstr "E-pasta adrese gnudb:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_gnudbEmail)
+#: widgets/generalsettingswidgetUI.ui:124
+#, kde-format
+msgid ""
+"<html><head/><body><p>gnudb requires a contact address for queries and "
+"blocks requests without one. The address is only sent to gnudb when fetching "
+"data.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>gnudb vaicājumiem prasa kontaktadresi un bloķē "
+"pieprasījumus bez tās. Adrese tiek nosūtīta uz gnudb tikai datu ielādes "
+"laikā.</p></body></html>"
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_gnudbEmail)
+#: widgets/generalsettingswidgetUI.ui:127
+#, kde-format
+msgid "you@example.org"
+msgstr "jus@example.org"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_onlineCache)
+#: widgets/generalsettingswidgetUI.ui:138
+#, kde-format
+msgid ""
+"<html><head/><body><p>Responses from MusicBrainz, gnudb, and Cover Art "
+"Archive are cached locally for faster re-lookups. Using the Fetch menu "
+"forces a fresh online lookup.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>MusicBrainz, gnudb un Cover Art Archive atbildes tiek "
+"kešotas lokāli, lai atkārtota uzmeklēšana būtu ātrāka. Izvēlne „Ielādēt“ "
+"piespiež jaunu uzmeklēšanu tiešsaistē.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_onlineCache)
+#: widgets/generalsettingswidgetUI.ui:141
+#, kde-format
+msgid "Keep metadata in cache"
+msgstr "Glabāt metadatus kešatmiņā"
+
+#. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_onlineCacheAge)
+#: widgets/generalsettingswidgetUI.ui:148
+#, kde-format
+msgid ""
+"<html><head/><body><p>How long a cache entry is kept. Older entries are "
+"renewed. Besides, the oldest entries go once the cache grows beyond 200 MiB."
+"</p><p><b>Never delete</b> keeps entries until the cache is cleared, without "
+"a size limit.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Cik ilgi tiek glabāts kešatmiņas ieraksts. Vecāki "
+"ieraksti tiek atjaunoti. Turklāt, kad kešatmiņa pārsniedz 200 MiB, tiek "
+"dzēsti vecākie ieraksti.</p><p><b>Nekad nedzēst</b> glabā ierakstus, līdz "
+"kešatmiņa tiek notīrīta, bez izmēra ierobežojuma.</p></body></html>"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
+#: widgets/generalsettingswidgetUI.ui:152
+#, kde-format
+msgid "1 week"
+msgstr "1 nedēļa"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
+#: widgets/generalsettingswidgetUI.ui:157
+#, kde-format
+msgid "1 month"
+msgstr "1 mēnesis"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
+#: widgets/generalsettingswidgetUI.ui:162
+#, kde-format
+msgid "3 months"
+msgstr "3 mēneši"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
+#: widgets/generalsettingswidgetUI.ui:167
+#, kde-format
+msgid "1 year"
+msgstr "1 gads"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
+#: widgets/generalsettingswidgetUI.ui:172
+#, kde-format
+msgid "Never delete"
+msgstr "Nekad nedzēst"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, pushButton_clearCache)
+#: widgets/generalsettingswidgetUI.ui:193
+#, kde-format
+msgid "<html><head/><body><p>Clear metadata cache now.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Notīrīt metadatu kešatmiņu tagad.</p></body></html>"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_cover)
+#: widgets/generalsettingswidgetUI.ui:208
+#, kde-format
+msgid "Cover"
+msgstr "Vāciņš"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_coverLookupAuto)
+#: widgets/generalsettingswidgetUI.ui:214
+#, kde-format
+msgid ""
+"<html><head/><body><p>Also fetch the cover when the metadata is looked up "
+"automatically. After a manual lookup the cover is always fetched.</p></"
+"body></html>"
+msgstr ""
+"<html><head/><body><p>Ielādēt vāciņu arī tad, kad metadati tiek uzmeklēti "
+"automātiski. Pēc uzmeklēšanas ar roku vāciņš tiek ielādēts vienmēr.</p></"
+"body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_coverLookupAuto)
+#: widgets/generalsettingswidgetUI.ui:217
+#, kde-format
+msgid "Fetch the cover with the automatic lookup"
+msgstr "Ielādēt vāciņu ar automātisko uzmeklēšanu"
+
+#. i18n: ectx: property (text), widget (QLabel, label_coverSize)
+#: widgets/generalsettingswidgetUI.ui:226
+#, kde-format
+msgid "Size:"
+msgstr "Izmērs:"
+
+#. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_coverSize)
+#: widgets/generalsettingswidgetUI.ui:236
+#, kde-format
+msgid ""
+"<html><head/><body><p>The Cover Art Archive offers every cover in these "
+"sizes. Originals are often scans of several megabytes.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Cover Art Archive piedāvā katru vāciņu šajos izmēros. "
+"Oriģināli bieži ir vairākus megabaitus lieli skenējumi.</p></body></html>"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
+#: widgets/generalsettingswidgetUI.ui:240
+#, kde-format
+msgid "250 × 250 pixels"
+msgstr "250 × 250 pikseļi"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
+#: widgets/generalsettingswidgetUI.ui:245
+#, kde-format
+msgid "500 × 500 pixels"
+msgstr "500 × 500 pikseļi"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
+#: widgets/generalsettingswidgetUI.ui:250
+#, kde-format
+msgid "1200 × 1200 pixels"
+msgstr "1200 × 1200 pikseļi"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
+#: widgets/generalsettingswidgetUI.ui:255
+#, kde-format
+msgid "Original size"
+msgstr "Oriģinālais izmērs"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_coverReleaseGroupFallback)
+#: widgets/generalsettingswidgetUI.ui:278
+#, kde-format
+msgid ""
+"<html><head/><body><p>Many releases, for example other pressings or re-"
+"issues, have no cover of their own at MusicBrainz. Then the cover chosen for "
+"all releases of the album is used.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Daudziem izdevumiem, piemēram, citiem tiražējumiem vai "
+"atkārtotiem izdevumiem, MusicBrainz nav sava vāciņa. Tad tiek izmantots "
+"vāciņš, kas izvēlēts visiem albuma izdevumiem.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_coverReleaseGroupFallback)
+#: widgets/generalsettingswidgetUI.ui:281
+#, kde-format
+msgid "Use the release group's cover if the release has none"
+msgstr "Izmantot izdevumu grupas vāciņu, ja izdevumam tāda nav"
+
+#. i18n: ectx: property (text), widget (QLabel, label_coverSource)
+#: widgets/generalsettingswidgetUI.ui:288
+#, kde-format
+msgid ""
+"Covers come from the <a href=\"https://coverartarchive.org/\">Cover Art "
+"Archive</a> and are fetched for albums found at MusicBrainz."
+msgstr ""
+"Vāciņi nāk no <a href=\"https://coverartarchive.org/\">Cover Art Archive</a> "
+"un tiek ielādēti albumiem, kas atrasti MusicBrainz."
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_ripping)
+#: widgets/generalsettingswidgetUI.ui:307
+#, kde-format
+msgid "Ripping and verification"
+msgstr "Kopēšana un pārbaude"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_detectGaps)
+#: widgets/generalsettingswidgetUI.ui:313
+#, kde-format
+msgid ""
+"<html><head/><body><p>Before ripping, the Q sub-channel is read to find "
+"pregaps (INDEX 00) and further indexes. They go into the cue sheet and the "
+"rip log. Takes a few seconds per track. Left out for drives on which the "
+"drive test found no usable Q sub-channel.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Pirms kopēšanas tiek nolasīts Q apakškanāls, lai "
+"atrastu priekšpauzes (INDEX 00) un citus indeksus. Tie tiek ierakstīti CUE "
+"datnē un kopēšanas žurnālā. Aizņem dažas sekundes katram celiņam. Tiek "
+"izlaists diskdziņiem, kuros diskdziņa pārbaude neatrada lietojamu Q "
+"apakškanālu.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_detectGaps)
+#: widgets/generalsettingswidgetUI.ui:316
+#, kde-format
+msgid "Read pregaps and indexes from the Q sub-channel"
+msgstr "Nolasīt priekšpauzes un indeksus no Q apakškanāla"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_readIsrcMcn)
+#: widgets/generalsettingswidgetUI.ui:341
+#, kde-format
+msgid ""
+"<html><head/><body><p>Read the per-track ISRCs and the media catalog number. "
+"Needed only for tags and cue sheets; reading takes a few extra seconds per "
+"track.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Nolasīt katra celiņa ISRC un multivides kataloga "
+"numuru. Vajadzīgi tikai birkām un CUE datnēm; nolasīšana aizņem dažas "
+"papildu sekundes katram celiņam.</p></body></html>"
+
+#. i18n: ISRC: International Standard Recording Code; media catalog number: the barcode of the disc
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_readIsrcMcn)
+#: widgets/generalsettingswidgetUI.ui:344
+#, kde-format
+msgid "Read ISRCs and the media catalog number"
+msgstr "Nolasīt ISRC un multivides kataloga numuru"
+
+#. i18n: pregap: CD term for the part before index 1 of a track, often silence
+#. i18n: ectx: property (text), widget (QLabel, label_gapHandling)
+#: widgets/generalsettingswidgetUI.ui:371
+#, kde-format
+msgid "Pregaps in track files:"
+msgstr "Priekšpauzes celiņu datnēs:"
+
+#. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_gapHandling)
+#: widgets/generalsettingswidgetUI.ui:381
+#, kde-format
+msgid ""
+"<html><head/><body><p>Where the pregap (INDEX 00) of a track goes when every "
+"track gets a file of its own. At the end of the previous track is how most "
+"rippers do it; with its own track, a file starts with the pause (or the "
+"spoken intro, the applause) before its music. AccurateRip and the CUETools "
+"database check the tracks as the TOC defines them either way. Images always "
+"contain the whole disc.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Kur nonāk celiņa priekšpauze (INDEX 00), ja katram "
+"celiņam ir sava datne. Iepriekšējā celiņa beigās — tā dara vairums kopēšanas "
+"programmu; savā celiņā — datne sākas ar pauzi (vai runāto ievadu, aplausiem) "
+"pirms mūzikas. AccurateRip un CUETools datubāze jebkurā gadījumā pārbauda "
+"celiņus tā, kā tos definē TOC. Tēli vienmēr satur visu disku.</p></body></"
+"html>"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_gapHandling)
+#: widgets/generalsettingswidgetUI.ui:385
+#, kde-format
+msgid "At the end of the previous track"
+msgstr "Iepriekšējā celiņa beigās"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_gapHandling)
+#: widgets/generalsettingswidgetUI.ui:390
+#, kde-format
+msgid "At the start of their own track"
+msgstr "Sava celiņa sākumā"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cdgRead)
+#: widgets/generalsettingswidgetUI.ui:413
+#, kde-format
+msgid ""
+"<html><head/><body><p>For discs on which &quot;Detect CD+G graphics&quot; "
+"found graphics: after the audio, read the sub-channel twice and save the CD"
+"+G graphics next to the audio files, one .cdg file per track or one for an "
+"image. Players such as VLC, mpv or karaoke software show them with the audio "
+"file of the same name.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Diskiem, kuros &quot;Noteikt CD+G grafiku&quot; atrada "
+"grafiku: pēc audio divreiz nolasīt apakškanālu un saglabāt CD+G grafiku "
+"blakus audio datnēm — vienu .cdg datni katram celiņam vai vienu tēlam. Tādi "
+"atskaņotāji kā VLC, mpv vai karaoke programmatūra to rāda kopā ar tāda paša "
+"nosaukuma audio datni.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_cdgRead)
+#: widgets/generalsettingswidgetUI.ui:416
+#, kde-format
+msgid "Save CD+G graphics as .cdg files"
+msgstr "Saglabāt CD+G grafiku kā .cdg datnes"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_accurateRipVerify)
+#: widgets/generalsettingswidgetUI.ui:423
+#, kde-format
+msgid ""
+"<html><head/><body><p>Compares the ripped tracks with the AccurateRip "
+"database (accuraterip.com) and writes the result to the rip log. In secure "
+"mode, a track the database confirms after the first read is not read a "
+"second time.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Salīdzina nokopētos celiņus ar AccurateRip datubāzi "
+"(accuraterip.com) un ieraksta rezultātu kopēšanas žurnālā. Drošajā režīmā "
+"celiņu, ko datubāze apstiprina pēc pirmās nolasīšanas, otrreiz nelasa.</p></"
+"body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_accurateRipVerify)
+#: widgets/generalsettingswidgetUI.ui:426
+#, kde-format
+msgid "Verify ripped tracks with AccurateRip"
+msgstr "Pārbaudīt nokopētos celiņus ar AccurateRip"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_ctdbVerify)
+#: widgets/generalsettingswidgetUI.ui:433
+#, kde-format
+msgid ""
+"<html><head/><body><p>Compares the ripped tracks with the CUETools database "
+"(db.cuetools.net), which also knows discs that are missing in AccurateRip, "
+"and writes the result to the rip log. In secure mode, a track the database "
+"confirms after the first read is not read a second time.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Salīdzina nokopētos celiņus ar CUETools datubāzi (db."
+"cuetools.net), kas zina arī AccurateRip trūkstošus diskus, un ieraksta "
+"rezultātu kopēšanas žurnālā. Drošajā režīmā celiņu, ko datubāze apstiprina "
+"pēc pirmās nolasīšanas, otrreiz nelasa.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ctdbVerify)
+#: widgets/generalsettingswidgetUI.ui:436
+#, kde-format
+msgid "Verify ripped tracks with the CUETools database"
+msgstr "Pārbaudīt nokopētos celiņus ar CUETools datubāzi"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_tagging)
+#: widgets/generalsettingswidgetUI.ui:446
+#, kde-format
+msgid "Tagging"
+msgstr "Birkas"
+
+#. i18n: ectx: property (text), widget (QLabel, label_preEmphasisTag)
+#: widgets/generalsettingswidgetUI.ui:452
+#, kde-format
+msgid "Tag for tracks with pre-emphasis:"
+msgstr "Birka celiņiem ar priekšuzsvaru:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_preEmphasisTag)
+#: widgets/generalsettingswidgetUI.ui:462
+#, kde-format
+msgid ""
+"<html><head/><body><p>Name of the tag (value &quot;1&quot;) written into "
+"tracks that the disc flags with pre-emphasis, so that players or later "
+"processing can de-emphasize them. An image gets it only if all tracks are "
+"flagged. Leave empty to write no tag.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Birkas nosaukums (vērtība &quot;1&quot;), ko ieraksta "
+"celiņos, kuriem diskā atzīmēts priekšuzsvars, lai atskaņotāji vai turpmākā "
+"apstrāde varētu veikt uzsvēruma noņemšanu. Tēls to saņem tikai tad, ja "
+"atzīmēti visi celiņi. Atstājiet tukšu, lai birku neierakstītu.</p></body></"
+"html>"
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_preEmphasisTag)
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_hdcdTag)
+#: widgets/generalsettingswidgetUI.ui:465
+#: widgets/generalsettingswidgetUI.ui:485
+#, kde-format
+msgid "No tag"
+msgstr "Nav birkas"
+
+#. i18n: ectx: property (text), widget (QLabel, label_hdcdTag)
+#: widgets/generalsettingswidgetUI.ui:472
+#, kde-format
+msgid "Tag for HDCD encoded tracks:"
+msgstr "Birka HDCD kodētiem celiņiem:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_hdcdTag)
+#: widgets/generalsettingswidgetUI.ui:482
+#, kde-format
+msgid ""
+"<html><head/><body><p>Name of the tag (value &quot;1&quot;) written into "
+"tracks that carry HDCD control information, so that they can be found and "
+"decoded later (the audio is saved as it is on the disc). Audex checks every "
+"track while ripping; an image gets the tag if one of its tracks is HDCD "
+"encoded. Needs &quot;Detect HDCD encoded discs&quot;. Leave empty to write "
+"no tag.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Birkas nosaukums (vērtība &quot;1&quot;), ko ieraksta "
+"celiņos ar HDCD vadības informāciju, lai tos vēlāk varētu atrast un dekodēt "
+"(audio tiek saglabāts tāds, kāds tas ir diskā). Audex kopēšanas laikā "
+"pārbauda katru celiņu; tēls saņem birku, ja kāds no tā celiņiem ir HDCD "
+"kodēts. Vajag &quot;Noteikt HDCD kodētus diskus&quot;. Atstājiet tukšu, lai "
+"birku neierakstītu.</p></body></html>"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_embedCoverScale)
+#: widgets/generalsettingswidgetUI.ui:492
+#, kde-format
+msgid ""
+"<html><head/><body><p>Larger covers are scaled down before they are embedded "
+"into the music files. Many players and car radios cannot show large covers, "
+"and every file carries its own copy. The cover file of a profile is not "
+"affected.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Lielāki vāciņi pirms iegulšanas mūzikas datnēs tiek "
+"samazināti. Daudzi atskaņotāji un auto radio nevar parādīt lielus vāciņus, "
+"un katrā datnē ir sava kopija. Profila vāciņa datni tas neietekmē.</p></"
+"body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_embedCoverScale)
+#: widgets/generalsettingswidgetUI.ui:495
+#, kde-format
+msgid "Scale embedded covers down to at most:"
+msgstr "Samazināt iegultos vāciņus līdz ne vairāk kā:"
+
+#. i18n: unit after the number of a spin box; keep the leading space if your language puts one there
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_embedCoverMaxSize)
+#: widgets/generalsettingswidgetUI.ui:504
+#, kde-format
+msgid " px"
+msgstr " px"
+
+#. i18n: ectx: property (text), widget (QLabel, label_embedCoverFormat)
+#: widgets/generalsettingswidgetUI.ui:535
+#, kde-format
+msgid "Format of embedded covers:"
+msgstr "Iegulto vāciņu formāts:"
+
+#. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_embedCoverFormat)
+#: widgets/generalsettingswidgetUI.ui:547
+#, kde-format
+msgid ""
+"<html><head/><body><p>JPEG keeps photos small, PNG is lossless but much "
+"larger for photos. &quot;Keep JPEG or PNG&quot; leaves a cover in the format "
+"it has; other formats become JPEG, or PNG if they are transparent.</p></"
+"body></html>"
+msgstr ""
+"<html><head/><body><p>JPEG saglabā fotoattēlus mazus, PNG ir bezzudumu, bet "
+"fotoattēliem daudz lielāks. &quot;Saglabāt JPEG vai PNG&quot; atstāj vāciņu "
+"tā formātā; citi formāti kļūst par JPEG vai, ja tie ir caurspīdīgi, par PNG."
+"</p></body></html>"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_embedCoverFormat)
+#: widgets/generalsettingswidgetUI.ui:551
+#, kde-format
+msgid "Keep JPEG or PNG"
+msgstr "Saglabāt JPEG vai PNG"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_embedCoverFormat)
+#: widgets/generalsettingswidgetUI.ui:556
+#, kde-format
+msgid "JPEG"
+msgstr "JPEG"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_embedCoverFormat)
+#: widgets/generalsettingswidgetUI.ui:561
+#, kde-format
+msgid "PNG"
+msgstr "PNG"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_after)
+#: widgets/generalsettingswidgetUI.ui:587
+#, kde-format
+msgid "After ripping"
+msgstr "Pēc kopēšanas"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_overwriteExistingFiles)
+#: widgets/generalsettingswidgetUI.ui:593
+#, kde-format
+msgid ""
+"<html><head/><body><p>Replace existing files without asking. Off: Audex "
+"lists the files and asks before the rip starts.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Aizstāt esošās datnes bez jautāšanas. Izslēgts: Audex "
+"uzskaita datnes un jautā pirms kopēšanas sākuma.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_overwriteExistingFiles)
+#: widgets/generalsettingswidgetUI.ui:596
+#, kde-format
+msgid "Overwrite existing files"
+msgstr "Pārrakstīt esošās datnes"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ejectCDTray)
+#: widgets/generalsettingswidgetUI.ui:603
+#, kde-format
+msgid "Eject CD tray after finish"
+msgstr "Pēc pabeigšanas izstumt CD paliktni"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
+#: widgets/generalsettingswidgetUI.ui:613
+#, kde-format
+msgid "Paths"
+msgstr "Ceļi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_basePath)
+#: widgets/generalsettingswidgetUI.ui:621
+#, kde-format
+msgid "Base path to store music files:"
+msgstr "Mūzikas datņu glabāšanas bāzes ceļš:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: widgets/lamewidgetUI.ui:45
+#, kde-format
+msgid "Quality/Bitrate"
+msgstr "Kvalitāte/bitu pārraides ātrums"
+
+#. i18n: ectx: property (toolTip), widget (QRadioButton, radioButton_medium)
+#: widgets/lamewidgetUI.ui:57
+#, kde-format
+msgid "This preset should provide perceptual transparency to most people."
+msgstr ""
+"Šai sagatavei vairumam cilvēku vajadzētu nodrošināt uztveres caurspīdīgumu."
+
+#. i18n: name of a preset of the LAME MP3 encoder
+#. i18n: ectx: property (text), widget (QRadioButton, radioButton_medium)
+#: widgets/lamewidgetUI.ui:60
+#, kde-format
+msgid "Medium (140...185 kbit/s)"
+msgstr "Vidēja (140...185 kbit/s)"
+
+#. i18n: ectx: property (toolTip), widget (QRadioButton, radioButton_extreme)
+#: widgets/lamewidgetUI.ui:73
+#, kde-format
+msgid ""
+"If you have extremely good hearing and similar equipment, this preset will "
+"generally provide slightly higher quality than the \"standard\" mode"
+msgstr ""
+"Ja Jums ir ārkārtīgi laba dzirde un līdzvērtīga aparatūra, šī sagatave "
+"parasti nodrošinās nedaudz augstāku kvalitāti nekā „standarta“ režīms"
+
+#. i18n: name of a preset of the LAME MP3 encoder
+#. i18n: ectx: property (text), widget (QRadioButton, radioButton_extreme)
+#: widgets/lamewidgetUI.ui:76
+#, kde-format
+msgid "Extreme (220...260 kbit/s)"
+msgstr "Ekstrēma (220...260 kbit/s)"
+
+#. i18n: ectx: property (toolTip), widget (QRadioButton, radioButton_standard)
+#: widgets/lamewidgetUI.ui:102
+#, kde-format
+msgid "This preset should generally be transparent to most people."
+msgstr "Šai sagatavei vairumam cilvēku parasti vajadzētu būt caurspīdīgai."
+
+#. i18n: name of a preset of the LAME MP3 encoder
+#. i18n: ectx: property (text), widget (QRadioButton, radioButton_standard)
+#: widgets/lamewidgetUI.ui:105
+#, kde-format
+msgid "Standard (170...210 kbit/s)"
+msgstr "Standarta (170...210 kbit/s)"
+
+#. i18n: ectx: property (toolTip), widget (QRadioButton, radioButton_insane)
+#: widgets/lamewidgetUI.ui:118
+#, kde-format
+msgid ""
+"This preset will usually be overkill, but if you want to have the absolute "
+"highest quality with no regard to filesize, this is the way to go."
+msgstr ""
+"Šī sagatave parasti būs pārspīlēta, bet, ja vēlaties absolūti augstāko "
+"kvalitāti neatkarīgi no datnes izmēra, šī ir īstā izvēle."
+
+#. i18n: name of a preset of the LAME MP3 encoder
+#. i18n: ectx: property (text), widget (QRadioButton, radioButton_insane)
+#: widgets/lamewidgetUI.ui:121
+#, kde-format
+msgid "Insane (320 kbit/s)"
+msgstr "Trakā (320 kbit/s)"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_cbr)
+#: widgets/lamewidgetUI.ui:144
+#, kde-format
+msgid ""
+"Every frame gets the same bitrate. Otherwise the bitrate varies around the "
+"target (ABR)."
+msgstr ""
+"Katrs kadrs saņem vienādu bitu pārraides ātrumu. Pretējā gadījumā bitu "
+"pārraides ātrums svārstās ap mērķi (ABR)."
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_cbr)
+#: widgets/lamewidgetUI.ui:147
+#, kde-format
+msgid "Constant Bitrate"
+msgstr "Nemainīgs bitu pārraides ātrums"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#. i18n: ectx: property (text), widget (QLabel, label_targetbitrate)
+#: widgets/lamewidgetUI.ui:160 widgets/opusencwidgetUI.ui:99
+#, kde-format
+msgid "Target bitrate (kbit/s)"
+msgstr "Mērķa bitu pārraides ātrums (kbit/s)"
+
+#. i18n: unit after the number of a spin box; keep the leading space if your language puts one there
+#. i18n: ectx: property (suffix), widget (QSpinBox, kintspinbox_bitrate)
+#: widgets/lamewidgetUI.ui:225 widgets/opusencwidgetUI.ui:120
+#, kde-format
+msgid " kbit/s"
+msgstr " kbit/s"
+
+#: widgets/profilewidget.cpp:80
+#, kde-format
+msgid "Do you really want to delete profile \"%1\"?"
+msgstr "Vai tiešām vēlaties dzēst profilu „%1“?"
+
+#: widgets/profilewidget.cpp:82
+#, kde-format
+msgid "Delete profile"
+msgstr "Dzēst profilu"
+
+#: widgets/profilewidget.cpp:121
+#, kde-format
+msgid "Save Profiles"
+msgstr "Saglabāt profilus"
+
+#: widgets/profilewidget.cpp:128
+#, kde-format
+msgid "Load Profiles"
+msgstr "Ielādēt profilus"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_add)
+#: widgets/profilewidgetUI.ui:26
+#, kde-format
+msgid "Add..."
+msgstr "Pievienot..."
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_rem)
+#: widgets/profilewidgetUI.ui:33
+#, kde-format
+msgid "Remove"
+msgstr "Noņemt"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_mod)
+#: widgets/profilewidgetUI.ui:40
+#, kde-format
+msgid "Modify..."
+msgstr "Mainīt..."
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_load)
+#: widgets/profilewidgetUI.ui:83
+#, kde-format
+msgid "Load..."
+msgstr "Ielādēt..."
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_save)
+#: widgets/profilewidgetUI.ui:90
+#, kde-format
+msgid "Save..."
+msgstr "Saglabāt..."
+
+#: widgets/schemeedit.cpp:64
+#, kde-format
+msgid "Insert placeholder"
+msgstr "Ievietot vietturi"
+
+#: widgets/schemeedit.cpp:74
+#, kde-format
+msgid "Help"
+msgstr "Palīdzība"
+
+#. i18n: keep the command line as it is
+#: widgets/schemeedit.cpp:111
+#, kde-format
+msgctxt ""
+"example of an encoder command: - is standard input, $o the output file"
+msgid "e.g. opusenc --quiet - $o"
+msgstr "piem., opusenc --quiet - $o"
+
+#. i18n: a scheme is a file name pattern with placeholders such as $artist
+#: widgets/schemeedit.cpp:115
+#, kde-format
+msgid "Please set a scheme"
+msgstr "Lūdzu, iestatiet shēmu"
+
+#: widgets/schemeedit.cpp:135
+#, kde-format
+msgctxt "@action:inmenu placeholder name, the text it inserts"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: widgets/schemeedit.cpp:143
+#, kde-format
+msgid "Album"
+msgstr "Albums"
+
+#: widgets/schemeedit.cpp:144
+#, kde-format
+msgid "Album Artist"
+msgstr "Albuma izpildītājs"
+
+#: widgets/schemeedit.cpp:145
+#, kde-format
+msgid "Album Title"
+msgstr "Albuma nosaukums"
+
+#: widgets/schemeedit.cpp:146
+#, kde-format
+msgid "Date"
+msgstr "Datums"
+
+#: widgets/schemeedit.cpp:147
+#, kde-format
+msgid "Genre"
+msgstr "Žanrs"
+
+#. i18n: the number of the disc in a set
+#: widgets/schemeedit.cpp:149
+#, kde-format
+msgid "CD #"
+msgstr "CD nr."
+
+#. i18n: the number of tracks on the disc
+#: widgets/schemeedit.cpp:151
+#, kde-format
+msgid "# of Tracks"
+msgstr "Celiņu skaits"
+
+#: widgets/schemeedit.cpp:152
+#, kde-format
+msgid "Today"
+msgstr "Šodien"
+
+#: widgets/schemeedit.cpp:155
+#, kde-format
+msgid "Track"
+msgstr "Celiņš"
+
+#: widgets/schemeedit.cpp:156
+#, kde-format
+msgid "Track Artist"
+msgstr "Celiņa izpildītājs"
+
+#: widgets/schemeedit.cpp:157
+#, kde-format
+msgid "Track Title"
+msgstr "Celiņa nosaukums"
+
+#. i18n: the number of the track
+#: widgets/schemeedit.cpp:159
+#, kde-format
+msgid "Track #"
+msgstr "Celiņa nr."
+
+#. i18n: the placeholders of the encoder command
+#: widgets/schemeedit.cpp:164
+#, kde-format
+msgid "Command"
+msgstr "Komanda"
+
+#: widgets/schemeedit.cpp:165
+#, kde-format
+msgid "Output File"
+msgstr "Izvades datne"
+
+#. i18n: the placeholders of the command a profile runs after the rip
+#: widgets/schemeedit.cpp:168
+#, kde-format
+msgid "Hook"
+msgstr "Komanda pēc kopēšanas"
+
+#: widgets/schemeedit.cpp:169
+#, kde-format
+msgid "Written Files"
+msgstr "Ierakstītās datnes"
+
+#: widgets/schemeedit.cpp:170
+#, kde-format
+msgid "Output Directory"
+msgstr "Izvades mape"
+
+#: widgets/schemeedit.cpp:172
+#, kde-format
+msgid "File"
+msgstr "Datne"
+
+#: widgets/schemeedit.cpp:173
+#, kde-format
+msgid "Suffix"
+msgstr "Sufikss"

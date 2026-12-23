@@ -1,0 +1,3205 @@
+# Latvian translation for audex.
+# This file is distributed under the same license as the audex package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: audex\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-20 13:07+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+"X-Qt-Contexts: true\n"
+
+#. %1 is a read offset with its sign, e.g. +6 or -1164; %n is its absolute value. The result is put in for %1 in other strings, e.g. "%1, measured with %n disc(s)"
+#: cli/common.cpp:69
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%1 sample(s)"
+msgid_plural "%1 sample(s)"
+msgstr[0] "%1 iztverse"
+msgstr[1] "%1 iztverses"
+msgstr[2] "%1 iztveršu"
+
+#: cli/common.cpp:111
+msgctxt "Audex::Cli|"
+msgid "No optical drive found; name one with --device."
+msgstr "Nav atrasts neviens optiskais diskdzinis; norādiet to ar --device."
+
+#: cli/common.cpp:112
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Several drives found (%1); choose one with --device."
+msgstr "Atrasti vairāki diskdziņi (%1); izvēlieties vienu ar --device."
+
+#: cli/common.cpp:119
+msgctxt "Audex::Cli|"
+msgid "The drive, e.g. /dev/sr0 (default: the only one)."
+msgstr "Diskdzinis, piem., /dev/sr0 (noklusējums: vienīgais)."
+
+#: cli/common.cpp:119
+msgctxt "Audex::Cli|value of --device"
+msgid "node"
+msgstr "ierīce"
+
+#: cli/disc.cpp:35
+msgctxt "Audex::Cli|"
+msgid "unknown drive model"
+msgstr "nezināms diskdziņa modelis"
+
+#: cli/disc.cpp:38
+msgctxt "Audex::Cli|"
+msgid "none (measure it with \"audex-cli offset\")"
+msgstr "nav (izmēriet to ar „audex-cli offset“)"
+
+#. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %n counts the discs
+#: cli/disc.cpp:40
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%1, measured with %n disc(s)"
+msgid_plural "%1, measured with %n disc(s)"
+msgstr[0] "%1, izmērīts ar %n disku"
+msgstr[1] "%1, izmērīts ar %n diskiem"
+msgstr[2] "%1, izmērīts ar %n diskiem"
+
+#: cli/disc.cpp:45
+msgctxt "Audex::Cli|HDCD flag"
+msgid "on"
+msgstr "ieslēgts"
+
+#: cli/disc.cpp:45
+msgctxt "Audex::Cli|HDCD flag"
+msgid "off"
+msgstr "izslēgts"
+
+#: cli/disc.cpp:53
+msgctxt "Audex::Cli|"
+msgid ""
+"Shows the drive and the disc in it: tracks, lengths, data tracks, hidden "
+"track, CD-Text, HDCD and CD+G graphics."
+msgstr ""
+"Rāda diskdzini un tajā esošo disku: celiņus, garumus, datu celiņus, slēpto "
+"celiņu, CD-Text, HDCD un CD+G grafiku."
+
+#: cli/disc.cpp:55 cli/disc.cpp:133 cli/main.cpp:121 cli/rip.cpp:129
+msgctxt "Audex::Cli|"
+msgid "The command."
+msgstr "Komanda."
+
+#: cli/disc.cpp:57
+msgctxt "Audex::Cli|"
+msgid "Skip the HDCD and CD+G checks (they read a few seconds of the disc)."
+msgstr "Izlaist HDCD un CD+G pārbaudes (tās nolasa dažas diska sekundes)."
+
+#: cli/disc.cpp:72 cli/disc.cpp:181
+msgctxt "Audex::Cli|"
+msgid "Drive"
+msgstr "Diskdzinis"
+
+#: cli/disc.cpp:73 cli/disc.cpp:182
+msgctxt "Audex::Cli|"
+msgid "Read offset"
+msgstr "Lasīšanas nobīde"
+
+#: cli/disc.cpp:74
+msgctxt "Audex::Cli|"
+msgid "Medium"
+msgstr "Disks"
+
+#: cli/disc.cpp:75
+msgctxt "Audex::Cli|"
+msgid "Audio"
+msgstr "Audio"
+
+#: cli/disc.cpp:75
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%n track(s), %1"
+msgid_plural "%n track(s), %1"
+msgstr[0] "%n celiņš, %1"
+msgstr[1] "%n celiņi, %1"
+msgstr[2] "%n celiņu, %1"
+
+#: cli/disc.cpp:76
+msgctxt "Audex::Cli|"
+msgid "Disc IDs"
+msgstr "Diska ID"
+
+#. %1 is the CDDB disc ID, %2 the MusicBrainz disc ID
+#: cli/disc.cpp:78
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "CDDB %1, MusicBrainz %2"
+msgstr "CDDB %1, MusicBrainz %2"
+
+#. %1 is the artist, %2 the album, as the CD-Text gives them
+#: cli/disc.cpp:82
+#, qt-format
+msgctxt "Audex::Cli|artist / album"
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
+#: cli/disc.cpp:84
+msgctxt "Audex::Cli|CD-Text"
+msgid "none"
+msgstr "nav"
+
+#: cli/disc.cpp:89
+msgctxt "Audex::Cli|"
+msgid "Checking for HDCD and CD+G graphics..."
+msgstr "Pārbauda HDCD un CD+G grafiku..."
+
+#: cli/disc.cpp:92
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "not checked (%1)"
+msgstr "nav pārbaudīts (%1)"
+
+#: cli/disc.cpp:92
+msgctxt "Audex::Cli|"
+msgid "not checked"
+msgstr "nav pārbaudīts"
+
+#: cli/disc.cpp:100
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "yes (peak extend %1, transient filter %2)"
+msgstr "jā (maksimumu paplašināšana %1, pārejas filtrs %2)"
+
+#: cli/disc.cpp:101 cli/disc.cpp:102
+msgctxt "Audex::Cli|"
+msgid "no"
+msgstr "nē"
+
+#: cli/disc.cpp:102
+msgctxt "Audex::Cli|"
+msgid "yes (rip with --cdg for .cdg files)"
+msgstr "jā (kopējiet ar --cdg, lai iegūtu .cdg datnes)"
+
+#: cli/disc.cpp:105
+msgctxt "Audex::Cli|"
+msgid "Track"
+msgstr "Celiņš"
+
+#: cli/disc.cpp:105
+msgctxt "Audex::Cli|"
+msgid "Start"
+msgstr "Sākums"
+
+#: cli/disc.cpp:105
+msgctxt "Audex::Cli|"
+msgid "Length"
+msgstr "Garums"
+
+#: cli/disc.cpp:110
+msgctxt "Audex::Cli|"
+msgid "hidden track one audio (digital silence)"
+msgstr "pirmā celiņa slēptais audio (digitāls klusums)"
+
+#: cli/disc.cpp:110
+msgctxt "Audex::Cli|"
+msgid "hidden track one audio"
+msgstr "pirmā celiņa slēptais audio"
+
+#: cli/disc.cpp:114
+msgctxt "Audex::Cli|"
+msgid "data"
+msgstr "dati"
+
+#: cli/disc.cpp:116
+msgctxt "Audex::Cli|"
+msgid "pre-emphasis"
+msgstr "priekšuzsvars"
+
+#: cli/disc.cpp:129
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid ""
+"Measures the read offset of the drive with the disc in it, which must be in "
+"the AccurateRip database, and saves it for the drive model in %1. Confirm it "
+"with one or two other discs."
+msgstr ""
+"Izmēra diskdziņa lasīšanas nobīdi ar tajā esošo disku, kam jābūt AccurateRip "
+"datubāzē, un saglabā to diskdziņa modelim %1. Apstipriniet to ar vienu vai "
+"diviem citiem diskiem."
+
+#: cli/disc.cpp:145 cli/rip.cpp:179
+msgctxt "Audex::Cli|"
+msgid "The disc has no audio tracks."
+msgstr "Diskam nav audio celiņu."
+
+#: cli/disc.cpp:149
+msgctxt "Audex::Cli|"
+msgid "Looking up the disc in the AccurateRip database..."
+msgstr "Uzmeklē disku AccurateRip datubāzē..."
+
+#: cli/disc.cpp:157
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "AccurateRip lookup failed: %1"
+msgstr "AccurateRip uzmeklēšana neizdevās: %1"
+
+#: cli/disc.cpp:160
+msgctxt "Audex::Cli|"
+msgid "This disc is not in the AccurateRip database. Try a more common one."
+msgstr "Šī diska nav AccurateRip datubāzē. Mēģiniet izplatītāku."
+
+#: cli/disc.cpp:164
+msgctxt "Audex::Cli|"
+msgid "Measuring the read offset..."
+msgstr "Mēra lasīšanas nobīdi..."
+
+#: cli/disc.cpp:175
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "The read offset could not be measured with this disc. %1"
+msgstr "Ar šo disku lasīšanas nobīdi neizdevās izmērīt. %1"
+
+#: cli/disc.cpp:191 cli/disc.cpp:193 cli/disc.cpp:200
+msgctxt "Audex::Cli|"
+msgid "Drive list"
+msgstr "Diskdziņu saraksts"
+
+#: cli/disc.cpp:191
+msgctxt "Audex::Cli|"
+msgid "not reachable"
+msgstr "nav sasniedzams"
+
+#: cli/disc.cpp:191
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "not reachable (%1)"
+msgstr "nav sasniedzams (%1)"
+
+#: cli/disc.cpp:193
+msgctxt "Audex::Cli|"
+msgid "this model is not listed at AccurateRip"
+msgstr "šis modelis AccurateRip sarakstā nav"
+
+#. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model
+#: cli/disc.cpp:197
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%1 for \"%2\" (agrees)"
+msgstr "„%2“: %1 (sakrīt)"
+
+#. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model
+#: cli/disc.cpp:199
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%1 for \"%2\" (differs)"
+msgstr "„%2“: %1 (atšķiras)"
+
+#. %1 is the read offset with its unit, e.g. "+6 samples"
+#: cli/disc.cpp:203
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "AccurateRip lists %1 for this model. Measure again with another disc."
+msgstr "AccurateRip šim modelim norāda %1. Izmēriet vēlreiz ar citu disku."
+
+#: cli/disc.cpp:207
+msgctxt "Audex::Cli|"
+msgid ""
+"The drive did not tell its model; the offset is not saved. Pass it to "
+"\"audex-cli rip\" with --offset."
+msgstr ""
+"Diskdzinis nepaziņoja savu modeli; nobīde netiek saglabāta. Nododiet to "
+"komandai „audex-cli rip“ ar --offset."
+
+#: cli/disc.cpp:221
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Cannot save %1: %2"
+msgstr "Nevar saglabāt %1: %2"
+
+#: cli/disc.cpp:224
+msgctxt "Audex::Cli|"
+msgid "Saved"
+msgstr "Saglabāts"
+
+#. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model; %n counts the discs
+#: cli/disc.cpp:227
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%1 for \"%2\", measured with %n disc(s)"
+msgid_plural "%1 for \"%2\", measured with %n disc(s)"
+msgstr[0] "„%2“: %1, izmērīts ar %n disku"
+msgstr[1] "„%2“: %1, izmērīts ar %n diskiem"
+msgstr[2] "„%2“: %1, izmērīts ar %n diskiem"
+
+#: cli/disc.cpp:228
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "in %1"
+msgstr "datnē %1"
+
+#. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit, saved before; %n counts the discs
+#: cli/disc.cpp:231
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid ""
+"Before, the saved offset was %1 (measured with %n disc(s)). A disc whose "
+"database entries come from another pressing gives a different result; "
+"measure again with another disc."
+msgid_plural ""
+"Before, the saved offset was %1 (measured with %n disc(s)). A disc whose "
+"database entries come from another pressing gives a different result; "
+"measure again with another disc."
+msgstr[0] ""
+"Iepriekš saglabātā nobīde bija %1 (izmērīta ar %n disku). Disks, kura "
+"datubāzes ieraksti nāk no cita tiražējuma, dod citu rezultātu; izmēriet "
+"vēlreiz ar citu disku."
+msgstr[1] ""
+"Iepriekš saglabātā nobīde bija %1 (izmērīta ar %n diskiem). Disks, kura "
+"datubāzes ieraksti nāk no cita tiražējuma, dod citu rezultātu; izmēriet "
+"vēlreiz ar citu disku."
+msgstr[2] ""
+"Iepriekš saglabātā nobīde bija %1 (izmērīta ar %n diskiem). Disks, kura "
+"datubāzes ieraksti nāk no cita tiražējuma, dod citu rezultātu; izmēriet "
+"vēlreiz ar citu disku."
+
+#: cli/disc.cpp:238
+msgctxt "Audex::Cli|"
+msgid "Measured with one disc so far. Confirm it with one or two other discs."
+msgstr ""
+"Pagaidām izmērīts ar vienu disku. Apstipriniet to ar vienu vai diviem citiem "
+"diskiem."
+
+#: cli/disc.cpp:243
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Note: %1"
+msgstr "Piezīme: %1"
+
+#: cli/main.cpp:43
+msgctxt "Audex::Cli|"
+msgid "Usage: audex-cli <command> [options]"
+msgstr "Lietošana: audex-cli <komanda> [opcijas]"
+
+#: cli/main.cpp:45
+msgctxt "Audex::Cli|"
+msgid "Commands:"
+msgstr "Komandas:"
+
+#: cli/main.cpp:46
+msgctxt "Audex::Cli|"
+msgid "Show information about the drive and the inserted disc"
+msgstr "Rādīt informāciju par diskdzini un ievietoto disku"
+
+#: cli/main.cpp:47
+msgctxt "Audex::Cli|"
+msgid "Measure the read offset of the drive with AccurateRip and save it"
+msgstr "Izmērīt diskdziņa lasīšanas nobīdi ar AccurateRip un saglabāt to"
+
+#: cli/main.cpp:48
+msgctxt "Audex::Cli|"
+msgid ""
+"Rip the disc as WAV files with cue sheet and log, verified with AccurateRip"
+msgstr ""
+"Kopēt disku WAV datnēs ar CUE datni un žurnālu, pārbaudot ar AccurateRip"
+
+#: cli/main.cpp:49
+msgctxt "Audex::Cli|"
+msgid ""
+"Check finished rips against their rip log, AccurateRip and the CUETools "
+"database"
+msgstr ""
+"Pārbaudīt gatavas kopijas pret to kopēšanas žurnālu, AccurateRip un CUETools "
+"datubāzi"
+
+#: cli/main.cpp:51
+msgctxt "Audex::Cli|"
+msgid ""
+"Use 'audex-cli <command> --help' to show options for a specific command."
+msgstr ""
+"Izmantojiet „audex-cli <komanda> --help“, lai parādītu konkrētas komandas "
+"opcijas."
+
+#: cli/main.cpp:118
+msgctxt "Audex::Cli|"
+msgid ""
+"Checks finished rips: the files are read back and compared with the copy "
+"CRCs of the rip log. AccurateRip and the CUETools database are checked again."
+msgstr ""
+"Pārbauda gatavas kopijas: datnes tiek nolasītas un salīdzinātas ar kopēšanas "
+"žurnāla kopiju CRC. AccurateRip un CUETools datubāze tiek pārbaudītas "
+"vēlreiz."
+
+#: cli/main.cpp:122
+msgctxt "Audex::Cli|"
+msgid "Rip log(s) of Audex."
+msgstr "Audex kopēšanas žurnāls(-i)."
+
+#: cli/main.cpp:123
+msgctxt "Audex::Cli|"
+msgid "Only compare the files with the log without querying online databases."
+msgstr "Tikai salīdzināt datnes ar žurnālu, nevaicājot tiešsaistes datubāzēm."
+
+#: cli/main.cpp:124
+msgctxt "Audex::Cli|"
+msgid "Look for the files in <folder> (one log only)."
+msgstr "Meklēt datnes mapē <mape> (tikai vienam žurnālam)."
+
+#: cli/main.cpp:125
+msgctxt "Audex::Cli|"
+msgid "Minimum database confidence required for a track (default: 2)."
+msgstr "Minimālā datubāzes ticamība, kas vajadzīga celiņam (noklusējums: 2)."
+
+#: cli/main.cpp:126
+msgctxt "Audex::Cli|"
+msgid "Print the results as JSON."
+msgstr "Izvadīt rezultātus kā JSON."
+
+#: cli/main.cpp:127
+msgctxt "Audex::Cli|"
+msgid "Print only the result of each log."
+msgstr "Izvadīt tikai katra žurnāla rezultātu."
+
+#: cli/rip.cpp:39
+msgctxt "Audex::Cli|"
+msgid ""
+"AccurateRip is turned off (--no-accuraterip): nothing confirms that this rip "
+"is correct."
+msgstr ""
+"AccurateRip ir izslēgts (--no-accuraterip): nekas neapstiprina, ka šī kopija "
+"ir pareiza."
+
+#: cli/rip.cpp:71
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Empty entry in the track list \"%1\"."
+msgstr "Tukšs ieraksts celiņu sarakstā „%1“."
+
+#: cli/rip.cpp:79
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "\"%1\" is not a track number."
+msgstr "„%1“ nav celiņa numurs."
+
+#: cli/rip.cpp:83
+msgctxt "Audex::Cli|"
+msgid "The disc has no hidden track (0)."
+msgstr "Diskam nav slēptā celiņa (0)."
+
+#: cli/rip.cpp:83
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "The disc has no track %1."
+msgstr "Diskam nav celiņa %1."
+
+#: cli/rip.cpp:87
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Track %1 is a data track."
+msgstr "Celiņš %1 ir datu celiņš."
+
+#: cli/rip.cpp:95
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "\"%1\" is not a range of tracks."
+msgstr "„%1“ nav celiņu diapazons."
+
+#: cli/rip.cpp:99
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "The range %1 goes beyond the tracks of the disc."
+msgstr "Diapazons %1 pārsniedz diska celiņus."
+
+#: cli/rip.cpp:109
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "The track list \"%1\" contains no audio track."
+msgstr "Celiņu sarakstā „%1“ nav neviena audio celiņa."
+
+#: cli/rip.cpp:126
+msgctxt "Audex::Cli|"
+msgid ""
+"Rips the disc as WAVE files, one per track, with a cue sheet and a rip log, "
+"and verifies them with AccurateRip. Pregaps, indexes, ISRCs and the catalog "
+"number are read from the Q sub-channel."
+msgstr ""
+"Kopē disku WAVE datnēs, pa vienai katram celiņam, ar CUE datni un kopēšanas "
+"žurnālu un pārbauda tās ar AccurateRip. Priekšpauzes, indeksi, ISRC un "
+"kataloga numurs tiek nolasīti no Q apakškanāla."
+
+#: cli/rip.cpp:132
+msgctxt "Audex::Cli|"
+msgid ""
+"Tracks to rip, e.g. 1,2,5-7,9 or 3- (default: all; 0 is the hidden track)."
+msgstr ""
+"Kopējamie celiņi, piem., 1,2,5-7,9 vai 3- (noklusējums: visi; 0 ir slēptais "
+"celiņš)."
+
+#: cli/rip.cpp:133
+msgctxt "Audex::Cli|value of --tracks"
+msgid "list"
+msgstr "saraksts"
+
+#: cli/rip.cpp:135
+msgctxt "Audex::Cli|"
+msgid "Folder for the files (default: the current one)."
+msgstr "Mape datnēm (noklusējums: pašreizējā)."
+
+#: cli/rip.cpp:136
+msgctxt "Audex::Cli|value of --output"
+msgid "folder"
+msgstr "mape"
+
+#: cli/rip.cpp:139
+msgctxt "Audex::Cli|"
+msgid ""
+"Read offset of the drive in samples (default: the one \"audex-cli offset\" "
+"saved for the drive model)."
+msgstr ""
+"Diskdziņa lasīšanas nobīde iztversēs (noklusējums: tā, ko „audex-cli offset“ "
+"saglabāja diskdziņa modelim)."
+
+#: cli/rip.cpp:140
+msgctxt "Audex::Cli|value of --offset"
+msgid "samples"
+msgstr "iztverses"
+
+#: cli/rip.cpp:141
+msgctxt "Audex::Cli|"
+msgid "Do not verify with AccurateRip (not recommended)."
+msgstr "Nepārbaudīt ar AccurateRip (nav ieteicams)."
+
+#: cli/rip.cpp:142
+msgctxt "Audex::Cli|"
+msgid "Read every sector once instead of securely."
+msgstr "Nolasīt katru sektoru vienreiz, nevis drošajā režīmā."
+
+#: cli/rip.cpp:143
+msgctxt "Audex::Cli|"
+msgid "Use the C2 error pointers of the drive (only if they are reliable)."
+msgstr "Izmantot diskdziņa C2 kļūdu norādes (tikai tad, ja tās ir uzticamas)."
+
+#: cli/rip.cpp:144
+msgctxt "Audex::Cli|"
+msgid "Read into the lead-in and lead-out (if the drive can)."
+msgstr "Lasīt arī ievadā un nobeigumā (ja diskdzinis to spēj)."
+
+#: cli/rip.cpp:145
+msgctxt "Audex::Cli|"
+msgid "Read speed (default: the maximum)."
+msgstr "Lasīšanas ātrums (noklusējums: maksimālais)."
+
+#: cli/rip.cpp:147
+msgctxt "Audex::Cli|"
+msgid ""
+"Put each pregap at the start of its own track's file (default: at the end of "
+"the previous one)."
+msgstr ""
+"Novietot katru priekšpauzi sava celiņa datnes sākumā (noklusējums: "
+"iepriekšējās beigās)."
+
+#: cli/rip.cpp:148
+msgctxt "Audex::Cli|"
+msgid ""
+"Save CD+G graphics as .cdg files next to the tracks, if the disc has them."
+msgstr "Saglabāt CD+G grafiku kā .cdg datnes blakus celiņiem, ja diskā tā ir."
+
+#: cli/rip.cpp:149
+msgctxt "Audex::Cli|"
+msgid "Overwrite existing files."
+msgstr "Pārrakstīt esošās datnes."
+
+#: cli/rip.cpp:150
+msgctxt "Audex::Cli|"
+msgid "No progress and no messages, only warnings and the result."
+msgstr "Nekāda progresa un ziņojumu, tikai brīdinājumi un rezultāts."
+
+#: cli/rip.cpp:157
+msgctxt "Audex::Cli|"
+msgid "--speed needs a number (0 = the maximum)."
+msgstr "--speed vajag skaitli (0 = maksimālais)."
+
+#: cli/rip.cpp:164
+msgctxt "Audex::Cli|"
+msgid "--offset needs a number of samples, e.g. +6 or -1164."
+msgstr "--offset vajag iztveršu skaitu, piem., +6 vai -1164."
+
+#. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
+#: cli/rip.cpp:189
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Read offset %1, saved for \"%2\"."
+msgstr "Lasīšanas nobīde %1 saglabāta diskdzinim „%2“."
+
+#: cli/rip.cpp:194
+msgctxt "Audex::Cli|"
+msgid ""
+"The read offset of this drive is not known. Measure it with \"audex-cli "
+"offset\" (saved for the drive model) or pass it with --offset."
+msgstr ""
+"Šī diskdziņa lasīšanas nobīde nav zināma. Izmēriet to ar „audex-cli "
+"offset“ (tiek saglabāta diskdziņa modelim) vai nododiet ar --offset."
+
+#: cli/rip.cpp:198
+msgctxt "Audex::Cli|"
+msgid "The drive reports no C2 error pointers; --c2 cannot be used."
+msgstr "Diskdzinis neziņo C2 kļūdu norādes; --c2 nevar izmantot."
+
+#: cli/rip.cpp:222
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Cannot create the folder %1."
+msgstr "Nevar izveidot mapi %1."
+
+#: cli/rip.cpp:240
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid ""
+"These files exist already (--overwrite replaces them):\n"
+"  %1"
+msgstr ""
+"Šīs datnes jau eksistē (--overwrite tās aizstāj):\n"
+"  %1"
+
+#: cli/rip.cpp:268
+msgctxt "Audex::Cli|"
+msgid ""
+"turned off with --no-accuraterip; nothing confirms that this rip is correct"
+msgstr ""
+"izslēgts ar --no-accuraterip; nekas neapstiprina, ka šī kopija ir pareiza"
+
+#: cli/rip.cpp:280
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "WARNING: %1"
+msgstr "BRĪDINĀJUMS: %1"
+
+#: cli/rip.cpp:283
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Ripping %n track(s) from %1 to %2 (secure)..."
+msgid_plural "Ripping %n track(s) from %1 to %2 (secure)..."
+msgstr[0] "Kopē %n celiņu no %1 uz %2 (drošais režīms)..."
+msgstr[1] "Kopē %n celiņus no %1 uz %2 (drošais režīms)..."
+msgstr[2] "Kopē %n celiņu no %1 uz %2 (drošais režīms)..."
+
+#: cli/rip.cpp:284
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Ripping %n track(s) from %1 to %2 (fast)..."
+msgid_plural "Ripping %n track(s) from %1 to %2 (fast)..."
+msgstr[0] "Kopē %n celiņu no %1 uz %2 (ātrais režīms)..."
+msgstr[1] "Kopē %n celiņus no %1 uz %2 (ātrais režīms)..."
+msgstr[2] "Kopē %n celiņu no %1 uz %2 (ātrais režīms)..."
+
+#: cli/rip.cpp:303
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Track %1 of %2, %3 %"
+msgstr "Celiņš %1 no %2, %3 %"
+
+#: cli/rip.cpp:313
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "CD+G graphics, pass %1, %2 %"
+msgstr "CD+G grafika, %1. gājiens, %2 %"
+
+#: cli/rip.cpp:320
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Error: %1"
+msgstr "Kļūda: %1"
+
+#: cli/rip.cpp:320
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Warning: %1"
+msgstr "Brīdinājums: %1"
+
+#: cli/rip.cpp:341
+msgctxt "Audex::Cli|"
+msgid "Canceled. Finished tracks are kept; the log tells what was done."
+msgstr ""
+"Atcelts. Pabeigtie celiņi tiek saglabāti; žurnālā redzams, kas izdarīts."
+
+#: cli/rip.cpp:345
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "The rip failed: %1"
+msgstr "Kopēšana neizdevās: %1"
+
+#: cli/rip.cpp:365
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "Warning: cannot write %1: %2"
+msgstr "Brīdinājums: nevar ierakstīt %1: %2"
+
+#: cli/rip.cpp:372
+msgctxt "Audex::Cli|"
+msgid "Tracks"
+msgstr "Celiņi"
+
+#: cli/rip.cpp:372
+#, qt-format
+msgctxt "Audex::Cli|tracks"
+msgid "%n written to %1"
+msgid_plural "%n written to %1"
+msgstr[0] "%n ierakstīts mapē %1"
+msgstr[1] "%n ierakstīti mapē %1"
+msgstr[2] "%n ierakstīts mapē %1"
+
+#: cli/rip.cpp:373
+msgctxt "Audex::Cli|"
+msgid "Cue sheet"
+msgstr "CUE datne"
+
+#: cli/rip.cpp:375
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%1 (no pregaps: the drive gave no Q sub-channel)"
+msgstr "%1 (nav priekšpauzu: diskdzinis nedeva Q apakškanālu)"
+
+#: cli/rip.cpp:378
+msgctxt "Audex::Cli|"
+msgid "no graphics on the disc, no .cdg files"
+msgstr "diskā nav grafikas, nav .cdg datņu"
+
+#: cli/rip.cpp:379
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%n .cdg file(s) next to the tracks"
+msgid_plural "%n .cdg file(s) next to the tracks"
+msgstr[0] "%n .cdg datne blakus celiņiem"
+msgstr[1] "%n .cdg datnes blakus celiņiem"
+msgstr[2] "%n .cdg datņu blakus celiņiem"
+
+#: cli/rip.cpp:380
+msgctxt "Audex::Cli|"
+msgid "Log"
+msgstr "Žurnāls"
+
+#: cli/rip.cpp:380
+msgctxt "Audex::Cli|"
+msgid "not written"
+msgstr "nav ierakstīts"
+
+#: cli/rip.cpp:381
+msgctxt "Audex::Cli|"
+msgid "Reading"
+msgstr "Nolasīšana"
+
+#: cli/rip.cpp:382
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%n suspicious position(s), see the log"
+msgid_plural "%n suspicious position(s), see the log"
+msgstr[0] "%n aizdomīga pozīcija, skatiet žurnālu"
+msgstr[1] "%n aizdomīgas pozīcijas, skatiet žurnālu"
+msgstr[2] "%n aizdomīgu pozīciju, skatiet žurnālu"
+
+#: cli/rip.cpp:383
+msgctxt "Audex::Cli|"
+msgid "no errors"
+msgstr "nav kļūdu"
+
+#: cli/rip.cpp:386
+msgctxt "Audex::Cli|"
+msgid "NOT CHECKED (--no-accuraterip)"
+msgstr "NAV PĀRBAUDĪTS (--no-accuraterip)"
+
+#: cli/rip.cpp:389
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "not checked, the lookup failed (%1)"
+msgstr "nav pārbaudīts, uzmeklēšana neizdevās (%1)"
+
+#: cli/rip.cpp:392
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%n track(s) NOT accurate"
+msgid_plural "%n track(s) NOT accurate"
+msgstr[0] "%n celiņš NAV precīzs"
+msgstr[1] "%n celiņi NAV precīzi"
+msgstr[2] "%n celiņu NAV precīzi"
+
+#: cli/rip.cpp:395
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "all %n track(s) accurately ripped"
+msgid_plural "all %n track(s) accurately ripped"
+msgstr[0] "visi %n celiņš nokopēti precīzi"
+msgstr[1] "visi %n celiņi nokopēti precīzi"
+msgstr[2] "visi %n celiņi nokopēti precīzi"
+
+#: cli/rip.cpp:397
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid ""
+"all %n track(s) accurately ripped; the hidden track is not in the database "
+"(it never is)"
+msgid_plural ""
+"all %n track(s) accurately ripped; the hidden track is not in the database "
+"(it never is)"
+msgstr[0] ""
+"visi %n celiņš nokopēti precīzi; slēptā celiņa datubāzē nav (tā nav nekad)"
+msgstr[1] ""
+"visi %n celiņi nokopēti precīzi; slēptā celiņa datubāzē nav (tā nav nekad)"
+msgstr[2] ""
+"visi %n celiņi nokopēti precīzi; slēptā celiņa datubāzē nav (tā nav nekad)"
+
+#: cli/rip.cpp:401
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "%1 of %n track(s) confirmed, the others are not in the database"
+msgid_plural "%1 of %n track(s) confirmed, the others are not in the database"
+msgstr[0] "apstiprināti %1 no %n celiņa, pārējo datubāzē nav"
+msgstr[1] "apstiprināti %1 no %n celiņiem, pārējo datubāzē nav"
+msgstr[2] "apstiprināti %1 no %n celiņiem, pārējo datubāzē nav"
+
+#: cli/rip.cpp:410
+#, qt-format
+msgctxt "Audex::Cli|"
+msgid "WARNING: %1 \"audex-cli verify %2\" can check it later."
+msgstr "BRĪDINĀJUMS: %1 „audex-cli verify %2“ to var pārbaudīt vēlāk."
+
+#: core/cacheprobe.cpp:69
+msgctxt "Audex::CacheProbe|"
+msgid "The drive did not answer a read in time; measurement stopped."
+msgstr "Diskdzinis laikus neatbildēja uz lasīšanu; mērīšana apturēta."
+
+#: core/cacheprobe.cpp:103
+#, qt-format
+msgctxt "Audex::CacheProbe|"
+msgid "Block of %1 sectors at LBA %2: first read %3 us, re-read %4 us (cached)"
+msgstr ""
+"%1 sektoru bloks LBA %2: pirmā lasīšana %3 µs, atkārtota lasīšana %4 µs (no "
+"kešatmiņas)"
+
+#: core/cacheprobe.cpp:104
+#, qt-format
+msgctxt "Audex::CacheProbe|"
+msgid "Block of %1 sectors at LBA %2: first read %3 us, re-read %4 us"
+msgstr ""
+"%1 sektoru bloks LBA %2: pirmā lasīšana %3 µs, atkārtota lasīšana %4 µs"
+
+#: core/cacheprobe.cpp:126
+#, qt-format
+msgctxt "Audex::CacheProbe|"
+msgid "Re-read after %n far read(s): %1 us"
+msgid_plural "Re-read after %n far read(s): %1 us"
+msgstr[0] "Atkārtota lasīšana pēc %n tālas lasīšanas: %1 µs"
+msgstr[1] "Atkārtota lasīšana pēc %n tālām lasīšanām: %1 µs"
+msgstr[2] "Atkārtota lasīšana pēc %n tālu lasīšanu: %1 µs"
+
+#: core/cdg.cpp:219
+msgctxt "Audex::Cdg|"
+msgid "Reading the CD+G sub-channel (1 of 2)..."
+msgstr "Nolasa CD+G apakškanālu (1 no 2)..."
+
+#: core/cdg.cpp:225
+msgctxt "Audex::Cdg|"
+msgid "the drive did not answer a read of the raw sub-channel in time"
+msgstr "diskdzinis laikus neatbildēja uz neapstrādātā apakškanāla lasīšanu"
+
+#: core/cdg.cpp:229
+msgctxt "Audex::Cdg|"
+msgid "the drive does not deliver the raw sub-channel"
+msgstr "diskdzinis neizsniedz neapstrādāto apakškanālu"
+
+#: core/cdg.cpp:234
+msgctxt "Audex::Cdg|"
+msgid "Reading the CD+G sub-channel (2 of 2)..."
+msgstr "Nolasa CD+G apakškanālu (2 no 2)..."
+
+#: core/cdg.cpp:241
+#, qt-format
+msgctxt "Audex::Cdg|"
+msgid "the sub-channel could be read up to LBA %1 only"
+msgstr "apakškanālu izdevās nolasīt tikai līdz LBA %1"
+
+#: core/cdg.cpp:263
+#, qt-format
+msgctxt "Audex::Cdg|"
+msgid ""
+"Reading %n sector(s) of the CD+G sub-channel again: the two reads differ..."
+msgid_plural ""
+"Reading %n sector(s) of the CD+G sub-channel again: the two reads differ..."
+msgstr[0] ""
+"Vēlreiz nolasa %n CD+G apakškanāla sektoru: abas nolasīšanas atšķiras..."
+msgstr[1] ""
+"Vēlreiz nolasa %n CD+G apakškanāla sektorus: abas nolasīšanas atšķiras..."
+msgstr[2] ""
+"Vēlreiz nolasa %n CD+G apakškanāla sektoru: abas nolasīšanas atšķiras..."
+
+#: core/cdtext.cpp:55
+msgctxt "Audex::CdText|"
+msgid "MS-JIS (Shift_JIS) text cannot be decoded: no codec available"
+msgstr "MS-JIS (Shift_JIS) tekstu nevar dekodēt: nav pieejama kodeka"
+
+#: core/cdtext.cpp:57
+#, qt-format
+msgctxt "Audex::CdText|"
+msgid "Unsupported CD-Text character code 0x%1, text ignored"
+msgstr "Neatbalstīts CD-Text rakstzīmju kods 0x%1, teksts ignorēts"
+
+#: core/cdtext.cpp:194
+msgctxt "Audex::CdText|"
+msgid "The drive delivered no valid CD-Text checksums; data used unchecked"
+msgstr ""
+"Diskdzinis neizsniedza derīgas CD-Text kontrolsummas; dati izmantoti "
+"nepārbaudīti"
+
+#: core/cdtext.cpp:205
+#, qt-format
+msgctxt "Audex::CdText|"
+msgid "%n CD-Text pack(s) dropped because of CRC errors"
+msgid_plural "%n CD-Text pack(s) dropped because of CRC errors"
+msgstr[0] "%n CD-Text pakete atmesta CRC kļūdu dēļ"
+msgstr[1] "%n CD-Text paketes atmestas CRC kļūdu dēļ"
+msgstr[2] "%n CD-Text pakešu atmests CRC kļūdu dēļ"
+
+#: core/drivefeatures.cpp:189 core/drivefeatures.cpp:266
+msgctxt "Audex::DriveFeatures|"
+msgid "not tested: the drive did not answer in time"
+msgstr "nav pārbaudīts: diskdzinis laikus neatbildēja"
+
+#: core/drivefeatures.cpp:189
+msgctxt "Audex::DriveFeatures|"
+msgid "not tested: no usable position on this disc"
+msgstr "nav pārbaudīts: šajā diskā nav lietojamas pozīcijas"
+
+#: core/drivefeatures.cpp:240
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "%1 sectors per command: failed"
+msgstr "%1 sektori komandā: neizdevās"
+
+#: core/drivefeatures.cpp:243
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "%1 sectors per command: ok"
+msgstr "%1 sektori komandā: labi"
+
+#: core/drivefeatures.cpp:248
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "up to %n sector(s) per command (no limit found)"
+msgid_plural "up to %n sector(s) per command (no limit found)"
+msgstr[0] "līdz %n sektoram komandā (ierobežojums nav atrasts)"
+msgstr[1] "līdz %n sektoriem komandā (ierobežojums nav atrasts)"
+msgstr[2] "līdz %n sektoriem komandā (ierobežojums nav atrasts)"
+
+#: core/drivefeatures.cpp:249
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "up to %n sector(s) per command"
+msgid_plural "up to %n sector(s) per command"
+msgstr[0] "līdz %n sektoram komandā"
+msgstr[1] "līdz %n sektoriem komandā"
+msgstr[2] "līdz %n sektoriem komandā"
+
+#: core/drivefeatures.cpp:252
+msgctxt "Audex::DriveFeatures|"
+msgid "not tested"
+msgstr "nav pārbaudīts"
+
+#: core/drivefeatures.cpp:262 core/drivefeatures.cpp:401
+#: core/drivefeatures.cpp:656
+msgctxt "Audex::DriveFeatures|"
+msgid "not tested: stopped"
+msgstr "nav pārbaudīts: apturēts"
+
+#: core/drivefeatures.cpp:273
+msgctxt "Audex::DriveFeatures|"
+msgid "none: every read reaches the disc"
+msgstr "nav: katra lasīšana sasniedz disku"
+
+#: core/drivefeatures.cpp:278
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "caches audio, %n far read(s) flush it"
+msgid_plural "caches audio, %n far read(s) flush it"
+msgstr[0] "kešo audio, to iztukšo %n tāla lasīšana"
+msgstr[1] "kešo audio, to iztukšo %n tālas lasīšanas"
+msgstr[2] "kešo audio, to iztukšo %n tālu lasīšanu"
+
+#: core/drivefeatures.cpp:279
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "caches audio, %n far read(s) did not flush it"
+msgid_plural "caches audio, %n far read(s) did not flush it"
+msgstr[0] "kešo audio, %n tāla lasīšana to neiztukšoja"
+msgstr[1] "kešo audio, %n tālas lasīšanas to neiztukšoja"
+msgstr[2] "kešo audio, %n tālu lasīšanu to neiztukšoja"
+
+#: core/drivefeatures.cpp:310
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "LBA %1: the two reads have no samples in common"
+msgstr "LBA %1: abām nolasīšanām nav kopīgu iztveršu"
+
+#: core/drivefeatures.cpp:313
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "LBA %1: both reads deliver the same samples"
+msgstr "LBA %1: abas nolasīšanas dod vienas un tās pašas iztverses"
+
+#. %1 is a sector address, %2 a number of samples, possibly negative
+#: core/drivefeatures.cpp:318
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "LBA %1: the second read is shifted by %2 sample(s)"
+msgid_plural "LBA %1: the second read is shifted by %2 sample(s)"
+msgstr[0] "LBA %1: otrā nolasīšana ir nobīdīta par %2 iztversi"
+msgstr[1] "LBA %1: otrā nolasīšana ir nobīdīta par %2 iztversēm"
+msgstr[2] "LBA %1: otrā nolasīšana ir nobīdīta par %2 iztversēm"
+
+#: core/drivefeatures.cpp:324
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid ""
+"no: reads are up to %n sample(s) off after a seek; Audex cannot compensate "
+"for this, rips with this drive are not reliable"
+msgid_plural ""
+"no: reads are up to %n sample(s) off after a seek; Audex cannot compensate "
+"for this, rips with this drive are not reliable"
+msgstr[0] ""
+"nē: pēc pārlēkšanas nolasītais ir nobīdīts līdz pat %n iztversei; Audex to "
+"nespēj kompensēt, kopijas ar šo diskdzini nav uzticamas"
+msgstr[1] ""
+"nē: pēc pārlēkšanas nolasītais ir nobīdīts līdz pat %n iztversēm; Audex to "
+"nespēj kompensēt, kopijas ar šo diskdzini nav uzticamas"
+msgstr[2] ""
+"nē: pēc pārlēkšanas nolasītais ir nobīdīts līdz pat %n iztversēm; Audex to "
+"nespēj kompensēt, kopijas ar šo diskdzini nav uzticamas"
+
+#: core/drivefeatures.cpp:329
+msgctxt "Audex::DriveFeatures|"
+msgid "yes: repeated reads line up exactly"
+msgstr "jā: atkārtotas nolasīšanas sakrīt precīzi"
+
+#: core/drivefeatures.cpp:331
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "not tested: %1 of %2 positions could not be compared"
+msgstr "nav pārbaudīts: %1 no %2 pozīcijām neizdevās salīdzināt"
+
+#: core/drivefeatures.cpp:346
+msgctxt "Audex::DriveFeatures|"
+msgid "not supported by this drive"
+msgstr "šis diskdzinis neatbalsta"
+
+#: core/drivefeatures.cpp:381
+msgctxt "Audex::DriveFeatures|"
+msgid "advertised by the drive, but reads with C2 pointers get no answer"
+msgstr "diskdzinis to piedāvā, bet uz lasīšanu ar C2 norādēm atbildes nav"
+
+#: core/drivefeatures.cpp:382
+msgctxt "Audex::DriveFeatures|"
+msgid "advertised by the drive, but reads with C2 pointers fail"
+msgstr "diskdzinis to piedāvā, bet lasīšana ar C2 norādēm neizdodas"
+
+#: core/drivefeatures.cpp:383
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "LBA %1: read of %n sector(s) with C2 pointers: %2"
+msgid_plural "LBA %1: read of %n sector(s) with C2 pointers: %2"
+msgstr[0] "LBA %1: %n sektora lasīšana ar C2 norādēm: %2"
+msgstr[1] "LBA %1: %n sektoru lasīšana ar C2 norādēm: %2"
+msgstr[2] "LBA %1: %n sektoru lasīšana ar C2 norādēm: %2"
+
+#: core/drivefeatures.cpp:385 core/drivefeatures.cpp:391
+msgctxt "Audex::DriveFeatures|"
+msgid "no data"
+msgstr "nav datu"
+
+#: core/drivefeatures.cpp:391
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "LBA %1: read with C2 pointers failed: %2"
+msgstr "LBA %1: lasīšana ar C2 norādēm neizdevās: %2"
+
+#: core/drivefeatures.cpp:401
+msgctxt "Audex::DriveFeatures|"
+msgid "not tested: the block could not be read repeatedly"
+msgstr "nav pārbaudīts: bloku neizdevās nolasīt atkārtoti"
+
+#: core/drivefeatures.cpp:426
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "%n read(s) of LBA %1: %2 faulty, %3 of them flagged by C2"
+msgid_plural "%n read(s) of LBA %1: %2 faulty, %3 of them flagged by C2"
+msgstr[0] "%n LBA %1 nolasīšana: %2 kļūdainas, no tām %3 atzīmētas ar C2"
+msgstr[1] "%n LBA %1 nolasīšanas: %2 kļūdainas, no tām %3 atzīmētas ar C2"
+msgstr[2] "%n LBA %1 nolasīšanu: %2 kļūdainas, no tām %3 atzīmētas ar C2"
+
+#: core/drivefeatures.cpp:428
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "%n read(s) carried C2 pointers although the data was correct"
+msgid_plural "%n read(s) carried C2 pointers although the data was correct"
+msgstr[0] "%n nolasīšanai bija C2 norādes, lai gan dati bija pareizi"
+msgstr[1] "%n nolasīšanām bija C2 norādes, lai gan dati bija pareizi"
+msgstr[2] "%n nolasīšanām bija C2 norādes, lai gan dati bija pareizi"
+
+#: core/drivefeatures.cpp:431
+msgctxt "Audex::DriveFeatures|"
+msgid "supported, but C2 errors are reported for correct data"
+msgstr "atbalstīts, bet C2 kļūdas tiek ziņotas pareiziem datiem"
+
+#: core/drivefeatures.cpp:432
+msgctxt "Audex::DriveFeatures|"
+msgid ""
+"supported; this disc produced no read errors, so nothing could be checked"
+msgstr ""
+"atbalstīts; šis disks nedeva lasīšanas kļūdas, tāpēc neko nevarēja pārbaudīt"
+
+#: core/drivefeatures.cpp:435
+msgctxt "Audex::DriveFeatures|"
+msgid "supported and reliable: every faulty read was flagged"
+msgstr "atbalstīts un uzticams: katra kļūdaina nolasīšana tika atzīmēta"
+
+#: core/drivefeatures.cpp:438
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "unreliable: %1 of %2 faulty reads were not flagged"
+msgstr "neuzticams: %1 no %2 kļūdainām nolasīšanām netika atzīmētas"
+
+#: core/drivefeatures.cpp:455
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "lead-in (LBA %1): %2"
+msgstr "ievads (LBA %1): %2"
+
+#: core/drivefeatures.cpp:455
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "lead-out (LBA %1): %2"
+msgstr "nobeigums (LBA %1): %2"
+
+#: core/drivefeatures.cpp:457
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "lead-in (LBA %1): readable, digital silence"
+msgstr "ievads (LBA %1): nolasāms, digitāls klusums"
+
+#: core/drivefeatures.cpp:457
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "lead-out (LBA %1): readable, digital silence"
+msgstr "nobeigums (LBA %1): nolasāms, digitāls klusums"
+
+#: core/drivefeatures.cpp:459
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "lead-in (LBA %1): readable"
+msgstr "ievads (LBA %1): nolasāms"
+
+#: core/drivefeatures.cpp:459
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "lead-out (LBA %1): readable"
+msgstr "nobeigums (LBA %1): nolasāms"
+
+#: core/drivefeatures.cpp:466
+msgctxt "Audex::DriveFeatures|"
+msgid ""
+"lead-in not tested: the audio area does not start at the beginning of the "
+"disc"
+msgstr "ievads nav pārbaudīts: audio apgabals nesākas diska sākumā"
+
+#: core/drivefeatures.cpp:472
+msgctxt "Audex::DriveFeatures|"
+msgid "lead-out not tested: the drive stopped answering after the lead-in read"
+msgstr ""
+"nobeigums nav pārbaudīts: diskdzinis pārstāja atbildēt pēc ievada nolasīšanas"
+
+#: core/drivefeatures.cpp:476
+msgctxt "Audex::DriveFeatures|"
+msgid "lead-in and lead-out can be read"
+msgstr "ievadu un nobeigumu var nolasīt"
+
+#: core/drivefeatures.cpp:479
+msgctxt "Audex::DriveFeatures|"
+msgid "only the lead-out can be read"
+msgstr "var nolasīt tikai nobeigumu"
+
+#: core/drivefeatures.cpp:482
+msgctxt "Audex::DriveFeatures|"
+msgid "only the lead-in can be read"
+msgstr "var nolasīt tikai ievadu"
+
+#: core/drivefeatures.cpp:485
+msgctxt "Audex::DriveFeatures|"
+msgid "not possible: the drive refuses to read outside the audio area"
+msgstr "nav iespējams: diskdzinis atsakās lasīt ārpus audio apgabala"
+
+#: core/drivefeatures.cpp:509
+msgctxt "Audex::DriveFeatures|"
+msgid "not delivered: the drive does not answer reads of the Q sub-channel"
+msgstr "netiek izsniegts: diskdzinis neatbild uz Q apakškanāla lasīšanu"
+
+#: core/drivefeatures.cpp:510
+msgctxt "Audex::DriveFeatures|"
+msgid "READ CD with formatted Q sub-channel: no answer in time (timeout)"
+msgstr "READ CD ar formatētu Q apakškanālu: laikus nav atbildes (noildze)"
+
+#: core/drivefeatures.cpp:512
+msgctxt "Audex::DriveFeatures|"
+msgid "not delivered by this drive"
+msgstr "šis diskdzinis neizsniedz"
+
+#: core/drivefeatures.cpp:513
+msgctxt "Audex::DriveFeatures|"
+msgid "READ CD with formatted Q sub-channel returned no data"
+msgstr "READ CD ar formatētu Q apakškanālu neatgrieza datus"
+
+#: core/drivefeatures.cpp:528
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "%1 of %2 frames valid, %3 with the requested position"
+msgstr "%1 no %2 kadriem derīgi, %3 ar pieprasīto pozīciju"
+
+#: core/drivefeatures.cpp:531
+msgctxt "Audex::DriveFeatures|"
+msgid "delivered: pregaps, indexes and ISRCs can be read"
+msgstr "tiek izsniegts: var nolasīt priekšpauzes, indeksus un ISRC"
+
+#: core/drivefeatures.cpp:531
+msgctxt "Audex::DriveFeatures|"
+msgid "delivered, but the frames are unusable"
+msgstr "tiek izsniegts, bet kadri nav lietojami"
+
+#: core/drivefeatures.cpp:556
+msgctxt "Audex::DriveFeatures|"
+msgid "not delivered: the drive does not answer reads of the raw sub-channel"
+msgstr ""
+"netiek izsniegts: diskdzinis neatbild uz neapstrādātā apakškanāla lasīšanu"
+
+#: core/drivefeatures.cpp:557
+msgctxt "Audex::DriveFeatures|"
+msgid "READ CD with raw P-W sub-channel: no answer in time (timeout)"
+msgstr "READ CD ar neapstrādātu P-W apakškanālu: laikus nav atbildes (noildze)"
+
+#: core/drivefeatures.cpp:559
+msgctxt "Audex::DriveFeatures|"
+msgid "not delivered by this drive: CD+G graphics cannot be read"
+msgstr "šis diskdzinis neizsniedz: CD+G grafiku nevar nolasīt"
+
+#: core/drivefeatures.cpp:560
+msgctxt "Audex::DriveFeatures|"
+msgid "READ CD with raw P-W sub-channel returned no data"
+msgstr "READ CD ar neapstrādātu P-W apakškanālu neatgrieza datus"
+
+#: core/drivefeatures.cpp:578
+msgctxt "Audex::DriveFeatures|"
+msgid "delivered, but unusable: no valid Q frame in it"
+msgstr "tiek izsniegts, bet nav lietojams: tajā nav derīga Q kadra"
+
+#: core/drivefeatures.cpp:588
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid ""
+"%1 of %2 blocks with a valid Q frame, the sub-channel is %3 sector(s) off"
+msgstr ""
+"%1 no %2 blokiem ar derīgu Q kadru, apakškanāls ir nobīdīts par %3 sektoru(-"
+"iem)"
+
+#: core/drivefeatures.cpp:594
+msgctxt "Audex::DriveFeatures|"
+msgid "No CD+G graphics at this position of the disc."
+msgstr "Šajā diska pozīcijā nav CD+G grafikas."
+
+#: core/drivefeatures.cpp:596
+msgctxt "Audex::DriveFeatures|"
+msgid "CD+G graphics on this disc, delivered already de-interleaved."
+msgstr "Šajā diskā ir CD+G grafika, izsniegta jau atšķeltā veidā."
+
+#: core/drivefeatures.cpp:598
+msgctxt "Audex::DriveFeatures|"
+msgid ""
+"CD+G graphics on this disc, delivered as on the disc (de-interleaved by "
+"Audex)."
+msgstr ""
+"Šajā diskā ir CD+G grafika, izsniegta tāda, kāda tā ir diskā (Audex to "
+"atšķeļ)."
+
+#: core/drivefeatures.cpp:600
+msgctxt "Audex::DriveFeatures|"
+msgid "delivered: CD+G graphics can be read"
+msgstr "tiek izsniegts: CD+G grafiku var nolasīt"
+
+#: core/drivefeatures.cpp:600
+#, qt-format
+msgctxt "Audex::DriveFeatures|"
+msgid "delivered, %1 sector(s) off (corrected): CD+G graphics can be read"
+msgstr ""
+"tiek izsniegts, nobīde %1 sektors(-i) (koriģēta): CD+G grafiku var nolasīt"
+
+#: core/drivefeatures.cpp:620
+msgctxt "Audex::DriveFeatures|"
+msgid "Read command size"
+msgstr "Lasīšanas komandas lielums"
+
+#: core/drivefeatures.cpp:621
+msgctxt "Audex::DriveFeatures|"
+msgid "Audio cache"
+msgstr "Audio kešatmiņa"
+
+#: core/drivefeatures.cpp:622
+msgctxt "Audex::DriveFeatures|"
+msgid "Accurate stream"
+msgstr "Precīzā plūsma"
+
+#: core/drivefeatures.cpp:623
+msgctxt "Audex::DriveFeatures|"
+msgid "Q sub-channel"
+msgstr "Q apakškanāls"
+
+#: core/drivefeatures.cpp:625
+msgctxt "Audex::DriveFeatures|"
+msgid "Read offset"
+msgstr "Lasīšanas nobīde"
+
+#: core/drivefeatures.cpp:628
+msgctxt "Audex::DriveFeatures|"
+msgid "R-W sub-channel"
+msgstr "R-W apakškanāls"
+
+#: core/drivefeatures.cpp:629
+msgctxt "Audex::DriveFeatures|"
+msgid "Overread"
+msgstr "Ārpusrobežu lasīšana"
+
+#: core/drivefeatures.cpp:630
+msgctxt "Audex::DriveFeatures|"
+msgid "C2 error pointers"
+msgstr "C2 kļūdu norādes"
+
+#: core/drivefeatures.cpp:656
+msgctxt "Audex::DriveFeatures|"
+msgid "not tested: the drive stopped answering after a timeout"
+msgstr "nav pārbaudīts: diskdzinis pārstāja atbildēt pēc noildzes"
+
+#: core/ripengine.cpp:267
+msgctxt "Audex::RipEngine|"
+msgid "C2 error pointers requested, but not supported by the drive. Ignoring."
+msgstr ""
+"Pieprasītas C2 kļūdu norādes, bet diskdzinis tās neatbalsta. Tiek ignorēts."
+
+#: core/ripengine.cpp:277
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "Unable to set read speed to %1x."
+msgstr "Neizdevās iestatīt lasīšanas ātrumu %1x."
+
+#: core/ripengine.cpp:448
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "Track %1 confirmed after one read."
+msgstr "Celiņš %1 apstiprināts pēc vienas nolasīšanas."
+
+#: core/ripengine.cpp:454 core/ripengine.cpp:491
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "Track %1 could not be discarded for a secure extraction"
+msgstr "Celiņu %1 neizdevās atmest drošajai nolasīšanai"
+
+#: core/ripengine.cpp:459
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid ""
+"Track %1 holds audio the checksums of another track did not confirm; it is "
+"extracted again in secure mode."
+msgstr ""
+"Celiņš %1 satur audio, ko cita celiņa kontrolsummas neapstiprināja; tas tiek "
+"nolasīts vēlreiz drošajā režīmā."
+
+#: core/ripengine.cpp:461
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid ""
+"Track %1 not confirmed after one read; it is extracted again in secure mode."
+msgstr ""
+"Celiņš %1 nav apstiprināts pēc vienas nolasīšanas; tas tiek nolasīts vēlreiz "
+"drošajā režīmā."
+
+#: core/ripengine.cpp:496
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid ""
+"Track %1 holds audio the checksums of track %2 did not confirm; it is "
+"extracted again in secure mode."
+msgstr ""
+"Celiņš %1 satur audio, ko celiņa %2 kontrolsummas neapstiprināja; tas tiek "
+"nolasīts vēlreiz drošajā režīmā."
+
+#: core/ripengine.cpp:552
+msgctxt "Audex::RipEngine|"
+msgid "The drive was disconnected while reading"
+msgstr "Lasīšanas laikā diskdzinis tika atvienots"
+
+#: core/ripengine.cpp:565
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "The drive stopped answering: %1 read commands in a row timed out"
+msgstr ""
+"Diskdzinis pārstāja atbildēt: %1 lasīšanas komandām pēc kārtas iestājās "
+"noildze"
+
+#: core/ripengine.cpp:629
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "Drive cannot read into the lead-in (%1). Using silence instead."
+msgstr "Diskdzinis nevar lasīt ievadā (%1). Tā vietā tiek izmantots klusums."
+
+#: core/ripengine.cpp:630
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "Drive cannot read into the lead-out (%1). Using silence instead."
+msgstr ""
+"Diskdzinis nevar lasīt nobeigumā (%1). Tā vietā tiek izmantots klusums."
+
+#: core/ripengine.cpp:652
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid ""
+"Audio area is too short for %1 cache defeat reads %2 sectors apart; re-reads "
+"may be served from the drive cache."
+msgstr ""
+"Audio apgabals ir par īsu %1 kešatmiņas apiešanas lasīšanām ar %2 sektoru "
+"atstatumu; atkārtotās lasīšanas var tikt izsniegtas no diskdziņa kešatmiņas."
+
+#: core/ripengine.cpp:687
+msgctxt "Audex::RipEngine|"
+msgid "Writing the extracted audio failed"
+msgstr "Nolasītā audio ierakstīšana neizdevās"
+
+#: core/ripengine.cpp:711 core/ripengine.cpp:854
+msgctxt "Audex::RipEngine|"
+msgid "C2 errors"
+msgstr "C2 kļūdas"
+
+#: core/ripengine.cpp:738
+msgctxt "Audex::RipEngine|"
+msgid "read error"
+msgstr "lasīšanas kļūda"
+
+#: core/ripengine.cpp:752
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "Sector %1 recovered after %n retry(s)."
+msgid_plural "Sector %1 recovered after %n retry(s)."
+msgstr[0] "Sektors %1 atgūts pēc %n mēģinājuma."
+msgstr[1] "Sektors %1 atgūts pēc %n mēģinājumiem."
+msgstr[2] "Sektors %1 atgūts pēc %n mēģinājumiem."
+
+#: core/ripengine.cpp:764
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "C2 errors reported in every copy (best: %1 bytes)"
+msgstr "C2 kļūdas ziņotas katrā kopijā (labākā: %1 baiti)"
+
+#: core/ripengine.cpp:768
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "unreadable after %1 retries (%2)"
+msgstr "nav nolasāms pēc %1 mēģinājumiem (%2)"
+
+#: core/ripengine.cpp:854
+msgctxt "Audex::RipEngine|"
+msgid "copies differ"
+msgstr "kopijas atšķiras"
+
+#: core/ripengine.cpp:1016
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "unreadable in %1 attempts"
+msgstr "nav nolasāms %1 mēģinājumos"
+
+#: core/ripengine.cpp:1027
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid ""
+"no reliable copy: best copy seen %1 times in %2 reads, %3 different copies"
+msgstr ""
+"nav uzticamas kopijas: labākā kopija redzēta %1 reizes %2 nolasīšanās, %3 "
+"atšķirīgas kopijas"
+
+#: core/ripengine.cpp:1033
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid ""
+"Error recovery for sectors %1..%2: %3 of %4 resolved after %5 reads, %6 "
+"given up (no data at all)"
+msgstr ""
+"Kļūdu atkopšana sektoriem %1..%2: %3 no %4 atrisināti pēc %5 nolasīšanām, %6 "
+"atmesti (nav nekādu datu)"
+
+#: core/ripengine.cpp:1034
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "Error recovery for sectors %1..%2: %3 of %4 resolved after %5 reads"
+msgstr ""
+"Kļūdu atkopšana sektoriem %1..%2: %3 no %4 atrisināti pēc %5 nolasīšanām"
+
+#: core/ripengine.cpp:1079
+#, qt-format
+msgctxt "Audex::RipEngine|"
+msgid "Suspicious position at LBA %1 (drive sector %2): %3"
+msgstr "Aizdomīga pozīcija LBA %1 (diskdziņa sektors %2): %3"
+
+#: core/ripengine.cpp:1081
+msgctxt "Audex::RipEngine|"
+msgid ""
+"More suspicious positions follow; they are not logged one by one, the rip "
+"log lists them."
+msgstr ""
+"Seko vēl aizdomīgas pozīcijas; tās netiek reģistrētas pa vienai, tās "
+"uzskaita kopēšanas žurnāls."
+
+#: device/drivelock.cpp:91
+#, qt-format
+msgctxt "Audex::DriveLock|"
+msgid "Cannot open %1: %2"
+msgstr "Nevar atvērt %1: %2"
+
+#: device/drivelock.cpp:98
+#, qt-format
+msgctxt "Audex::DriveLock|"
+msgid "%1 is in use by another Audex program (Audex or audex-cli)."
+msgstr "%1 izmanto cita Audex programma (Audex vai audex-cli)."
+
+#: device/drivelock.cpp:99
+#, qt-format
+msgctxt "Audex::DriveLock|"
+msgid "Cannot lock %1: %2"
+msgstr "Nevar bloķēt %1: %2"
+
+#: encoding/encodedoutputs.cpp:267
+#, qt-format
+msgctxt "Audex::EncodedOutputs|"
+msgid "the encoder did not create %1"
+msgstr "kodētājs neizveidoja %1"
+
+#: encoding/encodedoutputs.cpp:278
+#, qt-format
+msgctxt "Audex::EncodedOutputs|"
+msgid "cannot rename %1"
+msgstr "nevar pārdēvēt %1"
+
+#: encoding/encodedoutputs.cpp:384 encoding/encodedoutputs.cpp:393
+msgctxt "Audex::EncodedOutputs|"
+msgid "Encoding was aborted."
+msgstr "Kodēšana tika pārtraukta."
+
+#: encoding/encodedoutputs.cpp:391
+#, qt-format
+msgctxt "Audex::EncodedOutputs|"
+msgid "%1 is already complete; segments of one file must be consecutive."
+msgstr "%1 jau ir pabeigta; vienas datnes segmentiem jābūt secīgiem."
+
+#: encoding/registry.cpp:134
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "%1 is not a WAVE file."
+msgstr "%1 nav WAVE datne."
+
+#: encoding/registry.cpp:139
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "%1 contains no audio data."
+msgstr "%1 nesatur audio datus."
+
+#: encoding/registry.cpp:147
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "%1 is not 16 bit stereo PCM at 44.1 kHz."
+msgstr "%1 nav 16 bitu stereo PCM ar 44,1 kHz."
+
+#: encoding/registry.cpp:238
+msgctxt "Audex::Encoding|"
+msgid "No encoder command configured."
+msgstr "Nav konfigurēta kodētāja komanda."
+
+#: encoding/registry.cpp:240
+msgctxt "Audex::Encoding|"
+msgid "The encoder command must contain $o for the output file."
+msgstr "Kodētāja komandā jābūt $o izvades datnei."
+
+#: encoding/registry.cpp:249
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "Cannot start \"%1\": %2"
+msgstr "Nevar palaist „%1“: %2"
+
+#: encoding/registry.cpp:261
+msgctxt "Audex::Encoding|"
+msgid "The encoder is not running."
+msgstr "Kodētājs nedarbojas."
+
+#: encoding/registry.cpp:266 encoding/registry.cpp:300
+msgctxt "Audex::Encoding|"
+msgid "Encoding was aborted."
+msgstr "Kodēšana tika pārtraukta."
+
+#: encoding/registry.cpp:272
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "The encoder failed (exit code %1): %2"
+msgstr "Kodētājs neizdevās (izejas kods %1): %2"
+
+#: encoding/registry.cpp:297
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "Cannot send data to the encoder: %1"
+msgstr "Nevar nosūtīt datus kodētājam: %1"
+
+#: encoding/registry.cpp:304
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "The encoder stopped accepting data: %1 %2"
+msgstr "Kodētājs pārstāja pieņemt datus: %1 %2"
+
+#: encoding/registry.cpp:350
+msgctxt "Audex::Encoding|"
+msgid "File suffix"
+msgstr "Datnes sufikss"
+
+#: encoding/registry.cpp:413
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "%1: not an Audex encoder plugin"
+msgstr "%1: nav Audex kodētāja spraudnis"
+
+#: encoding/registry.cpp:419
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "%1: cannot be loaded (%2)"
+msgstr "%1: nevar ielādēt (%2)"
+
+#: encoding/registry.cpp:423
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "%1: \"%2\" already loaded, skipped"
+msgstr "%1: „%2“ jau ielādēts, izlaists"
+
+#: encoding/registry.cpp:428
+#, qt-format
+msgctxt "Audex::Encoding|"
+msgid "%1: %2 (%3)"
+msgstr "%1: %2 (%3)"
+
+#: encoding/tagwriter.cpp:250
+msgctxt "Audex::TagWriter|"
+msgid "The file has no Vorbis comment block."
+msgstr "Datnei nav Vorbis komentāru bloka."
+
+#: encoding/tagwriter.cpp:255 encoding/tagwriter.cpp:295
+#: encoding/tagwriter.cpp:324 encoding/tagwriter.cpp:347
+#: encoding/tagwriter.cpp:355 encoding/tagwriter.cpp:379
+msgctxt "Audex::TagWriter|"
+msgid "Cannot save the tags."
+msgstr "Nevar saglabāt birkas."
+
+#: encoding/tagwriter.cpp:279
+#, qt-format
+msgctxt "Audex::TagWriter|"
+msgid "TagLib does not know .%1 files, they stay untagged."
+msgstr "TagLib nezina .%1 datnes, tās paliek bez birkām."
+
+#: encoding/tagwriter.cpp:318 encoding/tagwriter.cpp:330
+#: encoding/tagwriter.cpp:337 encoding/tagwriter.cpp:344
+#: encoding/tagwriter.cpp:353 encoding/tagwriter.cpp:364
+#, qt-format
+msgctxt "Audex::TagWriter|"
+msgid "Cannot read %1 for tagging."
+msgstr "Nevar nolasīt %1 birku rakstīšanai."
+
+#: metadata/cdinfo.cpp:75
+msgctxt "Audex::CDInfo|"
+msgid "pressed CD"
+msgstr "rūpnieciski ražots CD"
+
+#: metadata/cdinfo.cpp:83
+msgctxt "Audex::CDInfo|medium"
+msgid "unknown"
+msgstr "nezināms"
+
+#: metadata/gnudb.cpp:220 metadata/gnudb.cpp:435
+msgctxt "Audex::Gnudb|"
+msgid "gnudb: unexpected answer"
+msgstr "gnudb: negaidīta atbilde"
+
+#: metadata/gnudb.cpp:331
+msgctxt "Audex::Gnudb|"
+msgid "gnudb: the entry contains no titles"
+msgstr "gnudb: ierakstā nav nosaukumu"
+
+#: metadata/lookup.cpp:78
+msgctxt "Audex::MetadataLookup|"
+msgid "Provider was deleted"
+msgstr "Nodrošinātājs tika izdzēsts"
+
+#: metadata/metadata.cpp:56
+#, qt-format
+msgctxt "Audex::CoverArt|"
+msgid "%1 is not an image."
+msgstr "%1 nav attēls."
+
+#: metadata/metadata.cpp:64
+msgctxt "Audex::CoverArt|"
+msgid "There is no cover to save."
+msgstr "Nav vāciņa, ko saglabāt."
+
+#: metadata/musicbrainz.cpp:99
+#, qt-format
+msgctxt "Audex::MusicBrainz|"
+msgid "Invalid MusicBrainz response: %1"
+msgstr "Nederīga MusicBrainz atbilde: %1"
+
+#. length of a track in the track list: %1 minutes, %2 seconds with two digits
+#: models/cdinfomodel.cpp:34
+#, qt-format
+msgctxt "Audex::CDInfoModel|track length"
+msgid "%1:%2"
+msgstr "%1:%2"
+
+#: models/cdinfomodel.cpp:115
+msgctxt "Audex::CDInfoModel|"
+msgid "Hidden track"
+msgstr "Slēptais celiņš"
+
+#: models/cdinfomodel.cpp:117
+#, qt-format
+msgctxt "Audex::CDInfoModel|"
+msgid "Data track %1"
+msgstr "%1. datu celiņš"
+
+#: models/cdinfomodel.cpp:118
+#, qt-format
+msgctxt "Audex::CDInfoModel|"
+msgid "Track %1"
+msgstr "%1. celiņš"
+
+#: models/cdinfomodel.cpp:174
+msgctxt "Audex::CDInfoModel|"
+msgid "Hidden track one audio (before track 1)"
+msgstr "Pirmā celiņa slēptais audio (pirms 1. celiņa)"
+
+#: models/cdinfomodel.cpp:176
+#, qt-format
+msgctxt "Audex::CDInfoModel|"
+msgid "Data track (session %1), cannot be ripped"
+msgstr "Datu celiņš (%1. sesija), to nevar kopēt"
+
+#: models/cdinfomodel.cpp:178
+#, qt-format
+msgctxt "Audex::CDInfoModel|"
+msgid "%n sector(s), LBA %1 – %2"
+msgid_plural "%n sector(s), LBA %1 – %2"
+msgstr[0] "%n sektors, LBA %1 – %2"
+msgstr[1] "%n sektori, LBA %1 – %2"
+msgstr[2] "%n sektoru, LBA %1 – %2"
+
+#: models/cdinfomodel.cpp:181
+msgctxt "Audex::CDInfoModel|"
+msgid "Composer"
+msgstr "Komponists"
+
+#: models/cdinfomodel.cpp:182
+msgctxt "Audex::CDInfoModel|"
+msgid "Songwriter"
+msgstr "Dziesmu autors"
+
+#: models/cdinfomodel.cpp:183
+msgctxt "Audex::CDInfoModel|"
+msgid "ISRC"
+msgstr "ISRC"
+
+#: models/cdinfomodel.cpp:184
+msgctxt "Audex::CDInfoModel|"
+msgid "Comment"
+msgstr "Komentārs"
+
+#: models/cdinfomodel.cpp:188
+#, qt-format
+msgctxt "Audex::CDInfoModel|"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: models/cdinfomodel.cpp:249
+msgctxt "Audex::CDInfoModel|"
+msgid "Rip"
+msgstr "Kopēt"
+
+#: models/cdinfomodel.cpp:251
+msgctxt "Audex::CDInfoModel|"
+msgid "#"
+msgstr "#"
+
+#: models/cdinfomodel.cpp:253
+msgctxt "Audex::CDInfoModel|"
+msgid "Artist"
+msgstr "Izpildītājs"
+
+#: models/cdinfomodel.cpp:255
+msgctxt "Audex::CDInfoModel|"
+msgid "Title"
+msgstr "Nosaukums"
+
+#: models/cdinfomodel.cpp:257
+msgctxt "Audex::CDInfoModel|"
+msgid "Length"
+msgstr "Garums"
+
+#: online/accuraterip.cpp:296
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid "No frame 450 match in %n probed track(s)."
+msgid_plural "No frame 450 match in %n probed track(s)."
+msgstr[0] "Nevienā no %n pārbaudītā celiņa nav 450. kadra atbilstības."
+msgstr[1] "Nevienā no %n pārbaudītajiem celiņiem nav 450. kadra atbilstības."
+msgstr[2] "Nevienā no %n pārbaudītajiem celiņiem nav 450. kadra atbilstības."
+
+#: online/accuraterip.cpp:303
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid "Only %1 of %n probed track(s) match at offset %2."
+msgid_plural "Only %1 of %n probed track(s) match at offset %2."
+msgstr[0] "Tikai %1 no %n pārbaudītā celiņa atbilst pie nobīdes %2."
+msgstr[1] "Tikai %1 no %n pārbaudītajiem celiņiem atbilst pie nobīdes %2."
+msgstr[2] "Tikai %1 no %n pārbaudītajiem celiņiem atbilst pie nobīdes %2."
+
+#: online/accuraterip.cpp:330
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid "Extracting track %1 failed: %2"
+msgstr "Celiņa %1 nolasīšana neizdevās: %2"
+
+#: online/accuraterip.cpp:336
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid ""
+"Offset %1: %2 of %n probed track(s) match, track %3 accurately ripped "
+"(confidence %4)."
+msgid_plural ""
+"Offset %1: %2 of %n probed track(s) match, track %3 accurately ripped "
+"(confidence %4)."
+msgstr[0] ""
+"Nobīde %1: %2 no %n pārbaudītā celiņa atbilst, celiņš %3 nokopēts precīzi "
+"(ticamība %4)."
+msgstr[1] ""
+"Nobīde %1: %2 no %n pārbaudītajiem celiņiem atbilst, celiņš %3 nokopēts "
+"precīzi (ticamība %4)."
+msgstr[2] ""
+"Nobīde %1: %2 no %n pārbaudītajiem celiņiem atbilst, celiņš %3 nokopēts "
+"precīzi (ticamība %4)."
+
+#: online/accuraterip.cpp:341
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid ""
+"Offset %1 matched frame 450 in %n track(s), but track %2 does not match the "
+"database."
+msgid_plural ""
+"Offset %1 matched frame 450 in %n track(s), but track %2 does not match the "
+"database."
+msgstr[0] ""
+"Nobīde %1 atbilda 450. kadram %n celiņā, bet celiņš %2 neatbilst datubāzei."
+msgstr[1] ""
+"Nobīde %1 atbilda 450. kadram %n celiņos, bet celiņš %2 neatbilst datubāzei."
+msgstr[2] ""
+"Nobīde %1 atbilda 450. kadram %n celiņos, bet celiņš %2 neatbilst datubāzei."
+
+#: online/accuraterip.cpp:364
+msgctxt "Audex::AccurateRip|"
+msgid "AccurateRip verification"
+msgstr "AccurateRip pārbaude"
+
+#: online/accuraterip.cpp:368
+msgctxt "Audex::AccurateRip|"
+msgid "Disc not found in the AccurateRip database."
+msgstr "Disks AccurateRip datubāzē nav atrasts."
+
+#: online/accuraterip.cpp:408
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid "Track %1"
+msgstr "%1. celiņš"
+
+#: online/accuraterip.cpp:415
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid "%1: accurately ripped (%2, confidence %3 of %4 submissions)"
+msgstr "%1: nokopēts precīzi (%2, ticamība %3 no %4 iesniegumiem)"
+
+#: online/accuraterip.cpp:424
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid ""
+"%1: accurately ripped, other pressing with offset %2 (confidence %3 of %4 "
+"submissions)"
+msgstr ""
+"%1: nokopēts precīzi, cits tiražējums ar nobīdi %2 (ticamība %3 no %4 "
+"iesniegumiem)"
+
+#: online/accuraterip.cpp:431
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid "%1: NOT accurately ripped (database expects %2, confidence %3)"
+msgstr "%1: NAV nokopēts precīzi (datubāze sagaida %2, ticamība %3)"
+
+#: online/accuraterip.cpp:437
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid "%1: not in database"
+msgstr "%1: nav datubāzē"
+
+#: online/accuraterip.cpp:448
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid "Warning: %n track(s) could NOT be verified as accurate."
+msgid_plural "Warning: %n track(s) could NOT be verified as accurate."
+msgstr[0] "Brīdinājums: %n celiņu NEIZDEVĀS apstiprināt kā precīzu."
+msgstr[1] "Brīdinājums: %n celiņus NEIZDEVĀS apstiprināt kā precīzus."
+msgstr[2] "Brīdinājums: %n celiņu NEIZDEVĀS apstiprināt kā precīzus."
+
+#: online/accuraterip.cpp:450
+msgctxt "Audex::AccurateRip|"
+msgid "All tracks accurately ripped."
+msgstr "Visi celiņi nokopēti precīzi."
+
+#: online/accuraterip.cpp:452
+#, qt-format
+msgctxt "Audex::AccurateRip|"
+msgid "%n track(s) accurately ripped, %1 not present in the database."
+msgid_plural "%n track(s) accurately ripped, %1 not present in the database."
+msgstr[0] "%n celiņš nokopēts precīzi, %1 datubāzē nav."
+msgstr[1] "%n celiņi nokopēti precīzi, %1 datubāzē nav."
+msgstr[2] "%n celiņu nokopēts precīzi, %1 datubāzē nav."
+
+#: online/accuraterip.cpp:454
+msgctxt "Audex::AccurateRip|"
+msgid "No track is present in the AccurateRip database."
+msgstr "AccurateRip datubāzē nav neviena celiņa."
+
+#: online/accuraterip.cpp:523
+msgctxt "Audex::AccurateRip|"
+msgid "Not found on the server (404)."
+msgstr "Serverī nav atrasts (404)."
+
+#: online/blockingfetch.cpp:66 online/blockingfetch.cpp:100
+#, qt-format
+msgctxt "Audex::Online|"
+msgid "timeout after %1 s"
+msgstr "noildze pēc %1 s"
+
+#: online/blockingfetch.cpp:98
+msgctxt "Audex::Online|"
+msgid "canceled"
+msgstr "atcelts"
+
+#: online/blockingfetch.cpp:108
+msgctxt "Audex::Online|"
+msgid "redirect not allowed"
+msgstr "pāradresācija nav atļauta"
+
+#: online/coverartarchive.cpp:54
+msgctxt "Audex::CoverArtArchive|"
+msgid "not a Cover Art Archive listing"
+msgstr "nav Cover Art Archive saraksts"
+
+#: online/coverartfetcher.cpp:78 online/coverartfetcher.cpp:144
+msgctxt "Audex::CoverArtFetcher|"
+msgid "No network access manager"
+msgstr "Nav tīkla piekļuves pārvaldnieka"
+
+#: online/coverartfetcher.cpp:78
+msgctxt "Audex::CoverArtFetcher|"
+msgid "Invalid cover URL"
+msgstr "Nederīgs vāciņa URL"
+
+#: online/coverartfetcher.cpp:107
+#, qt-format
+msgctxt "Audex::CoverArtFetcher|"
+msgid "Cover image exceeds %1 MiB"
+msgstr "Vāciņa attēls pārsniedz %1 MiB"
+
+#: online/coverartfetcher.cpp:125
+#, qt-format
+msgctxt "Audex::CoverArtFetcher|"
+msgid "Cover download failed: %1"
+msgstr "Vāciņa lejupielāde neizdevās: %1"
+
+#: online/coverartfetcher.cpp:131
+msgctxt "Audex::CoverArtFetcher|"
+msgid "The downloaded file is not an image"
+msgstr "Lejupielādētā datne nav attēls"
+
+#: online/coverartfetcher.cpp:144
+msgctxt "Audex::CoverArtFetcher|"
+msgid "Invalid listing URL"
+msgstr "Nederīgs saraksta URL"
+
+#: online/coverartfetcher.cpp:167
+#, qt-format
+msgctxt "Audex::CoverArtFetcher|"
+msgid "Cover listing failed: %1"
+msgstr "Vāciņu saraksta iegūšana neizdevās: %1"
+
+#: online/coverartfetcher.cpp:172
+#, qt-format
+msgctxt "Audex::CoverArtFetcher|"
+msgid "Cover listing unreadable: %1"
+msgstr "Vāciņu saraksts nav nolasāms: %1"
+
+#: online/ctdb.cpp:187
+msgctxt "Audex::Ctdb|"
+msgid "unexpected response"
+msgstr "negaidīta atbilde"
+
+#: online/ctdb.cpp:212
+msgctxt "Audex::Ctdb|"
+msgid "untrusted CTDB recovery URL"
+msgstr "neuzticams CTDB atkopšanas URL"
+
+#: online/ctdb.cpp:220
+#, qt-format
+msgctxt "Audex::Ctdb|"
+msgid "incomplete recovery data (%1 of %2 bytes)"
+msgstr "nepilnīgi atkopšanas dati (%1 no %2 baitiem)"
+
+#: online/ctdb.cpp:261
+msgctxt "Audex::Ctdb|"
+msgid "CUETools database (CTDB) verification"
+msgstr "CUETools datubāzes (CTDB) pārbaude"
+
+#: online/ctdb.cpp:262
+#, qt-format
+msgctxt "Audex::Ctdb|"
+msgid "TOC ID %1"
+msgstr "TOC ID %1"
+
+#: online/ctdb.cpp:264
+msgctxt "Audex::Ctdb|"
+msgid "Disc not found in the CUETools database."
+msgstr "Disks CUETools datubāzē nav atrasts."
+
+#: online/ctdb.cpp:375
+msgctxt "Audex::Ctdb|"
+msgid "different audio length or format"
+msgstr "atšķirīgs audio garums vai formāts"
+
+#: online/ctdb.cpp:377
+msgctxt "Audex::Ctdb|"
+msgid "not compared, not all tracks were ripped"
+msgstr "nav salīdzināts, ne visi celiņi tika nokopēti"
+
+#: online/ctdb.cpp:387
+msgctxt "Audex::Ctdb|"
+msgid "no match"
+msgstr "nav atbilstības"
+
+#: online/ctdb.cpp:389
+msgctxt "Audex::Ctdb|"
+msgid "accurately ripped"
+msgstr "nokopēts precīzi"
+
+#: online/ctdb.cpp:391
+#, qt-format
+msgctxt "Audex::Ctdb|"
+msgid "accurately ripped, other pressing with offset %1"
+msgstr "nokopēts precīzi, cits tiražējums ar nobīdi %1"
+
+#: online/ctdb.cpp:427
+#, qt-format
+msgctxt "Audex::Ctdb|"
+msgid "Track %1"
+msgstr "%1. celiņš"
+
+#: online/ctdb.cpp:432
+#, qt-format
+msgctxt "Audex::Ctdb|"
+msgid "%1: accurately ripped (confidence %2 of %3)"
+msgstr "%1: nokopēts precīzi (ticamība %2 no %3)"
+
+#: online/ctdb.cpp:435
+#, qt-format
+msgctxt "Audex::Ctdb|"
+msgid "%1: NOT accurately ripped"
+msgstr "%1: NAV nokopēts precīzi"
+
+#: online/ctdb.cpp:438
+#, qt-format
+msgctxt "Audex::Ctdb|"
+msgid "%1: cannot be verified (no track checksums in the database)"
+msgstr "%1: nevar pārbaudīt (datubāzē nav celiņa kontrolsummu)"
+
+#: online/ctdb.cpp:443
+msgctxt "Audex::Ctdb|"
+msgid "Other pressings are only recognized when AccurateRip knows the disc."
+msgstr "Citi tiražējumi tiek atpazīti tikai tad, ja AccurateRip zina disku."
+
+#: online/ctdb.cpp:448
+#, qt-format
+msgctxt "Audex::Ctdb|"
+msgid "Warning: %n track(s) do not match the CUETools database."
+msgid_plural "Warning: %n track(s) do not match the CUETools database."
+msgstr[0] "Brīdinājums: %n celiņš neatbilst CUETools datubāzei."
+msgstr[1] "Brīdinājums: %n celiņi neatbilst CUETools datubāzei."
+msgstr[2] "Brīdinājums: %n celiņu neatbilst CUETools datubāzei."
+
+#: online/ctdb.cpp:450
+msgctxt "Audex::Ctdb|"
+msgid "All tracks accurately ripped."
+msgstr "Visi celiņi nokopēti precīzi."
+
+#: online/ctdb.cpp:452
+#, qt-format
+msgctxt "Audex::Ctdb|"
+msgid "%n track(s) accurately ripped, %1 cannot be verified."
+msgid_plural "%n track(s) accurately ripped, %1 cannot be verified."
+msgstr[0] "%n celiņš nokopēts precīzi, %1 nevar pārbaudīt."
+msgstr[1] "%n celiņi nokopēti precīzi, %1 nevar pārbaudīt."
+msgstr[2] "%n celiņu nokopēts precīzi, %1 nevar pārbaudīt."
+
+#: online/gnudbprovider.cpp:153
+msgctxt "Audex::GnudbProvider|"
+msgid "gnudb needs an email address; see the settings"
+msgstr "gnudb vajag e-pasta adresi; skatiet iestatījumus"
+
+#: online/gnudbprovider.cpp:157
+msgctxt "Audex::GnudbProvider|"
+msgid "No network access manager"
+msgstr "Nav tīkla piekļuves pārvaldnieka"
+
+#: online/musicbrainzprovider.cpp:106
+msgctxt "Audex::MusicBrainzProvider|"
+msgid "No network access manager"
+msgstr "Nav tīkla piekļuves pārvaldnieka"
+
+#: plugins/aiff/aiffencoder.cpp:128
+#, qt-format
+msgctxt "AiffEncoder|"
+msgid "%1 is not an AIFF file."
+msgstr "%1 nav AIFF datne."
+
+#: plugins/aiff/aiffencoder.cpp:133 plugins/aiff/aiffencoder.cpp:144
+#, qt-format
+msgctxt "AiffEncoder|"
+msgid "%1 contains no audio data."
+msgstr "%1 nesatur audio datus."
+
+#: plugins/aiff/aiffencoder.cpp:141
+#, qt-format
+msgctxt "AiffEncoder|"
+msgid "%1 is not 16 bit stereo PCM at 44.1 kHz."
+msgstr "%1 nav 16 bitu stereo PCM ar 44,1 kHz."
+
+#: plugins/flac/flacencoder.cpp:33
+msgctxt "FlacEncoder|"
+msgid "Compression level"
+msgstr "Saspiešanas līmenis"
+
+#: plugins/flac/flacencoder.cpp:38
+msgctxt "FlacEncoder|"
+msgid ""
+"0 = fastest, 8 = smallest files. The audio data is identical for all levels."
+msgstr ""
+"0 = ātrākais, 8 = mazākās datnes. Audio dati visos līmeņos ir identiski."
+
+#: plugins/flac/flacencoder.cpp:42
+msgctxt "FlacEncoder|"
+msgid "Verify while encoding"
+msgstr "Pārbaudīt kodēšanas laikā"
+
+#: plugins/flac/flacencoder.cpp:45
+msgctxt "FlacEncoder|"
+msgid "Decode the output in parallel and compare it with the input."
+msgstr "Paralēli dekodēt izvadi un salīdzināt to ar ievadi."
+
+#: plugins/flac/flacencoder.cpp:68
+msgctxt "FlacEncoder|"
+msgid "Cannot create the FLAC encoder."
+msgstr "Nevar izveidot FLAC kodētāju."
+
+#: plugins/flac/flacencoder.cpp:86
+msgctxt "FlacEncoder|"
+msgid "Cannot configure the FLAC encoder."
+msgstr "Nevar konfigurēt FLAC kodētāju."
+
+#: plugins/flac/flacencoder.cpp:93
+#, qt-format
+msgctxt "FlacEncoder|"
+msgid "Cannot start the FLAC encoder: %1"
+msgstr "Nevar palaist FLAC kodētāju: %1"
+
+#: plugins/flac/flacencoder.cpp:112
+msgctxt "FlacEncoder|"
+msgid "The FLAC encoder is not open."
+msgstr "FLAC kodētājs nav atvērts."
+
+#: plugins/flac/flacencoder.cpp:142
+msgctxt "FlacEncoder|"
+msgid "FLAC verification failed: the encoded audio differs from the input."
+msgstr "FLAC pārbaude neizdevās: kodētais audio atšķiras no ievades."
+
+#: plugins/flac/flacencoder.cpp:143
+#, qt-format
+msgctxt "FlacEncoder|"
+msgid "FLAC encoder error: %1"
+msgstr "FLAC kodētāja kļūda: %1"
+
+#: plugins/flac/flacencoder.cpp:177
+msgctxt "FlacEncoder|"
+msgid "Cannot create the FLAC decoder."
+msgstr "Nevar izveidot FLAC dekodētāju."
+
+#: plugins/flac/flacencoder.cpp:182
+#, qt-format
+msgctxt "FlacEncoder|"
+msgid "Cannot open %1 for reading."
+msgstr "Nevar atvērt %1 lasīšanai."
+
+#: plugins/flac/flacencoder.cpp:186
+#, qt-format
+msgctxt "FlacEncoder|"
+msgid "%1 is not 16 bit stereo audio at 44.1 kHz."
+msgstr "%1 nav 16 bitu stereo audio ar 44,1 kHz."
+
+#: plugins/flac/flacencoder.cpp:202
+msgctxt "FlacEncoder|"
+msgid "FLAC decoding failed: the MD5 checksum does not match."
+msgstr "FLAC dekodēšana neizdevās: MD5 kontrolsumma nesakrīt."
+
+#: plugins/flac/flacencoder.cpp:222
+#, qt-format
+msgctxt "FlacEncoder|"
+msgid "FLAC decoder error: %1"
+msgstr "FLAC dekodētāja kļūda: %1"
+
+#: plugins/flac/flacencoder.cpp:230
+msgctxt "FlacEncoder|"
+msgid "Unexpected FLAC frame format."
+msgstr "Negaidīts FLAC kadra formāts."
+
+#: plugins/flac/flacencoder.cpp:256
+#, qt-format
+msgctxt "FlacEncoder|"
+msgid "FLAC decoding error: %1"
+msgstr "FLAC dekodēšanas kļūda: %1"
+
+#: plugins/mp3/lameencoder.cpp:31
+msgctxt "LameEncoder|"
+msgid "Mode"
+msgstr "Režīms"
+
+#: plugins/mp3/lameencoder.cpp:34
+msgctxt "LameEncoder|"
+msgid "Variable bitrate"
+msgstr "Mainīgs bitu pārraides ātrums"
+
+#: plugins/mp3/lameencoder.cpp:34
+msgctxt "LameEncoder|"
+msgid "Average bitrate"
+msgstr "Vidējais bitu pārraides ātrums"
+
+#: plugins/mp3/lameencoder.cpp:34
+msgctxt "LameEncoder|"
+msgid "Constant bitrate"
+msgstr "Nemainīgs bitu pārraides ātrums"
+
+#: plugins/mp3/lameencoder.cpp:39
+msgctxt "LameEncoder|"
+msgid "VBR quality (V0 = best)"
+msgstr "VBR kvalitāte (V0 = labākā)"
+
+#: plugins/mp3/lameencoder.cpp:44
+msgctxt "LameEncoder|"
+msgid "V0 ≈ 245 kbit/s, V2 ≈ 190 kbit/s, V5 ≈ 130 kbit/s"
+msgstr "V0 ≈ 245 kbit/s, V2 ≈ 190 kbit/s, V5 ≈ 130 kbit/s"
+
+#: plugins/mp3/lameencoder.cpp:48
+msgctxt "LameEncoder|"
+msgid "ABR/CBR bitrate (kbit/s)"
+msgstr "ABR/CBR bitu pārraides ātrums (kbit/s)"
+
+#: plugins/mp3/lameencoder.cpp:53
+msgctxt "LameEncoder|"
+msgid "Constant bitrate uses the nearest MP3 bitrate."
+msgstr ""
+"Nemainīgs bitu pārraides ātrums izmanto tuvāko MP3 bitu pārraides ātrumu."
+
+#: plugins/mp3/lameencoder.cpp:84
+msgctxt "LameEncoder|"
+msgid "Cannot create the LAME encoder."
+msgstr "Nevar izveidot LAME kodētāju."
+
+#: plugins/mp3/lameencoder.cpp:111
+msgctxt "LameEncoder|"
+msgid "Invalid LAME encoder settings."
+msgstr "Nederīgi LAME kodētāja iestatījumi."
+
+#: plugins/mp3/lameencoder.cpp:126 plugins/mp3/lameencoder.cpp:137
+#, qt-format
+msgctxt "LameEncoder|"
+msgid "LAME encoder error %1."
+msgstr "LAME kodētāja kļūda %1."
+
+#: plugins/mp3/lameencoder.cpp:133
+msgctxt "LameEncoder|"
+msgid "The LAME encoder is not open."
+msgstr "LAME kodētājs nav atvērts."
+
+#: plugins/mp3/lameencoder.cpp:156
+msgctxt "LameEncoder|"
+msgid "Cannot write the MP3 file."
+msgstr "Nevar ierakstīt MP3 datni."
+
+#: plugins/opus/opusencoder.cpp:31
+msgctxt "OpusEncoder|"
+msgid "Bitrate (kbit/s)"
+msgstr "Bitu pārraides ātrums (kbit/s)"
+
+#: plugins/opus/opusencoder.cpp:36
+msgctxt "OpusEncoder|"
+msgid "Variable bitrate target. 128–192 kbit/s is transparent for most music."
+msgstr ""
+"Mainīga bitu pārraides ātruma mērķis. 128–192 kbit/s vairumam mūzikas nav "
+"atšķirams no oriģināla."
+
+#: plugins/opus/opusencoder.cpp:40
+msgctxt "OpusEncoder|"
+msgid "Complexity"
+msgstr "Sarežģītība"
+
+#: plugins/opus/opusencoder.cpp:67
+msgctxt "OpusEncoder|"
+msgid "Cannot create the Opus comment block."
+msgstr "Nevar izveidot Opus komentāru bloku."
+
+#: plugins/opus/opusencoder.cpp:73
+#, qt-format
+msgctxt "OpusEncoder|"
+msgid "Cannot create the Opus file: %1"
+msgstr "Nevar izveidot Opus datni: %1"
+
+#: plugins/opus/opusencoder.cpp:79
+#, qt-format
+msgctxt "OpusEncoder|"
+msgid "Invalid Opus encoder settings: %1"
+msgstr "Nederīgi Opus kodētāja iestatījumi: %1"
+
+#: plugins/opus/opusencoder.cpp:88 plugins/opus/opusencoder.cpp:99
+#, qt-format
+msgctxt "OpusEncoder|"
+msgid "Opus encoder error: %1"
+msgstr "Opus kodētāja kļūda: %1"
+
+#: plugins/opus/opusencoder.cpp:95
+msgctxt "OpusEncoder|"
+msgid "The Opus encoder is not open."
+msgstr "Opus kodētājs nav atvērts."
+
+#: utils/discsource.cpp:59
+msgctxt "Audex::DiscSource|"
+msgid ""
+"The drive stopped answering. Switch it off and on again (a USB drive: unplug "
+"it and plug it in again)."
+msgstr ""
+"Diskdzinis pārstāja atbildēt. Izslēdziet un atkal ieslēdziet to (USB "
+"diskdzini atvienojiet un pievienojiet vēlreiz)."
+
+#: utils/discsource.cpp:189
+msgctxt "Audex::DiscSource|"
+msgid "Simulated drive"
+msgstr "Simulēts diskdzinis"
+
+#: utils/discsource.cpp:232
+#, qt-format
+msgctxt "Audex::DiscSource|"
+msgid "%1 is opened read-only; the read speed cannot be changed."
+msgstr "%1 ir atvērts tikai lasīšanai; lasīšanas ātrumu nevar mainīt."
+
+#: utils/imagerepair.cpp:56
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "%1 files cannot be read back."
+msgstr "%1 datnes nevar nolasīt atpakaļ."
+
+#: utils/imagerepair.cpp:66 utils/imagerepair.cpp:589
+msgctxt "Audex::ImageRepair|"
+msgid "canceled"
+msgstr "atcelts"
+
+#: utils/imagerepair.cpp:186
+msgctxt "Audex::ImageRepair|"
+msgid "CUETools database (CTDB) repair"
+msgstr "CUETools datubāzes (CTDB) labošana"
+
+#: utils/imagerepair.cpp:198
+msgctxt "Audex::ImageRepair|"
+msgid "Not possible for this image."
+msgstr "Šim tēlam nav iespējams."
+
+#: utils/imagerepair.cpp:204
+msgctxt "Audex::ImageRepair|"
+msgid "Not possible: the disc is too short or too long."
+msgstr "Nav iespējams: disks ir par īsu vai par garu."
+
+#: utils/imagerepair.cpp:216
+msgctxt "Audex::ImageRepair|"
+msgid "The database has no recovery data for this disc."
+msgstr "Datubāzē šim diskam nav atkopšanas datu."
+
+#: utils/imagerepair.cpp:221
+msgctxt "Audex::ImageRepair|"
+msgid "Reading the image for the repair..."
+msgstr "Nolasa tēlu labošanai..."
+
+#: utils/imagerepair.cpp:233
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "Reading %1 failed: %2"
+msgstr "%1 nolasīšana neizdevās: %2"
+
+#: utils/imagerepair.cpp:235
+msgctxt "Audex::ImageRepair|"
+msgid "the image is too short"
+msgstr "tēls ir par īsu"
+
+#: utils/imagerepair.cpp:248
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "[%1] (confidence %2)"
+msgstr "[%1] (ticamība %2)"
+
+#: utils/imagerepair.cpp:251
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "%1: too different"
+msgstr "%1: pārāk atšķirīgs"
+
+#: utils/imagerepair.cpp:255
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "The image matches %1, nothing to repair."
+msgstr "Tēls atbilst %1, nav ko labot."
+
+#: utils/imagerepair.cpp:259
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "%1: no recovery data"
+msgstr "%1: nav atkopšanas datu"
+
+#: utils/imagerepair.cpp:262
+msgctxt "Audex::ImageRepair|"
+msgid "Downloading the recovery data of the CUETools database..."
+msgstr "Lejupielādē CUETools datubāzes atkopšanas datus..."
+
+#: utils/imagerepair.cpp:266
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "%1: download failed (%2)"
+msgstr "%1: lejupielāde neizdevās (%2)"
+
+#: utils/imagerepair.cpp:273
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "%1: recovery data does not fit the entry"
+msgstr "%1: atkopšanas dati neatbilst ierakstam"
+
+#: utils/imagerepair.cpp:278
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "%1: too much damage"
+msgstr "%1: pārāk lieli bojājumi"
+
+#: utils/imagerepair.cpp:289
+msgctxt "Audex::ImageRepair|"
+msgid "The image could not be repaired."
+msgstr "Tēlu neizdevās salabot."
+
+#: utils/imagerepair.cpp:293
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "Entry [%1] (confidence %2)"
+msgstr "Ieraksts [%1] (ticamība %2)"
+
+#: utils/imagerepair.cpp:295
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "Entry [%1] (confidence %2), other pressing with offset %3"
+msgstr "Ieraksts [%1] (ticamība %2), cits tiražējums ar nobīdi %3"
+
+#: utils/imagerepair.cpp:299
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "Corrections: %1 values at %2"
+msgstr "Labojumi: %1 vērtības pie %2"
+
+#: utils/imagerepair.cpp:302
+msgctxt "Audex::ImageRepair|"
+msgid "Writing the repaired image..."
+msgstr "Ieraksta salaboto tēlu..."
+
+#: utils/imagerepair.cpp:337
+msgctxt "Audex::ImageRepair|"
+msgid "the repaired audio does not match the entry"
+msgstr "salabotais audio neatbilst ierakstam"
+
+#: utils/imagerepair.cpp:342
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "Writing the repaired image failed: %1"
+msgstr "Salabotā tēla ierakstīšana neizdevās: %1"
+
+#: utils/imagerepair.cpp:348
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "Tagging the repaired image failed: %1"
+msgstr "Birku ierakstīšana salabotajā tēlā neizdevās: %1"
+
+#: utils/imagerepair.cpp:357
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "Backing up %1 failed; the repaired image is %2"
+msgstr "%1 dublēšana neizdevās; salabotais tēls ir %2"
+
+#: utils/imagerepair.cpp:365
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "Replacing %1 failed; the repaired image is %2"
+msgstr "%1 aizstāšana neizdevās; salabotais tēls ir %2"
+
+#: utils/imagerepair.cpp:373
+msgctxt "Audex::ImageRepair|"
+msgid "Repaired: the image matches the database entry now."
+msgstr "Salabots: tagad tēls atbilst datubāzes ierakstam."
+
+#: utils/imagerepair.cpp:375
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "The unrepaired image was kept as %1"
+msgstr "Nesalabotais tēls tika saglabāts kā %1"
+
+#: utils/imagerepair.cpp:434
+msgctxt "Audex::ImageRepair|"
+msgid "the audio read again reaches beyond the end of the image"
+msgstr "vēlreiz nolasītais audio sniedzas aiz tēla beigām"
+
+#: utils/imagerepair.cpp:448
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "replacing %1 failed; the complete image is %2"
+msgstr "%1 aizstāšana neizdevās; pilnais tēls ir %2"
+
+#: utils/imagerepair.cpp:492
+#, qt-format
+msgctxt "Audex::ImageRepair|"
+msgid "%1 cannot be read back."
+msgstr "%1 nevar nolasīt atpakaļ."
+
+#: utils/imagerepair.cpp:590
+msgctxt "Audex::ImageRepair|"
+msgid "the files are shorter than the disc"
+msgstr "datnes ir īsākas par disku"
+
+#: utils/ripjob.cpp:115
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "The output format \"%1\" is not available."
+msgstr "Izvades formāts „%1“ nav pieejams."
+
+#: utils/ripjob.cpp:131
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Track %1 is not an audio track and is skipped."
+msgstr "Celiņš %1 nav audio celiņš un tiek izlaists."
+
+#: utils/ripjob.cpp:147
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "No output file for track %1."
+msgstr "Celiņam %1 nav izvades datnes."
+
+#: utils/ripjob.cpp:171
+msgctxt "Audex::RipJob|"
+msgid "No audio tracks selected."
+msgstr "Nav izvēlēts neviens audio celiņš."
+
+#: utils/ripjob.cpp:176
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid ""
+"Several tracks would be written to %1. Use a file name scheme that contains "
+"the track number."
+msgstr ""
+"Vairāki celiņi tiktu ierakstīti %1. Izmantojiet datnes nosaukuma shēmu, kurā "
+"ir celiņa numurs."
+
+#: utils/ripjob.cpp:181
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Cannot create the output folder %1."
+msgstr "Nevar izveidot izvades mapi %1."
+
+#: utils/ripjob.cpp:185
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Cover: %1"
+msgstr "Vāciņš: %1"
+
+#: utils/ripjob.cpp:188
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Opening %1..."
+msgstr "Atver %1..."
+
+#: utils/ripjob.cpp:191
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Cannot open the drive: %1"
+msgstr "Nevar atvērt diskdzini: %1"
+
+#: utils/ripjob.cpp:197
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid ""
+"This drive does not read accurately: the drive test measured reads up to %n "
+"sample(s) off after a seek (no \"accurate stream\"). Audex cannot compensate "
+"for this: secure mode reports almost every sector as suspicious, fast mode "
+"delivers shifted audio."
+msgid_plural ""
+"This drive does not read accurately: the drive test measured reads up to %n "
+"sample(s) off after a seek (no \"accurate stream\"). Audex cannot compensate "
+"for this: secure mode reports almost every sector as suspicious, fast mode "
+"delivers shifted audio."
+msgstr[0] ""
+"Šis diskdzinis nelasa precīzi: diskdziņa pārbaude izmērīja, ka pēc "
+"pārlēkšanas nolasītais ir nobīdīts līdz pat %n iztversei (nav „precīzās "
+"plūsmas“). Audex to nespēj kompensēt: drošais režīms gandrīz katru sektoru "
+"uzrāda kā aizdomīgu, ātrais režīms dod nobīdītu audio."
+msgstr[1] ""
+"Šis diskdzinis nelasa precīzi: diskdziņa pārbaude izmērīja, ka pēc "
+"pārlēkšanas nolasītais ir nobīdīts līdz pat %n iztversēm (nav „precīzās "
+"plūsmas“). Audex to nespēj kompensēt: drošais režīms gandrīz katru sektoru "
+"uzrāda kā aizdomīgu, ātrais režīms dod nobīdītu audio."
+msgstr[2] ""
+"Šis diskdzinis nelasa precīzi: diskdziņa pārbaude izmērīja, ka pēc "
+"pārlēkšanas nolasītais ir nobīdīts līdz pat %n iztversēm (nav „precīzās "
+"plūsmas“). Audex to nespēj kompensēt: drošais režīms gandrīz katru sektoru "
+"uzrāda kā aizdomīgu, ātrais režīms dod nobīdītu audio."
+
+#: utils/ripjob.cpp:201
+msgctxt "Audex::RipJob|"
+msgid ""
+"The drive reports that it does not read accurately (no \"accurate stream\"; "
+"not tested). If so, secure mode reports almost every sector as suspicious "
+"and fast mode delivers shifted audio. The drive test measures it."
+msgstr ""
+"Diskdzinis ziņo, ka tas nelasa precīzi (nav „precīzās plūsmas“; nav "
+"pārbaudīts). Ja tā ir, drošais režīms gandrīz katru sektoru uzrāda kā "
+"aizdomīgu, bet ātrais režīms piegādā nobīdītu audio. Diskdziņa pārbaude to "
+"izmēra."
+
+#: utils/ripjob.cpp:207
+msgctxt "Audex::RipJob|"
+msgid ""
+"Pregaps, indexes and ISRCs are not read: the drive test found no usable Q "
+"sub-channel on this drive."
+msgstr ""
+"Priekšpauzes, indeksi un ISRC netiek nolasīti: diskdziņa pārbaude šajā "
+"diskdzinī neatrada lietojamu Q apakškanālu."
+
+#: utils/ripjob.cpp:210
+msgctxt "Audex::RipJob|"
+msgid "Reading pregaps, indexes and ISRCs from the Q sub-channel..."
+msgstr "Nolasa priekšpauzes, indeksus un ISRC no Q apakškanāla..."
+
+#: utils/ripjob.cpp:210
+msgctxt "Audex::RipJob|"
+msgid "Reading pregaps and indexes from the Q sub-channel..."
+msgstr "Nolasa priekšpauzes un indeksus no Q apakškanāla..."
+
+#: utils/ripjob.cpp:236
+msgctxt "Audex::RipJob|"
+msgid ""
+"The pregaps stay at the end of the previous track: they could not be read "
+"from the Q sub-channel."
+msgstr ""
+"Priekšpauzes paliek iepriekšējā celiņa beigās: tās neizdevās nolasīt no Q "
+"apakškanāla."
+
+#: utils/ripjob.cpp:289
+msgctxt "Audex::RipJob|"
+msgid "Measuring the drive cache..."
+msgstr "Mēra diskdziņa kešatmiņu..."
+
+#: utils/ripjob.cpp:297
+msgctxt "Audex::RipJob|"
+msgid "The drive did not answer while its cache was measured."
+msgstr "Diskdzinis neatbildēja tā kešatmiņas mērīšanas laikā."
+
+#: utils/ripjob.cpp:302
+msgctxt "Audex::RipJob|"
+msgid ""
+"The drive cache could not be defeated reliably; re-reads may be served from "
+"the cache."
+msgstr ""
+"Diskdziņa kešatmiņu neizdevās droši apiet; atkārtotās nolasīšanas var tikt "
+"izsniegtas no kešatmiņas."
+
+#: utils/ripjob.cpp:310
+msgctxt "Audex::RipJob|"
+msgid "Looking up the disc in the AccurateRip database..."
+msgstr "Uzmeklē disku AccurateRip datubāzē..."
+
+#: utils/ripjob.cpp:314
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "AccurateRip lookup failed: %1"
+msgstr "AccurateRip uzmeklēšana neizdevās: %1"
+
+#: utils/ripjob.cpp:316
+msgctxt "Audex::RipJob|"
+msgid "Disc not found in the AccurateRip database."
+msgstr "Disks AccurateRip datubāzē nav atrasts."
+
+#. %1 is a number of samples, possibly negative
+#: utils/ripjob.cpp:330
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid ""
+"The AccurateRip database knows another pressing of this disc (offset %1 "
+"sample(s)); it is checked as well."
+msgid_plural ""
+"The AccurateRip database knows another pressing of this disc (offset %1 "
+"sample(s)); it is checked as well."
+msgstr[0] ""
+"AccurateRip datubāze zina citu šī diska tiražējumu (nobīde %1 iztverse); arī "
+"tas tiek pārbaudīts."
+msgstr[1] ""
+"AccurateRip datubāze zina citu šī diska tiražējumu (nobīde %1 iztverses); "
+"arī tas tiek pārbaudīts."
+msgstr[2] ""
+"AccurateRip datubāze zina citu šī diska tiražējumu (nobīde %1 iztveršu); arī "
+"tas tiek pārbaudīts."
+
+#: utils/ripjob.cpp:339
+msgctxt "Audex::RipJob|"
+msgid "Looking up the disc in the CUETools database..."
+msgstr "Uzmeklē disku CUETools datubāzē..."
+
+#: utils/ripjob.cpp:342
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "CUETools database lookup failed: %1"
+msgstr "CUETools datubāzes uzmeklēšana neizdevās: %1"
+
+#: utils/ripjob.cpp:354
+msgctxt "Audex::RipJob|"
+msgid ""
+"Tracks cannot be replaced in this image afterwards; every track is read "
+"securely right away."
+msgstr ""
+"Celiņus šajā tēlā vēlāk nevar aizstāt; katrs celiņš uzreiz tiek nolasīts "
+"drošajā režīmā."
+
+#: utils/ripjob.cpp:383
+msgctxt "Audex::RipJob|"
+msgid ""
+"Tracks that AccurateRip or the CUETools database confirm after one read are "
+"kept; the others are read again securely."
+msgstr ""
+"Celiņi, ko AccurateRip vai CUETools datubāze apstiprina pēc vienas "
+"nolasīšanas, tiek saglabāti; pārējie tiek nolasīti vēlreiz drošajā režīmā."
+
+#: utils/ripjob.cpp:387
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Extracting %n track(s) to %1"
+msgid_plural "Extracting %n track(s) to %1"
+msgstr[0] "Nolasa %n celiņu uz %1"
+msgstr[1] "Nolasa %n celiņus uz %1"
+msgstr[2] "Nolasa %n celiņu uz %1"
+
+#: utils/ripjob.cpp:417
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Track %1 is HDCD encoded (%2)."
+msgstr "Celiņš %1 ir HDCD kodēts (%2)."
+
+#: utils/ripjob.cpp:428
+msgctxt "Audex::RipJob|"
+msgid ""
+"CD+G graphics are not read: the drive test found no raw sub-channel on this "
+"drive."
+msgstr ""
+"CD+G grafika netiek nolasīta: diskdziņa pārbaude šajā diskdzinī neatrada "
+"neapstrādātu apakškanālu."
+
+#: utils/ripjob.cpp:434 utils/ripjob.cpp:477
+msgctxt "Audex::RipJob|"
+msgid "The disc carries no CD+G graphics; no .cdg files are written."
+msgstr "Diskā nav CD+G grafikas; .cdg datnes netiek ierakstītas."
+
+#: utils/ripjob.cpp:437
+msgctxt "Audex::RipJob|"
+msgid "Reading the CD+G graphics (the sub-channel, twice)..."
+msgstr "Nolasa CD+G grafiku (apakškanālu, divreiz)..."
+
+#: utils/ripjob.cpp:467
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "CD+G: %1"
+msgstr "CD+G: %1"
+
+#: utils/ripjob.cpp:471
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid ""
+"CD+G: %n graphics pack(s), the sub-channel is %1 sector(s) off and de-"
+"interleaved by the drive."
+msgid_plural ""
+"CD+G: %n graphics pack(s), the sub-channel is %1 sector(s) off and de-"
+"interleaved by the drive."
+msgstr[0] ""
+"CD+G: %n grafikas pakete, apakškanāls ir nobīdīts par %1 sektoru(-iem), "
+"diskdzinis to atšķēlis."
+msgstr[1] ""
+"CD+G: %n grafikas paketes, apakškanāls ir nobīdīts par %1 sektoru(-iem), "
+"diskdzinis to atšķēlis."
+msgstr[2] ""
+"CD+G: %n grafikas pakešu, apakškanāls ir nobīdīts par %1 sektoru(-iem), "
+"diskdzinis to atšķēlis."
+
+#: utils/ripjob.cpp:472
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid ""
+"CD+G: %n graphics pack(s), the sub-channel is %1 sector(s) off and not de-"
+"interleaved by the drive."
+msgid_plural ""
+"CD+G: %n graphics pack(s), the sub-channel is %1 sector(s) off and not de-"
+"interleaved by the drive."
+msgstr[0] ""
+"CD+G: %n grafikas pakete, apakškanāls ir nobīdīts par %1 sektoru(-iem), "
+"diskdzinis to nav atšķēlis."
+msgstr[1] ""
+"CD+G: %n grafikas paketes, apakškanāls ir nobīdīts par %1 sektoru(-iem), "
+"diskdzinis to nav atšķēlis."
+msgstr[2] ""
+"CD+G: %n grafikas pakešu, apakškanāls ir nobīdīts par %1 sektoru(-iem), "
+"diskdzinis to nav atšķēlis."
+
+#: utils/ripjob.cpp:475
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "CD+G: %n sector(s) read again, %1 without agreement."
+msgid_plural "CD+G: %n sector(s) read again, %1 without agreement."
+msgstr[0] "CD+G: %n sektors nolasīts vēlreiz, %1 bez sakritības."
+msgstr[1] "CD+G: %n sektori nolasīti vēlreiz, %1 bez sakritības."
+msgstr[2] "CD+G: %n sektoru nolasīts vēlreiz, %1 bez sakritības."
+
+#: utils/ripjob.cpp:482
+msgctxt "Audex::RipJob|"
+msgid "The drive was disconnected, the rip was aborted."
+msgstr "Diskdzinis tika atvienots, kopēšana pārtraukta."
+
+#: utils/ripjob.cpp:487
+msgctxt "Audex::RipJob|"
+msgid ""
+"The drive was disconnected after the audio was read; the CD+G graphics were "
+"not read completely."
+msgstr ""
+"Diskdzinis tika atvienots pēc audio nolasīšanas; CD+G grafika netika "
+"nolasīta pilnībā."
+
+#: utils/ripjob.cpp:493
+msgctxt "Audex::RipJob|"
+msgid ""
+"The drive stopped answering, the rip was aborted. Switch the drive off and "
+"on again (a USB drive: unplug it) before using it."
+msgstr ""
+"Diskdzinis pārstāja atbildēt, kopēšana pārtraukta. Pirms lietošanas "
+"izslēdziet un atkal ieslēdziet diskdzini (USB diskdzini atvienojiet)."
+
+#: utils/ripjob.cpp:507
+msgctxt "Audex::RipJob|"
+msgid "Writing the tracks read again into the image..."
+msgstr "Ieraksta vēlreiz nolasītos celiņus tēlā..."
+
+#: utils/ripjob.cpp:525
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Tracks %1 were replaced in the image by their secure extraction."
+msgstr "Celiņi %1 tēlā tika aizstāti ar to drošo nolasījumu."
+
+#: utils/ripjob.cpp:530
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid ""
+"The tracks read again could not be written into the image (%1). It still "
+"contains their first read."
+msgstr ""
+"Vēlreiz nolasītos celiņus neizdevās ierakstīt tēlā (%1). Tajā joprojām ir to "
+"pirmais nolasījums."
+
+#: utils/ripjob.cpp:555
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Cannot write the HDCD tag into %1: %2"
+msgstr "Nevar ierakstīt HDCD birku %1: %2"
+
+#: utils/ripjob.cpp:582
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Cannot write %1: %2"
+msgstr "Nevar ierakstīt %1: %2"
+
+#: utils/ripjob.cpp:588
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "CD+G graphics saved to %1."
+msgstr "CD+G grafika saglabāta %1."
+
+#: utils/ripjob.cpp:589
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "CD+G graphics saved as %n .cdg file(s) next to the tracks."
+msgid_plural "CD+G graphics saved as %n .cdg file(s) next to the tracks."
+msgstr[0] "CD+G grafika saglabāta kā %n .cdg datne blakus celiņiem."
+msgstr[1] "CD+G grafika saglabāta kā %n .cdg datnes blakus celiņiem."
+msgstr[2] "CD+G grafika saglabāta kā %n .cdg datņu blakus celiņiem."
+
+#: utils/ripjob.cpp:615
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "AccurateRip verification not performed: %1"
+msgstr "AccurateRip pārbaude nav veikta: %1"
+
+#: utils/ripjob.cpp:641
+msgctxt "Audex::RipJob|"
+msgid "Repairing the image with the CUETools database..."
+msgstr "Labo tēlu ar CUETools datubāzi..."
+
+#: utils/ripjob.cpp:662
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid ""
+"The image was repaired with the CUETools database (%n value(s) corrected)."
+msgid_plural ""
+"The image was repaired with the CUETools database (%n value(s) corrected)."
+msgstr[0] "Tēls tika salabots ar CUETools datubāzi (labota %n vērtība)."
+msgstr[1] "Tēls tika salabots ar CUETools datubāzi (labotas %n vērtības)."
+msgstr[2] "Tēls tika salabots ar CUETools datubāzi (labots %n vērtību)."
+
+#: utils/ripjob.cpp:665
+msgctxt "Audex::RipJob|"
+msgid "Verifying the repaired image..."
+msgstr "Pārbauda salaboto tēlu..."
+
+#: utils/ripjob.cpp:709
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "The repaired image could not be verified: %1"
+msgstr "Salaboto tēlu neizdevās pārbaudīt: %1"
+
+#: utils/ripjob.cpp:712
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "The image could not be repaired: %1"
+msgstr "Tēlu neizdevās salabot: %1"
+
+#: utils/ripjob.cpp:766
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid "Cannot write the rip log %1: %2"
+msgstr "Nevar ierakstīt kopēšanas žurnālu %1: %2"
+
+#: utils/ripverify.cpp:166
+msgctxt "Audex::Verify|"
+msgid ""
+"This is not a rip log of Audex: it has no table of contents of the disc."
+msgstr "Šis nav Audex kopēšanas žurnāls: tajā nav diska satura rādītāja."
+
+#: utils/ripverify.cpp:170
+msgctxt "Audex::Verify|"
+msgid "The rip log lists no tracks."
+msgstr "Kopēšanas žurnālā nav uzskaitīts neviens celiņš."
+
+#: utils/ripverify.cpp:175
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "The rip log is incomplete: track %1 has no file or no range."
+msgstr "Kopēšanas žurnāls ir nepilnīgs: celiņam %1 nav datnes vai diapazona."
+
+#: utils/ripverify.cpp:209
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Cannot read %1: %2"
+msgstr "Nevar nolasīt %1: %2"
+
+#: utils/ripverify.cpp:245
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "The file %1 was not found."
+msgstr "Datne %1 netika atrasta."
+
+#: utils/ripverify.cpp:247
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid ""
+"%1 files cannot be read back; only lossless files (FLAC, WAVE, AIFF) can be "
+"checked."
+msgstr ""
+"%1 datnes nevar nolasīt atpakaļ; pārbaudīt var tikai bezzudumu datnes (FLAC, "
+"WAVE, AIFF)."
+
+#: utils/ripverify.cpp:291
+msgctxt "Audex::Verify|"
+msgid "Looking up the disc in the AccurateRip database..."
+msgstr "Uzmeklē disku AccurateRip datubāzē..."
+
+#: utils/ripverify.cpp:313
+msgctxt "Audex::Verify|"
+msgid "Looking up the disc in the CUETools database..."
+msgstr "Uzmeklē disku CUETools datubāzē..."
+
+#: utils/ripverify.cpp:325
+msgctxt "Audex::Verify|"
+msgid "canceled"
+msgstr "atcelts"
+
+#: utils/ripverify.cpp:345
+msgctxt "Audex::Verify|"
+msgid "Not checked with the databases: the file next to it is missing."
+msgstr "Ar datubāzēm nav pārbaudīts: trūkst blakus esošās datnes."
+
+#: utils/ripverify.cpp:351
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Reading %1..."
+msgstr "Nolasa %1..."
+
+#: utils/ripverify.cpp:352
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Reading %n file(s)..."
+msgid_plural "Reading %n file(s)..."
+msgstr[0] "Nolasa %n datni..."
+msgstr[1] "Nolasa %n datnes..."
+msgstr[2] "Nolasa %n datņu..."
+
+#: utils/ripverify.cpp:358
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "The file could not be read: %1"
+msgstr "Datni neizdevās nolasīt: %1"
+
+#: utils/ripverify.cpp:381
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Verification of the rip log %1"
+msgstr "Kopēšanas žurnāla %1 pārbaude"
+
+#: utils/ripverify.cpp:382
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Checked on %1, the log was written by %2"
+msgstr "Pārbaudīts %1, žurnālu ierakstīja %2"
+
+#: utils/ripverify.cpp:385
+msgctxt "Audex::Verify|"
+msgid "Hidden track one audio"
+msgstr "Pirmā celiņa slēptais audio"
+
+#: utils/ripverify.cpp:385
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Track %1"
+msgstr "%1. celiņš"
+
+#: utils/ripverify.cpp:387
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "File %1"
+msgstr "Datne %1"
+
+#: utils/ripverify.cpp:390
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Copy CRC %1, CHANGED (the log says %2)"
+msgstr "Kopijas CRC %1, MAINĪTS (žurnālā norādīts %2)"
+
+#: utils/ripverify.cpp:391
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Copy CRC %1, unchanged"
+msgstr "Kopijas CRC %1, nemainīts"
+
+#: utils/ripverify.cpp:393
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Copy CRC %1 (none in the log)"
+msgstr "Kopijas CRC %1 (žurnālā nav)"
+
+#: utils/ripverify.cpp:400
+msgctxt "Audex::Verify|"
+msgid "AccurateRip verification"
+msgstr "AccurateRip pārbaude"
+
+#: utils/ripverify.cpp:400 utils/ripverify.cpp:405
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Lookup failed: %1"
+msgstr "Uzmeklēšana neizdevās: %1"
+
+#: utils/ripverify.cpp:405
+msgctxt "Audex::Verify|"
+msgid "CUETools database (CTDB) verification"
+msgstr "CUETools datubāzes (CTDB) pārbaude"
+
+#: utils/ripverify.cpp:433
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "The databases could not be asked: %1"
+msgstr "Datubāzēm neizdevās vaicāt: %1"
+
+#: utils/ripverify.cpp:438
+msgctxt "Audex::Verify|"
+msgid "Not every track could be checked."
+msgstr "Ne katru celiņu izdevās pārbaudīt."
+
+#: utils/ripverify.cpp:442
+msgctxt "Audex::Verify|"
+msgid ""
+"Result: every file is unchanged, and every track is confirmed by a database."
+msgstr ""
+"Rezultāts: katra datne ir nemainīta, un katru celiņu apstiprina datubāze."
+
+#: utils/ripverify.cpp:442
+msgctxt "Audex::Verify|"
+msgid "Result: every file is unchanged."
+msgstr "Rezultāts: katra datne ir nemainīta."
+
+#: utils/ripverify.cpp:445
+msgctxt "Audex::Verify|"
+msgid "Result: nothing is wrong, but not every track could be confirmed."
+msgstr ""
+"Rezultāts: nekas nav nepareizi, bet ne katru celiņu izdevās apstiprināt."
+
+#: utils/ripverify.cpp:448
+msgctxt "Audex::Verify|"
+msgid "Result: the rip is not correct (anymore)."
+msgstr "Rezultāts: kopija nav (vairs) pareiza."
+
+#: utils/ripverify.cpp:451
+#, qt-format
+msgctxt "Audex::Verify|"
+msgid "Result: %1"
+msgstr "Rezultāts: %1"

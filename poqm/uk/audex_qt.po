@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-21 20:07+0200\n"
+"PO-Revision-Date: 2026-12-22 12:48+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -932,10 +932,10 @@ msgstr ""
 msgctxt "Audex::CacheProbe|"
 msgid "Re-read after %n far read(s): %1 us"
 msgid_plural "Re-read after %n far read(s): %1 us"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Повторне читання після %n віддаленого читання: %1 мкс"
+msgstr[1] "Повторне читання після %n віддалених читань: %1 мкс"
+msgstr[2] "Повторне читання після %n віддалених читань: %1 мкс"
+msgstr[3] "Повторне читання після %n віддаленого читання: %1 мкс"
 
 #: core/cdg.cpp:219
 msgctxt "Audex::Cdg|"
@@ -971,9 +971,13 @@ msgid ""
 msgid_plural ""
 "Reading %n sector(s) of the CD+G sub-channel again: the two reads differ..."
 msgstr[0] ""
+"Повторне читання %n сектора підканалу CD+G: різниця у двох читаннях..."
 msgstr[1] ""
+"Повторне читання %n секторів підканалу CD+G: різниця у двох читаннях..."
 msgstr[2] ""
+"Повторне читання %n секторів підканалу CD+G: різниця у двох читаннях..."
 msgstr[3] ""
+"Повторне читання %n сектора підканалу CD+G: різниця у двох читаннях..."
 
 #: core/cdtext.cpp:55
 msgctxt "Audex::CdText|"
@@ -999,12 +1003,12 @@ msgstr ""
 msgctxt "Audex::CdText|"
 msgid "%n CD-Text pack(s) dropped because of CRC errors"
 msgid_plural "%n CD-Text pack(s) dropped because of CRC errors"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Відкинуто %n пакунок CD-Text через помилки CRC"
+msgstr[1] "Відкинуто %n пакунки CD-Text через помилки CRC"
+msgstr[2] "Відкинуто %n пакунків CD-Text через помилки CRC"
+msgstr[3] "Відкинуто %n пакунок CD-Text через помилки CRC"
 
-#: core/drivefeatures.cpp:189 core/drivefeatures.cpp:265
+#: core/drivefeatures.cpp:189 core/drivefeatures.cpp:266
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: the drive did not answer in time"
 msgstr "не перевірено: пристрій не надав відповіді вчасно"
@@ -1026,76 +1030,76 @@ msgctxt "Audex::DriveFeatures|"
 msgid "%1 sectors per command: ok"
 msgstr "%1 секторів на команду: гаразд"
 
-#: core/drivefeatures.cpp:247
+#: core/drivefeatures.cpp:248
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "up to %n sector(s) per command (no limit found)"
 msgid_plural "up to %n sector(s) per command (no limit found)"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "до %n сектора на команду (обмеження не знайдено)"
+msgstr[1] "до %n секторів на команду (обмеження не знайдено)"
+msgstr[2] "до %n секторів на команду (обмеження не знайдено)"
+msgstr[3] "до %n сектора на команду (обмеження не знайдено)"
 
-#: core/drivefeatures.cpp:248
+#: core/drivefeatures.cpp:249
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "up to %n sector(s) per command"
 msgid_plural "up to %n sector(s) per command"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "до %n сектора на команду"
+msgstr[1] "до %n секторів на команду"
+msgstr[2] "до %n секторів на команду"
+msgstr[3] "до %n сектора на команду"
 
-#: core/drivefeatures.cpp:251
+#: core/drivefeatures.cpp:252
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested"
 msgstr "не перевірено"
 
-#: core/drivefeatures.cpp:261 core/drivefeatures.cpp:400
-#: core/drivefeatures.cpp:654
+#: core/drivefeatures.cpp:262 core/drivefeatures.cpp:401
+#: core/drivefeatures.cpp:656
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: stopped"
 msgstr "не перевірено: зупинено"
 
-#: core/drivefeatures.cpp:272
+#: core/drivefeatures.cpp:273
 msgctxt "Audex::DriveFeatures|"
 msgid "none: every read reaches the disc"
 msgstr "немає: кожне читання досягає диска"
 
-#: core/drivefeatures.cpp:277
+#: core/drivefeatures.cpp:278
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "caches audio, %n far read(s) flush it"
 msgid_plural "caches audio, %n far read(s) flush it"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "кешує звукові дані, %n віддалене читання витре їх"
+msgstr[1] "кешує звукові дані, %n віддалені читання витре їх"
+msgstr[2] "кешує звукові дані, %n віддалених читань витре їх"
+msgstr[3] "кешує звукові дані, %n віддалене читання витре їх"
 
-#: core/drivefeatures.cpp:278
+#: core/drivefeatures.cpp:279
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "caches audio, %n far read(s) did not flush it"
 msgid_plural "caches audio, %n far read(s) did not flush it"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "кешує звукові дані, %n віддалене читання не витре їх"
+msgstr[1] "кешує звукові дані, %n віддалені читання не витруть їх"
+msgstr[2] "кешує звукові дані, %n віддалених читань не витруть їх"
+msgstr[3] "кешує звукові дані, %n віддалене читання не витре їх"
 
-#: core/drivefeatures.cpp:309
+#: core/drivefeatures.cpp:310
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: the two reads have no samples in common"
 msgstr "LBA %1: два читання не мають спільних фрагментів"
 
-#: core/drivefeatures.cpp:312
+#: core/drivefeatures.cpp:313
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: both reads deliver the same samples"
 msgstr "LBA %1: обидва читання надали однакові фрагменти"
 
 #. %1 is a sector address, %2 a number of samples, possibly negative
-#: core/drivefeatures.cpp:317
+#: core/drivefeatures.cpp:318
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: the second read is shifted by %2 sample(s)"
@@ -1105,7 +1109,7 @@ msgstr[1] "LBA %1: друге читання було зсунуто на %2 ф�
 msgstr[2] "LBA %1: друге читання було зсунуто на %2 фрагментів"
 msgstr[3] "LBA %1: друге читання було зсунуто на %2 фрагментів"
 
-#: core/drivefeatures.cpp:323
+#: core/drivefeatures.cpp:324
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid ""
@@ -1131,35 +1135,35 @@ msgstr[3] ""
 "Audex не може це компенсувати, тому видобування даних за допомогою цього "
 "пристрою є ненадійним"
 
-#: core/drivefeatures.cpp:328
+#: core/drivefeatures.cpp:329
 msgctxt "Audex::DriveFeatures|"
 msgid "yes: repeated reads line up exactly"
 msgstr "так: повторні читання точно вирівняно"
 
-#: core/drivefeatures.cpp:330
+#: core/drivefeatures.cpp:331
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: %1 of %2 positions could not be compared"
 msgstr "не перевірено: не вдалося порівняти %1 з %2 позицій"
 
-#: core/drivefeatures.cpp:345
+#: core/drivefeatures.cpp:346
 msgctxt "Audex::DriveFeatures|"
 msgid "not supported by this drive"
 msgstr "підтримки на цьому пристрої не передбачено"
 
-#: core/drivefeatures.cpp:380
+#: core/drivefeatures.cpp:381
 msgctxt "Audex::DriveFeatures|"
 msgid "advertised by the drive, but reads with C2 pointers get no answer"
 msgstr ""
 "повідомлено пристроєм, але читання з вказівниками C2 не призвело до "
 "отримання відповіді"
 
-#: core/drivefeatures.cpp:381
+#: core/drivefeatures.cpp:382
 msgctxt "Audex::DriveFeatures|"
 msgid "advertised by the drive, but reads with C2 pointers fail"
 msgstr "повідомлено пристроєм, але читання з вказівниками C2 зазнало невдачі"
 
-#: core/drivefeatures.cpp:382
+#: core/drivefeatures.cpp:383
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: read of %n sector(s) with C2 pointers: %2"
@@ -1169,23 +1173,23 @@ msgstr[1] "LBA %1: прочитано %n сектори з вказівника�
 msgstr[2] "LBA %1: прочитано %n секторів з вказівниками C2: %2"
 msgstr[3] "LBA %1: прочитано %n сектор з вказівниками C2: %2"
 
-#: core/drivefeatures.cpp:384 core/drivefeatures.cpp:390
+#: core/drivefeatures.cpp:385 core/drivefeatures.cpp:391
 msgctxt "Audex::DriveFeatures|"
 msgid "no data"
 msgstr "немає даних"
 
-#: core/drivefeatures.cpp:390
+#: core/drivefeatures.cpp:391
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: read with C2 pointers failed: %2"
 msgstr "LBA %1: читання з вказівниками C2 зазнало невдачі: %2"
 
-#: core/drivefeatures.cpp:400
+#: core/drivefeatures.cpp:401
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: the block could not be read repeatedly"
 msgstr "не перевірено: не вдалося повторно прочитати блок"
 
-#: core/drivefeatures.cpp:425
+#: core/drivefeatures.cpp:426
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%n read(s) of LBA %1: %2 faulty, %3 of them flagged by C2"
@@ -1195,7 +1199,7 @@ msgstr[1] "%n читання LBA %1: %2 помилок, %3 з них позна�
 msgstr[2] "%n читання LBA %1: %2 помилок, %3 з них позначено C2"
 msgstr[3] "%n читання LBA %1: %2 помилок, %3 з них позначено C2"
 
-#: core/drivefeatures.cpp:427
+#: core/drivefeatures.cpp:428
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%n read(s) carried C2 pointers although the data was correct"
@@ -1205,13 +1209,13 @@ msgstr[1] "%n читання принесли вказівник C2, хоча д
 msgstr[2] "%n читань принесли вказівник C2, хоча дані були правильними"
 msgstr[3] "%n читання принесло вказівник C2, хоча дані були правильними"
 
-#: core/drivefeatures.cpp:430
+#: core/drivefeatures.cpp:431
 msgctxt "Audex::DriveFeatures|"
 msgid "supported, but C2 errors are reported for correct data"
 msgstr ""
 "підтримку передбачено, але про помилки C2 повідомлень для правильних даних"
 
-#: core/drivefeatures.cpp:431
+#: core/drivefeatures.cpp:432
 msgctxt "Audex::DriveFeatures|"
 msgid ""
 "supported; this disc produced no read errors, so nothing could be checked"
@@ -1219,55 +1223,55 @@ msgstr ""
 "підтримку передбачено; для цього диска помилок читання не зареєстровано, "
 "тому нічого перевіряти"
 
-#: core/drivefeatures.cpp:434
+#: core/drivefeatures.cpp:435
 msgctxt "Audex::DriveFeatures|"
 msgid "supported and reliable: every faulty read was flagged"
 msgstr ""
 "підтримку передбачено і вона є надійною: кожне помилкове читання позначено"
 
-#: core/drivefeatures.cpp:437
+#: core/drivefeatures.cpp:438
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "unreliable: %1 of %2 faulty reads were not flagged"
 msgstr "ненадійно: %1 з %2 помилкових читань не було позначено"
 
-#: core/drivefeatures.cpp:454
+#: core/drivefeatures.cpp:455
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in (LBA %1): %2"
 msgstr "вхідна доріжка (LBA %1): %2"
 
-#: core/drivefeatures.cpp:454
+#: core/drivefeatures.cpp:455
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out (LBA %1): %2"
 msgstr "вихідна доріжка (LBA %1): %2"
 
-#: core/drivefeatures.cpp:456
+#: core/drivefeatures.cpp:457
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in (LBA %1): readable, digital silence"
 msgstr "вхідна доріжка (LBA %1): придатна до читання, цифрова тиша"
 
-#: core/drivefeatures.cpp:456
+#: core/drivefeatures.cpp:457
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out (LBA %1): readable, digital silence"
 msgstr "вихідна доріжка (LBA %1): придатна до читання, цифрова тиша"
 
-#: core/drivefeatures.cpp:458
+#: core/drivefeatures.cpp:459
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in (LBA %1): readable"
 msgstr "вхідна доріжка (LBA %1): придатна до читання"
 
-#: core/drivefeatures.cpp:458
+#: core/drivefeatures.cpp:459
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out (LBA %1): readable"
 msgstr "вихідна доріжка (LBA %1): придатна до читання"
 
-#: core/drivefeatures.cpp:465
+#: core/drivefeatures.cpp:466
 msgctxt "Audex::DriveFeatures|"
 msgid ""
 "lead-in not tested: the audio area does not start at the beginning of the "
@@ -1276,100 +1280,100 @@ msgstr ""
 "вхідну доріжку не перевірено: область звукових даних не починається на "
 "початку диска"
 
-#: core/drivefeatures.cpp:471
+#: core/drivefeatures.cpp:472
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out not tested: the drive stopped answering after the lead-in read"
 msgstr ""
 "вихідну доріжку не перевірено: пристрій припинив надсилання відповідей після "
 "читання вхідної доріжки"
 
-#: core/drivefeatures.cpp:475
+#: core/drivefeatures.cpp:476
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in and lead-out can be read"
 msgstr "вхідну і вихідну доріжки можна прочитати"
 
-#: core/drivefeatures.cpp:478
+#: core/drivefeatures.cpp:479
 msgctxt "Audex::DriveFeatures|"
 msgid "only the lead-out can be read"
 msgstr "можна прочитати лише вихідну доріжку"
 
-#: core/drivefeatures.cpp:481
+#: core/drivefeatures.cpp:482
 msgctxt "Audex::DriveFeatures|"
 msgid "only the lead-in can be read"
 msgstr "можна прочитати лише вхідну доріжку"
 
-#: core/drivefeatures.cpp:484
+#: core/drivefeatures.cpp:485
 msgctxt "Audex::DriveFeatures|"
 msgid "not possible: the drive refuses to read outside the audio area"
 msgstr "неможливо: пристрій відмовився читати поза областю звукових даних"
 
-#: core/drivefeatures.cpp:508
+#: core/drivefeatures.cpp:509
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered: the drive does not answer reads of the Q sub-channel"
 msgstr "не доставлено: пристрій не відповів на читання підканалу Q"
 
-#: core/drivefeatures.cpp:509
+#: core/drivefeatures.cpp:510
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with formatted Q sub-channel: no answer in time (timeout)"
 msgstr ""
 "READ CD із форматованим підканалом Q: немає вчасної відповіді (перевищено "
 "час очікування)"
 
-#: core/drivefeatures.cpp:511
+#: core/drivefeatures.cpp:512
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered by this drive"
 msgstr "не доставлено цим пристроєм"
 
-#: core/drivefeatures.cpp:512
+#: core/drivefeatures.cpp:513
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with formatted Q sub-channel returned no data"
 msgstr "READ CD із форматованим підканалом Q не повернуло даних"
 
-#: core/drivefeatures.cpp:527
+#: core/drivefeatures.cpp:528
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%1 of %2 frames valid, %3 with the requested position"
 msgstr "%1 з %2 кадрів коректні, %3 із запитаної позиції"
 
-#: core/drivefeatures.cpp:530
+#: core/drivefeatures.cpp:531
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered: pregaps, indexes and ISRCs can be read"
 msgstr "доставлено: може бути прочитано передпаузи, індекси і ISRC"
 
-#: core/drivefeatures.cpp:530
+#: core/drivefeatures.cpp:531
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, but the frames are unusable"
 msgstr "доставлено, але кадри є непридатними до використання"
 
-#: core/drivefeatures.cpp:555
+#: core/drivefeatures.cpp:556
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered: the drive does not answer reads of the raw sub-channel"
 msgstr "не доставлено: пристрій не відповів на читання необробленого підканалу"
 
-#: core/drivefeatures.cpp:556
+#: core/drivefeatures.cpp:557
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with raw P-W sub-channel: no answer in time (timeout)"
 msgstr ""
 "READ CD із необробленим підканалом P-W: немає вчасної відповіді (перевищено "
 "час очікування)"
 
-#: core/drivefeatures.cpp:558
+#: core/drivefeatures.cpp:559
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered by this drive: CD+G graphics cannot be read"
 msgstr "не доставлено цим пристроєм: не вдалося прочитати графіку CD+G"
 
-#: core/drivefeatures.cpp:559
+#: core/drivefeatures.cpp:560
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with raw P-W sub-channel returned no data"
 msgstr "READ CD із необробленим підканалом P-W не повернуло даних"
 
-#: core/drivefeatures.cpp:577
+#: core/drivefeatures.cpp:578
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, but unusable: no valid Q frame in it"
 msgstr ""
 "доставлено, але непридатне до використання: у ньому немає коректного кадру Q"
 
-#: core/drivefeatures.cpp:587
+#: core/drivefeatures.cpp:588
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid ""
@@ -1377,17 +1381,17 @@ msgid ""
 msgstr ""
 "%1 з %2 блоків з коректним кадром Q, підканал відхиляється на %3 секторів"
 
-#: core/drivefeatures.cpp:593
+#: core/drivefeatures.cpp:594
 msgctxt "Audex::DriveFeatures|"
 msgid "No CD+G graphics at this position of the disc."
 msgstr "Немає графіки CD+G на цій позиції диска."
 
-#: core/drivefeatures.cpp:595
+#: core/drivefeatures.cpp:596
 msgctxt "Audex::DriveFeatures|"
 msgid "CD+G graphics on this disc, delivered already de-interleaved."
 msgstr "Графіка CD+G на цьому диску, доставлено вже розділеним."
 
-#: core/drivefeatures.cpp:597
+#: core/drivefeatures.cpp:598
 msgctxt "Audex::DriveFeatures|"
 msgid ""
 "CD+G graphics on this disc, delivered as on the disc (de-interleaved by "
@@ -1396,12 +1400,12 @@ msgstr ""
 "Графіка CD+G на цьому диску, доставлено вже розділеним, як на диску "
 "(розділено Audex)."
 
-#: core/drivefeatures.cpp:599
+#: core/drivefeatures.cpp:600
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered: CD+G graphics can be read"
 msgstr "доставлено: можна прочитати графіку CD+G"
 
-#: core/drivefeatures.cpp:599
+#: core/drivefeatures.cpp:600
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, %1 sector(s) off (corrected): CD+G graphics can be read"
@@ -1409,47 +1413,47 @@ msgstr ""
 "доставлено, відхилення у %1 секторів (виправлено): можна прочитати графіку CD"
 "+G"
 
-#: core/drivefeatures.cpp:619
+#: core/drivefeatures.cpp:620
 msgctxt "Audex::DriveFeatures|"
 msgid "Read command size"
 msgstr "Розмір для команди читання"
 
-#: core/drivefeatures.cpp:620
+#: core/drivefeatures.cpp:621
 msgctxt "Audex::DriveFeatures|"
 msgid "Audio cache"
 msgstr "Кеш аудіо"
 
-#: core/drivefeatures.cpp:621
+#: core/drivefeatures.cpp:622
 msgctxt "Audex::DriveFeatures|"
 msgid "Accurate stream"
 msgstr "Точний потік даних"
 
-#: core/drivefeatures.cpp:622
+#: core/drivefeatures.cpp:623
 msgctxt "Audex::DriveFeatures|"
 msgid "Q sub-channel"
 msgstr "Підканал Q"
 
-#: core/drivefeatures.cpp:624
+#: core/drivefeatures.cpp:625
 msgctxt "Audex::DriveFeatures|"
 msgid "Read offset"
 msgstr "Зсув читання"
 
-#: core/drivefeatures.cpp:627
+#: core/drivefeatures.cpp:628
 msgctxt "Audex::DriveFeatures|"
 msgid "R-W sub-channel"
 msgstr "Підканал R-W"
 
-#: core/drivefeatures.cpp:628
+#: core/drivefeatures.cpp:629
 msgctxt "Audex::DriveFeatures|"
 msgid "Overread"
 msgstr "Надмірне читання"
 
-#: core/drivefeatures.cpp:629
+#: core/drivefeatures.cpp:630
 msgctxt "Audex::DriveFeatures|"
 msgid "C2 error pointers"
 msgstr "Вказівники помилок C2"
 
-#: core/drivefeatures.cpp:654
+#: core/drivefeatures.cpp:656
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: the drive stopped answering after a timeout"
 msgstr ""
@@ -1462,53 +1466,59 @@ msgstr ""
 "Надіслано запит щодо вказівників на помилки C2, але підтримки цього не "
 "передбачено на пристрої. Ігноруємо."
 
-#: core/ripengine.cpp:276
+#: core/ripengine.cpp:277
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Unable to set read speed to %1x."
 msgstr "Не вдалося встановити швидкість читання у %1x."
 
-#: core/ripengine.cpp:438
+#: core/ripengine.cpp:448
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Track %1 confirmed after one read."
 msgstr "Доріжку %1 підтверджено після одного читання."
 
-#: core/ripengine.cpp:444 core/ripengine.cpp:472
+#: core/ripengine.cpp:454 core/ripengine.cpp:491
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Track %1 could not be discarded for a secure extraction"
 msgstr "Доріжку %1 не вдалося відкинути для безпечного видобування"
 
-#: core/ripengine.cpp:449
+#: core/ripengine.cpp:459
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
 "Track %1 holds audio the checksums of another track did not confirm; it is "
 "extracted again in secure mode."
 msgstr ""
+"Доріжка %1 містить звукові дані, для яких контрольні суми іншої доріжки не "
+"підтвердилися; доріжку буде видобуто повторно у безпечному режимі."
 
-#: core/ripengine.cpp:451
+#: core/ripengine.cpp:461
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
 "Track %1 not confirmed after one read; it is extracted again in secure mode."
 msgstr ""
+"Доріжку %1 не вдалося підтвердити після одного зчитування; її буде прочитано "
+"повторно у безпечному режимі."
 
-#: core/ripengine.cpp:477
+#: core/ripengine.cpp:496
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
 "Track %1 holds audio the checksums of track %2 did not confirm; it is "
 "extracted again in secure mode."
 msgstr ""
+"Доріжка %1 містить звукові дані, для яких контрольні суми доріжки %2 не "
+"підтвердилися; доріжку буде видобуто повторно у безпечному режимі."
 
-#: core/ripengine.cpp:530
+#: core/ripengine.cpp:552
 msgctxt "Audex::RipEngine|"
 msgid "The drive was disconnected while reading"
 msgstr "Пристрій від'єднався під час читання"
 
-#: core/ripengine.cpp:543
+#: core/ripengine.cpp:565
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "The drive stopped answering: %1 read commands in a row timed out"
@@ -1516,42 +1526,48 @@ msgstr ""
 "Пристрій припинив відповідати: %1 команд читання поспіль перевищили час "
 "очікування"
 
-#: core/ripengine.cpp:607
+#: core/ripengine.cpp:629
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Drive cannot read into the lead-in (%1). Using silence instead."
 msgstr ""
+"Пристрій не може зчитати вступну область (%1). Замість неї буде використано "
+"тишу."
 
-#: core/ripengine.cpp:608
+#: core/ripengine.cpp:630
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Drive cannot read into the lead-out (%1). Using silence instead."
 msgstr ""
+"Пристрій не може зчитати завершальну область (%1) Замість неї буде "
+"використано тишу."
 
-#: core/ripengine.cpp:630
+#: core/ripengine.cpp:652
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
 "Audio area is too short for %1 cache defeat reads %2 sectors apart; re-reads "
 "may be served from the drive cache."
 msgstr ""
+"Звуковий діапазон занадто короткий для %1 читань кешу, розділених %2 "
+"секторами; повторні читання можуть бути виконані з кешу пристрою."
 
-#: core/ripengine.cpp:665
+#: core/ripengine.cpp:687
 msgctxt "Audex::RipEngine|"
 msgid "Writing the extracted audio failed"
 msgstr "Не вдалося записати видобуті звукові дані"
 
-#: core/ripengine.cpp:689 core/ripengine.cpp:801
+#: core/ripengine.cpp:711 core/ripengine.cpp:854
 msgctxt "Audex::RipEngine|"
 msgid "C2 errors"
 msgstr "Помилки C2"
 
-#: core/ripengine.cpp:716
+#: core/ripengine.cpp:738
 msgctxt "Audex::RipEngine|"
 msgid "read error"
 msgstr "помилка читання"
 
-#: core/ripengine.cpp:730
+#: core/ripengine.cpp:752
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Sector %1 recovered after %n retry(s)."
@@ -1561,57 +1577,63 @@ msgstr[1] "Сектор %1 відновлено після %n спроб."
 msgstr[2] "Сектор %1 відновлено після %n спроб."
 msgstr[3] "Сектор %1 відновлено після %n спроби."
 
-#: core/ripengine.cpp:742
+#: core/ripengine.cpp:764
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "C2 errors reported in every copy (best: %1 bytes)"
 msgstr ""
+"Про помилки C2 повідомлено під час кожного копіювання (найкраще значення: %1 "
+"байтів)"
 
-#: core/ripengine.cpp:746
+#: core/ripengine.cpp:768
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "unreadable after %1 retries (%2)"
-msgstr ""
+msgstr "непридатна до читання після %1 повторних спроб (%2)"
 
-#: core/ripengine.cpp:801
+#: core/ripengine.cpp:854
 msgctxt "Audex::RipEngine|"
 msgid "copies differ"
 msgstr "копії відрізняються"
 
-#: core/ripengine.cpp:963
+#: core/ripengine.cpp:1016
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "unreadable in %1 attempts"
 msgstr "непридатний до читання за %1 спроб"
 
-#: core/ripengine.cpp:974
+#: core/ripengine.cpp:1027
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
 "no reliable copy: best copy seen %1 times in %2 reads, %3 different copies"
 msgstr ""
+"немає надійної копії: найкращу копію виявлено %1 разів у %2 читаннях, %3 "
+"відмінних копій"
 
-#: core/ripengine.cpp:980
+#: core/ripengine.cpp:1033
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
 "Error recovery for sectors %1..%2: %3 of %4 resolved after %5 reads, %6 "
 "given up (no data at all)"
 msgstr ""
+"Помилка відновлення секторів %1..%2: %3 з %4 визначено після %5 спроб, %6 "
+"невдач (немає даних взагалі)"
 
-#: core/ripengine.cpp:981
+#: core/ripengine.cpp:1034
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Error recovery for sectors %1..%2: %3 of %4 resolved after %5 reads"
 msgstr ""
 
-#: core/ripengine.cpp:1026
+#: core/ripengine.cpp:1079
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Suspicious position at LBA %1 (drive sector %2): %3"
 msgstr ""
 
-#: core/ripengine.cpp:1028
+#: core/ripengine.cpp:1081
 msgctxt "Audex::RipEngine|"
 msgid ""
 "More suspicious positions follow; they are not logged one by one, the rip "
@@ -2045,18 +2067,18 @@ msgctxt "Audex::AccurateRip|"
 msgid "Not found on the server (404)."
 msgstr ""
 
-#: online/blockingfetch.cpp:50 online/blockingfetch.cpp:84
+#: online/blockingfetch.cpp:66 online/blockingfetch.cpp:100
 #, qt-format
 msgctxt "Audex::Online|"
 msgid "timeout after %1 s"
 msgstr ""
 
-#: online/blockingfetch.cpp:82
+#: online/blockingfetch.cpp:98
 msgctxt "Audex::Online|"
 msgid "canceled"
 msgstr "скасовано"
 
-#: online/blockingfetch.cpp:92
+#: online/blockingfetch.cpp:108
 msgctxt "Audex::Online|"
 msgid "redirect not allowed"
 msgstr ""
@@ -2951,25 +2973,25 @@ msgid ""
 "contains their first read."
 msgstr ""
 
-#: utils/ripjob.cpp:554
+#: utils/ripjob.cpp:555
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the HDCD tag into %1: %2"
 msgstr ""
 
-#: utils/ripjob.cpp:581
+#: utils/ripjob.cpp:582
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write %1: %2"
 msgstr "Не вдалося записати %1: %2"
 
-#: utils/ripjob.cpp:587
+#: utils/ripjob.cpp:588
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G graphics saved to %1."
 msgstr ""
 
-#: utils/ripjob.cpp:588
+#: utils/ripjob.cpp:589
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G graphics saved as %n .cdg file(s) next to the tracks."
@@ -2979,18 +3001,18 @@ msgstr[1] ""
 msgstr[2] ""
 msgstr[3] ""
 
-#: utils/ripjob.cpp:614
+#: utils/ripjob.cpp:615
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "AccurateRip verification not performed: %1"
 msgstr ""
 
-#: utils/ripjob.cpp:640
+#: utils/ripjob.cpp:641
 msgctxt "Audex::RipJob|"
 msgid "Repairing the image with the CUETools database..."
 msgstr "Відновлення образу за допомогою бази даних CUETools..."
 
-#: utils/ripjob.cpp:661
+#: utils/ripjob.cpp:662
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -3002,24 +3024,24 @@ msgstr[1] ""
 msgstr[2] ""
 msgstr[3] ""
 
-#: utils/ripjob.cpp:664
+#: utils/ripjob.cpp:665
 msgctxt "Audex::RipJob|"
 msgid "Verifying the repaired image..."
 msgstr "Перевірка відновленого образу..."
 
-#: utils/ripjob.cpp:708
+#: utils/ripjob.cpp:709
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "The repaired image could not be verified: %1"
 msgstr "Відновлений образ не вдалося перевірити: %1"
 
-#: utils/ripjob.cpp:711
+#: utils/ripjob.cpp:712
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "The image could not be repaired: %1"
 msgstr "Не вдалося відновити образ: %1"
 
-#: utils/ripjob.cpp:765
+#: utils/ripjob.cpp:766
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the rip log %1: %2"
