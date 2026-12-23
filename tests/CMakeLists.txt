@@ -53,6 +53,13 @@ target_include_directories(audex_ripjob_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR
 target_link_libraries(audex_ripjob_tests PRIVATE audexengine)
 add_test(NAME audex_ripjob_tests COMMAND audex_ripjob_tests)
 
+# Random rips. A few of them show that the program works; to look for mistakes
+# in the engine run thousands by hand: audex_random_rips 1 3000
+add_executable(audex_random_rips random_rips.cpp)
+target_include_directories(audex_random_rips PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/..)
+target_link_libraries(audex_random_rips PRIVATE audexengine)
+add_test(NAME audex_random_rips COMMAND audex_random_rips 1 10)
+
 # audex-cli with the simulated drive
 add_test(NAME audex_cli_rip COMMAND ${CMAKE_COMMAND} -DCLI=$<TARGET_FILE:audex-cli> -DWORK=${CMAKE_CURRENT_BINARY_DIR}/cli_rip
                                     -P ${CMAKE_CURRENT_SOURCE_DIR}/cli_rip.cmake)

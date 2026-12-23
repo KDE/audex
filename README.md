@@ -355,6 +355,13 @@ Direct test execution:
 ./build/bin/audex_tests offset c2    # Filter by keyword
 ```
 
+Randomized rip tests verify the engine against random discs, drives, and defects. `ctest` runs a small subset as a smoke test; run thousands manually after engine changes or before releases. Each rip's index serves as its seed to reproduce failures:
+```sh
+cmake --build build --target audex_random_rips
+./build/bin/audex_random_rips 1 3000 # Rips 1 to 3000, takes some minutes
+./build/bin/audex_random_rips 632    # This one again
+```
+
 ### Source Code Layout
 
 | Directory                         | Responsibilities                                                                                                                |
