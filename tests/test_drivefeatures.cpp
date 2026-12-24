@@ -197,6 +197,30 @@ AUDEX_TEST("drive features: the checks that can hang a drive come last")
     AUDEX_EQUAL(t, reader.statistics().timeoutWaitMs, 2 * 8000LL);
 }
 
+AUDEX_TEST("drive features: stopped while a drive hangs")
+{
+    const auto disc = SimulatedDisc::generate({3000, 3000}, 0, 31);
+    DriveModel model;
+    model.c2Capable = true;
+    model.c2BlockReadsTimeOut = true;
+    model.stallsAfterTimeouts = 1;
+    // during the read with C2 pointers, or the one after it
+    for (const int timeouts : {1, 2}) {
+        SimulatedSectorReader reader(disc, model);
+        FeatureCallbacks cb;
+        cb.isCanceled = [&reader, timeouts] {
+            return reader.commandTimeouts() >= timeouts;
+        };
+        const DriveFeatures features = detectDriveFeatures(reader, disc.toc, cb);
+        AUDEX_EQUAL(t, reader.commandTimeouts(), timeouts);
+        AUDEX_CHECK(t, !features.c2Supported && features.subchannelQ == Feature::Yes);
+        const bool known = timeouts == 2; // that it does not answer any more
+        AUDEX_CHECK(t, features.driveStalled == known && features.canceled != known);
+        AUDEX_CHECK(t, features.measured.isValid() == known);
+        AUDEX_CHECK_MSG(t, features.stalledAfter == (known ? QStringLiteral("c2") : QString()), features.stalledAfter);
+    }
+}
+
 AUDEX_TEST("drive features: a read size the drive cannot do is not retried sector by sector")
 {
     const auto disc = SimulatedDisc::generate({3000, 3000}, 0, 31);

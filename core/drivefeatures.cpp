@@ -138,8 +138,11 @@ struct Context {
                 answeredTimeouts = reader.commandTimeouts();
                 return true;
             }
-            if (timedOutSince(before))
-                break; // no second wait; a plain error (the reset reported once) gets another try
+            if (timedOutSince(before)) {
+                stalled = true; // no second wait, also if canceled during the first
+                return false;
+            }
+            // a plain error (the reset reported once) gets another try
         }
         stalled = !canceled();
         return false;
@@ -671,7 +674,7 @@ DriveFeatures detectDriveFeatures(SectorReader &reader, const Cdda::Toc &toc, co
     reader.setC2Enabled(false);
 
     features.driveStalled = ctx.stalled;
-    features.canceled = ctx.canceled();
+    features.canceled = ctx.canceled() && !ctx.stalled; // the stall ended it anyway
     if (!features.canceled)
         features.measured = QDateTime::currentDateTime();
     return features;
