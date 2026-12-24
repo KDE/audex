@@ -205,7 +205,7 @@ Tracks are initially read once and checked against AccurateRip and CTDB checksum
 
 ### Sub-channel Extraction
 
-Because CD sub-channels (Q for track/pregap indexing and R–W for CD+G graphics) lack hardware Reed-Solomon error correction on the disc, Audex reads sub-channels twice with error-matching recovery, automatic de-interleaving and Q-channel offset correction to compensate for drive-specific timing shifts and media defects.
+Unlike audio, CD sub-channels (Q for track/pregap indexing, R–W for CD+G graphics) lack drive-level error correction, so Audex verifies them directly: Q frames via CRC and CD+G packs via their parity symbols. Errors are corrected where possible and unrecoverable sectors are re-read; discs without parity are read twice and compared. De-interleaving is automatic, and the Q channel is used to detect and compensate for sub-channel offsets on drives that return shifted data.
 
 ---
 

@@ -107,7 +107,8 @@ struct DriveModel {
     QSet<int> subchannelUnreadable; // a Q read stops before these sectors (short read)
     bool rwSubchannel = true; // delivers the raw P-W sub-channel
     bool rwDeinterleaved = false; // ... with the R-W packs already de-interleaved
-    double rwErrorRate = 0.0; // raw blocks with a wrong R-W symbol, per read
+    double rwErrorRate = 0.0; // raw blocks with wrong R-W symbols, per read
+    int rwErrorSymbols = 1; // ... how many in each of them
     QHash<int, int> rwUnreadable; // requested sector -> raw reads that fail with it, as a whole command (-1: all)
     bool speedControl = true;
     quint32 seed = 42;

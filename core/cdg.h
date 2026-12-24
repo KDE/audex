@@ -49,6 +49,15 @@ QByteArray rwFromSubcode(QByteArrayView blocks);
 QByteArray deinterleaveCdg(QByteArrayView packs);
 QByteArray interleaveCdg(QByteArrayView packs);
 
+// Every pack ends with 4 parity symbols, a Reed-Solomon code (24,20) over
+// GF(2^6): it tells whether the pack is right (all but one of 16 million
+// wrong ones are found) and corrects one or two wrong symbols.
+bool cdgParityValid(QByteArrayView pack);
+// Corrects up to maxErrors (1 or 2) symbols; false = more are wrong, the pack
+// is left alone. Two corrected symbols can be a mistake: of the packs with
+// more wrong ones about 7 % look like that, with one symbol 0.01 %.
+bool correctCdgPack(char *pack, int maxErrors);
+
 // Packs of the TV graphics (and extended graphics) mode with a known instruction
 int cdgGraphicsPacks(QByteArrayView packs);
 
@@ -63,25 +72,28 @@ struct CdgExtraction {
     int shift = 0; // the drive delivers the sub-channel of sector n + shift with sector n
     bool shiftMeasured = false;
     bool deinterleavedByDrive = false;
-    int rereadSectors = 0; // the first two reads differed or failed
-    int unresolvedSectors = 0; // ... and were read, but no two reads agreed
-    int unreadableSectors = 0; // ... and could never be read: their packs are empty
+    bool parity = false; // the packs were checked with their parity, else by reading twice
+    int rereadSectors = 0; // the first read had errors or failed, or the first two differed
+    int unresolvedSectors = 0; // ... and were read, but with errors left (parity) or no two reads agreed
+    int unreadableSectors = 0; // ... and could not be read: their packs are empty
+    int correctedPacks = 0; // with their parity
     QString error; // the sub-channel could not be read (completely)
 };
 
-// Where extractCdg() is: both reads cover the whole range, which takes
-// minutes on drives that deliver the raw sub-channel slowly.
+// Where extractCdg() is: a read of the whole range takes minutes.
 struct CdgProgress {
-    int pass = 1; // 1, 2: the reads of the whole range; 3: differing sectors read again
+    int pass = 1; // 1, 2: the reads of the whole range (2 only without parity); 3: some sectors read again
     int lba = 0; // read position
-    qint64 done = 0; // sectors read in all passes so far
-    qint64 total = 0; // two passes, plus the sectors read again once they are known
+    qint64 done = 0; // of total: sectors, and a share for those read again
+    qint64 total = 0; // grows if a second read is needed
 };
 
-// Reads the sub-channel of [firstLba, lastLba] twice at full speed, reads
-// sectors again that failed or whose R-W data differed until two reads agree, corrects the
+// Reads the sub-channel of [firstLba, lastLba] at full speed, corrects the
 // drive's sub-channel shift (measured with the Q channel of the same data) and
-// de-interleaves the packs if the drive did not.
+// de-interleaves the packs if the drive did not. The parity of the packs tells
+// which are wrong: they are corrected or, with more than one wrong symbol,
+// read again. If the disc has no parity, everything is read twice and what
+// differs again until two reads agree.
 CdgExtraction extractCdg(Rip::SectorReader &reader,
                          const Toc &toc,
                          int firstLba,

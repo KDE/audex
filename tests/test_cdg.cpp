@@ -19,6 +19,7 @@
 
 using namespace Audex;
 using namespace Audex::Sim;
+using namespace Qt::StringLiterals;
 
 namespace
 {
@@ -41,10 +42,46 @@ QByteArray karaoke(int sectors, quint32 seed)
     return packs;
 }
 
-SimulatedDisc cdgDisc()
+// The last 4 symbols of every pack: the remainder of the others divided by
+// (x + 1)(x + a)(x + a^2)(x + a^3) over GF(2^6), x^6 + x + 1, a = 2
+void addParity(QByteArray &packs)
+{
+    const auto multiply = [](int a, int b) {
+        int product = 0;
+        for (; b > 0; b >>= 1) {
+            if (b & 1)
+                product ^= a;
+            a <<= 1;
+            if (a & 0x40)
+                a ^= 0x43;
+        }
+        return product;
+    };
+    QList<int> generator{1};
+    for (int i = 0, root = 1; i < 4; ++i, root = multiply(root, 2)) {
+        generator.append(0);
+        for (qsizetype k = generator.size() - 1; k > 0; --k)
+            generator[k] ^= multiply(generator.at(k - 1), root);
+    }
+    for (qsizetype p = 0; p < packs.size(); p += Cdda::CdgPackBytes) {
+        char *pack = packs.data() + p;
+        QList<int> rest(24, 0);
+        for (int i = 0; i < 20; ++i)
+            rest[i] = pack[i];
+        for (int i = 0; i < 20; ++i)
+            for (int k = 4; k >= 0; --k)
+                rest[i + k] ^= multiply(rest.at(i), generator.at(k));
+        for (int i = 20; i < 24; ++i)
+            pack[i] = char(rest.at(i));
+    }
+}
+
+SimulatedDisc cdgDisc(bool parity = false)
 {
     SimulatedDisc disc = SimulatedDisc::generate({600, 500, 400}, 0, 11);
     disc.cdg = karaoke(disc.toc.audioEndLba(), 5);
+    if (parity)
+        addParity(disc.cdg);
     return disc;
 }
 
@@ -68,6 +105,98 @@ AUDEX_TEST("CD+G: interleave and de-interleave are inverse, the scramble include
     AUDEX_EQUAL_DATA(t, back.first(full), packs.first(full));
     AUDEX_EQUAL(t, Cdda::cdgGraphicsPacks(back.first(full)), Cdda::cdgGraphicsPacks(packs.first(full)));
     AUDEX_CHECK(t, Cdda::cdgGraphicsPacks(onDisc) < Cdda::cdgGraphicsPacks(packs) / 4);
+}
+
+AUDEX_TEST("CD+G: the parity of a pack finds wrong symbols and corrects two")
+{
+    QByteArray packs = karaoke(50, 7);
+    addParity(packs);
+    QRandomGenerator rng(8);
+    int missed = 0;
+    int miscorrected = 0;
+    for (qsizetype p = 0; p < packs.size(); p += Cdda::CdgPackBytes) {
+        const QByteArray pack = packs.mid(p, Cdda::CdgPackBytes);
+        AUDEX_CHECK(t, Cdda::cdgParityValid(pack));
+        // P and Q are not part of it
+        QByteArray withPq = pack;
+        withPq[3] = char(withPq.at(3) | 0xC0);
+        AUDEX_CHECK(t, Cdda::cdgParityValid(withPq));
+
+        for (int errors = 1; errors <= 3; ++errors) {
+            QByteArray wrong = pack;
+            const int at = int(rng.bounded(Cdda::CdgPackBytes));
+            for (int i = 0; i < errors; ++i)
+                wrong[(at + 5 * i) % Cdda::CdgPackBytes] ^= char(1 + rng.bounded(63));
+            missed += Cdda::cdgParityValid(wrong) ? 1 : 0;
+            for (int allowed = 1; allowed <= 2; ++allowed) {
+                QByteArray corrected = wrong;
+                const bool ok = Cdda::correctCdgPack(corrected.data(), allowed);
+                if (errors <= allowed)
+                    AUDEX_CHECK(t, ok && corrected == pack);
+                else if (allowed == 1)
+                    AUDEX_CHECK(t, !ok && corrected == wrong);
+                else
+                    miscorrected += ok ? 1 : 0; // three look like two sometimes
+            }
+        }
+    }
+    AUDEX_EQUAL(t, missed, 0);
+    AUDEX_CHECK_MSG(t, miscorrected < 30, QString::number(miscorrected)); // of 200
+}
+
+AUDEX_TEST("CD+G: with parity one read is enough")
+{
+    const SimulatedDisc original = cdgDisc(true);
+    const int last = original.toc.audioEndLba() - 1;
+    SimulatedDisc damaged = original; // errors on the disc: the same in every read
+    for (qsizetype p = 40; p < damaged.cdg.size() / Cdda::CdgPackBytes; p += 97) {
+        damaged.cdg.data()[p * Cdda::CdgPackBytes + p % 24] ^= 0x15;
+        if (p % 2 == 0)
+            damaged.cdg.data()[p * Cdda::CdgPackBytes + (p + 9) % 24] ^= 0x2A;
+    }
+
+    struct Case {
+        const char *name;
+        const SimulatedDisc &disc;
+        double errorRate;
+        int errorSymbols;
+        bool corrected; // with the parity
+        bool again; // sectors have to be read again
+    };
+    for (const Case &c : {Case{"clean", original, 0, 0, false, false},
+                          Case{"single wrong symbols", original, 0.02, 1, true, false},
+                          Case{"wrong blocks", original, 0.02, 60, true, true},
+                          Case{"errors on the disc", damaged, 0, 0, true, true}}) {
+        for (const bool deinterleaved : {false, true}) {
+            DriveModel model;
+            model.subchannelShift = 1;
+            model.rwDeinterleaved = deinterleaved;
+            model.rwErrorRate = c.errorRate;
+            model.rwErrorSymbols = c.errorSymbols;
+            SimulatedSectorReader reader(c.disc, model);
+            QList<Cdda::CdgProgress> reports;
+            const Cdda::CdgExtraction x = Cdda::extractCdg(reader, c.disc.toc, 10, last - 10, {}, {}, [&reports](const Cdda::CdgProgress &p) {
+                reports << p;
+            });
+
+            const QString where = QString::fromLatin1(c.name) + (deinterleaved ? u", de-interleaved"_s : QString());
+            AUDEX_CHECK_MSG(t, x.parity && x.found && x.error.isEmpty(), where);
+            AUDEX_CHECK_MSG(t, x.deinterleavedByDrive == deinterleaved, where);
+            AUDEX_CHECK_MSG(t, x.unresolvedSectors == 0 && x.unreadableSectors == 0, where);
+            AUDEX_CHECK_MSG(t, (x.correctedPacks > 0) == c.corrected || c.errorSymbols > 1, where + u' ' + QString::number(x.correctedPacks));
+            AUDEX_CHECK_MSG(t, x.packs == slice(original.cdg, 10, last - 10), where);
+            if (!c.again)
+                AUDEX_CHECK_MSG(t, x.rereadSectors < 10, where + u' ' + QString::number(x.rereadSectors)); // two in one pack
+
+            qint64 done = 0;
+            bool steady = !reports.isEmpty();
+            for (const Cdda::CdgProgress &p : std::as_const(reports)) {
+                steady = steady && p.pass != 2 && p.done >= done && p.total == reports.first().total;
+                done = p.done;
+            }
+            AUDEX_CHECK_MSG(t, steady && done == reports.last().total, where); // ends at 100 %
+        }
+    }
 }
 
 AUDEX_TEST("CD+G: detection")
@@ -127,10 +256,10 @@ AUDEX_TEST("CD+G: extraction of the whole disc, at its end and with read errors"
 
 AUDEX_TEST("CD+G: unreadable sectors cost their own packs only")
 {
-    const SimulatedDisc disc = cdgDisc();
-    const int last = disc.toc.audioEndLba() - 1;
     for (const int shift : {0, 2}) {
         for (const bool deinterleaved : {false, true}) {
+            const SimulatedDisc disc = cdgDisc(shift == 0); // with and without parity
+            const int last = disc.toc.audioEndLba() - 1;
             DriveModel model;
             model.subchannelShift = shift;
             model.rwDeinterleaved = deinterleaved;
@@ -139,7 +268,7 @@ AUDEX_TEST("CD+G: unreadable sectors cost their own packs only")
                 unreadable << lba;
             for (int lba : std::as_const(unreadable))
                 model.rwUnreadable[lba] = -1;
-            model.rwUnreadable[400] = 2; // readable in the end
+            model.rwUnreadable[400] = 1; // alone it can be read
             SimulatedSectorReader reader(disc, model);
             const Cdda::CdgExtraction x = Cdda::extractCdg(reader, disc.toc, 10, last - 10);
 
@@ -151,9 +280,9 @@ AUDEX_TEST("CD+G: unreadable sectors cost their own packs only")
                 std::fill(expected.begin() + from * Cdda::CdgPackBytes, expected.begin() + to * Cdda::CdgPackBytes, '\0');
             }
             AUDEX_CHECK_MSG(t, x.error.isEmpty(), x.error);
-            AUDEX_CHECK(t, x.found && x.deinterleavedByDrive == deinterleaved);
+            AUDEX_CHECK(t, x.found && x.deinterleavedByDrive == deinterleaved && x.parity == (shift == 0));
             AUDEX_EQUAL(t, x.shift, shift);
-            AUDEX_EQUAL(t, x.rereadSectors, int(unreadable.size()) + 1);
+            AUDEX_EQUAL(t, x.rereadSectors, int(unreadable.size()));
             AUDEX_EQUAL(t, x.unreadableSectors, int(unreadable.size()));
             AUDEX_EQUAL(t, x.unresolvedSectors, 0);
             AUDEX_EQUAL_DATA(t, x.packs, slice(expected, 10, last - 10));
@@ -257,5 +386,5 @@ AUDEX_TEST("CD+G: progress through both reads and the sectors read again")
         return p.pass == 2;
     });
     AUDEX_CHECK(t, second != reports.cend() && second->done == sectors && second->lba == 0);
-    AUDEX_EQUAL(t, messages.size(), qsizetype(3)); // 1 of 2, 2 of 2, read again
+    AUDEX_EQUAL(t, messages.size(), qsizetype(2)); // 2 of 2, read again
 }

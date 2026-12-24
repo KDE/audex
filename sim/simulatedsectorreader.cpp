@@ -485,7 +485,8 @@ QByteArray SimulatedSectorReader::readSubchannelRaw(int lba, int count)
             for (int i = 0; i < Cdda::SubcodeBytes; ++i)
                 block[i] = char(block.at(i) | (rw.at(qsizetype(s) * Cdda::SubcodeBytes + i) & 0x3F));
         if (m_model.rwErrorRate > 0 && m_rng.generateDouble() < m_model.rwErrorRate)
-            block[int(m_rng.bounded(Cdda::SubcodeBytes))] ^= char(1 + m_rng.bounded(0x3F));
+            for (int i = 0; i < m_model.rwErrorSymbols; ++i)
+                block[int(m_rng.bounded(Cdda::SubcodeBytes))] ^= char(1 + m_rng.bounded(0x3F));
         out += block;
     }
     return out;

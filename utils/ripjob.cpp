@@ -434,7 +434,7 @@ void RipJob::run()
             say(Rip::LogLevel::Info, tr("The disc carries no CD+G graphics; no .cdg files are written."));
     }
     if (cdgPresent && !m_cancel) {
-        say(Rip::LogLevel::Info, tr("Reading the CD+G graphics (the sub-channel, twice)..."));
+        say(Rip::LogLevel::Info, tr("Reading the CD+G graphics..."));
         // the read position as track and sectors into it, like the audio progress;
         // between selected tracks it stays at the end of the previous one
         const auto mapPosition = [&segments](int lba) {
@@ -475,7 +475,7 @@ void RipJob::run()
                     .arg(cdg.shift));
             const int readAgain = cdg.rereadSectors - cdg.unreadableSectors;
             if (readAgain > 0)
-                say(Rip::LogLevel::Info, tr("CD+G: %n sector(s) read again, %1 without agreement.", nullptr, readAgain).arg(cdg.unresolvedSectors));
+                say(Rip::LogLevel::Info, tr("CD+G: %n sector(s) read again, %1 still with errors.", nullptr, readAgain).arg(cdg.unresolvedSectors));
         } else if (cdg.error.isEmpty() && !m_cancel) {
             say(Rip::LogLevel::Info, tr("The disc carries no CD+G graphics; no .cdg files are written."));
         }

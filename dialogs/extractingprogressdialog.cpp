@@ -372,7 +372,7 @@ void ExtractingProgressDialog::onTrackStatus(int trackNumber, int status)
     }
 }
 
-// After the audio: the sub-channel of the whole range, read twice. The disc
+// After the audio: the sub-channel of the whole range, on some discs twice. The disc
 // map keeps the track colors and shows the pass as a line with a band.
 void ExtractingProgressDialog::onCdgProgress(int pass, qint64 doneSectors, qint64 totalSectors, int trackNumber, qint64 trackSectors)
 {
@@ -401,7 +401,9 @@ void ExtractingProgressDialog::onCdgProgress(int pass, qint64 doneSectors, qint6
 
     ui.discMap->setScanPosition(trackNumber, trackSectors, i18nc("caption before the percentage on the disc map", "CD+G"));
     if (pass == 3)
-        m_reading = i18n("Differing sectors of the CD+G graphics again");
+        m_reading = i18n("Some sectors of the CD+G graphics again");
+    else if (pass == 1)
+        m_reading = i18n("CD+G graphics");
     else
         m_reading = i18n("CD+G graphics, pass %1 of 2", pass);
 
