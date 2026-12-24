@@ -66,6 +66,13 @@ run(2 rip -d sim:demo -o ${WORK}/some -q --offset 6 --no-accuraterip -t 1,3-)
 expect_files(${WORK}/some 01.wav 03.wav 04.wav disc.cue disc.log)
 run(64 rip -d sim:demo -o ${WORK}/none -q --offset 6 --no-accuraterip -t 7)
 
+# the recording of the drive ends next to the files
+set(ENV{XDG_CACHE_HOME} ${WORK}/cache)
+set(ENV{AUDEX_RECORD_DRIVE} 1)
+run(2 rip -d sim:demo -o ${WORK}/recorded -q --offset 6 --no-accuraterip -t 1)
+unset(ENV{AUDEX_RECORD_DRIVE})
+expect_files(${WORK}/recorded 01.wav audex-recording.log disc.cue disc.log)
+
 # CD+G asked for, the demo disc has none
 run(2 rip -d sim:demo -o ${WORK}/cdg -q --offset 6 --no-accuraterip -t 1 --cdg)
 expect_files(${WORK}/cdg 01.wav disc.cue disc.log)

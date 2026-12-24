@@ -11,6 +11,7 @@
 #include "device/drivelock.h"
 #include "device/mmc.h"
 #include "device/mmcsectorreader.h"
+#include "device/recorder.h"
 #include "metadata/cdtextmetadata.h"
 #include "sim/simulatedsectorreader.h"
 
@@ -205,10 +206,14 @@ DiscReadResult readDisc(const DriveEntry &drive)
         result.error = lockError;
         return result;
     }
+    const std::shared_ptr<Scsi::Recorder> recorder = Scsi::Recorder::create(drive.id);
     Scsi::Device device;
+    device.setRecorder(recorder);
     QString error;
     // a drive that times out here is gone: spare it (and us) the next attempts
     const auto fail = [&](const QString &message) {
+        if (recorder)
+            recorder->note(message);
         if (device.timeouts() > 0) {
             markDriveStalled(drive.id);
             result.error = stalledMessage();
@@ -282,6 +287,7 @@ OpenedReader openReader(const DriveEntry &drive, const std::function<bool()> &is
 {
     OpenedReader opened;
     if (drive.isSimulated()) {
+        opened.recorder = Scsi::Recorder::create(drive.id); // no commands, but the notes
         opened.reader = Demo::reader();
         opened.driveName = opened.reader->description();
         opened.release = [] { };
@@ -302,8 +308,12 @@ OpenedReader openReader(const DriveEntry &drive, const std::function<bool()> &is
         opened.error = stalledMessage();
         return opened;
     }
+    opened.recorder = Scsi::Recorder::create(drive.id);
     auto device = std::make_unique<Scsi::Device>();
+    device->setRecorder(opened.recorder);
     if (!device->open(drive.id, &error) || !Mmc::waitUntilReady(*device, 30000, &error)) {
+        if (opened.recorder)
+            opened.recorder->note(error);
         if (device->timeouts() > 0) {
             markDriveStalled(drive.id);
             error = stalledMessage();

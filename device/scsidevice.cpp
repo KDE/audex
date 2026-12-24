@@ -7,10 +7,14 @@
 
 #include "scsidevice.h"
 
+#include "recorder.h"
+
 #include <QElapsedTimer>
 
+#include <algorithm>
 #include <cerrno>
 #include <cstring>
+#include <utility>
 
 extern "C" {
 #include <fcntl.h>
@@ -127,7 +131,27 @@ void Device::close()
     m_writable = false;
 }
 
+void Device::setRecorder(std::shared_ptr<Recorder> recorder)
+{
+    m_recorder = std::move(recorder);
+}
+
 Result Device::execute(QByteArrayView cdb, char *data, int length, Direction direction, int timeoutMs)
+{
+    if (m_recorder)
+        m_recorder->command(cdb, direction == Direction::ToDevice ? QByteArrayView(data, length) : QByteArrayView(), length, direction, timeoutMs);
+    QByteArray sense;
+    const Result result = transmit(cdb, data, length, direction, timeoutMs, &sense);
+    if (result.timedOut())
+        ++m_timeouts;
+    if (m_recorder) {
+        const int received = direction == Direction::FromDevice ? std::clamp(result.transferred, 0, length) : 0;
+        m_recorder->answer(cdb, result, sense, QByteArrayView(data, received));
+    }
+    return result;
+}
+
+Result Device::transmit(QByteArrayView cdb, char *data, int length, Direction direction, int timeoutMs, QByteArray *senseData)
 {
     Result result;
     if (m_fd < 0) {
@@ -173,8 +197,6 @@ Result Device::execute(QByteArrayView cdb, char *data, int length, Direction dir
 
     if (rc < 0) {
         result.transportErrno = errno;
-        if (result.timedOut())
-            ++m_timeouts;
         return result;
     }
 
@@ -182,9 +204,8 @@ Result Device::execute(QByteArrayView cdb, char *data, int length, Direction dir
     result.hostStatus = hdr.host_status;
     result.driverStatus = hdr.driver_status;
     result.transferred = int(hdr.dxfer_len) - hdr.resid;
-    result.sense = Mmc::parseSense(QByteArrayView(reinterpret_cast<const char *>(sense), std::min<int>(hdr.sb_len_wr, sizeof(sense))));
-    if (result.timedOut())
-        ++m_timeouts;
+    *senseData = QByteArray(reinterpret_cast<const char *>(sense), std::min<int>(hdr.sb_len_wr, sizeof(sense)));
+    result.sense = Mmc::parseSense(*senseData);
     return result;
 #else
     Q_UNUSED(cdb);
@@ -192,6 +213,7 @@ Result Device::execute(QByteArrayView cdb, char *data, int length, Direction dir
     Q_UNUSED(length);
     Q_UNUSED(direction);
     Q_UNUSED(timeoutMs);
+    Q_UNUSED(senseData);
     result.transportErrno = ENOTSUP;
     return result;
 #endif

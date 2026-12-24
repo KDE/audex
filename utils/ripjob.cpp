@@ -11,6 +11,7 @@
 #include "core/cdg.h"
 #include "core/hdcd.h"
 #include "core/ripreport.h"
+#include "device/recorder.h"
 #include "encoding/encodedoutputs.h"
 #include "encoding/tagwriter.h"
 #include "online/accuraterip.h"
@@ -40,6 +41,52 @@ namespace Audex
 {
 
 using Metadata::Field;
+
+namespace
+{
+
+// What the drive's answers do not tell, for the recording of the drive
+
+void noteDisc(Scsi::Recorder &recorder, const RipRequest &rq, const Cdda::Toc &toc)
+{
+    recorder.note(rq.application);
+    for (const Cdda::Track &t : toc.tracks)
+        recorder.note(u"track %1 %2-%3 session %4%5%6"_s.arg(t.number)
+                          .arg(t.firstLba)
+                          .arg(t.lastLba)
+                          .arg(t.session)
+                          .arg(t.audio ? QString() : u" data"_s, t.preEmphasis ? u" pre-emphasis"_s : QString()));
+    recorder.note(u"lead-out %1"_s.arg(toc.leadOutLba));
+    QStringList tracks;
+    for (int track : rq.tracks)
+        tracks << QString::number(track);
+    recorder.note(u"rips %1 to %2%3"_s.arg(tracks.join(u','), rq.encoderId, rq.imageFile ? u", image"_s : QString()));
+}
+
+void noteOptions(Scsi::Recorder &recorder, const Rip::RipOptions &o)
+{
+    const auto on = [](bool value) {
+        return value ? u"on"_s : u"off"_s;
+    };
+    QStringList shifts;
+    for (int shift : o.accurateRipShifts)
+        shifts << QString::number(shift);
+    recorder.note(u"%1 mode, keep confirmed tracks %2, offset %3, overread %4, C2 %5, retries %6, burst %7, speed %8/%9"_s
+                      .arg(o.mode == Rip::ReadMode::Secure ? u"secure"_s : u"fast"_s, on(o.verifyFirst))
+                      .arg(o.readOffset)
+                      .arg(on(o.overread), on(o.useC2))
+                      .arg(o.readErrorRetries)
+                      .arg(o.burstSectors)
+                      .arg(o.readSpeed)
+                      .arg(o.errorReadSpeed));
+    recorder.note(u"cache defeat %1, distance %2, %3 read(s) of %4 sector(s); other pressings: %5"_s.arg(on(o.cacheDefeat))
+                      .arg(o.cacheDefeatDistance)
+                      .arg(o.cacheDefeatReads)
+                      .arg(o.cacheDefeatSectors)
+                      .arg(shifts.isEmpty() ? u"none"_s : shifts.join(u',')));
+}
+
+}
 
 RipJob::RipJob(RipRequest request, QObject *parent)
     : QObject(parent)
@@ -96,7 +143,10 @@ void RipJob::run()
     const CDInfo &disc = rq.disc;
     const Cdda::Toc &toc = disc.toc();
 
-    auto say = [this](Rip::LogLevel level, const QString &text) {
+    std::shared_ptr<Scsi::Recorder> recorder;
+    auto say = [this, &recorder](Rip::LogLevel level, const QString &text) {
+        if (recorder)
+            recorder->note(text);
         Q_EMIT message(int(level), text);
     };
     auto fail = [&](const QString &error, bool outputFailure = false) {
@@ -197,6 +247,9 @@ void RipJob::run()
     }
     if (!opened.reader)
         return fail(tr("Cannot open the drive: %1").arg(opened.error));
+    recorder = opened.recorder;
+    if (recorder)
+        noteDisc(*recorder, rq, toc);
 
     // Audex does not realign reads that are off after a seek
     if (rq.inaccurateStream)
@@ -280,6 +333,8 @@ void RipJob::run()
     cb.log = [&](Rip::LogLevel level, const QString &text) {
         if (level != Rip::LogLevel::Debug)
             say(level, text);
+        else if (recorder)
+            recorder->note(text);
     };
     cb.isCanceled = [this] {
         return m_cancel.load();
@@ -408,6 +463,8 @@ void RipJob::run()
             };
     }
 
+    if (recorder)
+        noteOptions(*recorder, options);
     Rip::RipEngine engine(*opened.reader, area, options, cb);
     Rip::RipResult result = engine.run(segments);
     const bool extractionCompleted = result.completed;
@@ -777,6 +834,8 @@ void RipJob::run()
             say(Rip::LogLevel::Warning, tr("Cannot write the rip log %1: %2").arg(rq.logFilePath, log.errorString()));
         }
     }
+    if (recorder)
+        recorder->finish(rq.outputDirectory);
 
     summary.extraction.status = !extractionCompleted ? (result.canceled ? JobStatus::Canceled : JobStatus::Failed)
                                                       : JobStatus::Success;

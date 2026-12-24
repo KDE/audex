@@ -25,6 +25,11 @@ class QThreadPool;
 namespace Audex
 {
 
+namespace Scsi
+{
+class Recorder;
+}
+
 inline constexpr auto DemoDriveId = "sim:demo";
 
 struct DriveEntry {
@@ -69,6 +74,7 @@ struct OpenedReader {
     std::function<void()> release; // unlocks the tray etc.
     QString driveName;
     QString error;
+    std::shared_ptr<Scsi::Recorder> recorder; // null: nothing is recorded
 };
 OpenedReader openReader(const DriveEntry &drive, const std::function<bool()> &isCanceled = {});
 

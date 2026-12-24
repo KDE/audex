@@ -117,6 +117,7 @@ set(audex_engine_SRCS
     device/drivelock.cpp
     device/mmc.cpp
     device/mmcsectorreader.cpp
+    device/recorder.cpp
     device/scsidevice.cpp
     sim/simulatedsectorreader.cpp
     metadata/cdinfo.cpp

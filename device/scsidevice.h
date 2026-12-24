@@ -12,6 +12,8 @@
 #include <QByteArrayView>
 #include <QString>
 
+#include <memory>
+
 namespace Audex::Scsi
 {
 
@@ -45,12 +47,14 @@ struct Result {
     QString toString() const;
 };
 
+class Recorder;
+
 // RAII wrapper around a Linux SG_IO capable device node (/dev/sr0, /dev/sg1).
 class Device
 {
 public:
     Device() = default;
-    ~Device();
+    virtual ~Device();
     Device(const Device &) = delete;
     Device &operator=(const Device &) = delete;
 
@@ -75,11 +79,19 @@ public:
         return m_timeouts;
     }
 
+    // records every command and its answer from now on; null: nothing
+    void setRecorder(std::shared_ptr<Recorder> recorder);
+
+protected:
+    // Sends one command to the drive. sense: the sense data as received
+    virtual Result transmit(QByteArrayView cdb, char *data, int length, Direction direction, int timeoutMs, QByteArray *sense);
+
 private:
     int m_fd = -1;
     bool m_writable = false;
     QString m_path;
     int m_timeouts = 0;
+    std::shared_ptr<Recorder> m_recorder;
 };
 
 }

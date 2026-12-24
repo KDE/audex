@@ -9,6 +9,7 @@ add_executable(
   test_main.cpp
   test_framework.h
   test_readplan.cpp
+  test_recorder.cpp
   test_ripengine.cpp
   test_subchannel.cpp
   test_mmcparse.cpp
