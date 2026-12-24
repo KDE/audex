@@ -7,6 +7,7 @@
 
 #include "core/cdrmanufacturer.h"
 #include "core/mmcparse.h"
+#include "device/mmc.h"
 
 using namespace Audex;
 
@@ -36,6 +37,30 @@ AUDEX_TEST("sense data carries the information field")
 
     fixed[0] = 0x70; // information not valid
     AUDEX_CHECK(t, !Mmc::parseSense(fixed).informationValid);
+}
+
+AUDEX_TEST("the byte count of a failed read tells the unreadable sector")
+{
+    constexpr int Sector = 2448;
+    Scsi::Result r;
+    r.status = 0x02; // CHECK CONDITION
+    r.sense = Mmc::parseSense(QByteArray::fromHex("700003000000000a00000000100000000000")); // MEDIUM ERROR
+    r.transferred = 19 * Sector;
+    AUDEX_EQUAL(t, Mmc::sectorsBeforeError(r, Sector, 26), 19);
+    r.transferred = 0;
+    AUDEX_EQUAL(t, Mmc::sectorsBeforeError(r, Sector, 26), 0);
+
+    r.transferred = 26 * Sector; // not counted
+    AUDEX_EQUAL(t, Mmc::sectorsBeforeError(r, Sector, 26), -1);
+    r.transferred = 65536 - 2048; // blocks of the bridge
+    AUDEX_EQUAL(t, Mmc::sectorsBeforeError(r, Sector, 27), -1);
+
+    r.transferred = 19 * Sector;
+    r.hostStatus = 0x03; // timeout
+    AUDEX_EQUAL(t, Mmc::sectorsBeforeError(r, Sector, 26), -1);
+    r.hostStatus = 0;
+    r.sense.key = 0x05; // ILLEGAL REQUEST
+    AUDEX_EQUAL(t, Mmc::sectorsBeforeError(r, Sector, 26), -1);
 }
 
 // ATIP response (READ TOC/PMA/ATIP format 4): 4 byte header, 24 byte descriptor

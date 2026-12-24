@@ -89,8 +89,9 @@ struct RawBlocks {
 };
 
 // Reads `sectors` sectors from `first` on, without those marked in `skip`. One
-// unreadable sector can fail the whole command: what it did not deliver is
-// then read sector by sector. read: after every command, with the next LBA.
+// unreadable sector can fail the whole command. If the drive tells which one,
+// reading goes on after it: another try can take 10 s. If not, what the command
+// did not deliver is read sector by sector. read: after commands, with the next LBA.
 RawBlocks readRange(Rip::SectorReader &reader,
                     int first,
                     int sectors,
@@ -101,6 +102,9 @@ RawBlocks readRange(Rip::SectorReader &reader,
     RawBlocks out(sectors);
     int singleUntil = 0;
     int failed = 0; // in a row
+    int named = -1; // told by the drive; right if there is something to read after it
+    int doubted = -1;
+    bool tells = true;
     int j = 0;
     while (j < sectors && failed < GiveUpSectors && !stop()) {
         if (skip.value(j)) {
@@ -114,14 +118,26 @@ RawBlocks readRange(Rip::SectorReader &reader,
         const int delivered = std::min(n, int(part.size() / SubcodeBytes));
         for (int i = 0; i < delivered; ++i)
             out.set(j + i, QByteArrayView(part).sliced(qsizetype(i) * SubcodeBytes, SubcodeBytes));
-        if (delivered > 0)
+        if (delivered > 0) {
             failed = 0;
-        if (delivered < n && n > 1) {
+            named = -1;
+            tells = tells && j != doubted; // it was another one
+        }
+        if (delivered == n) {
+            j += n;
+        } else if (named >= 0) {
+            singleUntil = j + n;
+            j = doubted = std::exchange(named, -1);
+            continue;
+        } else if (n == 1) {
+            ++failed;
+            ++j;
+        } else if (tells && reader.unreadableSector() == first + j + delivered) {
+            named = j + delivered;
+            j = named + 1;
+        } else {
             singleUntil = j + n;
             j += delivered;
-        } else {
-            failed += delivered == 0 ? 1 : 0;
-            j += n;
         }
         read(first + j);
     }
@@ -529,8 +545,8 @@ CdgExtraction extractCdg(Rip::SectorReader &reader,
     };
     assemble();
 
-    // what the stream needs and the disc has; a sector that failed twice, with
-    // others and alone, is not tried again: that can take 10 s each time
+    // what the stream needs and the disc has; an unreadable sector is not
+    // tried again: that can take 10 s each time
     const int neededFirst = std::max(0, streamStart);
     const int discEnd = toc.audioEndLba() - result.shift - readFirst;
     for (int j = neededFirst; j < std::min({complete, streamStart + streamSectors, discEnd}); ++j)

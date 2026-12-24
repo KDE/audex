@@ -38,6 +38,10 @@ Scsi::Result readCd(Scsi::Device &device, int lba, int count, bool c2, char *buf
 // the 2352 bytes of each sector.
 Scsi::Result readCdRawSubchannel(Scsi::Device &device, int lba, int count, char *buffer, int bufferLength, int timeoutMs = 30000);
 
+// How many sectors a read command delivered before the unreadable one that
+// ended it, by the count of its bytes; -1 if that does not tell.
+int sectorsBeforeError(const Scsi::Result &result, int sectorBytes, int count);
+
 // kB/s, 0xFFFF = maximum. Usually requires the device to be opened read/write.
 Scsi::Result setCdSpeed(Scsi::Device &device, int readKbps);
 // SET STREAMING for reading, kB/s; 0 restores the drive's default (maximum).

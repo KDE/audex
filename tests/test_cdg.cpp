@@ -290,6 +290,46 @@ AUDEX_TEST("CD+G: unreadable sectors cost their own packs only")
     }
 }
 
+AUDEX_TEST("CD+G: an unreadable sector named by the drive is not tried again")
+{
+    const SimulatedDisc disc = cdgDisc(true);
+    const int last = disc.toc.audioEndLba() - 1;
+    struct Case {
+        const char *name;
+        QList<int> unreadable;
+        int steps; // DriveModel::rwTellsUnreadable
+        int failures;
+    };
+    const QList<int> single{100, 110, 192, 1200, 1400};
+    for (const Case &c : {Case{"named", single, 1, 5},
+                          Case{"not named", single, 0, 9}, // two of them in one command
+                          Case{"the wrong one", single, 4, 10}, // noticed at the first
+                          Case{"two in a row", {100, 101, 1200}, 1, 5}}) {
+        DriveModel model;
+        for (int lba : c.unreadable)
+            model.rwUnreadable[lba] = -1;
+        model.rwTellsUnreadable = c.steps;
+        SimulatedSectorReader reader(disc, model);
+        qint64 done = 0;
+        bool steady = true;
+        const Cdda::CdgExtraction x = Cdda::extractCdg(reader, disc.toc, 0, last - 10, {}, {}, [&](const Cdda::CdgProgress &p) {
+            steady = steady && p.done >= done;
+            done = p.done;
+        });
+
+        QByteArray expected = disc.cdg;
+        for (int lba : c.unreadable) {
+            const qsizetype from = lba * Cdda::CdgPacksPerSector - 7;
+            const qsizetype to = qsizetype(lba + 1) * Cdda::CdgPacksPerSector;
+            std::fill(expected.begin() + from * Cdda::CdgPackBytes, expected.begin() + to * Cdda::CdgPackBytes, '\0');
+        }
+        AUDEX_CHECK_MSG(t, x.found && x.error.isEmpty() && steady, QString::fromLatin1(c.name));
+        AUDEX_CHECK_MSG(t, x.unreadableSectors == c.unreadable.size() && x.unresolvedSectors == 0, QString::fromLatin1(c.name));
+        AUDEX_CHECK_MSG(t, x.packs == slice(expected, 0, last - 10), QString::fromLatin1(c.name));
+        AUDEX_CHECK_MSG(t, reader.statistics().rwFailures == c.failures, QString::fromLatin1(c.name) + u' ' + QString::number(reader.statistics().rwFailures));
+    }
+}
+
 AUDEX_TEST("CD+G: an unreadable sector beside the range is no loss")
 {
     const SimulatedDisc disc = cdgDisc();

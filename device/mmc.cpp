@@ -200,6 +200,16 @@ Scsi::Result readCdRawSubchannel(Scsi::Device &device, int lba, int count, char 
     return device.execute(view(cdb, 12), buffer, bufferLength, Scsi::Direction::FromDevice, timeoutMs);
 }
 
+int sectorsBeforeError(const Scsi::Result &result, int sectorBytes, int count)
+{
+    constexpr quint8 MediumError = 0x03;
+    if (!result.transportOk() || !result.sense.valid || result.sense.key != MediumError)
+        return -1;
+    // a driver that does not count claims that everything arrived
+    const int sectors = result.transferred / sectorBytes;
+    return result.transferred >= 0 && result.transferred % sectorBytes == 0 && sectors < count ? sectors : -1;
+}
+
 Scsi::Result setCdSpeed(Scsi::Device &device, int readKbps)
 {
     Cdb cdb{};

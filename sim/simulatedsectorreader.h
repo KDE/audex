@@ -110,6 +110,7 @@ struct DriveModel {
     double rwErrorRate = 0.0; // raw blocks with wrong R-W symbols, per read
     int rwErrorSymbols = 1; // ... how many in each of them
     QHash<int, int> rwUnreadable; // requested sector -> raw reads that fail with it, as a whole command (-1: all)
+    int rwTellsUnreadable = 0; // the drive tells which one it was, in steps of that many sectors (0: not)
     bool speedControl = true;
     quint32 seed = 42;
 };
@@ -120,6 +121,7 @@ struct SimulatedStatistics {
     qint64 physicalSectors = 0;
     qint64 cacheHits = 0;
     qint64 speedChanges = 0;
+    qint64 rwFailures = 0; // raw reads that ended at an unreadable sector
     qint64 timeouts = 0;
     qint64 timeoutWaitMs = 0; // time a real drive would have kept the caller waiting
 };
@@ -142,6 +144,7 @@ public:
     QString description() const override;
     QByteArray readSubchannelQ(int lba, int count) override;
     QByteArray readSubchannelRaw(int lba, int count) override;
+    int unreadableSector() const override;
     int commandTimeouts() const override;
     bool deviceLost() const override;
 
@@ -193,6 +196,7 @@ private:
     };
     QList<CacheSegment> m_cache; // most recently used first
     QByteArray m_rwOnDisc; // the CD+G packs of the disc, interleaved as on the disc
+    int m_unreadableSector = -1;
 };
 
 // Reference result: the bytes a correct extraction of [firstLba, lastLba] must

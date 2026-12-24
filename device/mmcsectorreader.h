@@ -28,6 +28,7 @@ public:
     bool setReadSpeed(int factor) override;
     QByteArray readSubchannelQ(int lba, int count) override;
     QByteArray readSubchannelRaw(int lba, int count) override;
+    int unreadableSector() const override;
     int commandTimeouts() const override;
     bool deviceLost() const override;
     QString description() const override;
@@ -48,6 +49,8 @@ private:
     int m_maxTransferBytes;
     int m_timeouts = 0;
     bool m_deviceLost = false;
+    int m_unreadableSector = -1;
+    bool m_countsSectors = false; // a failed command told how much it delivered
     bool m_probeMode = false;
 };
 

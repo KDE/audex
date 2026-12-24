@@ -93,6 +93,13 @@ public:
         return {};
     }
 
+    // The unreadable sector that ended the last readSubchannelRaw(), as far as
+    // the drive tells; -1 = none or not known.
+    virtual int unreadableSector() const
+    {
+        return -1;
+    }
+
     // factor in "x" (1x = 75 sectors/s), 0 = maximum. Returns false if unsupported.
     virtual bool setReadSpeed(int factor)
     {

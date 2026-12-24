@@ -446,6 +446,7 @@ QByteArray SimulatedSectorReader::readSubchannelQ(int lba, int count)
 
 QByteArray SimulatedSectorReader::readSubchannelRaw(int lba, int count)
 {
+    m_unreadableSector = -1;
     if (!m_model.rwSubchannel)
         return {};
     ++m_stats.commands;
@@ -462,20 +463,29 @@ QByteArray SimulatedSectorReader::readSubchannelRaw(int lba, int count)
     const QByteArray &rw = m_model.rwDeinterleaved ? m_disc.cdg : m_rwOnDisc;
 
     QByteArray out;
-    for (int requested = lba; requested < lba + count; ++requested) {
+    for (int requested = lba; requested < lba + count && requested != m_unreadableSector; ++requested) {
         if ((requested - lba) % m_model.maxSectorsPerRead == 0) { // the next command
             const int end = std::min(requested + m_model.maxSectorsPerRead, lba + count);
             for (int sector = requested; sector < end; ++sector) {
                 const int failures = m_model.rwUnreadable.value(sector);
                 if (failures > 0)
                     --m_model.rwUnreadable[sector];
-                if (failures != 0)
+                if (failures == 0)
+                    continue;
+                ++m_stats.rwFailures;
+                if (m_model.rwTellsUnreadable == 0)
                     return out;
+                m_unreadableSector = sector - (sector - requested) % m_model.rwTellsUnreadable;
+                break;
             }
+            if (requested == m_unreadableSector)
+                break;
         }
         const int s = requested + m_model.subchannelShift;
-        if (!isReadable(s))
+        if (!isReadable(s)) {
+            m_unreadableSector = -1;
             break;
+        }
         QByteArray block(Cdda::SubcodeBytes, '\0');
         const QByteArray q = qFrame(s);
         for (int bit = 0; bit < Cdda::SubQBytes * 8; ++bit)
@@ -490,6 +500,11 @@ QByteArray SimulatedSectorReader::readSubchannelRaw(int lba, int count)
         out += block;
     }
     return out;
+}
+
+int SimulatedSectorReader::unreadableSector() const
+{
+    return m_unreadableSector;
 }
 
 // ---------------------------------------------------------------------------

@@ -113,18 +113,36 @@ QByteArray MmcSectorReader::readSubchannelRaw(int lba, int count)
     constexpr int RawBytes = 96;
     const int per = SectorBytes + RawBytes;
     QByteArray result;
-    for (int done = 0; done < count;) {
-        const int n = std::min(count - done, std::max(1, m_maxTransferBytes / per));
+    m_unreadableSector = -1;
+    int end = count;
+    for (int done = 0; done < end;) {
+        const int n = std::min(end - done, std::max(1, m_maxTransferBytes / per));
         QByteArray raw(qsizetype(n) * per, '\0');
         const Scsi::Result r = note(Mmc::readCdRawSubchannel(m_device, lba + done, n, raw.data(), raw.size(), timeoutMs()));
         const int complete = r.dataUsable() ? std::clamp(r.transferred / per, 0, n) : 0;
         for (int i = 0; i < complete; ++i)
             result.append(raw.constData() + qsizetype(i) * per + SectorBytes, RawBytes);
-        if (complete < n)
-            return result; // what was read so far
+        if (complete < n) {
+            // 0 can also mean that the driver does not count
+            const int before = sectorsBeforeError(r, per, n);
+            m_countsSectors = m_countsSectors || before > 0;
+            if (before < 0 || !m_countsSectors || m_unreadableSector >= 0) {
+                m_unreadableSector = -1;
+                return result; // what was read so far
+            }
+            // the sectors before it in a command of their own
+            m_unreadableSector = lba + done + before;
+            end = done + before;
+            continue;
+        }
         done += n;
     }
     return result;
+}
+
+int MmcSectorReader::unreadableSector() const
+{
+    return m_unreadableSector;
 }
 
 QString MmcSectorReader::description() const
