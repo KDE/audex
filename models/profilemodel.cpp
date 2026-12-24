@@ -1195,13 +1195,13 @@ int ProfileModel::p_load(KConfig &config)
         p[PROFILE_MODEL_CTDB_REPAIR_KEY] = subGroup.readEntry(PROFILE_MODEL_CTDB_REPAIR_KEY, DEFAULT_CTDB_REPAIR);
         p[PROFILE_MODEL_CTDB_REPAIR_KEEP_ORIGINAL_KEY] = subGroup.readEntry(PROFILE_MODEL_CTDB_REPAIR_KEEP_ORIGINAL_KEY, DEFAULT_CTDB_REPAIR_KEEP_ORIGINAL);
 
-        if (version < PROFILE_MODEL_VERSION_ENCODER_PLUGINS)
+        if (version < PROFILE_MODEL_VERSION_ENCODER_PLUGINS) {
             p_migrateLegacyProfile(p, subGroup);
-
-        // the cue sheet setting was ignored for track files: they keep
-        // getting none, as before
-        if (version < PROFILE_MODEL_VERSION_TRACK_CUE && p[PROFILE_MODEL_OUTPUT_KEY].toInt() != PROFILE_OUTPUT_IMAGE)
+        } else if (version < PROFILE_MODEL_VERSION_TRACK_CUE && p[PROFILE_MODEL_OUTPUT_KEY].toInt() != PROFILE_OUTPUT_IMAGE) {
+            // the cue sheet setting was ignored for track files: they keep
+            // getting none, as before
             p[PROFILE_MODEL_CUE_KEY] = false;
+        }
 
 #ifdef AUDEX_SANDBOX
         // this build starts no external programs
@@ -1231,6 +1231,19 @@ int ProfileModel::p_load(KConfig &config)
 
 void ProfileModel::p_migrateLegacyProfile(Profile &profile, const KConfigGroup &subGroup)
 {
+    p_migrateLegacyEncoder(profile, subGroup);
+
+    // a single file is an image now, which needs a lossless encoder
+    const auto encoder = static_cast<EncoderAssistant::Encoder>(profile[PROFILE_MODEL_ENCODER_SELECTED_KEY].toInt());
+    if (subGroup.readEntry(LEGACY_SF_KEY, false) && EncoderAssistant::lossless(encoder)) {
+        profile[PROFILE_MODEL_OUTPUT_KEY] = PROFILE_OUTPUT_IMAGE;
+        profile[PROFILE_MODEL_IMAGE_SCHEME_KEY] = subGroup.readEntry(LEGACY_SF_NAME_KEY, DEFAULT_IMAGE_SCHEME);
+    }
+    profile[PROFILE_MODEL_CUE_MCN_ISRC_KEY] = subGroup.readEntry(LEGACY_CUE_MCN_ISRC_KEY, DEFAULT_CUE_MCN_ISRC);
+}
+
+void ProfileModel::p_migrateLegacyEncoder(Profile &profile, const KConfigGroup &subGroup)
+{
     const int legacyEncoder = profile[PROFILE_MODEL_ENCODER_SELECTED_KEY].toInt();
 
     // plain id remap for the encoders that still exist
@@ -1257,11 +1270,10 @@ void ProfileModel::p_migrateLegacyProfile(Profile &profile, const KConfigGroup &
     // removed external encoders (OGGENC, FAAC): rebuild as CUSTOM profile.
     // Tags and cover are written by the engine after encoding, so the
     // command only carries the quality settings.
-    Parameters parameters;
+    Parameters parameters, legacy;
     QString command, suffix;
 
     if (legacyEncoder == LEGACY_ENCODER_OGGENC) {
-        Parameters legacy;
         legacy.fromString(subGroup.readEntry(LEGACY_OGGENC_PARAMETERS_KEY, DEFAULT_ENCODER_PARAMETERS));
         command = QStringLiteral("oggenc -q %1").arg(legacy.value(LEGACY_OGGENC_QUALITY_KEY, 6).toReal(), 0, 'f', 2);
         if (legacy.value(LEGACY_OGGENC_MINBITRATE_KEY, false).toBool())
@@ -1270,7 +1282,6 @@ void ProfileModel::p_migrateLegacyProfile(Profile &profile, const KConfigGroup &
             command += QStringLiteral(" -M %1").arg(legacy.value(LEGACY_OGGENC_MAXBITRATE_VALUE_KEY, 320).toInt());
         suffix = legacy.value(LEGACY_OGGENC_SUFFIX_KEY, "ogg").toString();
     } else if (legacyEncoder == LEGACY_ENCODER_FAAC) {
-        Parameters legacy;
         legacy.fromString(subGroup.readEntry(LEGACY_FAAC_PARAMETERS_KEY, DEFAULT_ENCODER_PARAMETERS));
         command = QStringLiteral("faac -q %1").arg(legacy.value(LEGACY_FAAC_QUALITY_KEY, 160).toInt());
         suffix = legacy.value(LEGACY_FAAC_SUFFIX_KEY, "mp4").toString();
@@ -1283,6 +1294,7 @@ void ProfileModel::p_migrateLegacyProfile(Profile &profile, const KConfigGroup &
 
     parameters.setValue(ENCODER_CUSTOM_COMMAND_SCHEME_KEY, command);
     parameters.setValue(ENCODER_CUSTOM_SUFFIX_KEY, suffix);
+    parameters.setValue(ENCODER_CUSTOM_EMBED_COVER_KEY, legacy.value(LEGACY_EMBED_COVER_KEY, false).toBool());
     profile[PROFILE_MODEL_COLUMN_ENCODER_CUSTOM_PARAMETERS_KEY] = parameters.toString();
     profile[PROFILE_MODEL_ENCODER_SELECTED_KEY] = (int)EncoderAssistant::CUSTOM;
 }

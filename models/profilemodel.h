@@ -180,6 +180,11 @@ enum ProfileColumns {
 #define LEGACY_FAAC_QUALITY_KEY "quality"
 #define LEGACY_FAAC_SUFFIX_KEY "suffix"
 
+#define LEGACY_EMBED_COVER_KEY "embed_cover" // OGGENC had none
+#define LEGACY_SF_KEY "sf" // the whole disc as a single file
+#define LEGACY_SF_NAME_KEY "sf_name"
+#define LEGACY_CUE_MCN_ISRC_KEY "cue_write_mcn_and_isrc"
+
 typedef QMap<QString, QVariant> Profile;
 
 /** audex profile model **/
@@ -266,6 +271,7 @@ private:
     void p_save(KConfig &config);
     int p_load(KConfig &config); // returns the format version that was stored; call inside a model reset
     void p_migrateLegacyProfile(Profile &profile, const KConfigGroup &subGroup);
+    void p_migrateLegacyEncoder(Profile &profile, const KConfigGroup &subGroup);
     void p_migrateImageSettings();
 
     // AUDEX_SANDBOX: names of the loaded profiles whose custom encoder fell
