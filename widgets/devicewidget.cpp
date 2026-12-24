@@ -232,7 +232,7 @@ void deviceWidget::detectOffset()
             result.details = error.toString(); // empty: not in the database
             return result;
         }
-        Audex::OpenedReader opened = Audex::openReader(drive);
+        Audex::OpenedReader opened = Audex::openReader(drive, isCanceled);
         if (!opened.reader) {
             result.details = opened.error;
             return result;

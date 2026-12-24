@@ -278,7 +278,7 @@ DiscReadResult readDisc(const DriveEntry &drive)
     return result;
 }
 
-OpenedReader openReader(const DriveEntry &drive)
+OpenedReader openReader(const DriveEntry &drive, const std::function<bool()> &isCanceled)
 {
     OpenedReader opened;
     if (drive.isSimulated()) {
@@ -293,9 +293,13 @@ OpenedReader openReader(const DriveEntry &drive)
         return opened;
     }
     QString error;
-    DriveLock lock = DriveLock::acquire(drive.id, &error);
+    DriveLock lock = DriveLock::acquireAlone(drive.id, &error, isCanceled);
     if (!lock.isLocked()) {
         opened.error = error;
+        return opened;
+    }
+    if (isDriveStalled(drive.id)) { // the reader before found that out
+        opened.error = stalledMessage();
         return opened;
     }
     auto device = std::make_unique<Scsi::Device>();

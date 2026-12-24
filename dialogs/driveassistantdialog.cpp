@@ -181,9 +181,11 @@ void DriveAssistantDialog::startOrStop()
             result.error = i18n("The disc in the drive has no audio tracks.");
             return result;
         }
-        Audex::OpenedReader opened = Audex::openReader(drive);
+        // waits for the search for HDCD and CD+G, which would disturb the test
+        Audex::OpenedReader opened = Audex::openReader(drive, cb.isCanceled);
         if (!opened.reader) {
             result.error = opened.error;
+            result.features.canceled = opened.error.isEmpty();
             return result;
         }
 

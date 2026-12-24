@@ -966,7 +966,8 @@ void MainWindow::hdcd_probe_finished()
 // A few seconds of the raw sub-channel: CD+G graphics on the disc?
 void MainWindow::start_cdg_probe()
 {
-    if (!Preferences::cdgDetect() || m_cddaModel->isEmpty())
+    // a rip looks for them itself; this one would have to wait for its end
+    if (!Preferences::cdgDetect() || m_cddaModel->isEmpty() || m_ripping)
         return;
     const Audex::DriveEntry drive = m_discController->currentDrive();
     // a drive that cannot deliver it is not asked (some only answer after a timeout)

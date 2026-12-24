@@ -11,6 +11,7 @@
 
 #include "core/checksums.h"
 #include "core/ctdbparity.h"
+#include "device/drivelock.h"
 #include "encoding/registry.h"
 #include "online/accuraterip.h"
 #include "online/blockingfetch.h"
@@ -409,6 +410,27 @@ AUDEX_TEST("rip job: without an answer of the databases every track is read secu
         AUDEX_CHECK(t, o.summary.verification.status == JobStatus::Warning);
         AUDEX_EQUAL(t, o.log.count(u"Lookup failed"_s), failure ? 2 : 0);
     }
+}
+
+AUDEX_TEST("rip job: canceled while another reader has the drive")
+{
+    const QTemporaryDir dir;
+    const QTemporaryDir devices;
+    const QString node = devices.filePath(u"sr0"_s);
+    QFile f(node);
+    AUDEX_CHECK(t, f.open(QIODevice::WriteOnly));
+    f.close();
+    const DriveLock busy = DriveLock::acquireAlone(node);
+    RipRequest rq = request(testDisc(), dir, false);
+    rq.drive = DriveEntry{node, u"busy drive"_s};
+    const Outcome o = run(rq, {.message = [](RipJob &job, const QString &text) {
+                              if (text.contains(u"busy drive"))
+                                  job.cancel();
+                          }});
+    AUDEX_CHECK(t, busy.isLocked() && o.finished);
+    AUDEX_CHECK(t, o.summary.canceled && !o.summary.completed && o.summary.error.isEmpty());
+    AUDEX_CHECK(t, o.summary.extraction.status == JobStatus::Canceled && o.summary.output.status == JobStatus::Canceled);
+    AUDEX_CHECK(t, o.files.isEmpty());
 }
 
 AUDEX_TEST("rip job: canceled at any point, no broken file is left")

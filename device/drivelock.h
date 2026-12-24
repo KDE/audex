@@ -9,6 +9,8 @@
 
 #include <QString>
 
+#include <functional>
+
 namespace Audex
 {
 
@@ -29,6 +31,11 @@ public:
     // Does not wait: fails at once if another process holds the drive.
     static DriveLock acquire(const QString &device, QString *error = nullptr);
 
+    // Also the only one that reads audio in this process: waits until the
+    // others are done. Two at a time would disturb what is measured, such as
+    // the cache. Not locked without an error: isCanceled.
+    static DriveLock acquireAlone(const QString &device, QString *error = nullptr, const std::function<bool()> &isCanceled = {});
+
     bool isLocked() const
     {
         return !m_device.isEmpty();
@@ -36,7 +43,10 @@ public:
     void release();
 
 private:
+    static DriveLock hold(const QString &device, QString *error);
+
     QString m_device;
+    bool m_alone = false;
 };
 
 }

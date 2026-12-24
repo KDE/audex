@@ -186,7 +186,15 @@ void RipJob::run()
 
     // --- drive ---
     say(Rip::LogLevel::Info, tr("Opening %1...").arg(rq.drive.displayName));
-    OpenedReader opened = openReader(rq.drive);
+    OpenedReader opened = openReader(rq.drive, [this] {
+        return m_cancel.load();
+    });
+    if (!opened.reader && opened.error.isEmpty()) {
+        summary.canceled = true;
+        summary.extraction.status = summary.output.status = JobStatus::Canceled;
+        Q_EMIT finished(summary);
+        return;
+    }
     if (!opened.reader)
         return fail(tr("Cannot open the drive: %1").arg(opened.error));
 

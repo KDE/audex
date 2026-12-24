@@ -61,14 +61,16 @@ bool isHtoaSilent(Rip::SectorReader &reader, const Cdda::Toc &toc);
 DiscReadResult readDisc(const DriveEntry &drive);
 
 // Opens a sector reader for the drive. For real drives the returned object
-// owns the device handle. Blocking; call it in the thread that reads.
+// owns the device handle. Blocking; call it in the thread that reads. Waits
+// while another reader of the drive is open in this process; no reader and no
+// error: isCanceled ended that.
 struct OpenedReader {
     std::unique_ptr<Rip::SectorReader> reader;
     std::function<void()> release; // unlocks the tray etc.
     QString driveName;
     QString error;
 };
-OpenedReader openReader(const DriveEntry &drive);
+OpenedReader openReader(const DriveEntry &drive, const std::function<bool()> &isCanceled = {});
 
 // Drives that stopped answering: a command timed out and the drive did not
 // recover. readDisc() and openReader() refuse them until they are removed

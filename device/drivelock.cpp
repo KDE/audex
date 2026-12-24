@@ -11,6 +11,7 @@
 #include <QFile>
 #include <QHash>
 #include <QMutex>
+#include <QWaitCondition>
 
 #include <utility>
 
@@ -31,6 +32,7 @@ namespace
 struct Held {
     int fd = -1;
     int count = 0;
+    bool alone = false;
 };
 
 struct Tr {
@@ -42,6 +44,12 @@ QMutex &mutex()
 {
     static auto *m = new QMutex;
     return *m;
+}
+
+QWaitCondition &released()
+{
+    static auto *c = new QWaitCondition;
+    return *c;
 }
 
 QHash<QString, Held> &held()
@@ -59,6 +67,7 @@ DriveLock::~DriveLock()
 
 DriveLock::DriveLock(DriveLock &&other) noexcept
     : m_device(std::exchange(other.m_device, QString()))
+    , m_alone(std::exchange(other.m_alone, false))
 {
 }
 
@@ -67,14 +76,38 @@ DriveLock &DriveLock::operator=(DriveLock &&other) noexcept
     if (this != &other) {
         release();
         m_device = std::exchange(other.m_device, QString());
+        m_alone = std::exchange(other.m_alone, false);
     }
     return *this;
 }
 
 DriveLock DriveLock::acquire(const QString &device, QString *error)
 {
-    DriveLock lock;
     const QMutexLocker locker(&mutex());
+    return hold(device, error);
+}
+
+DriveLock DriveLock::acquireAlone(const QString &device, QString *error, const std::function<bool()> &isCanceled)
+{
+    constexpr int CheckMs = 100;
+    QMutexLocker locker(&mutex());
+    while (held().value(device).alone) {
+        released().wait(&mutex(), CheckMs);
+        locker.unlock();
+        if (isCanceled && isCanceled())
+            return {};
+        locker.relock();
+    }
+    DriveLock lock = hold(device, error);
+    if (lock.isLocked())
+        held()[device].alone = lock.m_alone = true;
+    return lock;
+}
+
+// with the mutex locked
+DriveLock DriveLock::hold(const QString &device, QString *error)
+{
+    DriveLock lock;
     auto it = held().find(device);
     if (it != held().end()) {
         ++it->count;
@@ -112,6 +145,11 @@ void DriveLock::release()
         return;
     const QMutexLocker locker(&mutex());
     auto it = held().find(m_device);
+    if (m_alone && it != held().end()) {
+        it->alone = false;
+        released().wakeAll();
+    }
+    m_alone = false;
     if (it != held().end() && --it->count <= 0) {
 #ifdef Q_OS_UNIX
         if (it->fd >= 0)
