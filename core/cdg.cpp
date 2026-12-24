@@ -186,10 +186,12 @@ Syndromes syndromes(QByteArrayView pack)
     return s;
 }
 
-bool isEmptyPack(QByteArrayView pack)
+// No graphics: 0, or another symbol throughout, as some discs have it at their
+// end. It has no parity then.
+bool isBlankPack(QByteArrayView pack)
 {
-    return std::all_of(pack.begin(), pack.end(), [](char symbol) {
-        return (symbol & 0x3F) == 0;
+    return std::all_of(pack.begin(), pack.end(), [&pack](char symbol) {
+        return ((symbol ^ pack.front()) & 0x3F) == 0;
     });
 }
 
@@ -218,7 +220,7 @@ public:
             for (int s = firstSector(x); s <= lastSector(x); ++s)
                 complete = complete && valid.value(s);
             const QByteArrayView pack = QByteArrayView(m_packs).sliced(qsizetype(x) * CdgPackBytes, CdgPackBytes);
-            if (!complete || isEmptyPack(pack))
+            if (!complete || isBlankPack(pack))
                 continue;
             ++m_checked;
             if (!cdgParityValid(pack))
@@ -307,7 +309,8 @@ private:
                 }
                 if (m_interleaved)
                     swapPairs(pack.data());
-                if (errors == 0 ? !cdgParityValid(QByteArrayView(pack.data(), CdgPackBytes)) : !correctCdgPack(pack.data(), errors))
+                const QByteArrayView view(pack.data(), CdgPackBytes);
+                if (errors == 0 ? !cdgParityValid(view) && !isBlankPack(view) : !correctCdgPack(pack.data(), errors))
                     continue;
                 std::memcpy(m_packs.data() + qsizetype(x) * CdgPackBytes, pack.data(), CdgPackBytes);
                 m_corrected += errors > 0 ? 1 : 0;

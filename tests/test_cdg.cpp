@@ -199,6 +199,23 @@ AUDEX_TEST("CD+G: with parity one read is enough")
     }
 }
 
+AUDEX_TEST("CD+G: a fill pattern without parity is no error")
+{
+    SimulatedDisc disc = cdgDisc(true);
+    const int last = disc.toc.audioEndLba() - 1;
+    std::fill(disc.cdg.begin() + 500 * Cdda::SubcodeBytes, disc.cdg.end(), char(0x08)); // most of the disc
+    for (const double errorRate : {0.0, 0.02}) {
+        DriveModel model;
+        model.rwErrorRate = errorRate;
+        SimulatedSectorReader reader(disc, model);
+        const Cdda::CdgExtraction x = Cdda::extractCdg(reader, disc.toc, 0, last - 10);
+        AUDEX_CHECK(t, x.found && x.parity && x.error.isEmpty());
+        AUDEX_CHECK(t, (x.rereadSectors == 0) == (errorRate == 0));
+        AUDEX_EQUAL(t, x.unresolvedSectors, 0);
+        AUDEX_EQUAL_DATA(t, x.packs, slice(disc.cdg, 0, last - 10));
+    }
+}
+
 AUDEX_TEST("CD+G: detection")
 {
     SimulatedSectorReader withCdg(cdgDisc(), DriveModel{});
