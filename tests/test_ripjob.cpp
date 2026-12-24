@@ -423,10 +423,10 @@ AUDEX_TEST("rip job: canceled while another reader has the drive")
     const DriveLock busy = DriveLock::acquireAlone(node);
     RipRequest rq = request(testDisc(), dir, false);
     rq.drive = DriveEntry{node, u"busy drive"_s};
-    const Outcome o = run(rq, {.message = [](RipJob &job, const QString &text) {
-                              if (text.contains(u"busy drive"))
-                                  job.cancel();
-                          }});
+    const Outcome o = run(rq, {.status = {}, .message = [](RipJob &job, const QString &text) {
+                                   if (text.contains(u"busy drive"))
+                                       job.cancel();
+                               }});
     AUDEX_CHECK(t, busy.isLocked() && o.finished);
     AUDEX_CHECK(t, o.summary.canceled && !o.summary.completed && o.summary.error.isEmpty());
     AUDEX_CHECK(t, o.summary.extraction.status == JobStatus::Canceled && o.summary.output.status == JobStatus::Canceled);
