@@ -888,39 +888,44 @@ msgid_plural "Re-read after %n far read(s): %1 us"
 msgstr[0] "Torna a llegir després de %n lectura avançada: %1 nostres"
 msgstr[1] "Torna a llegir després de %n lectures avançades: %1 nostres"
 
-#: core/cdg.cpp:219
+#: core/cdg.cpp:260
 msgctxt "Audex::Cdg|"
 msgid "Reading the CD+G sub-channel (1 of 2)..."
 msgstr "S'està llegint el subcanal CD+G (1 de 2)..."
 
-#: core/cdg.cpp:225
+#: core/cdg.cpp:269
 msgctxt "Audex::Cdg|"
 msgid "the drive did not answer a read of the raw sub-channel in time"
 msgstr "la unitat no ha respost a una lectura del subcanal en brut a temps"
 
-#: core/cdg.cpp:229
+#: core/cdg.cpp:273
 msgctxt "Audex::Cdg|"
 msgid "the drive does not deliver the raw sub-channel"
 msgstr "la unitat no lliura el subcanal en brut"
 
-#: core/cdg.cpp:234
+#: core/cdg.cpp:278
 msgctxt "Audex::Cdg|"
 msgid "Reading the CD+G sub-channel (2 of 2)..."
 msgstr "S'està llegint el subcanal CD+G (2 de 2)..."
 
-#: core/cdg.cpp:241
+#: core/cdg.cpp:295
 #, qt-format
 msgctxt "Audex::Cdg|"
 msgid "the sub-channel could be read up to LBA %1 only"
 msgstr "el subcanal només es pot llegir fins al LBA %1"
 
-#: core/cdg.cpp:263
-#, qt-format
+#: core/cdg.cpp:325
+#, fuzzy, qt-format
+#| msgctxt "Audex::Cdg|"
+#| msgid ""
+#| "Reading %n sector(s) of the CD+G sub-channel again: the two reads "
+#| "differ..."
+#| msgid_plural ""
+#| "Reading %n sector(s) of the CD+G sub-channel again: the two reads "
+#| "differ..."
 msgctxt "Audex::Cdg|"
-msgid ""
-"Reading %n sector(s) of the CD+G sub-channel again: the two reads differ..."
-msgid_plural ""
-"Reading %n sector(s) of the CD+G sub-channel again: the two reads differ..."
+msgid "Reading %n sector(s) of the CD+G sub-channel again..."
+msgid_plural "Reading %n sector(s) of the CD+G sub-channel again..."
 msgstr[0] ""
 "S'està llegint %n sector del subcanal CD+G de nou: les dues lectures "
 "difereixen..."
@@ -1377,32 +1382,32 @@ msgid "not tested: the drive stopped answering after a timeout"
 msgstr ""
 "no s'ha provat: la unitat ha deixat de respondre després d'exhaurir el temps"
 
-#: core/ripengine.cpp:267
+#: core/ripengine.cpp:273
 msgctxt "Audex::RipEngine|"
 msgid "C2 error pointers requested, but not supported by the drive. Ignoring."
 msgstr ""
 "s'han sol·licitat els punters d'error C2, però no són compatibles amb la "
 "unitat. S'ignora."
 
-#: core/ripengine.cpp:277
+#: core/ripengine.cpp:283
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Unable to set read speed to %1x."
 msgstr "No s'ha pogut establir la velocitat de lectura a %1x."
 
-#: core/ripengine.cpp:448
+#: core/ripengine.cpp:507
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Track %1 confirmed after one read."
 msgstr "Pista %1 confirmada després d'una lectura."
 
-#: core/ripengine.cpp:454 core/ripengine.cpp:491
+#: core/ripengine.cpp:513 core/ripengine.cpp:550
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Track %1 could not be discarded for a secure extraction"
 msgstr "No s'ha pogut descartar la pista %1 per a una extracció segura"
 
-#: core/ripengine.cpp:459
+#: core/ripengine.cpp:518
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
@@ -1412,7 +1417,7 @@ msgstr ""
 "La pista %1 conté àudio que les sumes de verificació d'una altra pista no "
 "han confirmat; s'extreu de nou en mode segur."
 
-#: core/ripengine.cpp:461
+#: core/ripengine.cpp:520
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
@@ -1421,7 +1426,7 @@ msgstr ""
 "La pista %1 no s'ha confirmat després d'una lectura; s'extreu de nou en mode "
 "segur."
 
-#: core/ripengine.cpp:496
+#: core/ripengine.cpp:555
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
@@ -1431,12 +1436,12 @@ msgstr ""
 "La pista %1 conté àudio que les sumes de verificació de la pista %2 no ho "
 "han confirmat; s'extreu de nou en mode segur."
 
-#: core/ripengine.cpp:552
+#: core/ripengine.cpp:611
 msgctxt "Audex::RipEngine|"
 msgid "The drive was disconnected while reading"
 msgstr "S'ha desconnectat la unitat mentre es llegia"
 
-#: core/ripengine.cpp:565
+#: core/ripengine.cpp:624
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "The drive stopped answering: %1 read commands in a row timed out"
@@ -1444,7 +1449,7 @@ msgstr ""
 "La unitat ha deixat de respondre: ha vençut el temps d'espera de %1 ordres "
 "de lectura seguides"
 
-#: core/ripengine.cpp:629
+#: core/ripengine.cpp:688
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Drive cannot read into the lead-in (%1). Using silence instead."
@@ -1452,7 +1457,7 @@ msgstr ""
 "La unitat no pot llegir en la pista d'entrada (%1). En lloc d'això, utilitza "
 "el silenci."
 
-#: core/ripengine.cpp:630
+#: core/ripengine.cpp:689
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Drive cannot read into the lead-out (%1). Using silence instead."
@@ -1460,7 +1465,7 @@ msgstr ""
 "La unitat no pot llegir en la pista de sortida (%1). En lloc d'això, "
 "utilitza silenci."
 
-#: core/ripengine.cpp:652
+#: core/ripengine.cpp:711
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
@@ -1471,22 +1476,22 @@ msgstr ""
 "sectors diferents; les relectures es poden servir des de la memòria cau de "
 "la unitat."
 
-#: core/ripengine.cpp:687
+#: core/ripengine.cpp:746
 msgctxt "Audex::RipEngine|"
 msgid "Writing the extracted audio failed"
 msgstr "Ha fallat en escriure l'àudio extret"
 
-#: core/ripengine.cpp:711 core/ripengine.cpp:854
+#: core/ripengine.cpp:770 core/ripengine.cpp:915
 msgctxt "Audex::RipEngine|"
 msgid "C2 errors"
 msgstr "Errors C2"
 
-#: core/ripengine.cpp:738
+#: core/ripengine.cpp:797
 msgctxt "Audex::RipEngine|"
 msgid "read error"
 msgstr "error de lectura"
 
-#: core/ripengine.cpp:752
+#: core/ripengine.cpp:811
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Sector %1 recovered after %n retry(s)."
@@ -1494,30 +1499,30 @@ msgid_plural "Sector %1 recovered after %n retry(s)."
 msgstr[0] "S'ha recuperat el sector %1 després de %n reintent."
 msgstr[1] "S'ha recuperat el sector %1 després de %n reintents."
 
-#: core/ripengine.cpp:764
+#: core/ripengine.cpp:823
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "C2 errors reported in every copy (best: %1 bytes)"
 msgstr "errors C2 reportats en cada còpia (millor: %1 bytes)"
 
-#: core/ripengine.cpp:768
+#: core/ripengine.cpp:827
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "unreadable after %1 retries (%2)"
 msgstr "no llegible després de %1 reintents (%2)"
 
-#: core/ripengine.cpp:854
+#: core/ripengine.cpp:915
 msgctxt "Audex::RipEngine|"
 msgid "copies differ"
 msgstr "les còpies difereixen"
 
-#: core/ripengine.cpp:1016
+#: core/ripengine.cpp:1077
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "unreadable in %1 attempts"
 msgstr "no llegible en %1 intents"
 
-#: core/ripengine.cpp:1027
+#: core/ripengine.cpp:1088
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
@@ -1526,7 +1531,7 @@ msgstr ""
 "còpia no fiable: la millor còpia vista %1 vegades en %2 lectures, %3 còpies "
 "diferents"
 
-#: core/ripengine.cpp:1033
+#: core/ripengine.cpp:1094
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
@@ -1536,7 +1541,7 @@ msgstr ""
 "S'ha produït un error en recuperar els sectors %1..%2: %3 de %4 resolts "
 "després de %5 lectures, %6 han abandonat (no hi ha cap dada)"
 
-#: core/ripengine.cpp:1034
+#: core/ripengine.cpp:1095
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Error recovery for sectors %1..%2: %3 of %4 resolved after %5 reads"
@@ -1544,13 +1549,13 @@ msgstr ""
 "S'ha produït un error en recuperar els sectors %1..%2: %3 de %4 resolts "
 "després de %5 lectures"
 
-#: core/ripengine.cpp:1079
+#: core/ripengine.cpp:1140
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Suspicious position at LBA %1 (drive sector %2): %3"
 msgstr "Posició sospitosa a LBA %1 (sector de la unitat %2): %3"
 
-#: core/ripengine.cpp:1081
+#: core/ripengine.cpp:1142
 msgctxt "Audex::RipEngine|"
 msgid ""
 "More suspicious positions follow; they are not logged one by one, the rip "
@@ -2833,7 +2838,7 @@ msgstr ""
 "Els gràfics de CD+G no es llegeixen: la prova de la unitat no ha trobat cap "
 "subcanal en brut en aquesta unitat."
 
-#: utils/ripjob.cpp:434 utils/ripjob.cpp:477
+#: utils/ripjob.cpp:434 utils/ripjob.cpp:480
 msgctxt "Audex::RipJob|"
 msgid "The disc carries no CD+G graphics; no .cdg files are written."
 msgstr "El disc no té gràfics de CD+G; no s'escriuen fitxers .cdg."
@@ -2849,7 +2854,17 @@ msgctxt "Audex::RipJob|"
 msgid "CD+G: %1"
 msgstr "CD+G: %1"
 
-#: utils/ripjob.cpp:471
+#: utils/ripjob.cpp:469
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid ""
+"CD+G: %n sector(s) could not be read; the graphics stored there are missing."
+msgid_plural ""
+"CD+G: %n sector(s) could not be read; the graphics stored there are missing."
+msgstr[0] ""
+msgstr[1] ""
+
+#: utils/ripjob.cpp:473
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -2865,7 +2880,7 @@ msgstr[1] ""
 "CD+G: %n paquets de gràfics, el subcanal és a %1 sectors i desentrellaçat "
 "per la unitat."
 
-#: utils/ripjob.cpp:472
+#: utils/ripjob.cpp:474
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -2881,7 +2896,7 @@ msgstr[1] ""
 "CD+G: %n paquets de gràfics, el subcanal és a %1 sectors i no desentrellaçat "
 "per la unitat."
 
-#: utils/ripjob.cpp:475
+#: utils/ripjob.cpp:478
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G: %n sector(s) read again, %1 without agreement."
@@ -2889,12 +2904,12 @@ msgid_plural "CD+G: %n sector(s) read again, %1 without agreement."
 msgstr[0] "CD+G: %n sector es torna a llegir, %1 sense acord."
 msgstr[1] "CD+G: %n sectors es tornen a llegir, %1 sense acord."
 
-#: utils/ripjob.cpp:482
+#: utils/ripjob.cpp:485
 msgctxt "Audex::RipJob|"
 msgid "The drive was disconnected, the rip was aborted."
 msgstr "La unitat està desconnectada, s'ha interromput l'extracció."
 
-#: utils/ripjob.cpp:487
+#: utils/ripjob.cpp:490
 msgctxt "Audex::RipJob|"
 msgid ""
 "The drive was disconnected after the audio was read; the CD+G graphics were "
@@ -2903,7 +2918,7 @@ msgstr ""
 "La unitat s'ha desconnectat després de llegir l'àudio; els gràfics de CD+G "
 "no s'han llegit completament."
 
-#: utils/ripjob.cpp:493
+#: utils/ripjob.cpp:496
 msgctxt "Audex::RipJob|"
 msgid ""
 "The drive stopped answering, the rip was aborted. Switch the drive off and "
@@ -2913,19 +2928,19 @@ msgstr ""
 "i torneu a activar la unitat (una unitat USB: desconnecteu-la) abans "
 "d'utilitzar-la."
 
-#: utils/ripjob.cpp:507
+#: utils/ripjob.cpp:510
 msgctxt "Audex::RipJob|"
 msgid "Writing the tracks read again into the image..."
 msgstr "S'estan escrivint les pistes llegides de nou a la imatge..."
 
-#: utils/ripjob.cpp:525
+#: utils/ripjob.cpp:528
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Tracks %1 were replaced in the image by their secure extraction."
 msgstr ""
 "Les pistes %1 s'han reemplaçat a la imatge per la seva extracció segura."
 
-#: utils/ripjob.cpp:530
+#: utils/ripjob.cpp:533
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -2935,25 +2950,25 @@ msgstr ""
 "Les pistes que s'han tornat a llegir no s'han pogut escriure a la imatge "
 "(%1). Encara contenen la seva primera lectura."
 
-#: utils/ripjob.cpp:555
+#: utils/ripjob.cpp:558
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the HDCD tag into %1: %2"
 msgstr "No s'ha pogut escriure l'etiqueta HDCD en %1: %2"
 
-#: utils/ripjob.cpp:582
+#: utils/ripjob.cpp:585
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write %1: %2"
 msgstr "No s'ha pogut escriure %1: %2"
 
-#: utils/ripjob.cpp:588
+#: utils/ripjob.cpp:591
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G graphics saved to %1."
 msgstr "Els gràfics de CD+G s'han desat a %1."
 
-#: utils/ripjob.cpp:589
+#: utils/ripjob.cpp:592
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G graphics saved as %n .cdg file(s) next to the tracks."
@@ -2964,18 +2979,18 @@ msgstr[1] ""
 "Els gràfics de CD+G s'han desat com a %n fitxers .cdg al costat de les "
 "pistes."
 
-#: utils/ripjob.cpp:615
+#: utils/ripjob.cpp:618
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "AccurateRip verification not performed: %1"
 msgstr "No s'ha efectuat la verificació AccurateRip: %1"
 
-#: utils/ripjob.cpp:641
+#: utils/ripjob.cpp:644
 msgctxt "Audex::RipJob|"
 msgid "Repairing the image with the CUETools database..."
 msgstr "Reparació de la imatge amb la base de dades CUETools..."
 
-#: utils/ripjob.cpp:662
+#: utils/ripjob.cpp:665
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -2987,24 +3002,24 @@ msgstr[0] ""
 msgstr[1] ""
 "La imatge s'ha reparat amb la base de dades CUETools (%n valors corregits)."
 
-#: utils/ripjob.cpp:665
+#: utils/ripjob.cpp:668
 msgctxt "Audex::RipJob|"
 msgid "Verifying the repaired image..."
 msgstr "S'està verificant la imatge reparada..."
 
-#: utils/ripjob.cpp:709
+#: utils/ripjob.cpp:712
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "The repaired image could not be verified: %1"
 msgstr "No s'ha pogut verificar la imatge reparada: %1"
 
-#: utils/ripjob.cpp:712
+#: utils/ripjob.cpp:715
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "The image could not be repaired: %1"
 msgstr "No s'ha pogut reparar la imatge: %1"
 
-#: utils/ripjob.cpp:766
+#: utils/ripjob.cpp:769
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the rip log %1: %2"

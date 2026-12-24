@@ -924,39 +924,44 @@ msgstr[1] "Ponovno branje po %n oddaljenih branjih: %1 us"
 msgstr[2] "Ponovno branje po %n oddaljenih branjih: %1 us"
 msgstr[3] "Ponovno branje po %n oddaljenih branjih: %1 us"
 
-#: core/cdg.cpp:219
+#: core/cdg.cpp:260
 msgctxt "Audex::Cdg|"
 msgid "Reading the CD+G sub-channel (1 of 2)..."
 msgstr "Branje podkanala CD+G (1 od 2)..."
 
-#: core/cdg.cpp:225
+#: core/cdg.cpp:269
 msgctxt "Audex::Cdg|"
 msgid "the drive did not answer a read of the raw sub-channel in time"
 msgstr "pogon se ni pravočasno odzval na branje neobdelanega podkanala"
 
-#: core/cdg.cpp:229
+#: core/cdg.cpp:273
 msgctxt "Audex::Cdg|"
 msgid "the drive does not deliver the raw sub-channel"
 msgstr "pogon ne zagotavlja surovega podkanala"
 
-#: core/cdg.cpp:234
+#: core/cdg.cpp:278
 msgctxt "Audex::Cdg|"
 msgid "Reading the CD+G sub-channel (2 of 2)..."
 msgstr "Branje podkanala CD+G (2 od 2)..."
 
-#: core/cdg.cpp:241
+#: core/cdg.cpp:295
 #, qt-format
 msgctxt "Audex::Cdg|"
 msgid "the sub-channel could be read up to LBA %1 only"
 msgstr "podkanal je bilo mogoče brati le do LBA %1"
 
-#: core/cdg.cpp:263
-#, qt-format
+#: core/cdg.cpp:325
+#, fuzzy, qt-format
+#| msgctxt "Audex::Cdg|"
+#| msgid ""
+#| "Reading %n sector(s) of the CD+G sub-channel again: the two reads "
+#| "differ..."
+#| msgid_plural ""
+#| "Reading %n sector(s) of the CD+G sub-channel again: the two reads "
+#| "differ..."
 msgctxt "Audex::Cdg|"
-msgid ""
-"Reading %n sector(s) of the CD+G sub-channel again: the two reads differ..."
-msgid_plural ""
-"Reading %n sector(s) of the CD+G sub-channel again: the two reads differ..."
+msgid "Reading %n sector(s) of the CD+G sub-channel again..."
+msgid_plural "Reading %n sector(s) of the CD+G sub-channel again..."
 msgstr[0] ""
 "Ponovno branje %n sektorjev podkanala CD+G: branji se razlikujeta..."
 msgstr[1] "Ponovno branje %n sektorja podkanala CD+G: branji se razlikujeta..."
@@ -1453,30 +1458,30 @@ msgctxt "Audex::DriveFeatures|"
 msgid "not tested: the drive stopped answering after a timeout"
 msgstr "ni preizkušeno: pogon se po poteku časovne omejitve ni več odzival"
 
-#: core/ripengine.cpp:267
+#: core/ripengine.cpp:273
 msgctxt "Audex::RipEngine|"
 msgid "C2 error pointers requested, but not supported by the drive. Ignoring."
 msgstr "Kazalci napak C2 so zahtevani, vendar jih pogon ne podpira. Prezrto."
 
-#: core/ripengine.cpp:277
+#: core/ripengine.cpp:283
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Unable to set read speed to %1x."
 msgstr "Hitrosti branja ni mogoče nastaviti na %1x."
 
-#: core/ripengine.cpp:448
+#: core/ripengine.cpp:507
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Track %1 confirmed after one read."
 msgstr "Sled %1 potrjena po enem branju."
 
-#: core/ripengine.cpp:454 core/ripengine.cpp:491
+#: core/ripengine.cpp:513 core/ripengine.cpp:550
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Track %1 could not be discarded for a secure extraction"
 msgstr "Sledi %1 ni bilo mogoče zavreči za varno ekstrakcijo"
 
-#: core/ripengine.cpp:459
+#: core/ripengine.cpp:518
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
@@ -1486,7 +1491,7 @@ msgstr ""
 "Sled %1 vsebuje zvok, ki ga kontrolne vsote druge sledi niso potrdile; zato "
 "se ponovno pridobiva v varnem načinu."
 
-#: core/ripengine.cpp:461
+#: core/ripengine.cpp:520
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
@@ -1495,7 +1500,7 @@ msgstr ""
 "Sled %1 po enem branju ni potrjena; zato se ponovno pridobiva v varnem "
 "načinu."
 
-#: core/ripengine.cpp:496
+#: core/ripengine.cpp:555
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
@@ -1505,12 +1510,12 @@ msgstr ""
 "Sled %1 vsebuje zvok, ki ga kontrolne vsote skladbe %2 niso potrdile; zato "
 "se ponovno pridobiva v varnem načinu."
 
-#: core/ripengine.cpp:552
+#: core/ripengine.cpp:611
 msgctxt "Audex::RipEngine|"
 msgid "The drive was disconnected while reading"
 msgstr "Pogon je bil med branjem odklopljen"
 
-#: core/ripengine.cpp:565
+#: core/ripengine.cpp:624
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "The drive stopped answering: %1 read commands in a row timed out"
@@ -1518,14 +1523,14 @@ msgstr ""
 "Pogon se je prenehal odzivati: %1 zaporednih ukazov za branje je preseglo "
 "časovno omejitev"
 
-#: core/ripengine.cpp:629
+#: core/ripengine.cpp:688
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Drive cannot read into the lead-in (%1). Using silence instead."
 msgstr ""
 "Pogon ne more brati v območje »lead-in« (%1). Namesto tega se uporabi tišina."
 
-#: core/ripengine.cpp:630
+#: core/ripengine.cpp:689
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Drive cannot read into the lead-out (%1). Using silence instead."
@@ -1533,7 +1538,7 @@ msgstr ""
 "Pogon ne more brati v območje »lead-out« (%1). Namesto tega se uporabi "
 "tišina."
 
-#: core/ripengine.cpp:652
+#: core/ripengine.cpp:711
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
@@ -1544,22 +1549,22 @@ msgstr ""
 "predpomnilnika, z razmikom %2 sektorjev; ponovna branja so morda pridobljena "
 "iz predpomnilnika pogona."
 
-#: core/ripengine.cpp:687
+#: core/ripengine.cpp:746
 msgctxt "Audex::RipEngine|"
 msgid "Writing the extracted audio failed"
 msgstr "Zapisovanje pridobljenega zvoka ni uspelo"
 
-#: core/ripengine.cpp:711 core/ripengine.cpp:854
+#: core/ripengine.cpp:770 core/ripengine.cpp:915
 msgctxt "Audex::RipEngine|"
 msgid "C2 errors"
 msgstr "Napake C2"
 
-#: core/ripengine.cpp:738
+#: core/ripengine.cpp:797
 msgctxt "Audex::RipEngine|"
 msgid "read error"
 msgstr "napaka pri branju"
 
-#: core/ripengine.cpp:752
+#: core/ripengine.cpp:811
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Sector %1 recovered after %n retry(s)."
@@ -1569,30 +1574,30 @@ msgstr[1] "Sektor %1 obnovljen po %n ponovnemposkusu."
 msgstr[2] "Sektor %1 obnovljen po %n ponovnih poskusih."
 msgstr[3] "Sektor %1 obnovljen po %n ponovnih poskusih."
 
-#: core/ripengine.cpp:764
+#: core/ripengine.cpp:823
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "C2 errors reported in every copy (best: %1 bytes)"
 msgstr "Napake C2 zaznane v vsaki kopiji (najboljša: %1 bajtov)"
 
-#: core/ripengine.cpp:768
+#: core/ripengine.cpp:827
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "unreadable after %1 retries (%2)"
 msgstr "neberljivo po %1 poskusih (%2)"
 
-#: core/ripengine.cpp:854
+#: core/ripengine.cpp:915
 msgctxt "Audex::RipEngine|"
 msgid "copies differ"
 msgstr "kopije se razlikujejo"
 
-#: core/ripengine.cpp:1016
+#: core/ripengine.cpp:1077
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "unreadable in %1 attempts"
 msgstr "neberljivo v %1 poskusih"
 
-#: core/ripengine.cpp:1027
+#: core/ripengine.cpp:1088
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
@@ -1601,7 +1606,7 @@ msgstr ""
 "ni zanesljive kopije: najboljša kopija najdena %1-krat v %2 branjih, %3 "
 "različnih kopij"
 
-#: core/ripengine.cpp:1033
+#: core/ripengine.cpp:1094
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid ""
@@ -1611,19 +1616,19 @@ msgstr ""
 "Odpravljanje napak za sektorje %1..%2: %3 od %4 rešenih po %5 branjih, pri "
 "%6 je bil postopek opuščen (podatkov sploh ni)"
 
-#: core/ripengine.cpp:1034
+#: core/ripengine.cpp:1095
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Error recovery for sectors %1..%2: %3 of %4 resolved after %5 reads"
 msgstr "Odpravljanje napak za sektorje %1..%2: %3 od %4 rešenih po %5 branjih"
 
-#: core/ripengine.cpp:1079
+#: core/ripengine.cpp:1140
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Suspicious position at LBA %1 (drive sector %2): %3"
 msgstr "Sumljiv položaj na LBA %1 (sektor pogona %2): %3"
 
-#: core/ripengine.cpp:1081
+#: core/ripengine.cpp:1142
 msgctxt "Audex::RipEngine|"
 msgid ""
 "More suspicious positions follow; they are not logged one by one, the rip "
@@ -2946,7 +2951,7 @@ msgstr ""
 "Grafika CD+G ni prebrana: preizkus pogona je pokazal, da ta pogon ne podpira "
 "branja surovih podkanalov."
 
-#: utils/ripjob.cpp:434 utils/ripjob.cpp:477
+#: utils/ripjob.cpp:434 utils/ripjob.cpp:480
 msgctxt "Audex::RipJob|"
 msgid "The disc carries no CD+G graphics; no .cdg files are written."
 msgstr "Plošča ne vsebuje grafike CD+G; datoteke .cdg niso zapisane."
@@ -2962,7 +2967,19 @@ msgctxt "Audex::RipJob|"
 msgid "CD+G: %1"
 msgstr "CD+G: %1"
 
-#: utils/ripjob.cpp:471
+#: utils/ripjob.cpp:469
+#, qt-format
+msgctxt "Audex::RipJob|"
+msgid ""
+"CD+G: %n sector(s) could not be read; the graphics stored there are missing."
+msgid_plural ""
+"CD+G: %n sector(s) could not be read; the graphics stored there are missing."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: utils/ripjob.cpp:473
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -2984,7 +3001,7 @@ msgstr[3] ""
 "CD+G: %n paketi grafike; podkanal je zamaknjen za %1 sektor(ov), pogon pa "
 "poskrbi za razplet prepletenih podatkov (de-interleaving)."
 
-#: utils/ripjob.cpp:472
+#: utils/ripjob.cpp:474
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -3006,7 +3023,7 @@ msgstr[3] ""
 "CD+G: %n paketov grafike; podkanal ima odmik %1 sektor(ov) in ga pogon ne "
 "razvrsti (ne izvede deinterleavinga)."
 
-#: utils/ripjob.cpp:475
+#: utils/ripjob.cpp:478
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G: %n sector(s) read again, %1 without agreement."
@@ -3016,12 +3033,12 @@ msgstr[1] "CD+G: %n sektor ponovno prebran, %1 brez ujemanja."
 msgstr[2] "CD+G: %n sektorja ponovno prebrana, %1 brez ujemanja."
 msgstr[3] "CD+G: %n sektorji ponovno prebrani, %1 brez ujemanja."
 
-#: utils/ripjob.cpp:482
+#: utils/ripjob.cpp:485
 msgctxt "Audex::RipJob|"
 msgid "The drive was disconnected, the rip was aborted."
 msgstr "Pogon je bil odklopljen, postopek zajemanja je bil prekinjen."
 
-#: utils/ripjob.cpp:487
+#: utils/ripjob.cpp:490
 msgctxt "Audex::RipJob|"
 msgid ""
 "The drive was disconnected after the audio was read; the CD+G graphics were "
@@ -3030,7 +3047,7 @@ msgstr ""
 "Pogon je bil odklopljen po branju zvoka; grafika CD+G ni bila v celoti "
 "prebrana."
 
-#: utils/ripjob.cpp:493
+#: utils/ripjob.cpp:496
 msgctxt "Audex::RipJob|"
 msgid ""
 "The drive stopped answering, the rip was aborted. Switch the drive off and "
@@ -3039,18 +3056,18 @@ msgstr ""
 "Pogon se je prenehal odzivati, zajemanje je bilo prekinjeno. Pred uporabo "
 "pogon izklopite in znova vklopite (pogon USB: izključite ga)."
 
-#: utils/ripjob.cpp:507
+#: utils/ripjob.cpp:510
 msgctxt "Audex::RipJob|"
 msgid "Writing the tracks read again into the image..."
 msgstr "Zapisovanje sledi, ki se znova berejo v sliko..."
 
-#: utils/ripjob.cpp:525
+#: utils/ripjob.cpp:528
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Tracks %1 were replaced in the image by their secure extraction."
 msgstr "Sledi %1 so bile na sliki zamenjane z njihovo varno ekstrakcijo."
 
-#: utils/ripjob.cpp:530
+#: utils/ripjob.cpp:533
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -3060,25 +3077,25 @@ msgstr ""
 "Ponovno prebranih sledi ni bilo mogoče zapisati v sliko (%1). Še vedno "
 "vsebuje njihovo prvo branje."
 
-#: utils/ripjob.cpp:555
+#: utils/ripjob.cpp:558
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the HDCD tag into %1: %2"
 msgstr "Oznake HDCD ni mogoče zapisati v %1: %2"
 
-#: utils/ripjob.cpp:582
+#: utils/ripjob.cpp:585
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write %1: %2"
 msgstr "Ne morem zapisati %1: %2"
 
-#: utils/ripjob.cpp:588
+#: utils/ripjob.cpp:591
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G graphics saved to %1."
 msgstr "Grafika CD+G shranjena v %1."
 
-#: utils/ripjob.cpp:589
+#: utils/ripjob.cpp:592
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G graphics saved as %n .cdg file(s) next to the tracks."
@@ -3088,18 +3105,18 @@ msgstr[1] "Grafike CD+G so shranjene kot %n datoteka .cdg poleg sledi."
 msgstr[2] "Grafike CD+G so shranjene kot %n datoteki .cdg poleg sledi."
 msgstr[3] "Grafike CD+G so shranjene kot %n datoteke .cdg poleg sledi."
 
-#: utils/ripjob.cpp:615
+#: utils/ripjob.cpp:618
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "AccurateRip verification not performed: %1"
 msgstr "Preverjanje AccurateRip ni bilo izvedeno: %1"
 
-#: utils/ripjob.cpp:641
+#: utils/ripjob.cpp:644
 msgctxt "Audex::RipJob|"
 msgid "Repairing the image with the CUETools database..."
 msgstr "Popravljanje slike z bazo podatkov CUETools..."
 
-#: utils/ripjob.cpp:662
+#: utils/ripjob.cpp:665
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -3118,24 +3135,24 @@ msgstr[3] ""
 "Slika je bila popravljena z bazo podatkov CUETools (popravljene %n "
 "vrednosti)."
 
-#: utils/ripjob.cpp:665
+#: utils/ripjob.cpp:668
 msgctxt "Audex::RipJob|"
 msgid "Verifying the repaired image..."
 msgstr "Preverjanje popravljene slike..."
 
-#: utils/ripjob.cpp:709
+#: utils/ripjob.cpp:712
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "The repaired image could not be verified: %1"
 msgstr "Popravljene slike ni bilo mogoče preveriti: %1"
 
-#: utils/ripjob.cpp:712
+#: utils/ripjob.cpp:715
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "The image could not be repaired: %1"
 msgstr "Slike ni bilo mogoče popraviti: %1"
 
-#: utils/ripjob.cpp:766
+#: utils/ripjob.cpp:769
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the rip log %1: %2"
