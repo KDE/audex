@@ -10,6 +10,8 @@ add_executable(
   test_framework.h
   test_readplan.cpp
   test_recorder.cpp
+  test_replay.cpp
+  replayeddrive.cpp
   test_ripengine.cpp
   test_subchannel.cpp
   test_mmcparse.cpp
@@ -43,7 +45,8 @@ target_include_directories(audex_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/..)
 target_link_libraries(audex_tests PRIVATE audexengine)
 # the AIFF plugin needs no codec library, so it is always there to test
 add_dependencies(audex_tests audex_aiff)
-target_compile_definitions(audex_tests PRIVATE AUDEX_TEST_PLUGIN_DIR="${AUDEX_ENCODER_PLUGIN_BUILD_DIR}")
+target_compile_definitions(audex_tests PRIVATE AUDEX_TEST_PLUGIN_DIR="${AUDEX_ENCODER_PLUGIN_BUILD_DIR}"
+                                               AUDEX_TEST_RECORDINGS_DIR="${CMAKE_CURRENT_SOURCE_DIR}/recordings")
 
 add_test(NAME audex_tests COMMAND audex_tests)
 
