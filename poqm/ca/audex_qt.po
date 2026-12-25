@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: audex\n"
-"PO-Revision-Date: 2026-12-16 12:42+0100\n"
+"PO-Revision-Date: 2026-12-24 08:48+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -888,50 +888,34 @@ msgid_plural "Re-read after %n far read(s): %1 us"
 msgstr[0] "Torna a llegir després de %n lectura avançada: %1 nostres"
 msgstr[1] "Torna a llegir després de %n lectures avançades: %1 nostres"
 
-#: core/cdg.cpp:260
-msgctxt "Audex::Cdg|"
-msgid "Reading the CD+G sub-channel (1 of 2)..."
-msgstr "S'està llegint el subcanal CD+G (1 de 2)..."
-
-#: core/cdg.cpp:269
+#: core/cdg.cpp:506
 msgctxt "Audex::Cdg|"
 msgid "the drive did not answer a read of the raw sub-channel in time"
 msgstr "la unitat no ha respost a una lectura del subcanal en brut a temps"
 
-#: core/cdg.cpp:273
+#: core/cdg.cpp:510
 msgctxt "Audex::Cdg|"
 msgid "the drive does not deliver the raw sub-channel"
 msgstr "la unitat no lliura el subcanal en brut"
 
-#: core/cdg.cpp:278
+#: core/cdg.cpp:570 core/cdg.cpp:615
+#, qt-format
+msgctxt "Audex::Cdg|"
+msgid "Reading %n sector(s) of the CD+G sub-channel again..."
+msgid_plural "Reading %n sector(s) of the CD+G sub-channel again..."
+msgstr[0] "S'està llegint %n sector del subcanal CD+G de nou..."
+msgstr[1] "S'estan llegint %n sectors del subcanal CD+G de nou..."
+
+#: core/cdg.cpp:593
 msgctxt "Audex::Cdg|"
 msgid "Reading the CD+G sub-channel (2 of 2)..."
 msgstr "S'està llegint el subcanal CD+G (2 de 2)..."
 
-#: core/cdg.cpp:295
+#: core/cdg.cpp:648
 #, qt-format
 msgctxt "Audex::Cdg|"
 msgid "the sub-channel could be read up to LBA %1 only"
 msgstr "el subcanal només es pot llegir fins al LBA %1"
-
-#: core/cdg.cpp:325
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cdg|"
-#| msgid ""
-#| "Reading %n sector(s) of the CD+G sub-channel again: the two reads "
-#| "differ..."
-#| msgid_plural ""
-#| "Reading %n sector(s) of the CD+G sub-channel again: the two reads "
-#| "differ..."
-msgctxt "Audex::Cdg|"
-msgid "Reading %n sector(s) of the CD+G sub-channel again..."
-msgid_plural "Reading %n sector(s) of the CD+G sub-channel again..."
-msgstr[0] ""
-"S'està llegint %n sector del subcanal CD+G de nou: les dues lectures "
-"difereixen..."
-msgstr[1] ""
-"S'estan llegint %n sectors del subcanal CD+G de nou: les dues lectures "
-"difereixen..."
 
 #: core/cdtext.cpp:55
 msgctxt "Audex::CdText|"
@@ -961,29 +945,29 @@ msgid_plural "%n CD-Text pack(s) dropped because of CRC errors"
 msgstr[0] "%n paquet de CD-Text eliminat a causa d'errors CRC"
 msgstr[1] "%n paquets de CD-Text eliminats a causa d'errors CRC"
 
-#: core/drivefeatures.cpp:189 core/drivefeatures.cpp:266
+#: core/drivefeatures.cpp:192 core/drivefeatures.cpp:269
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: the drive did not answer in time"
 msgstr "no s'ha provat: la unitat no ha respost a temps"
 
-#: core/drivefeatures.cpp:189
+#: core/drivefeatures.cpp:192
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: no usable position on this disc"
 msgstr "no s'ha provat: posició no usable en aquest disc"
 
-#: core/drivefeatures.cpp:240
+#: core/drivefeatures.cpp:243
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%1 sectors per command: failed"
 msgstr "%1 sectors per ordre: ha fallat"
 
-#: core/drivefeatures.cpp:243
+#: core/drivefeatures.cpp:246
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%1 sectors per command: ok"
 msgstr "%1 sectors per ordre: d'acord"
 
-#: core/drivefeatures.cpp:248
+#: core/drivefeatures.cpp:251
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "up to %n sector(s) per command (no limit found)"
@@ -991,7 +975,7 @@ msgid_plural "up to %n sector(s) per command (no limit found)"
 msgstr[0] "fins a %n sector per ordre (no s'ha trobat cap límit)"
 msgstr[1] "fins a %n sectors per ordre (no s'ha trobat cap límit)"
 
-#: core/drivefeatures.cpp:249
+#: core/drivefeatures.cpp:252
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "up to %n sector(s) per command"
@@ -999,23 +983,23 @@ msgid_plural "up to %n sector(s) per command"
 msgstr[0] "fins a %n sector per ordre"
 msgstr[1] "fins a %n sectors per ordre"
 
-#: core/drivefeatures.cpp:252
+#: core/drivefeatures.cpp:255
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested"
 msgstr "no s'ha provat"
 
-#: core/drivefeatures.cpp:262 core/drivefeatures.cpp:401
-#: core/drivefeatures.cpp:656
+#: core/drivefeatures.cpp:265 core/drivefeatures.cpp:404
+#: core/drivefeatures.cpp:659
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: stopped"
 msgstr "no s'ha provat: aturat"
 
-#: core/drivefeatures.cpp:273
+#: core/drivefeatures.cpp:276
 msgctxt "Audex::DriveFeatures|"
 msgid "none: every read reaches the disc"
 msgstr "cap: cada lectura arriba al disc"
 
-#: core/drivefeatures.cpp:278
+#: core/drivefeatures.cpp:281
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "caches audio, %n far read(s) flush it"
@@ -1023,7 +1007,7 @@ msgid_plural "caches audio, %n far read(s) flush it"
 msgstr[0] "posa l'àudio a la memòria cau, %n lectura avançada la neteja"
 msgstr[1] "posa l'àudio a la memòria cau, %n lectures avançades la neteja"
 
-#: core/drivefeatures.cpp:279
+#: core/drivefeatures.cpp:282
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "caches audio, %n far read(s) did not flush it"
@@ -1031,20 +1015,20 @@ msgid_plural "caches audio, %n far read(s) did not flush it"
 msgstr[0] "posa l'àudio a la memòria cau, %n lectura avançada no la neteja"
 msgstr[1] "posa l'àudio a la memòria cau, %n lectures avançades no la neteja"
 
-#: core/drivefeatures.cpp:310
+#: core/drivefeatures.cpp:313
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: the two reads have no samples in common"
 msgstr "LBA %1: les dues lectures no tenen mostres en comú"
 
-#: core/drivefeatures.cpp:313
+#: core/drivefeatures.cpp:316
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: both reads deliver the same samples"
 msgstr "LBA %1: les dues lectures lliuren les mateixes mostres"
 
 #. %1 is a sector address, %2 a number of samples, possibly negative
-#: core/drivefeatures.cpp:318
+#: core/drivefeatures.cpp:321
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: the second read is shifted by %2 sample(s)"
@@ -1052,7 +1036,7 @@ msgid_plural "LBA %1: the second read is shifted by %2 sample(s)"
 msgstr[0] "LBA %1: la segona lectura està desplaçada per %2 mostra"
 msgstr[1] "LBA %1: la segona lectura està desplaçada per %2 mostres"
 
-#: core/drivefeatures.cpp:324
+#: core/drivefeatures.cpp:327
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid ""
@@ -1068,35 +1052,35 @@ msgstr[1] ""
 "no: les lectures són fins a %n mostres després d'una cerca; l'Audex no pot "
 "compensar-ho, les extraccions amb aquesta unitat no són fiables"
 
-#: core/drivefeatures.cpp:329
+#: core/drivefeatures.cpp:332
 msgctxt "Audex::DriveFeatures|"
 msgid "yes: repeated reads line up exactly"
 msgstr "sí: les lectures repetides s'alineen exactament"
 
-#: core/drivefeatures.cpp:331
+#: core/drivefeatures.cpp:334
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: %1 of %2 positions could not be compared"
 msgstr "no s'ha provat: no s'han pogut comparar %1 de %2 posicions"
 
-#: core/drivefeatures.cpp:346
+#: core/drivefeatures.cpp:349
 msgctxt "Audex::DriveFeatures|"
 msgid "not supported by this drive"
 msgstr "no implementat per aquesta unitat"
 
-#: core/drivefeatures.cpp:381
+#: core/drivefeatures.cpp:384
 msgctxt "Audex::DriveFeatures|"
 msgid "advertised by the drive, but reads with C2 pointers get no answer"
 msgstr ""
 "anunciat per la unitat, però les lectures amb els punters C2 no reben "
 "resposta"
 
-#: core/drivefeatures.cpp:382
+#: core/drivefeatures.cpp:385
 msgctxt "Audex::DriveFeatures|"
 msgid "advertised by the drive, but reads with C2 pointers fail"
 msgstr "anunciat per la unitat, però les lectures amb els punters C2 fallen"
 
-#: core/drivefeatures.cpp:383
+#: core/drivefeatures.cpp:386
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: read of %n sector(s) with C2 pointers: %2"
@@ -1104,23 +1088,23 @@ msgid_plural "LBA %1: read of %n sector(s) with C2 pointers: %2"
 msgstr[0] "LBA %1: lectura de %n sector amb punters C2: %2"
 msgstr[1] "LBA %1: lectura de %n sectors amb punters C2: %2"
 
-#: core/drivefeatures.cpp:385 core/drivefeatures.cpp:391
+#: core/drivefeatures.cpp:388 core/drivefeatures.cpp:394
 msgctxt "Audex::DriveFeatures|"
 msgid "no data"
 msgstr "sense dades"
 
-#: core/drivefeatures.cpp:391
+#: core/drivefeatures.cpp:394
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: read with C2 pointers failed: %2"
 msgstr "LBA %1: la lectura amb els punters C2 ha fallat: %2"
 
-#: core/drivefeatures.cpp:401
+#: core/drivefeatures.cpp:404
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: the block could not be read repeatedly"
 msgstr "no s'ha provat: el bloc no s'ha pogut llegir repetidament"
 
-#: core/drivefeatures.cpp:426
+#: core/drivefeatures.cpp:429
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%n read(s) of LBA %1: %2 faulty, %3 of them flagged by C2"
@@ -1128,7 +1112,7 @@ msgid_plural "%n read(s) of LBA %1: %2 faulty, %3 of them flagged by C2"
 msgstr[0] "%n lectura de LBA %1: %2 defectuosos, %3 d'ells marcats per C2"
 msgstr[1] "%n lectures de LBA %1: %2 defectuosos, %3 d'ells marcats per C2"
 
-#: core/drivefeatures.cpp:428
+#: core/drivefeatures.cpp:431
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%n read(s) carried C2 pointers although the data was correct"
@@ -1138,12 +1122,12 @@ msgstr[0] ""
 msgstr[1] ""
 "%n lectures han comportat punters C2 tot i que les dades són correctes"
 
-#: core/drivefeatures.cpp:431
+#: core/drivefeatures.cpp:434
 msgctxt "Audex::DriveFeatures|"
 msgid "supported, but C2 errors are reported for correct data"
 msgstr "admès, però s'informa d'errors de C2 per a dades correctes"
 
-#: core/drivefeatures.cpp:432
+#: core/drivefeatures.cpp:435
 msgctxt "Audex::DriveFeatures|"
 msgid ""
 "supported; this disc produced no read errors, so nothing could be checked"
@@ -1151,54 +1135,54 @@ msgstr ""
 "admès; aquest disc no ha produït errors de lectura, de manera que no es pot "
 "comprovar res"
 
-#: core/drivefeatures.cpp:435
+#: core/drivefeatures.cpp:438
 msgctxt "Audex::DriveFeatures|"
 msgid "supported and reliable: every faulty read was flagged"
 msgstr "compatible i fiable: totes les lectures defectuoses s'han marcat"
 
-#: core/drivefeatures.cpp:438
+#: core/drivefeatures.cpp:441
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "unreliable: %1 of %2 faulty reads were not flagged"
 msgstr "no fiable: %1 de %2 lectures defectuoses no s'han marcat"
 
-#: core/drivefeatures.cpp:455
+#: core/drivefeatures.cpp:458
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in (LBA %1): %2"
 msgstr "pista d'entrada (LBA %1): %2"
 
-#: core/drivefeatures.cpp:455
+#: core/drivefeatures.cpp:458
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out (LBA %1): %2"
 msgstr "pista de sortida (LBA %1): %2"
 
-#: core/drivefeatures.cpp:457
+#: core/drivefeatures.cpp:460
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in (LBA %1): readable, digital silence"
 msgstr "pista d'entrada (LBA %1): es pot llegir, silenci digital"
 
-#: core/drivefeatures.cpp:457
+#: core/drivefeatures.cpp:460
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out (LBA %1): readable, digital silence"
 msgstr "pista de sortida (LBA %1): es pot llegir, silenci digital"
 
-#: core/drivefeatures.cpp:459
+#: core/drivefeatures.cpp:462
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in (LBA %1): readable"
 msgstr "pista d'entrada (LBA %1): es pot llegir"
 
-#: core/drivefeatures.cpp:459
+#: core/drivefeatures.cpp:462
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out (LBA %1): readable"
 msgstr "pista de sortida (LBA %1): es pot llegir"
 
-#: core/drivefeatures.cpp:466
+#: core/drivefeatures.cpp:469
 msgctxt "Audex::DriveFeatures|"
 msgid ""
 "lead-in not tested: the audio area does not start at the beginning of the "
@@ -1206,116 +1190,116 @@ msgid ""
 msgstr ""
 "pista d'entrada no provada: l'àrea d'àudio no comença al començament del disc"
 
-#: core/drivefeatures.cpp:472
+#: core/drivefeatures.cpp:475
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out not tested: the drive stopped answering after the lead-in read"
 msgstr ""
 "pista de sortida no provada: la unitat ha deixat de respondre després de la "
 "lectura de la pista d'entrada"
 
-#: core/drivefeatures.cpp:476
+#: core/drivefeatures.cpp:479
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in and lead-out can be read"
 msgstr "pista d'entrada i pista de sortida es poden llegir"
 
-#: core/drivefeatures.cpp:479
+#: core/drivefeatures.cpp:482
 msgctxt "Audex::DriveFeatures|"
 msgid "only the lead-out can be read"
 msgstr "només es pot llegir el pista de sortida"
 
-#: core/drivefeatures.cpp:482
+#: core/drivefeatures.cpp:485
 msgctxt "Audex::DriveFeatures|"
 msgid "only the lead-in can be read"
 msgstr "només es pot llegir el pista d'entrada"
 
-#: core/drivefeatures.cpp:485
+#: core/drivefeatures.cpp:488
 msgctxt "Audex::DriveFeatures|"
 msgid "not possible: the drive refuses to read outside the audio area"
 msgstr "no és possible: la unitat rebutja llegir fora de l'àrea d'àudio"
 
-#: core/drivefeatures.cpp:509
+#: core/drivefeatures.cpp:512
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered: the drive does not answer reads of the Q sub-channel"
 msgstr "no lliurat: la unitat no respon les lectures del subcanal Q"
 
-#: core/drivefeatures.cpp:510
+#: core/drivefeatures.cpp:513
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with formatted Q sub-channel: no answer in time (timeout)"
 msgstr ""
 "READ CD amb el subcanal Q amb format: sense resposta a temps (temps d'espera "
 "exhaurit)"
 
-#: core/drivefeatures.cpp:512
+#: core/drivefeatures.cpp:515
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered by this drive"
 msgstr "no lliurat per aquesta unitat"
 
-#: core/drivefeatures.cpp:513
+#: core/drivefeatures.cpp:516
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with formatted Q sub-channel returned no data"
 msgstr "El CD READ amb el subcanal Q amb format no ha retornat dades"
 
-#: core/drivefeatures.cpp:528
+#: core/drivefeatures.cpp:531
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%1 of %2 frames valid, %3 with the requested position"
 msgstr "%1 de %2 marcs vàlids, %3 amb la posició sol·licitada"
 
-#: core/drivefeatures.cpp:531
+#: core/drivefeatures.cpp:534
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered: pregaps, indexes and ISRCs can be read"
 msgstr "lliurat: es poden llegir els «pregaps», els índexs i els ISRC"
 
-#: core/drivefeatures.cpp:531
+#: core/drivefeatures.cpp:534
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, but the frames are unusable"
 msgstr "lliurat, però els marcs no es poden utilitzar"
 
-#: core/drivefeatures.cpp:556
+#: core/drivefeatures.cpp:559
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered: the drive does not answer reads of the raw sub-channel"
 msgstr "no lliurat: la unitat no respon a les lectures del subcanal en brut"
 
-#: core/drivefeatures.cpp:557
+#: core/drivefeatures.cpp:560
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with raw P-W sub-channel: no answer in time (timeout)"
 msgstr ""
 "READ CD amb el subcanal P-W en brut: sense resposta a temps (temps d'espera "
 "exhaurit)"
 
-#: core/drivefeatures.cpp:559
+#: core/drivefeatures.cpp:562
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered by this drive: CD+G graphics cannot be read"
 msgstr "no lliurat per aquesta unitat: els gràfics de CD+G no es poden llegir"
 
-#: core/drivefeatures.cpp:560
+#: core/drivefeatures.cpp:563
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with raw P-W sub-channel returned no data"
 msgstr "El CD READ amb el subcanal P-W en brut no ha retornat dades"
 
-#: core/drivefeatures.cpp:578
+#: core/drivefeatures.cpp:581
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, but unusable: no valid Q frame in it"
 msgstr "lliurat, però no utilitzable: no hi ha cap marc Q vàlid"
 
-#: core/drivefeatures.cpp:588
+#: core/drivefeatures.cpp:591
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid ""
 "%1 of %2 blocks with a valid Q frame, the sub-channel is %3 sector(s) off"
 msgstr "%1 de %2 blocs amb un marc Q vàlid, el subcanal és a %3 sector/s"
 
-#: core/drivefeatures.cpp:594
+#: core/drivefeatures.cpp:597
 msgctxt "Audex::DriveFeatures|"
 msgid "No CD+G graphics at this position of the disc."
 msgstr "No hi ha gràfics de CD+G en aquesta posició del disc."
 
-#: core/drivefeatures.cpp:596
+#: core/drivefeatures.cpp:599
 msgctxt "Audex::DriveFeatures|"
 msgid "CD+G graphics on this disc, delivered already de-interleaved."
 msgstr "Gràfics de CD+G en aquest disc, lliurats ja desentrellaçats."
 
-#: core/drivefeatures.cpp:598
+#: core/drivefeatures.cpp:601
 msgctxt "Audex::DriveFeatures|"
 msgid ""
 "CD+G graphics on this disc, delivered as on the disc (de-interleaved by "
@@ -1324,59 +1308,59 @@ msgstr ""
 "Gràfics de CD+G en aquest disc, lliurats com en el disc (desentrellaçat per "
 "l'Audex)."
 
-#: core/drivefeatures.cpp:600
+#: core/drivefeatures.cpp:603
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered: CD+G graphics can be read"
 msgstr "lliurat: es poden llegir gràfics de CD+G"
 
-#: core/drivefeatures.cpp:600
+#: core/drivefeatures.cpp:603
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, %1 sector(s) off (corrected): CD+G graphics can be read"
 msgstr ""
 "lliurat, a %1 sector/s (corregit/s): es poden llegir els gràfics de CD+G"
 
-#: core/drivefeatures.cpp:620
+#: core/drivefeatures.cpp:623
 msgctxt "Audex::DriveFeatures|"
 msgid "Read command size"
 msgstr "Mida de l'ordre de lectura"
 
-#: core/drivefeatures.cpp:621
+#: core/drivefeatures.cpp:624
 msgctxt "Audex::DriveFeatures|"
 msgid "Audio cache"
 msgstr "Memòria cau d'àudio"
 
-#: core/drivefeatures.cpp:622
+#: core/drivefeatures.cpp:625
 msgctxt "Audex::DriveFeatures|"
 msgid "Accurate stream"
 msgstr "Flux acurat"
 
-#: core/drivefeatures.cpp:623
+#: core/drivefeatures.cpp:626
 msgctxt "Audex::DriveFeatures|"
 msgid "Q sub-channel"
 msgstr "Subcanal Q"
 
-#: core/drivefeatures.cpp:625
+#: core/drivefeatures.cpp:628
 msgctxt "Audex::DriveFeatures|"
 msgid "Read offset"
 msgstr "Decalatge de lectura"
 
-#: core/drivefeatures.cpp:628
+#: core/drivefeatures.cpp:631
 msgctxt "Audex::DriveFeatures|"
 msgid "R-W sub-channel"
 msgstr "Subcanal R-W"
 
-#: core/drivefeatures.cpp:629
+#: core/drivefeatures.cpp:632
 msgctxt "Audex::DriveFeatures|"
 msgid "Overread"
 msgstr "Sobrellegit"
 
-#: core/drivefeatures.cpp:630
+#: core/drivefeatures.cpp:633
 msgctxt "Audex::DriveFeatures|"
 msgid "C2 error pointers"
 msgstr "Punters d'error C2"
 
-#: core/drivefeatures.cpp:656
+#: core/drivefeatures.cpp:659
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: the drive stopped answering after a timeout"
 msgstr ""
@@ -1564,19 +1548,19 @@ msgstr ""
 "Segueixen més posicions sospitoses; no estan registrades una a una, el "
 "registre d'extracció les llista."
 
-#: device/drivelock.cpp:91
+#: device/drivelock.cpp:124
 #, qt-format
 msgctxt "Audex::DriveLock|"
 msgid "Cannot open %1: %2"
 msgstr "No s'ha pogut obrir %1: %2"
 
-#: device/drivelock.cpp:98
+#: device/drivelock.cpp:131
 #, qt-format
 msgctxt "Audex::DriveLock|"
 msgid "%1 is in use by another Audex program (Audex or audex-cli)."
 msgstr "%1 està en ús per part d'un altre programa Audex (Audex o audex-cli)."
 
-#: device/drivelock.cpp:99
+#: device/drivelock.cpp:132
 #, qt-format
 msgctxt "Audex::DriveLock|"
 msgid "Cannot lock %1: %2"
@@ -2664,13 +2648,13 @@ msgctxt "Audex::RipJob|"
 msgid "Opening %1..."
 msgstr "S'està obrint %1..."
 
-#: utils/ripjob.cpp:191
+#: utils/ripjob.cpp:199
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot open the drive: %1"
 msgstr "No s'ha pogut obrir la unitat: %1"
 
-#: utils/ripjob.cpp:197
+#: utils/ripjob.cpp:205
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -2694,7 +2678,7 @@ msgstr[1] ""
 "L'Audex no ho pot compensar: el mode segur informa gairebé tots els sectors "
 "com sospitosos, el mode ràpid té l'àudio desplaçat."
 
-#: utils/ripjob.cpp:201
+#: utils/ripjob.cpp:209
 msgctxt "Audex::RipJob|"
 msgid ""
 "The drive reports that it does not read accurately (no \"accurate stream\"; "
@@ -2706,7 +2690,7 @@ msgstr ""
 "com a mode sospitós i ràpid ofereix àudio desplaçat. La prova de la unitat "
 "ho mesura."
 
-#: utils/ripjob.cpp:207
+#: utils/ripjob.cpp:215
 msgctxt "Audex::RipJob|"
 msgid ""
 "Pregaps, indexes and ISRCs are not read: the drive test found no usable Q "
@@ -2715,17 +2699,17 @@ msgstr ""
 "Els «pregaps», els índexs i els ISRC no es llegeixen: la prova de la unitat "
 "no ha trobat cap subcanal Q usable en aquesta unitat."
 
-#: utils/ripjob.cpp:210
+#: utils/ripjob.cpp:218
 msgctxt "Audex::RipJob|"
 msgid "Reading pregaps, indexes and ISRCs from the Q sub-channel..."
 msgstr "S'estan llegint els «pregaps», els índexs i els ISRC del subcanal Q..."
 
-#: utils/ripjob.cpp:210
+#: utils/ripjob.cpp:218
 msgctxt "Audex::RipJob|"
 msgid "Reading pregaps and indexes from the Q sub-channel..."
 msgstr "S'estan llegint els «pregaps» i els índexs del subcanal Q..."
 
-#: utils/ripjob.cpp:236
+#: utils/ripjob.cpp:244
 msgctxt "Audex::RipJob|"
 msgid ""
 "The pregaps stay at the end of the previous track: they could not be read "
@@ -2734,17 +2718,17 @@ msgstr ""
 "Els «pregaps» es queden al final de la pista anterior: no es poden llegir "
 "del subcanal Q."
 
-#: utils/ripjob.cpp:289
+#: utils/ripjob.cpp:297
 msgctxt "Audex::RipJob|"
 msgid "Measuring the drive cache..."
 msgstr "S'està mesurant la memòria cau de la unitat..."
 
-#: utils/ripjob.cpp:297
+#: utils/ripjob.cpp:305
 msgctxt "Audex::RipJob|"
 msgid "The drive did not answer while its cache was measured."
 msgstr "La unitat no ha respost mentre es mesurava la seva memòria cau."
 
-#: utils/ripjob.cpp:302
+#: utils/ripjob.cpp:310
 msgctxt "Audex::RipJob|"
 msgid ""
 "The drive cache could not be defeated reliably; re-reads may be served from "
@@ -2753,24 +2737,24 @@ msgstr ""
 "La memòria cau de la unitat no s'ha pogut superar de manera fiable; les "
 "relectures es poden servir des de la memòria cau."
 
-#: utils/ripjob.cpp:310
+#: utils/ripjob.cpp:318
 msgctxt "Audex::RipJob|"
 msgid "Looking up the disc in the AccurateRip database..."
 msgstr "S'està cercant el disc a la base de dades AccurateRip..."
 
-#: utils/ripjob.cpp:314
+#: utils/ripjob.cpp:322
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "AccurateRip lookup failed: %1"
 msgstr "Ha fallat la cerca d'AccurateRip: %1"
 
-#: utils/ripjob.cpp:316
+#: utils/ripjob.cpp:324
 msgctxt "Audex::RipJob|"
 msgid "Disc not found in the AccurateRip database."
 msgstr "El disc no s'ha trobat a la base de dades AccurateRip."
 
 #. %1 is a number of samples, possibly negative
-#: utils/ripjob.cpp:330
+#: utils/ripjob.cpp:338
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -2786,18 +2770,18 @@ msgstr[1] ""
 "La base de dades AccurateRip coneix una altra premsada d'aquest disc "
 "(decalatge de %1 mostres); també està comprovada."
 
-#: utils/ripjob.cpp:339
+#: utils/ripjob.cpp:347
 msgctxt "Audex::RipJob|"
 msgid "Looking up the disc in the CUETools database..."
 msgstr "S'està cercant el disc a la base de dades CUETools..."
 
-#: utils/ripjob.cpp:342
+#: utils/ripjob.cpp:350
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CUETools database lookup failed: %1"
 msgstr "Ha fallat la cerca a la base de dades CUETools: %1"
 
-#: utils/ripjob.cpp:354
+#: utils/ripjob.cpp:362
 msgctxt "Audex::RipJob|"
 msgid ""
 "Tracks cannot be replaced in this image afterwards; every track is read "
@@ -2806,7 +2790,7 @@ msgstr ""
 "Les pistes no es poden reemplaçar en aquesta imatge després; cada pista es "
 "llegeix de forma segura immediatament."
 
-#: utils/ripjob.cpp:383
+#: utils/ripjob.cpp:391
 msgctxt "Audex::RipJob|"
 msgid ""
 "Tracks that AccurateRip or the CUETools database confirm after one read are "
@@ -2815,7 +2799,7 @@ msgstr ""
 "Les pistes que AccurateRip o la base de dades CUETools confirmen després "
 "d'una lectura es mantenen; les altres es tornen a llegir de manera segura."
 
-#: utils/ripjob.cpp:387
+#: utils/ripjob.cpp:395
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Extracting %n track(s) to %1"
@@ -2823,13 +2807,13 @@ msgid_plural "Extracting %n track(s) to %1"
 msgstr[0] "S'està extraient %n pista a %1"
 msgstr[1] "S'estan extraient %n pistes a %1"
 
-#: utils/ripjob.cpp:417
+#: utils/ripjob.cpp:425
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Track %1 is HDCD encoded (%2)."
 msgstr "La pista %1 està codificada amb HDCD (%2)."
 
-#: utils/ripjob.cpp:428
+#: utils/ripjob.cpp:436
 msgctxt "Audex::RipJob|"
 msgid ""
 "CD+G graphics are not read: the drive test found no raw sub-channel on this "
@@ -2838,23 +2822,26 @@ msgstr ""
 "Els gràfics de CD+G no es llegeixen: la prova de la unitat no ha trobat cap "
 "subcanal en brut en aquesta unitat."
 
-#: utils/ripjob.cpp:434 utils/ripjob.cpp:480
+#: utils/ripjob.cpp:442 utils/ripjob.cpp:488
 msgctxt "Audex::RipJob|"
 msgid "The disc carries no CD+G graphics; no .cdg files are written."
 msgstr "El disc no té gràfics de CD+G; no s'escriuen fitxers .cdg."
 
-#: utils/ripjob.cpp:437
+#: utils/ripjob.cpp:445
+#, fuzzy
+#| msgctxt "Audex::RipJob|"
+#| msgid "Reading the CD+G graphics (the sub-channel, twice)..."
 msgctxt "Audex::RipJob|"
-msgid "Reading the CD+G graphics (the sub-channel, twice)..."
+msgid "Reading the CD+G graphics..."
 msgstr "S'està llegint els gràfics de CD+G (el subcanal, dues vegades)..."
 
-#: utils/ripjob.cpp:467
+#: utils/ripjob.cpp:475
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G: %1"
 msgstr "CD+G: %1"
 
-#: utils/ripjob.cpp:469
+#: utils/ripjob.cpp:477
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -2862,9 +2849,11 @@ msgid ""
 msgid_plural ""
 "CD+G: %n sector(s) could not be read; the graphics stored there are missing."
 msgstr[0] ""
+"CD+G: no s'ha pogut llegir %n sector; falten els gràfics emmagatzemats."
 msgstr[1] ""
+"CD+G: no s'han pogut llegir %n sectors; falten els gràfics emmagatzemats."
 
-#: utils/ripjob.cpp:473
+#: utils/ripjob.cpp:481
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -2880,7 +2869,7 @@ msgstr[1] ""
 "CD+G: %n paquets de gràfics, el subcanal és a %1 sectors i desentrellaçat "
 "per la unitat."
 
-#: utils/ripjob.cpp:474
+#: utils/ripjob.cpp:482
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -2896,20 +2885,23 @@ msgstr[1] ""
 "CD+G: %n paquets de gràfics, el subcanal és a %1 sectors i no desentrellaçat "
 "per la unitat."
 
-#: utils/ripjob.cpp:478
-#, qt-format
+#: utils/ripjob.cpp:486
+#, fuzzy, qt-format
+#| msgctxt "Audex::RipJob|"
+#| msgid "CD+G: %n sector(s) read again, %1 without agreement."
+#| msgid_plural "CD+G: %n sector(s) read again, %1 without agreement."
 msgctxt "Audex::RipJob|"
-msgid "CD+G: %n sector(s) read again, %1 without agreement."
-msgid_plural "CD+G: %n sector(s) read again, %1 without agreement."
+msgid "CD+G: %n sector(s) read again, %1 still with errors."
+msgid_plural "CD+G: %n sector(s) read again, %1 still with errors."
 msgstr[0] "CD+G: %n sector es torna a llegir, %1 sense acord."
 msgstr[1] "CD+G: %n sectors es tornen a llegir, %1 sense acord."
 
-#: utils/ripjob.cpp:485
+#: utils/ripjob.cpp:493
 msgctxt "Audex::RipJob|"
 msgid "The drive was disconnected, the rip was aborted."
 msgstr "La unitat està desconnectada, s'ha interromput l'extracció."
 
-#: utils/ripjob.cpp:490
+#: utils/ripjob.cpp:498
 msgctxt "Audex::RipJob|"
 msgid ""
 "The drive was disconnected after the audio was read; the CD+G graphics were "
@@ -2918,7 +2910,7 @@ msgstr ""
 "La unitat s'ha desconnectat després de llegir l'àudio; els gràfics de CD+G "
 "no s'han llegit completament."
 
-#: utils/ripjob.cpp:496
+#: utils/ripjob.cpp:504
 msgctxt "Audex::RipJob|"
 msgid ""
 "The drive stopped answering, the rip was aborted. Switch the drive off and "
@@ -2928,19 +2920,19 @@ msgstr ""
 "i torneu a activar la unitat (una unitat USB: desconnecteu-la) abans "
 "d'utilitzar-la."
 
-#: utils/ripjob.cpp:510
+#: utils/ripjob.cpp:518
 msgctxt "Audex::RipJob|"
 msgid "Writing the tracks read again into the image..."
 msgstr "S'estan escrivint les pistes llegides de nou a la imatge..."
 
-#: utils/ripjob.cpp:528
+#: utils/ripjob.cpp:536
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Tracks %1 were replaced in the image by their secure extraction."
 msgstr ""
 "Les pistes %1 s'han reemplaçat a la imatge per la seva extracció segura."
 
-#: utils/ripjob.cpp:533
+#: utils/ripjob.cpp:541
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -2950,25 +2942,25 @@ msgstr ""
 "Les pistes que s'han tornat a llegir no s'han pogut escriure a la imatge "
 "(%1). Encara contenen la seva primera lectura."
 
-#: utils/ripjob.cpp:558
+#: utils/ripjob.cpp:566
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the HDCD tag into %1: %2"
 msgstr "No s'ha pogut escriure l'etiqueta HDCD en %1: %2"
 
-#: utils/ripjob.cpp:585
+#: utils/ripjob.cpp:593
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write %1: %2"
 msgstr "No s'ha pogut escriure %1: %2"
 
-#: utils/ripjob.cpp:591
+#: utils/ripjob.cpp:599
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G graphics saved to %1."
 msgstr "Els gràfics de CD+G s'han desat a %1."
 
-#: utils/ripjob.cpp:592
+#: utils/ripjob.cpp:600
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G graphics saved as %n .cdg file(s) next to the tracks."
@@ -2979,18 +2971,18 @@ msgstr[1] ""
 "Els gràfics de CD+G s'han desat com a %n fitxers .cdg al costat de les "
 "pistes."
 
-#: utils/ripjob.cpp:618
+#: utils/ripjob.cpp:626
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "AccurateRip verification not performed: %1"
 msgstr "No s'ha efectuat la verificació AccurateRip: %1"
 
-#: utils/ripjob.cpp:644
+#: utils/ripjob.cpp:652
 msgctxt "Audex::RipJob|"
 msgid "Repairing the image with the CUETools database..."
 msgstr "Reparació de la imatge amb la base de dades CUETools..."
 
-#: utils/ripjob.cpp:665
+#: utils/ripjob.cpp:673
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -3002,24 +2994,24 @@ msgstr[0] ""
 msgstr[1] ""
 "La imatge s'ha reparat amb la base de dades CUETools (%n valors corregits)."
 
-#: utils/ripjob.cpp:668
+#: utils/ripjob.cpp:676
 msgctxt "Audex::RipJob|"
 msgid "Verifying the repaired image..."
 msgstr "S'està verificant la imatge reparada..."
 
-#: utils/ripjob.cpp:712
+#: utils/ripjob.cpp:720
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "The repaired image could not be verified: %1"
 msgstr "No s'ha pogut verificar la imatge reparada: %1"
 
-#: utils/ripjob.cpp:715
+#: utils/ripjob.cpp:723
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "The image could not be repaired: %1"
 msgstr "No s'ha pogut reparar la imatge: %1"
 
-#: utils/ripjob.cpp:769
+#: utils/ripjob.cpp:777
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the rip log %1: %2"
@@ -3211,3 +3203,7 @@ msgstr "Resultat: l'extracció no és correcta (ja no)."
 msgctxt "Audex::Verify|"
 msgid "Result: %1"
 msgstr "Resultat: %1"
+
+#~ msgctxt "Audex::Cdg|"
+#~ msgid "Reading the CD+G sub-channel (1 of 2)..."
+#~ msgstr "S'està llegint el subcanal CD+G (1 de 2)..."

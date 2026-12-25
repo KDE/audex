@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: audex\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:06+0000\n"
+"POT-Creation-Date: 2026-12-25 01:01+0000\n"
 "PO-Revision-Date: 2012-07-02 11:29+0700\n"
 "Last-Translator: sutha <sutha@khmeros.info>\n"
 "Language-Team: Khmer <support@khmeros>\n"
@@ -449,7 +449,7 @@ msgstr ""
 msgid "Drive Assistant"
 msgstr "ថាស​ដ្រាយ​បើក"
 
-#: dialogs/driveassistantdialog.cpp:87 dialogs/driveassistantdialog.cpp:262
+#: dialogs/driveassistantdialog.cpp:87 dialogs/driveassistantdialog.cpp:264
 #, kde-format
 msgid "Start Test"
 msgstr ""
@@ -488,72 +488,72 @@ msgstr "ចាប់​ផ្ដើម​អាន​បទ​ %2 ជា​ម�
 msgid "The disc in the drive has no audio tracks."
 msgstr ""
 
-#: dialogs/driveassistantdialog.cpp:199
+#: dialogs/driveassistantdialog.cpp:201
 #, kde-format
 msgid "not measured: this disc is not in the AccurateRip database"
 msgstr ""
 
-#: dialogs/driveassistantdialog.cpp:200
+#: dialogs/driveassistantdialog.cpp:202
 #, kde-format
 msgctxt "@info %1 is the reason"
 msgid "not measured: %1"
 msgstr ""
 
-#: dialogs/driveassistantdialog.cpp:208
+#: dialogs/driveassistantdialog.cpp:210
 #, kde-format
 msgid "%1 sample"
 msgid_plural "%1 samples"
 msgstr[0] ""
 
-#: dialogs/driveassistantdialog.cpp:208
+#: dialogs/driveassistantdialog.cpp:210
 #, kde-format
 msgid "not measured"
 msgstr ""
 
 #. i18n: %1 is the name of a check, e.g. Audio cache
-#: dialogs/driveassistantdialog.cpp:232
+#: dialogs/driveassistantdialog.cpp:234
 #, kde-format
 msgid "Measuring: %1..."
 msgstr ""
 
-#: dialogs/driveassistantdialog.cpp:236
+#: dialogs/driveassistantdialog.cpp:238
 #, kde-format
 msgid "running..."
 msgstr ""
 
 #. i18n: %1 is the name of a drive check, %2 its result
-#: dialogs/driveassistantdialog.cpp:249
+#: dialogs/driveassistantdialog.cpp:251
 #, kde-format
 msgctxt "drive check: result"
 msgid "%1: %2"
 msgstr ""
 
-#: dialogs/driveassistantdialog.cpp:256
+#: dialogs/driveassistantdialog.cpp:258
 #, kde-format
 msgid "Finishing the test and releasing the drive..."
 msgstr ""
 
-#: dialogs/driveassistantdialog.cpp:262
+#: dialogs/driveassistantdialog.cpp:264
 #, kde-format
 msgid "Stop"
 msgstr ""
 
-#: dialogs/driveassistantdialog.cpp:268
+#: dialogs/driveassistantdialog.cpp:270
 #, kde-format
 msgid "Measuring..."
 msgstr ""
 
-#: dialogs/driveassistantdialog.cpp:278
+#: dialogs/driveassistantdialog.cpp:280
 #, kde-format
 msgid "The drive could not be tested: %1"
 msgstr ""
 
-#: dialogs/driveassistantdialog.cpp:282
+#: dialogs/driveassistantdialog.cpp:284
 #, kde-format
 msgid "Stopped. Nothing has been changed."
 msgstr ""
 
-#: dialogs/driveassistantdialog.cpp:290
+#: dialogs/driveassistantdialog.cpp:292
 #, kde-format
 msgid ""
 "The drive stopped answering after a command timed out. Switch it off and on "
@@ -561,7 +561,7 @@ msgid ""
 "measured."
 msgstr ""
 
-#: dialogs/driveassistantdialog.cpp:292
+#: dialogs/driveassistantdialog.cpp:294
 #, kde-format
 msgid ""
 "The drive stopped answering during the check \"%1\". Switch it off and on "
@@ -570,7 +570,7 @@ msgid ""
 msgstr ""
 
 #. i18n: Apply is the button of this dialog; use its usual translation
-#: dialogs/driveassistantdialog.cpp:300
+#: dialogs/driveassistantdialog.cpp:302
 #, kde-format
 msgid ""
 "Done. Apply stores the results for this drive, fills in the settings that "
@@ -578,7 +578,7 @@ msgid ""
 msgstr ""
 
 #. i18n: Apply is the button of this dialog; use its usual translation
-#: dialogs/driveassistantdialog.cpp:302
+#: dialogs/driveassistantdialog.cpp:304
 #, kde-format
 msgid ""
 "Done. Apply stores the results for this drive and fills in the settings that "
@@ -796,13 +796,13 @@ msgid "Track %1 of %2"
 msgstr "បទ %1"
 
 #: dialogs/extractingprogressdialog.cpp:321
-#: dialogs/extractingprogressdialog.cpp:416
+#: dialogs/extractingprogressdialog.cpp:418
 #, kde-format
 msgid "Sector %1 of %2"
 msgstr ""
 
 #: dialogs/extractingprogressdialog.cpp:322
-#: dialogs/extractingprogressdialog.cpp:417
+#: dialogs/extractingprogressdialog.cpp:419
 #, fuzzy, kde-format
 #| msgid "Never skip on read error"
 msgid "%1 read error"
@@ -816,7 +816,7 @@ msgid "%1 · re-read %2 of %3 · %4"
 msgstr ""
 
 #: dialogs/extractingprogressdialog.cpp:326
-#: dialogs/extractingprogressdialog.cpp:418
+#: dialogs/extractingprogressdialog.cpp:420
 #, kde-format
 msgctxt "sector, read errors"
 msgid "%1 · %2"
@@ -835,197 +835,202 @@ msgstr ""
 
 #: dialogs/extractingprogressdialog.cpp:404
 #, kde-format
-msgid "Differing sectors of the CD+G graphics again"
+msgid "Some sectors of the CD+G graphics again"
 msgstr ""
 
 #: dialogs/extractingprogressdialog.cpp:406
 #, kde-format
+msgid "CD+G graphics"
+msgstr ""
+
+#: dialogs/extractingprogressdialog.cpp:408
+#, kde-format
 msgid "CD+G graphics, pass %1 of 2"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:461
+#: dialogs/extractingprogressdialog.cpp:463
 #, fuzzy, kde-format
 #| msgid "Reading finished"
 msgid "Ripping canceled."
 msgstr "បាន​បញ្ចប់​ការ​អាន"
 
-#: dialogs/extractingprogressdialog.cpp:463
+#: dialogs/extractingprogressdialog.cpp:465
 #, fuzzy, kde-format
 #| msgid "Reading finished"
 msgid "Ripping failed."
 msgstr "បាន​បញ្ចប់​ការ​អាន"
 
-#: dialogs/extractingprogressdialog.cpp:466
+#: dialogs/extractingprogressdialog.cpp:468
 #, kde-format
 msgid "%1 position could not be read reliably; the audio may contain errors."
 msgid_plural ""
 "%1 positions could not be read reliably; the audio may contain errors."
 msgstr[0] ""
 
-#: dialogs/extractingprogressdialog.cpp:471
+#: dialogs/extractingprogressdialog.cpp:473
 #, kde-format
 msgid "%1 track does not match the AccurateRip database."
 msgid_plural "%1 tracks do not match the AccurateRip database."
 msgstr[0] ""
 
-#: dialogs/extractingprogressdialog.cpp:473
+#: dialogs/extractingprogressdialog.cpp:475
 #, kde-format
 msgid "%1 track does not match the CUETools database."
 msgid_plural "%1 tracks do not match the CUETools database."
 msgstr[0] ""
 
-#: dialogs/extractingprogressdialog.cpp:494
-#: dialogs/extractingprogressdialog.cpp:582
+#: dialogs/extractingprogressdialog.cpp:496
+#: dialogs/extractingprogressdialog.cpp:584
 #, fuzzy, kde-format
 #| msgid "Cancel"
 msgid "Canceled"
 msgstr "បោះបង់"
 
-#: dialogs/extractingprogressdialog.cpp:496
-#: dialogs/extractingprogressdialog.cpp:510
+#: dialogs/extractingprogressdialog.cpp:498
+#: dialogs/extractingprogressdialog.cpp:512
 #, kde-format
 msgid "Not performed"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:502
+#: dialogs/extractingprogressdialog.cpp:504
 #, kde-format
 msgid "%1 track extracted without read errors"
 msgid_plural "%1 tracks extracted without read errors"
 msgstr[0] ""
 
-#: dialogs/extractingprogressdialog.cpp:504
+#: dialogs/extractingprogressdialog.cpp:506
 #, kde-format
 msgid "Extracted with %1 unreliable position"
 msgid_plural "Extracted with %1 unreliable positions"
 msgstr[0] ""
 
-#: dialogs/extractingprogressdialog.cpp:505
+#: dialogs/extractingprogressdialog.cpp:507
 #, kde-format
 msgid "Extracted with warnings, see rip log"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:506
+#: dialogs/extractingprogressdialog.cpp:508
 #, fuzzy, kde-format
 #| msgid "Extracting finished."
 msgid "Extraction failed"
 msgstr "បាន​បញ្ចប់​ការ​ស្រង់​ចេញ ។"
 
-#: dialogs/extractingprogressdialog.cpp:510
-#: dialogs/extractingprogressdialog.cpp:686
+#: dialogs/extractingprogressdialog.cpp:512
+#: dialogs/extractingprogressdialog.cpp:688
 #, kde-format
 msgid "Not requested"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:512
+#: dialogs/extractingprogressdialog.cpp:514
 #, kde-format
 msgid "The repaired image could not be verified"
 msgstr ""
 
 #. i18n: AccurateRip and CTDB (CUETools database) are names of online databases
-#: dialogs/extractingprogressdialog.cpp:515
+#: dialogs/extractingprogressdialog.cpp:517
 #, kde-format
 msgid "%1 track confirmed by AccurateRip or CTDB"
 msgid_plural "%1 tracks confirmed by AccurateRip or CTDB"
 msgstr[0] ""
 
-#: dialogs/extractingprogressdialog.cpp:519
+#: dialogs/extractingprogressdialog.cpp:521
 #, kde-format
 msgid "%2 of %1 track confirmed"
 msgid_plural "%2 of %1 tracks confirmed"
 msgstr[0] ""
 
-#: dialogs/extractingprogressdialog.cpp:521
+#: dialogs/extractingprogressdialog.cpp:523
 #, kde-format
 msgid "Database mismatches detected"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:523
+#: dialogs/extractingprogressdialog.cpp:525
 #, fuzzy, kde-format
 #| msgid "CDD Lookup Failure"
 msgid "Database lookup failed"
 msgstr "ភាព​បរាជ័យ​ក្នុង​ការ​រក​មើល CDD"
 
-#: dialogs/extractingprogressdialog.cpp:525
+#: dialogs/extractingprogressdialog.cpp:527
 #, kde-format
 msgid "Verification incomplete, see rip log"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:532
+#: dialogs/extractingprogressdialog.cpp:534
 #, kde-format
 msgid "%1 optional output task failed"
 msgid_plural "%1 optional output tasks failed"
 msgstr[0] ""
 
 #. i18n: %1 is the folder the audio files were written to
-#: dialogs/extractingprogressdialog.cpp:536
+#: dialogs/extractingprogressdialog.cpp:538
 #, fuzzy, kde-format
 #| msgid "Save %1"
 msgid "Saved to %1"
 msgstr "រក្សាទុក %1"
 
-#: dialogs/extractingprogressdialog.cpp:537
+#: dialogs/extractingprogressdialog.cpp:539
 #, kde-format
 msgid "Audio saved, but some output operations failed, see rip log"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:538
+#: dialogs/extractingprogressdialog.cpp:540
 #, fuzzy, kde-format
 #| msgid "Output File"
 msgid "Audio output failed"
 msgstr "ឯកសារ​លទ្ធផល"
 
-#: dialogs/extractingprogressdialog.cpp:541
+#: dialogs/extractingprogressdialog.cpp:543
 #, kde-format
 msgid "External command running separately, result pending"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:555
+#: dialogs/extractingprogressdialog.cpp:557
 #, fuzzy, kde-format
 #| msgid "Show rip log..."
 msgid "Show Rip Log..."
 msgstr "បង្ហាញ​កំណត់ហេតុ​បម្លែង..."
 
-#: dialogs/extractingprogressdialog.cpp:560
+#: dialogs/extractingprogressdialog.cpp:562
 #, kde-format
 msgid "Open Folder"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:574
+#: dialogs/extractingprogressdialog.cpp:576
 #, fuzzy, kde-format
 #| msgid "Finished!"
 msgid "Finished"
 msgstr "បាន​បញ្ចប់ !"
 
-#: dialogs/extractingprogressdialog.cpp:578
+#: dialogs/extractingprogressdialog.cpp:580
 #, kde-format
 msgid "Finished with warnings"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:586
+#: dialogs/extractingprogressdialog.cpp:588
 #, fuzzy, kde-format
 #| msgid "Failed!"
 msgid "Failed"
 msgstr "បាន​បរាជ័យ !"
 
 #. i18n: %1 is what is being read, %2 the read speed as a multiple of the normal playback speed of a CD
-#: dialogs/extractingprogressdialog.cpp:679
+#: dialogs/extractingprogressdialog.cpp:681
 #, kde-format
 msgctxt "what is read, read speed"
 msgid "%1 · %2×"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:690
+#: dialogs/extractingprogressdialog.cpp:692
 #, kde-format
 msgid "Waiting for the first track"
 msgstr ""
 
-#: dialogs/extractingprogressdialog.cpp:695
+#: dialogs/extractingprogressdialog.cpp:697
 #, kde-format
 msgid "%2 of %1 track confirmed so far"
 msgid_plural "%2 of %1 tracks confirmed so far"
 msgstr[0] ""
 
-#: dialogs/extractingprogressdialog.cpp:747
+#: dialogs/extractingprogressdialog.cpp:749
 #, fuzzy, kde-format
 #| msgid "Ripping OK."
 msgid "Ripping log"
@@ -1937,62 +1942,62 @@ msgstr ""
 msgid "The CD in %1 cannot be read"
 msgstr ""
 
-#: mainwindow.cpp:1032
+#: mainwindow.cpp:1033
 #, kde-format
 msgid ""
 "gnudb requires an email address with every request. Please enter one in the "
 "settings."
 msgstr ""
 
-#: mainwindow.cpp:1033 mainwindow.cpp:1053 mainwindow.cpp:1055
+#: mainwindow.cpp:1034 mainwindow.cpp:1054 mainwindow.cpp:1056
 #, fuzzy, kde-format
 #| msgid "Phonon Metadata"
 msgid "Metadata Lookup"
 msgstr "ទិន្នន័យ​មេតា Phonon"
 
-#: mainwindow.cpp:1053
+#: mainwindow.cpp:1054
 #, kde-format
 msgid "The metadata lookup failed."
 msgstr ""
 
-#: mainwindow.cpp:1055
+#: mainwindow.cpp:1056
 #, kde-format
 msgid "No metadata found for this disc."
 msgstr ""
 
-#: mainwindow.cpp:1103
+#: mainwindow.cpp:1104
 #, kde-format
 msgid ""
 "Cover Art Archive: the cover chosen for all releases of “%1”; this release "
 "has none of its own."
 msgstr ""
 
-#: mainwindow.cpp:1104
+#: mainwindow.cpp:1105
 #, kde-format
 msgid "Cover Art Archive: front cover of the release “%1”."
 msgstr ""
 
 #. i18n: %1 is the name of a metadata service, e.g. MusicBrainz
-#: mainwindow.cpp:1111
+#: mainwindow.cpp:1112
 #, kde-format
 msgid "%1 offers no cover for this album."
 msgstr ""
 
-#: mainwindow.cpp:1112
+#: mainwindow.cpp:1113
 #, kde-format
 msgid ""
 "Only the release group has a cover, and its use is turned off in the "
 "settings."
 msgstr ""
 
-#: mainwindow.cpp:1188
+#: mainwindow.cpp:1189
 #, fuzzy, kde-format
 #| msgid "No cover found."
 msgid "No cover was found for “%1”."
 msgstr "រក​មិន​ឃើញ​គម្រប​ ។"
 
 #. i18n: %1 is one sentence or more naming the missing plugins
-#: mainwindow.cpp:1300
+#: mainwindow.cpp:1301
 #, kde-format
 msgid "Profiles that need a missing encoder plugin are disabled. %1"
 msgstr ""
@@ -3730,8 +3735,8 @@ msgstr ""
 #, kde-format
 msgid ""
 "<html><head/><body><p>For discs on which &quot;Detect CD+G graphics&quot; "
-"found graphics: after the audio, read the sub-channel twice and save the CD"
-"+G graphics next to the audio files, one .cdg file per track or one for an "
+"found graphics: after the audio, read the sub-channel and save the CD+G "
+"graphics next to the audio files, one .cdg file per track or one for an "
 "image. Players such as VLC, mpv or karaoke software show them with the audio "
 "file of the same name.</p></body></html>"
 msgstr ""
