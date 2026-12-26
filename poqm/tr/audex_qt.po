@@ -2,16 +2,17 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-10 19:09+0300\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-26 00:39+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Qt-Contexts: true\n"
+"X-Generator: Poedit 3.10\n"
 
 #. %1 is a read offset with its sign, e.g. +6 or -1164; %n is its absolute value. The result is put in for %1 in other strings, e.g. "%1, measured with %n disc(s)"
 #: cli/common.cpp:69
@@ -19,8 +20,8 @@ msgstr ""
 msgctxt "Audex::Cli|"
 msgid "%1 sample(s)"
 msgid_plural "%1 sample(s)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 örnek"
+msgstr[1] "%1 örnek"
 
 #: cli/common.cpp:111
 msgctxt "Audex::Cli|"
@@ -31,27 +32,27 @@ msgstr "Bulunan optik sürücü yok; --device ile bir tane belirtin."
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Several drives found (%1); choose one with --device."
-msgstr ""
+msgstr "Birkaç sürücü bulundu (%1); --device ile birini seçin."
 
 #: cli/common.cpp:119
 msgctxt "Audex::Cli|"
 msgid "The drive, e.g. /dev/sr0 (default: the only one)."
-msgstr ""
+msgstr "Sürücü, örneğin /dev/sr0 (varsayılan: tek olan)."
 
 #: cli/common.cpp:119
 msgctxt "Audex::Cli|value of --device"
 msgid "node"
-msgstr ""
+msgstr "düğüm"
 
 #: cli/disc.cpp:35
 msgctxt "Audex::Cli|"
 msgid "unknown drive model"
-msgstr ""
+msgstr "Bilinmeyen sürücü modeli"
 
 #: cli/disc.cpp:38
 msgctxt "Audex::Cli|"
 msgid "none (measure it with \"audex-cli offset\")"
-msgstr ""
+msgstr "Yok (“audex-cli offset” ile ölçün)"
 
 #. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %n counts the discs
 #: cli/disc.cpp:40
@@ -59,18 +60,18 @@ msgstr ""
 msgctxt "Audex::Cli|"
 msgid "%1, measured with %n disc(s)"
 msgid_plural "%1, measured with %n disc(s)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1, %n disk ile ölçüldü"
+msgstr[1] "%1, %n disk ile ölçüldü"
 
 #: cli/disc.cpp:45
 msgctxt "Audex::Cli|HDCD flag"
 msgid "on"
-msgstr ""
+msgstr "Açık"
 
 #: cli/disc.cpp:45
 msgctxt "Audex::Cli|HDCD flag"
 msgid "off"
-msgstr ""
+msgstr "Kapalı"
 
 #: cli/disc.cpp:53
 msgctxt "Audex::Cli|"
@@ -78,135 +79,137 @@ msgid ""
 "Shows the drive and the disc in it: tracks, lengths, data tracks, hidden "
 "track, CD-Text, HDCD and CD+G graphics."
 msgstr ""
+"Sürücüyü ve içindeki diski gösterir: Parçalar, uzunluklar, veri parçaları, "
+"gizli parça, CD metni, HDCD ve CD+G grafikleri."
 
 #: cli/disc.cpp:55 cli/disc.cpp:133 cli/main.cpp:121 cli/rip.cpp:129
 msgctxt "Audex::Cli|"
 msgid "The command."
-msgstr ""
+msgstr "Komut."
 
 #: cli/disc.cpp:57
 msgctxt "Audex::Cli|"
 msgid "Skip the HDCD and CD+G checks (they read a few seconds of the disc)."
-msgstr ""
+msgstr "HDCD ve CD+G denetimlerini atla (diskin birkaç saniyesini okurlar)."
 
 #: cli/disc.cpp:72 cli/disc.cpp:181
 msgctxt "Audex::Cli|"
 msgid "Drive"
-msgstr ""
+msgstr "Sürücü"
 
 #: cli/disc.cpp:73 cli/disc.cpp:182
 msgctxt "Audex::Cli|"
 msgid "Read offset"
-msgstr ""
+msgstr "Okuma ofseti"
 
 #: cli/disc.cpp:74
 msgctxt "Audex::Cli|"
 msgid "Medium"
-msgstr ""
+msgstr "Ortam"
 
 #: cli/disc.cpp:75
 msgctxt "Audex::Cli|"
 msgid "Audio"
-msgstr ""
+msgstr "Ses"
 
 #: cli/disc.cpp:75
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%n track(s), %1"
 msgid_plural "%n track(s), %1"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n parça, %1"
+msgstr[1] "%n parça, %1"
 
 #: cli/disc.cpp:76
 msgctxt "Audex::Cli|"
 msgid "Disc IDs"
-msgstr ""
+msgstr "Disk kimlikleri"
 
 #. %1 is the CDDB disc ID, %2 the MusicBrainz disc ID
 #: cli/disc.cpp:78
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "CDDB %1, MusicBrainz %2"
-msgstr ""
+msgstr "CDDB %1, MusicBrainz %2"
 
 #. %1 is the artist, %2 the album, as the CD-Text gives them
 #: cli/disc.cpp:82
 #, qt-format
 msgctxt "Audex::Cli|artist / album"
 msgid "%1 / %2"
-msgstr ""
+msgstr "%1 / %2"
 
 #: cli/disc.cpp:84
 msgctxt "Audex::Cli|CD-Text"
 msgid "none"
-msgstr ""
+msgstr "Yok"
 
 #: cli/disc.cpp:89
 msgctxt "Audex::Cli|"
 msgid "Checking for HDCD and CD+G graphics..."
-msgstr ""
+msgstr "HDCD ve CD+G grafikleri denetleniyor…"
 
 #: cli/disc.cpp:92
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "not checked (%1)"
-msgstr ""
+msgstr "Denetlenmedi (%1)"
 
 #: cli/disc.cpp:92
 msgctxt "Audex::Cli|"
 msgid "not checked"
-msgstr ""
+msgstr "Denetlenmedi"
 
 #: cli/disc.cpp:100
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "yes (peak extend %1, transient filter %2)"
-msgstr ""
+msgstr "Evet (tepe genişletme %1, geçici süzgeç %2)"
 
 #: cli/disc.cpp:101 cli/disc.cpp:102
 msgctxt "Audex::Cli|"
 msgid "no"
-msgstr ""
+msgstr "Hayır"
 
 #: cli/disc.cpp:102
 msgctxt "Audex::Cli|"
 msgid "yes (rip with --cdg for .cdg files)"
-msgstr ""
+msgstr "Evet (.cdg dosyaları için --cdg ile aktarın)"
 
 #: cli/disc.cpp:105
 msgctxt "Audex::Cli|"
 msgid "Track"
-msgstr ""
+msgstr "Parça"
 
 #: cli/disc.cpp:105
 msgctxt "Audex::Cli|"
 msgid "Start"
-msgstr ""
+msgstr "Başlangıç"
 
 #: cli/disc.cpp:105
 msgctxt "Audex::Cli|"
 msgid "Length"
-msgstr ""
+msgstr "Uzunluk"
 
 #: cli/disc.cpp:110
 msgctxt "Audex::Cli|"
 msgid "hidden track one audio (digital silence)"
-msgstr ""
+msgstr "Gizli parça sesi (dijital sessizlik)"
 
 #: cli/disc.cpp:110
 msgctxt "Audex::Cli|"
 msgid "hidden track one audio"
-msgstr ""
+msgstr "Gizli parça sesi"
 
 #: cli/disc.cpp:114
 msgctxt "Audex::Cli|"
 msgid "data"
-msgstr ""
+msgstr "Veri"
 
 #: cli/disc.cpp:116
 msgctxt "Audex::Cli|"
 msgid "pre-emphasis"
-msgstr ""
+msgstr "Ön vurgu"
 
 #: cli/disc.cpp:129
 #, qt-format
@@ -216,73 +219,76 @@ msgid ""
 "the AccurateRip database, and saves it for the drive model in %1. Confirm it "
 "with one or two other discs."
 msgstr ""
+"Sürücünün okuma ofsetini, AccurateRip veri tabanında bulunması gereken "
+"içindeki diskle ölçer ve sürücü modeli için %1 içine kaydeder. Bir veya iki "
+"başka diskle onaylayın."
 
 #: cli/disc.cpp:145 cli/rip.cpp:179
 msgctxt "Audex::Cli|"
 msgid "The disc has no audio tracks."
-msgstr ""
+msgstr "Diskte ses parçası yok."
 
 #: cli/disc.cpp:149
 msgctxt "Audex::Cli|"
 msgid "Looking up the disc in the AccurateRip database..."
-msgstr ""
+msgstr "Disk, AccurateRip veri tabanında aranıyor…"
 
 #: cli/disc.cpp:157
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "AccurateRip lookup failed: %1"
-msgstr ""
+msgstr "AccurateRip araması başarısız oldu: %1"
 
 #: cli/disc.cpp:160
 msgctxt "Audex::Cli|"
 msgid "This disc is not in the AccurateRip database. Try a more common one."
-msgstr ""
+msgstr "Bu disk AccurateRip veri tabanında yok. Daha yaygın bir tane deneyin."
 
 #: cli/disc.cpp:164
 msgctxt "Audex::Cli|"
 msgid "Measuring the read offset..."
-msgstr ""
+msgstr "Okuma ofseti ölçülüyor…"
 
 #: cli/disc.cpp:175
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "The read offset could not be measured with this disc. %1"
-msgstr ""
+msgstr "Okuma ofseti bu diskle ölçülemedi. %1"
 
 #: cli/disc.cpp:191 cli/disc.cpp:193 cli/disc.cpp:200
 msgctxt "Audex::Cli|"
 msgid "Drive list"
-msgstr ""
+msgstr "Sürücü listesi"
 
 #: cli/disc.cpp:191
 msgctxt "Audex::Cli|"
 msgid "not reachable"
-msgstr ""
+msgstr "Ulaşılamıyor"
 
 #: cli/disc.cpp:191
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "not reachable (%1)"
-msgstr ""
+msgstr "Ulaşılamıyor (%1)"
 
 #: cli/disc.cpp:193
 msgctxt "Audex::Cli|"
 msgid "this model is not listed at AccurateRip"
-msgstr ""
+msgstr "Bu model AccurateRip’te listelenmiyor"
 
 #. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model
 #: cli/disc.cpp:197
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\" (agrees)"
-msgstr ""
+msgstr "“%2” için %1 (uyuşuyor)"
 
 #. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model
 #: cli/disc.cpp:199
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\" (differs)"
-msgstr ""
+msgstr "“%2” için %1 (farklı)"
 
 #. %1 is the read offset with its unit, e.g. "+6 samples"
 #: cli/disc.cpp:203
@@ -290,6 +296,7 @@ msgstr ""
 msgctxt "Audex::Cli|"
 msgid "AccurateRip lists %1 for this model. Measure again with another disc."
 msgstr ""
+"AccurateRip bu model için %1 listeliyor. Başka bir diskle yeniden ölçün."
 
 #: cli/disc.cpp:207
 msgctxt "Audex::Cli|"
@@ -297,17 +304,19 @@ msgid ""
 "The drive did not tell its model; the offset is not saved. Pass it to "
 "\"audex-cli rip\" with --offset."
 msgstr ""
+"Sürücü, modelini bildirmedi; ofset kaydedilmedi. Onu --offset ile “audex-cli "
+"rip” komutuna verin."
 
 #: cli/disc.cpp:221
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Cannot save %1: %2"
-msgstr ""
+msgstr "%1 kaydedilemiyor: %2"
 
 #: cli/disc.cpp:224
 msgctxt "Audex::Cli|"
 msgid "Saved"
-msgstr ""
+msgstr "Kaydedildi"
 
 #. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model; %n counts the discs
 #: cli/disc.cpp:227
@@ -315,14 +324,14 @@ msgstr ""
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\", measured with %n disc(s)"
 msgid_plural "%1 for \"%2\", measured with %n disc(s)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "“%2” için %1, %n disk ile ölçüldü"
+msgstr[1] "“%2” için %1, %n disk ile ölçüldü"
 
 #: cli/disc.cpp:228
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "in %1"
-msgstr ""
+msgstr "%1 içinde"
 
 #. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit, saved before; %n counts the discs
 #: cli/disc.cpp:231
@@ -337,44 +346,52 @@ msgid_plural ""
 "database entries come from another pressing gives a different result; "
 "measure again with another disc."
 msgstr[0] ""
+"Daha önce kaydedilen ofset %1 idi (%n disk ile ölçüldü). Veri tabanı "
+"girdileri başka bir baskıdan gelen bir disk, farklı bir sonuç verir; başka "
+"bir diskle yeniden ölçün."
 msgstr[1] ""
+"Daha önce kaydedilen ofset %1 idi (%n disk ile ölçüldü). Veri tabanı "
+"girdileri başka bir baskıdan gelen bir disk, farklı bir sonuç verir; başka "
+"bir diskle yeniden ölçün."
 
 #: cli/disc.cpp:238
 msgctxt "Audex::Cli|"
 msgid "Measured with one disc so far. Confirm it with one or two other discs."
-msgstr ""
+msgstr "Şu ana kadar bir diskle ölçüldü. Bir veya iki başka diskle onaylayın."
 
 #: cli/disc.cpp:243
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Note: %1"
-msgstr ""
+msgstr "Not: %1"
 
 #: cli/main.cpp:43
 msgctxt "Audex::Cli|"
 msgid "Usage: audex-cli <command> [options]"
-msgstr ""
+msgstr "Kullanım: audex-cli <komut> [seçenekler]"
 
 #: cli/main.cpp:45
 msgctxt "Audex::Cli|"
 msgid "Commands:"
-msgstr ""
+msgstr "Komutlar:"
 
 #: cli/main.cpp:46
 msgctxt "Audex::Cli|"
 msgid "Show information about the drive and the inserted disc"
-msgstr ""
+msgstr "Sürücü ve takılı disk ile ilgili bilgileri göster"
 
 #: cli/main.cpp:47
 msgctxt "Audex::Cli|"
 msgid "Measure the read offset of the drive with AccurateRip and save it"
-msgstr ""
+msgstr "Sürücünün okuma ofsetini AccurateRip ile ölç ve kaydet"
 
 #: cli/main.cpp:48
 msgctxt "Audex::Cli|"
 msgid ""
 "Rip the disc as WAV files with cue sheet and log, verified with AccurateRip"
 msgstr ""
+"Diski, işaret sayfası ve günlük ile WAV dosyaları olarak aktar ve "
+"AccurateRip ile doğrula"
 
 #: cli/main.cpp:49
 msgctxt "Audex::Cli|"
@@ -382,12 +399,16 @@ msgid ""
 "Check finished rips against their rip log, AccurateRip and the CUETools "
 "database"
 msgstr ""
+"Bitmiş aktarımları; aktarım günlüğüne, AccurateRip’e ve CUETools veri "
+"tabanına göre denetle"
 
 #: cli/main.cpp:51
 msgctxt "Audex::Cli|"
 msgid ""
 "Use 'audex-cli <command> --help' to show options for a specific command."
 msgstr ""
+"Belirli bir komutun seçeneklerini göstermek için “audex-cli <komut> --help” "
+"kullanın."
 
 #: cli/main.cpp:118
 msgctxt "Audex::Cli|"
@@ -395,36 +416,41 @@ msgid ""
 "Checks finished rips: the files are read back and compared with the copy "
 "CRCs of the rip log. AccurateRip and the CUETools database are checked again."
 msgstr ""
+"Bitmiş aktarımları denetler: Dosyalar yeniden okunur ve aktarım günlüğündeki "
+"kopya CRC’leri ile karşılaştırılır. AccurateRip ve CUETools veri tabanı "
+"yeniden denetlenir."
 
 #: cli/main.cpp:122
 msgctxt "Audex::Cli|"
 msgid "Rip log(s) of Audex."
-msgstr ""
+msgstr "Audex’in aktarım günlükleri."
 
 #: cli/main.cpp:123
 msgctxt "Audex::Cli|"
 msgid "Only compare the files with the log without querying online databases."
 msgstr ""
+"Çevrim içi veri tabanlarını sorgulamadan yalnızca dosyaları günlükle "
+"karşılaştır."
 
 #: cli/main.cpp:124
 msgctxt "Audex::Cli|"
 msgid "Look for the files in <folder> (one log only)."
-msgstr ""
+msgstr "Dosyaları <klasör> içinde ara (yalnızca tek günlük)."
 
 #: cli/main.cpp:125
 msgctxt "Audex::Cli|"
 msgid "Minimum database confidence required for a track (default: 2)."
-msgstr ""
+msgstr "Bir parça için gereken en düşük veri tabanı güveni (varsayılan: 2)."
 
 #: cli/main.cpp:126
 msgctxt "Audex::Cli|"
 msgid "Print the results as JSON."
-msgstr ""
+msgstr "Sonuçları JSON olarak yazdır."
 
 #: cli/main.cpp:127
 msgctxt "Audex::Cli|"
 msgid "Print only the result of each log."
-msgstr ""
+msgstr "Yalnızca her günlüğün sonucunu yazdır."
 
 #: cli/rip.cpp:39
 msgctxt "Audex::Cli|"
@@ -432,53 +458,55 @@ msgid ""
 "AccurateRip is turned off (--no-accuraterip): nothing confirms that this rip "
 "is correct."
 msgstr ""
+"AccurateRip kapalı (--no-accuraterip): Bu aktarımın doğru olduğunu onaylayan "
+"bir şey yok."
 
 #: cli/rip.cpp:71
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Empty entry in the track list \"%1\"."
-msgstr ""
+msgstr "Parça listesinde boş girdi “%1”."
 
 #: cli/rip.cpp:79
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "\"%1\" is not a track number."
-msgstr ""
+msgstr "“%1”, bir parça numarası değil."
 
 #: cli/rip.cpp:83
 msgctxt "Audex::Cli|"
 msgid "The disc has no hidden track (0)."
-msgstr ""
+msgstr "Diskte gizli parça (0) yok."
 
 #: cli/rip.cpp:83
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "The disc has no track %1."
-msgstr ""
+msgstr "Diskte %1 numaralı parça yok."
 
 #: cli/rip.cpp:87
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Track %1 is a data track."
-msgstr ""
+msgstr "Parça %1 bir veri parçası."
 
 #: cli/rip.cpp:95
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "\"%1\" is not a range of tracks."
-msgstr ""
+msgstr "“%1” bir parça erimi değil."
 
 #: cli/rip.cpp:99
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "The range %1 goes beyond the tracks of the disc."
-msgstr ""
+msgstr "%1 erimi, diskin parçalarının ötesine geçiyor."
 
 #: cli/rip.cpp:109
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "The track list \"%1\" contains no audio track."
-msgstr ""
+msgstr "“%1” parça listesi hiçbir ses parçası içermiyor."
 
 #: cli/rip.cpp:126
 msgctxt "Audex::Cli|"
@@ -487,27 +515,32 @@ msgid ""
 "and verifies them with AccurateRip. Pregaps, indexes, ISRCs and the catalog "
 "number are read from the Q sub-channel."
 msgstr ""
+"Diski, işaret sayfası ve aktarım günlüğü ile parça başına bir WAVE dosyası "
+"olarak aktarır ve AccurateRip ile doğrular. Ön boşluklar, indeksler, "
+"ISRC’ler ve katalog numarası Q alt kanalından okunur."
 
 #: cli/rip.cpp:132
 msgctxt "Audex::Cli|"
 msgid ""
 "Tracks to rip, e.g. 1,2,5-7,9 or 3- (default: all; 0 is the hidden track)."
 msgstr ""
+"Aktarılacak parçalar, örn. 1,2,5-7,9 veya 3- (varsayılan: tümü; 0, gizli "
+"parçadır)."
 
 #: cli/rip.cpp:133
 msgctxt "Audex::Cli|value of --tracks"
 msgid "list"
-msgstr ""
+msgstr "liste"
 
 #: cli/rip.cpp:135
 msgctxt "Audex::Cli|"
 msgid "Folder for the files (default: the current one)."
-msgstr ""
+msgstr "Dosyalar için klasör (varsayılan: geçerli olan)."
 
 #: cli/rip.cpp:136
 msgctxt "Audex::Cli|value of --output"
 msgid "folder"
-msgstr ""
+msgstr "klasör"
 
 #: cli/rip.cpp:139
 msgctxt "Audex::Cli|"
@@ -515,36 +548,38 @@ msgid ""
 "Read offset of the drive in samples (default: the one \"audex-cli offset\" "
 "saved for the drive model)."
 msgstr ""
+"Sürücünün örnek türünden okuma ofseti (varsayılan: “audex-cli offset” "
+"komutunun sürücü modeli için kaydettiği)."
 
 #: cli/rip.cpp:140
 msgctxt "Audex::Cli|value of --offset"
 msgid "samples"
-msgstr ""
+msgstr "örnek"
 
 #: cli/rip.cpp:141
 msgctxt "Audex::Cli|"
 msgid "Do not verify with AccurateRip (not recommended)."
-msgstr ""
+msgstr "AccurateRip ile doğrulama (önerilmez)."
 
 #: cli/rip.cpp:142
 msgctxt "Audex::Cli|"
 msgid "Read every sector once instead of securely."
-msgstr ""
+msgstr "Her dilimi güvenli biçimde okumak yerine bir kez oku."
 
 #: cli/rip.cpp:143
 msgctxt "Audex::Cli|"
 msgid "Use the C2 error pointers of the drive (only if they are reliable)."
-msgstr ""
+msgstr "Sürücünün C2 hata işaretçilerini kullan (yalnızca güvenilirlerse)."
 
 #: cli/rip.cpp:144
 msgctxt "Audex::Cli|"
 msgid "Read into the lead-in and lead-out (if the drive can)."
-msgstr ""
+msgstr "Giriş ve çıkış alanlarını da oku (sürücü yapabiliyorsa)."
 
 #: cli/rip.cpp:145
 msgctxt "Audex::Cli|"
 msgid "Read speed (default: the maximum)."
-msgstr ""
+msgstr "Okuma hızı (varsayılan: en yüksek)."
 
 #: cli/rip.cpp:147
 msgctxt "Audex::Cli|"
@@ -552,39 +587,43 @@ msgid ""
 "Put each pregap at the start of its own track's file (default: at the end of "
 "the previous one)."
 msgstr ""
+"Her ön boşluğu kendi parçasının dosyasının başına koy (varsayılan: öncekinin "
+"sonuna)."
 
 #: cli/rip.cpp:148
 msgctxt "Audex::Cli|"
 msgid ""
 "Save CD+G graphics as .cdg files next to the tracks, if the disc has them."
 msgstr ""
+"Diskte varsa CD+G grafiklerini parçaların yanına .cdg dosyaları olarak "
+"kaydet."
 
 #: cli/rip.cpp:149
 msgctxt "Audex::Cli|"
 msgid "Overwrite existing files."
-msgstr ""
+msgstr "Var olan dosyaların üzerine yaz."
 
 #: cli/rip.cpp:150
 msgctxt "Audex::Cli|"
 msgid "No progress and no messages, only warnings and the result."
-msgstr ""
+msgstr "İlerleme ve ileti yok, yalnızca uyarılar ve sonuç."
 
 #: cli/rip.cpp:157
 msgctxt "Audex::Cli|"
 msgid "--speed needs a number (0 = the maximum)."
-msgstr ""
+msgstr "--speed bir sayı gerektirir (0 = en yüksek)."
 
 #: cli/rip.cpp:164
 msgctxt "Audex::Cli|"
 msgid "--offset needs a number of samples, e.g. +6 or -1164."
-msgstr ""
+msgstr "--offset bir örnek sayısı gerektirir, örn. +6 veya -1164."
 
 #. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
 #: cli/rip.cpp:189
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Read offset %1, saved for \"%2\"."
-msgstr ""
+msgstr "Okuma ofseti %1, “%2” için kaydedilmiş."
 
 #: cli/rip.cpp:194
 msgctxt "Audex::Cli|"
@@ -592,17 +631,19 @@ msgid ""
 "The read offset of this drive is not known. Measure it with \"audex-cli "
 "offset\" (saved for the drive model) or pass it with --offset."
 msgstr ""
+"Bu sürücünün okuma ofseti bilinmiyor. “audex-cli offset” ile ölçün (sürücü "
+"modeli için kaydedilir) veya --offset ile verin."
 
 #: cli/rip.cpp:198
 msgctxt "Audex::Cli|"
 msgid "The drive reports no C2 error pointers; --c2 cannot be used."
-msgstr ""
+msgstr "Sürücü C2 hata işaretçisi bildirmiyor; --c2 kullanılamaz."
 
 #: cli/rip.cpp:222
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Cannot create the folder %1."
-msgstr ""
+msgstr "%1 klasörü oluşturulamıyor."
 
 #: cli/rip.cpp:240
 #, qt-format
@@ -611,167 +652,172 @@ msgid ""
 "These files exist already (--overwrite replaces them):\n"
 "  %1"
 msgstr ""
+"Bu dosyalar hâlihazırda var (--overwrite onları değiştirir):\n"
+"  %1"
 
 #: cli/rip.cpp:268
 msgctxt "Audex::Cli|"
 msgid ""
 "turned off with --no-accuraterip; nothing confirms that this rip is correct"
 msgstr ""
+"--no-accuraterip ile kapatıldı; bu aktarımın doğru olduğunu onaylayan bir "
+"şey yok"
 
 #: cli/rip.cpp:280
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "WARNING: %1"
-msgstr ""
+msgstr "UYARI: %1"
 
 #: cli/rip.cpp:283
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Ripping %n track(s) from %1 to %2 (secure)..."
 msgid_plural "Ripping %n track(s) from %1 to %2 (secure)..."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n parça %1 sürücüsünden %2 konumuna aktarılıyor (güvenli)…"
+msgstr[1] "%n parça %1 sürücüsünden %2 konumuna aktarılıyor (güvenli)…"
 
 #: cli/rip.cpp:284
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Ripping %n track(s) from %1 to %2 (fast)..."
 msgid_plural "Ripping %n track(s) from %1 to %2 (fast)..."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n parça %1 sürücüsünden %2 konumuna aktarılıyor (hızlı)…"
+msgstr[1] "%n parça %1 sürücüsünden %2 konumuna aktarılıyor (hızlı)…"
 
 #: cli/rip.cpp:303
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Track %1 of %2, %3 %"
-msgstr ""
+msgstr "Parça %1/%2, %​​%3"
 
 #: cli/rip.cpp:313
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "CD+G graphics, pass %1, %2 %"
-msgstr ""
+msgstr "CD+G grafikleri, geçiş %1, %​​%2"
 
 #: cli/rip.cpp:320
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Error: %1"
-msgstr ""
+msgstr "Hata: %1"
 
 #: cli/rip.cpp:320
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Warning: %1"
-msgstr ""
+msgstr "Uyarı: %1"
 
 #: cli/rip.cpp:341
 msgctxt "Audex::Cli|"
 msgid "Canceled. Finished tracks are kept; the log tells what was done."
 msgstr ""
+"İptal edildi. Biten parçalar tutuldu; günlük, nelerin yapıldığını belirtiyor."
 
 #: cli/rip.cpp:345
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "The rip failed: %1"
-msgstr ""
+msgstr "Aktarım başarısız oldu: %1"
 
 #: cli/rip.cpp:365
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Warning: cannot write %1: %2"
-msgstr ""
+msgstr "Uyarı: %1 yazılamıyor: %2"
 
 #: cli/rip.cpp:372
 msgctxt "Audex::Cli|"
 msgid "Tracks"
-msgstr ""
+msgstr "Parçalar"
 
 #: cli/rip.cpp:372
 #, qt-format
 msgctxt "Audex::Cli|tracks"
 msgid "%n written to %1"
 msgid_plural "%n written to %1"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n parça %1 konumuna yazıldı"
+msgstr[1] "%n parça %1 konumuna yazıldı"
 
 #: cli/rip.cpp:373
 msgctxt "Audex::Cli|"
 msgid "Cue sheet"
-msgstr ""
+msgstr "İşaret sayfası"
 
 #: cli/rip.cpp:375
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 (no pregaps: the drive gave no Q sub-channel)"
-msgstr ""
+msgstr "%1 (ön boşluk yok: Sürücü Q alt kanalı vermedi)"
 
 #: cli/rip.cpp:378
 msgctxt "Audex::Cli|"
 msgid "no graphics on the disc, no .cdg files"
-msgstr ""
+msgstr "Diskte grafik yok, .cdg dosyası yok"
 
 #: cli/rip.cpp:379
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%n .cdg file(s) next to the tracks"
 msgid_plural "%n .cdg file(s) next to the tracks"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Parçaların yanında %n .cdg dosyası"
+msgstr[1] "Parçaların yanında %n .cdg dosyası"
 
 #: cli/rip.cpp:380
 msgctxt "Audex::Cli|"
 msgid "Log"
-msgstr ""
+msgstr "Günlük"
 
 #: cli/rip.cpp:380
 msgctxt "Audex::Cli|"
 msgid "not written"
-msgstr ""
+msgstr "Yazılmadı"
 
 #: cli/rip.cpp:381
 msgctxt "Audex::Cli|"
 msgid "Reading"
-msgstr ""
+msgstr "Okuma"
 
 #: cli/rip.cpp:382
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%n suspicious position(s), see the log"
 msgid_plural "%n suspicious position(s), see the log"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n şüpheli konum, günlüğe bakın"
+msgstr[1] "%n şüpheli konum, günlüğe bakın"
 
 #: cli/rip.cpp:383
 msgctxt "Audex::Cli|"
 msgid "no errors"
-msgstr ""
+msgstr "Hata yok"
 
 #: cli/rip.cpp:386
 msgctxt "Audex::Cli|"
 msgid "NOT CHECKED (--no-accuraterip)"
-msgstr ""
+msgstr "DENETLENMEDİ (--no-accuraterip)"
 
 #: cli/rip.cpp:389
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "not checked, the lookup failed (%1)"
-msgstr ""
+msgstr "Denetlenmedi, arama başarısız oldu (%1)"
 
 #: cli/rip.cpp:392
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%n track(s) NOT accurate"
 msgid_plural "%n track(s) NOT accurate"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n parça doğru DEĞİL"
+msgstr[1] "%n parça doğru DEĞİL"
 
 #: cli/rip.cpp:395
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "all %n track(s) accurately ripped"
 msgid_plural "all %n track(s) accurately ripped"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n parçanın tümü doğru olarak aktarıldı"
+msgstr[1] "%n parçanın tümü doğru olarak aktarıldı"
 
 #: cli/rip.cpp:397
 #, qt-format
@@ -783,181 +829,192 @@ msgid_plural ""
 "all %n track(s) accurately ripped; the hidden track is not in the database "
 "(it never is)"
 msgstr[0] ""
+"%n parçanın tümü doğru olarak aktarıldı; gizli parça veri tabanında yok "
+"(hiçbir zaman olmaz)"
 msgstr[1] ""
+"%n parçanın tümü doğru olarak aktarıldı; gizli parça veri tabanında yok "
+"(hiçbir zaman olmaz)"
 
 #: cli/rip.cpp:401
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 of %n track(s) confirmed, the others are not in the database"
 msgid_plural "%1 of %n track(s) confirmed, the others are not in the database"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1/%n parça onaylandı, diğerleri veri tabanında yok"
+msgstr[1] "%1/%n parça onaylandı, diğerleri veri tabanında yok"
 
 #: cli/rip.cpp:410
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "WARNING: %1 \"audex-cli verify %2\" can check it later."
-msgstr ""
+msgstr "UYARI: %1 “audex-cli verify %2” daha sonra denetleyebilir."
 
 #: core/cacheprobe.cpp:69
 msgctxt "Audex::CacheProbe|"
 msgid "The drive did not answer a read in time; measurement stopped."
-msgstr ""
+msgstr "Sürücü bir okumayı zamanında yanıtlamadı; ölçüm durduruldu."
 
 #: core/cacheprobe.cpp:103
 #, qt-format
 msgctxt "Audex::CacheProbe|"
 msgid "Block of %1 sectors at LBA %2: first read %3 us, re-read %4 us (cached)"
 msgstr ""
+"LBA %2 konumunda %1 dilimlik blok: İlk okuma %3 µs, yeniden okuma %4 µs (ön "
+"bellekten)"
 
 #: core/cacheprobe.cpp:104
 #, qt-format
 msgctxt "Audex::CacheProbe|"
 msgid "Block of %1 sectors at LBA %2: first read %3 us, re-read %4 us"
 msgstr ""
+"LBA %2 konumunda %1 dilimlik blok: İlk okuma %3 µs, yeniden okuma %4 µs"
 
 #: core/cacheprobe.cpp:126
 #, qt-format
 msgctxt "Audex::CacheProbe|"
 msgid "Re-read after %n far read(s): %1 us"
 msgid_plural "Re-read after %n far read(s): %1 us"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n uzak okumadan sonra yeniden okuma: %1 µs"
+msgstr[1] "%n uzak okumadan sonra yeniden okuma: %1 µs"
 
 #: core/cdg.cpp:506
 msgctxt "Audex::Cdg|"
 msgid "the drive did not answer a read of the raw sub-channel in time"
-msgstr ""
+msgstr "Sürücü, ham alt kanal okumasını zamanında yanıtlamadı"
 
 #: core/cdg.cpp:510
 msgctxt "Audex::Cdg|"
 msgid "the drive does not deliver the raw sub-channel"
-msgstr ""
+msgstr "Sürücü ham alt kanalı vermiyor"
 
 #: core/cdg.cpp:570 core/cdg.cpp:615
 #, qt-format
 msgctxt "Audex::Cdg|"
 msgid "Reading %n sector(s) of the CD+G sub-channel again..."
 msgid_plural "Reading %n sector(s) of the CD+G sub-channel again..."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "CD+G alt kanalının %n dilimi yeniden okunuyor…"
+msgstr[1] "CD+G alt kanalının %n dilimi yeniden okunuyor…"
 
 #: core/cdg.cpp:593
 msgctxt "Audex::Cdg|"
 msgid "Reading the CD+G sub-channel (2 of 2)..."
-msgstr ""
+msgstr "CD+G alt kanalı okunuyor (2/2)…"
 
 #: core/cdg.cpp:648
 #, qt-format
 msgctxt "Audex::Cdg|"
 msgid "the sub-channel could be read up to LBA %1 only"
-msgstr ""
+msgstr "Alt kanal yalnızca LBA %1 konumuna kadar okunabildi"
 
 #: core/cdtext.cpp:55
 msgctxt "Audex::CdText|"
 msgid "MS-JIS (Shift_JIS) text cannot be decoded: no codec available"
 msgstr ""
+"MS-JIS (Shift_JIS) metninin kodu çözülemiyor: Kullanılabilir kodlayıcı-"
+"çözücü yok"
 
 #: core/cdtext.cpp:57
 #, qt-format
 msgctxt "Audex::CdText|"
 msgid "Unsupported CD-Text character code 0x%1, text ignored"
-msgstr ""
+msgstr "Desteklenmeyen CD metni karakter kodu 0x%1, metin yok sayıldı"
 
 #: core/cdtext.cpp:194
 msgctxt "Audex::CdText|"
 msgid "The drive delivered no valid CD-Text checksums; data used unchecked"
 msgstr ""
+"Sürücü geçerli CD metni sağlama toplamları vermedi; veri denetlenmeden "
+"kullanıldı"
 
 #: core/cdtext.cpp:205
 #, qt-format
 msgctxt "Audex::CdText|"
 msgid "%n CD-Text pack(s) dropped because of CRC errors"
 msgid_plural "%n CD-Text pack(s) dropped because of CRC errors"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "CRC hataları nedeniyle %n CD metni paketi atıldı"
+msgstr[1] "CRC hataları nedeniyle %n CD metni paketi atıldı"
 
 #: core/drivefeatures.cpp:192 core/drivefeatures.cpp:269
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: the drive did not answer in time"
-msgstr ""
+msgstr "Sınanmadı: Sürücü zamanında yanıt vermedi"
 
 #: core/drivefeatures.cpp:192
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: no usable position on this disc"
-msgstr ""
+msgstr "Sınanmadı: Bu diskte kullanılabilir konum yok"
 
 #: core/drivefeatures.cpp:243
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%1 sectors per command: failed"
-msgstr ""
+msgstr "Komut başına %1 dilim: Başarısız"
 
 #: core/drivefeatures.cpp:246
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%1 sectors per command: ok"
-msgstr ""
+msgstr "Komut başına %1 dilim: Tamam"
 
 #: core/drivefeatures.cpp:251
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "up to %n sector(s) per command (no limit found)"
 msgid_plural "up to %n sector(s) per command (no limit found)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Komut başına %n dilime kadar (sınır bulunamadı)"
+msgstr[1] "Komut başına %n dilime kadar (sınır bulunamadı)"
 
 #: core/drivefeatures.cpp:252
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "up to %n sector(s) per command"
 msgid_plural "up to %n sector(s) per command"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Komut başına %n dilime kadar"
+msgstr[1] "Komut başına %n dilime kadar"
 
 #: core/drivefeatures.cpp:255
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested"
-msgstr ""
+msgstr "Sınanmadı"
 
 #: core/drivefeatures.cpp:265 core/drivefeatures.cpp:404
 #: core/drivefeatures.cpp:659
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: stopped"
-msgstr ""
+msgstr "Sınanmadı: Durduruldu"
 
 #: core/drivefeatures.cpp:276
 msgctxt "Audex::DriveFeatures|"
 msgid "none: every read reaches the disc"
-msgstr ""
+msgstr "Yok: Her okuma diske ulaşıyor"
 
 #: core/drivefeatures.cpp:281
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "caches audio, %n far read(s) flush it"
 msgid_plural "caches audio, %n far read(s) flush it"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Sesi ön belleğe alıyor, %n uzak okuma onu boşaltıyor"
+msgstr[1] "Sesi ön belleğe alıyor, %n uzak okuma onu boşaltıyor"
 
 #: core/drivefeatures.cpp:282
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "caches audio, %n far read(s) did not flush it"
 msgid_plural "caches audio, %n far read(s) did not flush it"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Sesi ön belleğe alıyor, %n uzak okuma onu boşaltmadı"
+msgstr[1] "Sesi ön belleğe alıyor, %n uzak okuma onu boşaltmadı"
 
 #: core/drivefeatures.cpp:313
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: the two reads have no samples in common"
-msgstr ""
+msgstr "LBA %1: İki okumanın ortak örneği yok"
 
 #: core/drivefeatures.cpp:316
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: both reads deliver the same samples"
-msgstr ""
+msgstr "LBA %1: Her iki okuma da aynı örnekleri veriyor"
 
 #. %1 is a sector address, %2 a number of samples, possibly negative
 #: core/drivefeatures.cpp:321
@@ -965,8 +1022,8 @@ msgstr ""
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: the second read is shifted by %2 sample(s)"
 msgid_plural "LBA %1: the second read is shifted by %2 sample(s)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "LBA %1: İkinci okuma %2 örnek kaymış"
+msgstr[1] "LBA %1: İkinci okuma %2 örnek kaymış"
 
 #: core/drivefeatures.cpp:327
 #, qt-format
@@ -978,57 +1035,65 @@ msgid_plural ""
 "no: reads are up to %n sample(s) off after a seek; Audex cannot compensate "
 "for this, rips with this drive are not reliable"
 msgstr[0] ""
+"Hayır: Bir atlamadan sonra okumalar %n örneğe kadar kayıyor; Audex bunu "
+"telafi edemez, bu sürücüyle yapılan aktarımlar güvenilir değildir"
 msgstr[1] ""
+"Hayır: Bir atlamadan sonra okumalar %n örneğe kadar kayıyor; Audex bunu "
+"telafi edemez, bu sürücüyle yapılan aktarımlar güvenilir değildir"
 
 #: core/drivefeatures.cpp:332
 msgctxt "Audex::DriveFeatures|"
 msgid "yes: repeated reads line up exactly"
-msgstr ""
+msgstr "Evet: Yinelenen okumalar tam olarak örtüşüyor"
 
 #: core/drivefeatures.cpp:334
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: %1 of %2 positions could not be compared"
-msgstr ""
+msgstr "Sınanmadı: %2 konumdan %1 tanesi karşılaştırılamadı"
 
 #: core/drivefeatures.cpp:349
 msgctxt "Audex::DriveFeatures|"
 msgid "not supported by this drive"
-msgstr ""
+msgstr "Bu sürücü tarafından desteklenmiyor"
 
 #: core/drivefeatures.cpp:384
 msgctxt "Audex::DriveFeatures|"
 msgid "advertised by the drive, but reads with C2 pointers get no answer"
 msgstr ""
+"Sürücü desteklediğini bildiriyor; ancak C2 işaretçili okumalar yanıtsız "
+"kalıyor"
 
 #: core/drivefeatures.cpp:385
 msgctxt "Audex::DriveFeatures|"
 msgid "advertised by the drive, but reads with C2 pointers fail"
 msgstr ""
+"Sürücü desteklediğini bildiriyor; ancak C2 işaretçili okumalar başarısız "
+"oluyor"
 
 #: core/drivefeatures.cpp:386
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: read of %n sector(s) with C2 pointers: %2"
 msgid_plural "LBA %1: read of %n sector(s) with C2 pointers: %2"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "LBA %1: C2 işaretçileriyle %n dilim okuması: %2"
+msgstr[1] "LBA %1: C2 işaretçileriyle %n dilim okuması: %2"
 
 #: core/drivefeatures.cpp:388 core/drivefeatures.cpp:394
 msgctxt "Audex::DriveFeatures|"
 msgid "no data"
-msgstr ""
+msgstr "Veri yok"
 
 #: core/drivefeatures.cpp:394
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: read with C2 pointers failed: %2"
-msgstr ""
+msgstr "LBA %1: C2 işaretçileriyle okuma başarısız oldu: %2"
 
 #: core/drivefeatures.cpp:404
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: the block could not be read repeatedly"
-msgstr ""
+msgstr "Sınanmadı: Blok yinelenerek okunamadı"
 
 #: core/drivefeatures.cpp:429
 #, qt-format
@@ -1036,166 +1101,173 @@ msgctxt "Audex::DriveFeatures|"
 msgid "%n read(s) of LBA %1: %2 faulty, %3 of them flagged by C2"
 msgid_plural "%n read(s) of LBA %1: %2 faulty, %3 of them flagged by C2"
 msgstr[0] ""
+"LBA %1 konumunun %n okuması: %2 hatalı, bunların %3 tanesi C2 ile imlendi"
 msgstr[1] ""
+"LBA %1 konumunun %n okuması: %2 hatalı, bunların %3 tanesi C2 ile imlendi"
 
 #: core/drivefeatures.cpp:431
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%n read(s) carried C2 pointers although the data was correct"
 msgid_plural "%n read(s) carried C2 pointers although the data was correct"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Veri doğru olmasına karşın %n okuma C2 işaretçisi taşıdı"
+msgstr[1] "Veri doğru olmasına karşın %n okuma C2 işaretçisi taşıdı"
 
 #: core/drivefeatures.cpp:434
 msgctxt "Audex::DriveFeatures|"
 msgid "supported, but C2 errors are reported for correct data"
-msgstr ""
+msgstr "Destekleniyor; ancak doğru veri için C2 hataları bildiriliyor"
 
 #: core/drivefeatures.cpp:435
 msgctxt "Audex::DriveFeatures|"
 msgid ""
 "supported; this disc produced no read errors, so nothing could be checked"
 msgstr ""
+"Destekleniyor; bu disk okuma hatası üretmedi, bu yüzden hiçbir şey "
+"denetlenemedi"
 
 #: core/drivefeatures.cpp:438
 msgctxt "Audex::DriveFeatures|"
 msgid "supported and reliable: every faulty read was flagged"
-msgstr ""
+msgstr "Destekleniyor ve güvenilir: Her hatalı okuma imlendi"
 
 #: core/drivefeatures.cpp:441
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "unreliable: %1 of %2 faulty reads were not flagged"
-msgstr ""
+msgstr "Güvenilmez: %2 hatalı okumadan %1 tanesi imlenmedi"
 
 #: core/drivefeatures.cpp:458
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in (LBA %1): %2"
-msgstr ""
+msgstr "Giriş alanı (LBA %1): %2"
 
 #: core/drivefeatures.cpp:458
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out (LBA %1): %2"
-msgstr ""
+msgstr "Çıkış alanı (LBA %1): %2"
 
 #: core/drivefeatures.cpp:460
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in (LBA %1): readable, digital silence"
-msgstr ""
+msgstr "Giriş alanı (LBA %1): Okunabilir, dijital sessizlik"
 
 #: core/drivefeatures.cpp:460
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out (LBA %1): readable, digital silence"
-msgstr ""
+msgstr "Çıkış alanı (LBA %1): Okunabilir, dijital sessizlik"
 
 #: core/drivefeatures.cpp:462
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in (LBA %1): readable"
-msgstr ""
+msgstr "Giriş alanı (LBA %1): Okunabilir"
 
 #: core/drivefeatures.cpp:462
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out (LBA %1): readable"
-msgstr ""
+msgstr "Çıkış alanı (LBA %1): Okunabilir"
 
 #: core/drivefeatures.cpp:469
 msgctxt "Audex::DriveFeatures|"
 msgid ""
 "lead-in not tested: the audio area does not start at the beginning of the "
 "disc"
-msgstr ""
+msgstr "Giriş alanı sınanmadı: Ses alanı diskin başında başlamıyor"
 
 #: core/drivefeatures.cpp:475
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out not tested: the drive stopped answering after the lead-in read"
 msgstr ""
+"Çıkış alanı sınanmadı: Sürücü, giriş alanı okumasından sonra yanıt vermeyi "
+"durdurdu"
 
 #: core/drivefeatures.cpp:479
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in and lead-out can be read"
-msgstr ""
+msgstr "Giriş ve çıkış alanları okunabiliyor"
 
 #: core/drivefeatures.cpp:482
 msgctxt "Audex::DriveFeatures|"
 msgid "only the lead-out can be read"
-msgstr ""
+msgstr "Yalnızca çıkış alanı okunabiliyor"
 
 #: core/drivefeatures.cpp:485
 msgctxt "Audex::DriveFeatures|"
 msgid "only the lead-in can be read"
-msgstr ""
+msgstr "Yalnızca giriş alanı okunabiliyor"
 
 #: core/drivefeatures.cpp:488
 msgctxt "Audex::DriveFeatures|"
 msgid "not possible: the drive refuses to read outside the audio area"
-msgstr ""
+msgstr "Olanaklı değil: Sürücü, ses alanının dışını okumayı reddediyor"
 
 #: core/drivefeatures.cpp:512
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered: the drive does not answer reads of the Q sub-channel"
-msgstr ""
+msgstr "Verilmiyor: Sürücü, Q alt kanalı okumalarını yanıtlamıyor"
 
 #: core/drivefeatures.cpp:513
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with formatted Q sub-channel: no answer in time (timeout)"
 msgstr ""
+"Biçimlendirilmiş Q alt kanallı READ CD: Zamanında yanıt yok (zaman aşımı)"
 
 #: core/drivefeatures.cpp:515
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered by this drive"
-msgstr ""
+msgstr "Bu sürücü tarafından verilmiyor"
 
 #: core/drivefeatures.cpp:516
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with formatted Q sub-channel returned no data"
-msgstr ""
+msgstr "Biçimlendirilmiş Q alt kanallı READ CD veri döndürmedi"
 
 #: core/drivefeatures.cpp:531
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%1 of %2 frames valid, %3 with the requested position"
-msgstr ""
+msgstr "%2 kareden %1 tanesi geçerli, %3 tanesi istenen konumda"
 
 #: core/drivefeatures.cpp:534
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered: pregaps, indexes and ISRCs can be read"
-msgstr ""
+msgstr "Veriliyor: Ön boşluklar, indeksler ve ISRC’ler okunabiliyor"
 
 #: core/drivefeatures.cpp:534
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, but the frames are unusable"
-msgstr ""
+msgstr "Veriliyor; ancak kareler kullanılamaz"
 
 #: core/drivefeatures.cpp:559
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered: the drive does not answer reads of the raw sub-channel"
-msgstr ""
+msgstr "Verilmiyor: Sürücü, ham alt kanal okumalarını yanıtlamıyor"
 
 #: core/drivefeatures.cpp:560
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with raw P-W sub-channel: no answer in time (timeout)"
-msgstr ""
+msgstr "Ham P-W alt kanallı READ CD: Zamanında yanıt yok (zaman aşımı)"
 
 #: core/drivefeatures.cpp:562
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered by this drive: CD+G graphics cannot be read"
-msgstr ""
+msgstr "Bu sürücü tarafından verilmiyor: CD+G grafikleri okunamıyor"
 
 #: core/drivefeatures.cpp:563
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with raw P-W sub-channel returned no data"
-msgstr ""
+msgstr "Ham P-W alt kanallı READ CD veri döndürmedi"
 
 #: core/drivefeatures.cpp:581
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, but unusable: no valid Q frame in it"
-msgstr ""
+msgstr "Veriliyor; ancak kullanılamaz: İçinde geçerli Q karesi yok"
 
 #: core/drivefeatures.cpp:591
 #, qt-format
@@ -1203,16 +1275,18 @@ msgctxt "Audex::DriveFeatures|"
 msgid ""
 "%1 of %2 blocks with a valid Q frame, the sub-channel is %3 sector(s) off"
 msgstr ""
+"%2 bloktan %1 tanesinde geçerli Q karesi var, alt kanal %3 dilim kaymış"
 
 #: core/drivefeatures.cpp:597
 msgctxt "Audex::DriveFeatures|"
 msgid "No CD+G graphics at this position of the disc."
-msgstr ""
+msgstr "Diskin bu konumunda CD+G grafiği yok."
 
 #: core/drivefeatures.cpp:599
 msgctxt "Audex::DriveFeatures|"
 msgid "CD+G graphics on this disc, delivered already de-interleaved."
 msgstr ""
+"Bu diskte CD+G grafikleri var, serpiştirmesi kaldırılmış olarak veriliyor."
 
 #: core/drivefeatures.cpp:601
 msgctxt "Audex::DriveFeatures|"
@@ -1220,85 +1294,88 @@ msgid ""
 "CD+G graphics on this disc, delivered as on the disc (de-interleaved by "
 "Audex)."
 msgstr ""
+"Bu diskte CD+G grafikleri var, diskte olduğu gibi veriliyor (serpiştirmeyi "
+"Audex kaldırıyor)."
 
 #: core/drivefeatures.cpp:603
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered: CD+G graphics can be read"
-msgstr ""
+msgstr "Veriliyor: CD+G grafikleri okunabiliyor"
 
 #: core/drivefeatures.cpp:603
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, %1 sector(s) off (corrected): CD+G graphics can be read"
-msgstr ""
+msgstr "Veriliyor, %1 dilim kaymış (düzeltildi): CD+G grafikleri okunabiliyor"
 
 #: core/drivefeatures.cpp:623
 msgctxt "Audex::DriveFeatures|"
 msgid "Read command size"
-msgstr ""
+msgstr "Okuma komutu boyutu"
 
 #: core/drivefeatures.cpp:624
 msgctxt "Audex::DriveFeatures|"
 msgid "Audio cache"
-msgstr ""
+msgstr "Ses ön belleği"
 
 #: core/drivefeatures.cpp:625
 msgctxt "Audex::DriveFeatures|"
 msgid "Accurate stream"
-msgstr ""
+msgstr "Hatasız akış"
 
 #: core/drivefeatures.cpp:626
 msgctxt "Audex::DriveFeatures|"
 msgid "Q sub-channel"
-msgstr ""
+msgstr "Q alt kanalı"
 
 #: core/drivefeatures.cpp:628
 msgctxt "Audex::DriveFeatures|"
 msgid "Read offset"
-msgstr ""
+msgstr "Okuma ofseti"
 
 #: core/drivefeatures.cpp:631
 msgctxt "Audex::DriveFeatures|"
 msgid "R-W sub-channel"
-msgstr ""
+msgstr "R-W alt kanalı"
 
 #: core/drivefeatures.cpp:632
 msgctxt "Audex::DriveFeatures|"
 msgid "Overread"
-msgstr ""
+msgstr "Fazladan okuma"
 
 #: core/drivefeatures.cpp:633
 msgctxt "Audex::DriveFeatures|"
 msgid "C2 error pointers"
-msgstr ""
+msgstr "C2 hata işaretçileri"
 
 #: core/drivefeatures.cpp:659
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: the drive stopped answering after a timeout"
-msgstr ""
+msgstr "Sınanmadı: Sürücü, bir zaman aşımından sonra yanıt vermeyi durdurdu"
 
 #: core/ripengine.cpp:273
 msgctxt "Audex::RipEngine|"
 msgid "C2 error pointers requested, but not supported by the drive. Ignoring."
 msgstr ""
+"C2 hata işaretçileri istendi; ancak sürücü desteklemiyor. Yok sayılıyor."
 
 #: core/ripengine.cpp:283
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Unable to set read speed to %1x."
-msgstr ""
+msgstr "Okuma hızı %1× olarak ayarlanamıyor."
 
 #: core/ripengine.cpp:507
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Track %1 confirmed after one read."
-msgstr ""
+msgstr "Parça %1, tek okumadan sonra onaylandı."
 
 #: core/ripengine.cpp:513 core/ripengine.cpp:550
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Track %1 could not be discarded for a secure extraction"
-msgstr ""
+msgstr "Parça %1, güvenli çıkarma için atılamadı"
 
 #: core/ripengine.cpp:518
 #, qt-format
@@ -1307,6 +1384,8 @@ msgid ""
 "Track %1 holds audio the checksums of another track did not confirm; it is "
 "extracted again in secure mode."
 msgstr ""
+"Parça %1, başka bir parçanın sağlama toplamlarının onaylamadığı ses "
+"içeriyor; güvenli kipte yeniden çıkarılıyor."
 
 #: core/ripengine.cpp:520
 #, qt-format
@@ -1314,6 +1393,7 @@ msgctxt "Audex::RipEngine|"
 msgid ""
 "Track %1 not confirmed after one read; it is extracted again in secure mode."
 msgstr ""
+"Parça %1 tek okumadan sonra onaylanmadı; güvenli kipte yeniden çıkarılıyor."
 
 #: core/ripengine.cpp:555
 #, qt-format
@@ -1322,29 +1402,34 @@ msgid ""
 "Track %1 holds audio the checksums of track %2 did not confirm; it is "
 "extracted again in secure mode."
 msgstr ""
+"Parça %1, parça %2 sağlama toplamlarının onaylamadığı ses içeriyor; güvenli "
+"kipte yeniden çıkarılıyor."
 
 #: core/ripengine.cpp:611
 msgctxt "Audex::RipEngine|"
 msgid "The drive was disconnected while reading"
-msgstr ""
+msgstr "Okuma sırasında sürücünün bağlantısı kesildi"
 
 #: core/ripengine.cpp:624
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "The drive stopped answering: %1 read commands in a row timed out"
 msgstr ""
+"Sürücü yanıt vermeyi durdurdu: Art arda %1 okuma komutu zaman aşımına uğradı"
 
 #: core/ripengine.cpp:688
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Drive cannot read into the lead-in (%1). Using silence instead."
 msgstr ""
+"Sürücü giriş alanını okuyamıyor (%1). Bunun yerine sessizlik kullanılıyor."
 
 #: core/ripengine.cpp:689
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Drive cannot read into the lead-out (%1). Using silence instead."
 msgstr ""
+"Sürücü çıkış alanını okuyamıyor (%1). Bunun yerine sessizlik kullanılıyor."
 
 #: core/ripengine.cpp:711
 #, qt-format
@@ -1353,52 +1438,54 @@ msgid ""
 "Audio area is too short for %1 cache defeat reads %2 sectors apart; re-reads "
 "may be served from the drive cache."
 msgstr ""
+"Ses alanı, %2 dilim aralıklı %1 ön bellek aşma okuması için çok kısa; "
+"yeniden okumalar sürücü ön belleğinden sunulabilir."
 
 #: core/ripengine.cpp:746
 msgctxt "Audex::RipEngine|"
 msgid "Writing the extracted audio failed"
-msgstr ""
+msgstr "Çıkarılan sesin yazılması başarısız oldu"
 
 #: core/ripengine.cpp:770 core/ripengine.cpp:915
 msgctxt "Audex::RipEngine|"
 msgid "C2 errors"
-msgstr ""
+msgstr "C2 hataları"
 
 #: core/ripengine.cpp:797
 msgctxt "Audex::RipEngine|"
 msgid "read error"
-msgstr ""
+msgstr "Okuma hatası"
 
 #: core/ripengine.cpp:811
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Sector %1 recovered after %n retry(s)."
 msgid_plural "Sector %1 recovered after %n retry(s)."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 dilimi %n yeniden denemeden sonra kurtarıldı."
+msgstr[1] "%1 dilimi %n yeniden denemeden sonra kurtarıldı."
 
 #: core/ripengine.cpp:823
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "C2 errors reported in every copy (best: %1 bytes)"
-msgstr ""
+msgstr "Her kopyada C2 hataları bildirildi (en iyisi: %1 bayt)"
 
 #: core/ripengine.cpp:827
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "unreadable after %1 retries (%2)"
-msgstr ""
+msgstr "%1 yeniden denemeden sonra okunamıyor (%2)"
 
 #: core/ripengine.cpp:915
 msgctxt "Audex::RipEngine|"
 msgid "copies differ"
-msgstr ""
+msgstr "Kopyalar farklı"
 
 #: core/ripengine.cpp:1077
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "unreadable in %1 attempts"
-msgstr ""
+msgstr "%1 denemede okunamıyor"
 
 #: core/ripengine.cpp:1088
 #, qt-format
@@ -1406,6 +1493,7 @@ msgctxt "Audex::RipEngine|"
 msgid ""
 "no reliable copy: best copy seen %1 times in %2 reads, %3 different copies"
 msgstr ""
+"Güvenilir kopya yok: En iyi kopya %2 okumada %1 kez görüldü, %3 farklı kopya"
 
 #: core/ripengine.cpp:1094
 #, qt-format
@@ -1414,18 +1502,22 @@ msgid ""
 "Error recovery for sectors %1..%2: %3 of %4 resolved after %5 reads, %6 "
 "given up (no data at all)"
 msgstr ""
+"%1‥%2 dilimleri için hata kurtarma: %5 okuma sonrasında %4 dilimin %3 tanesi "
+"çözüldü, %6 tanesinden vazgeçildi (hiç veri alınamadı)"
 
 #: core/ripengine.cpp:1095
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Error recovery for sectors %1..%2: %3 of %4 resolved after %5 reads"
 msgstr ""
+"%1‥%2 dilimleri için hata kurtarma: %5 okumadan sonra %4 dilimden %3 tanesi "
+"çözüldü"
 
 #: core/ripengine.cpp:1140
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Suspicious position at LBA %1 (drive sector %2): %3"
-msgstr ""
+msgstr "LBA %1 konumunda şüpheli konum (sürücü dilimi %2): %3"
 
 #: core/ripengine.cpp:1142
 msgctxt "Audex::RipEngine|"
@@ -1433,156 +1525,159 @@ msgid ""
 "More suspicious positions follow; they are not logged one by one, the rip "
 "log lists them."
 msgstr ""
+"Daha çok şüpheli konum var; tek tek günlüğe yazılmıyorlar, aktarım günlüğü "
+"onları listeliyor."
 
 #: device/drivelock.cpp:124
 #, qt-format
 msgctxt "Audex::DriveLock|"
 msgid "Cannot open %1: %2"
-msgstr ""
+msgstr "%1 açılamıyor: %2"
 
 #: device/drivelock.cpp:131
 #, qt-format
 msgctxt "Audex::DriveLock|"
 msgid "%1 is in use by another Audex program (Audex or audex-cli)."
 msgstr ""
+"%1, başka bir Audex programı (Audex veya audex-cli) tarafından kullanılıyor."
 
 #: device/drivelock.cpp:132
 #, qt-format
 msgctxt "Audex::DriveLock|"
 msgid "Cannot lock %1: %2"
-msgstr ""
+msgstr "%1 kilitlenemiyor: %2"
 
 #: encoding/encodedoutputs.cpp:267
 #, qt-format
 msgctxt "Audex::EncodedOutputs|"
 msgid "the encoder did not create %1"
-msgstr ""
+msgstr "Kodlayıcı %1 dosyasını oluşturmadı"
 
 #: encoding/encodedoutputs.cpp:278
 #, qt-format
 msgctxt "Audex::EncodedOutputs|"
 msgid "cannot rename %1"
-msgstr ""
+msgstr "%1 yeniden adlandırılamıyor"
 
 #: encoding/encodedoutputs.cpp:384 encoding/encodedoutputs.cpp:393
 msgctxt "Audex::EncodedOutputs|"
 msgid "Encoding was aborted."
-msgstr ""
+msgstr "Kodlama durduruldu."
 
 #: encoding/encodedoutputs.cpp:391
 #, qt-format
 msgctxt "Audex::EncodedOutputs|"
 msgid "%1 is already complete; segments of one file must be consecutive."
-msgstr ""
+msgstr "%1 hâlihazırda tamamlandı; bir dosyanın bölümleri art arda olmalıdır."
 
 #: encoding/registry.cpp:134
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1 is not a WAVE file."
-msgstr ""
+msgstr "%1 bir WAVE dosyası değil."
 
 #: encoding/registry.cpp:139
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1 contains no audio data."
-msgstr ""
+msgstr "%1 ses verisi içermiyor."
 
 #: encoding/registry.cpp:147
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1 is not 16 bit stereo PCM at 44.1 kHz."
-msgstr ""
+msgstr "%1, 44,1 kHz 16 bit stereo PCM değil."
 
 #: encoding/registry.cpp:238
 msgctxt "Audex::Encoding|"
 msgid "No encoder command configured."
-msgstr ""
+msgstr "Yapılandırılmış kodlayıcı komutu yok."
 
 #: encoding/registry.cpp:240
 msgctxt "Audex::Encoding|"
 msgid "The encoder command must contain $o for the output file."
-msgstr ""
+msgstr "Kodlayıcı komutu, çıktı dosyası için $o içermelidir."
 
 #: encoding/registry.cpp:249
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "Cannot start \"%1\": %2"
-msgstr ""
+msgstr "“%1” başlatılamıyor: %2"
 
 #: encoding/registry.cpp:261
 msgctxt "Audex::Encoding|"
 msgid "The encoder is not running."
-msgstr ""
+msgstr "Kodlayıcı çalışmıyor."
 
 #: encoding/registry.cpp:266 encoding/registry.cpp:300
 msgctxt "Audex::Encoding|"
 msgid "Encoding was aborted."
-msgstr ""
+msgstr "Kodlama durduruldu."
 
 #: encoding/registry.cpp:272
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "The encoder failed (exit code %1): %2"
-msgstr ""
+msgstr "Kodlayıcı başarısız oldu (çıkış kodu %1): %2"
 
 #: encoding/registry.cpp:297
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "Cannot send data to the encoder: %1"
-msgstr ""
+msgstr "Kodlayıcıya veri gönderilemiyor: %1"
 
 #: encoding/registry.cpp:304
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "The encoder stopped accepting data: %1 %2"
-msgstr ""
+msgstr "Kodlayıcı veri kabul etmeyi durdurdu: %1 %2"
 
 #: encoding/registry.cpp:350
 msgctxt "Audex::Encoding|"
 msgid "File suffix"
-msgstr ""
+msgstr "Dosya son eki"
 
 #: encoding/registry.cpp:413
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1: not an Audex encoder plugin"
-msgstr ""
+msgstr "%1: Bir Audex kodlayıcı eklentisi değil"
 
 #: encoding/registry.cpp:419
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1: cannot be loaded (%2)"
-msgstr ""
+msgstr "%1: Yüklenemiyor (%2)"
 
 #: encoding/registry.cpp:423
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1: \"%2\" already loaded, skipped"
-msgstr ""
+msgstr "%1: “%2” hâlihazırda yüklü, atlandı"
 
 #: encoding/registry.cpp:428
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1: %2 (%3)"
-msgstr ""
+msgstr "%1: %2 (%3)"
 
 #: encoding/tagwriter.cpp:250
 msgctxt "Audex::TagWriter|"
 msgid "The file has no Vorbis comment block."
-msgstr ""
+msgstr "Dosyada Vorbis yorum bloku yok."
 
 #: encoding/tagwriter.cpp:255 encoding/tagwriter.cpp:295
 #: encoding/tagwriter.cpp:324 encoding/tagwriter.cpp:347
 #: encoding/tagwriter.cpp:355 encoding/tagwriter.cpp:379
 msgctxt "Audex::TagWriter|"
 msgid "Cannot save the tags."
-msgstr ""
+msgstr "Künyeler kaydedilemiyor."
 
 #: encoding/tagwriter.cpp:279
 #, qt-format
 msgctxt "Audex::TagWriter|"
 msgid "TagLib does not know .%1 files, they stay untagged."
-msgstr ""
+msgstr "TagLib .%1 dosyalarını bilmiyor, künyesiz kalıyorlar."
 
 #: encoding/tagwriter.cpp:318 encoding/tagwriter.cpp:330
 #: encoding/tagwriter.cpp:337 encoding/tagwriter.cpp:344
@@ -1590,165 +1685,165 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::TagWriter|"
 msgid "Cannot read %1 for tagging."
-msgstr ""
+msgstr "Künyeleme için %1 okunamıyor."
 
 #: metadata/cdinfo.cpp:75
 msgctxt "Audex::CDInfo|"
 msgid "pressed CD"
-msgstr ""
+msgstr "Basılmış CD"
 
 #: metadata/cdinfo.cpp:83
 msgctxt "Audex::CDInfo|medium"
 msgid "unknown"
-msgstr ""
+msgstr "Bilinmiyor"
 
 #: metadata/gnudb.cpp:220 metadata/gnudb.cpp:435
 msgctxt "Audex::Gnudb|"
 msgid "gnudb: unexpected answer"
-msgstr ""
+msgstr "gnudb: Beklenmeyen yanıt"
 
 #: metadata/gnudb.cpp:331
 msgctxt "Audex::Gnudb|"
 msgid "gnudb: the entry contains no titles"
-msgstr ""
+msgstr "gnudb: Girdi hiç başlık içermiyor"
 
 #: metadata/lookup.cpp:78
 msgctxt "Audex::MetadataLookup|"
 msgid "Provider was deleted"
-msgstr ""
+msgstr "Sağlayıcı silindi"
 
 #: metadata/metadata.cpp:56
 #, qt-format
 msgctxt "Audex::CoverArt|"
 msgid "%1 is not an image."
-msgstr ""
+msgstr "%1 bir görsel değil."
 
 #: metadata/metadata.cpp:64
 msgctxt "Audex::CoverArt|"
 msgid "There is no cover to save."
-msgstr ""
+msgstr "Kaydedilecek kapak yok."
 
 #: metadata/musicbrainz.cpp:99
 #, qt-format
 msgctxt "Audex::MusicBrainz|"
 msgid "Invalid MusicBrainz response: %1"
-msgstr ""
+msgstr "Geçersiz MusicBrainz yanıtı: %1"
 
 #. length of a track in the track list: %1 minutes, %2 seconds with two digits
 #: models/cdinfomodel.cpp:34
 #, qt-format
 msgctxt "Audex::CDInfoModel|track length"
 msgid "%1:%2"
-msgstr ""
+msgstr "%1:%2"
 
 #: models/cdinfomodel.cpp:115
 msgctxt "Audex::CDInfoModel|"
 msgid "Hidden track"
-msgstr ""
+msgstr "Gizli parça"
 
 #: models/cdinfomodel.cpp:117
 #, qt-format
 msgctxt "Audex::CDInfoModel|"
 msgid "Data track %1"
-msgstr ""
+msgstr "Veri parçası %1"
 
 #: models/cdinfomodel.cpp:118
 #, qt-format
 msgctxt "Audex::CDInfoModel|"
 msgid "Track %1"
-msgstr ""
+msgstr "Parça %1"
 
 #: models/cdinfomodel.cpp:174
 msgctxt "Audex::CDInfoModel|"
 msgid "Hidden track one audio (before track 1)"
-msgstr ""
+msgstr "Gizli parça sesi (parça 1’den önce)"
 
 #: models/cdinfomodel.cpp:176
 #, qt-format
 msgctxt "Audex::CDInfoModel|"
 msgid "Data track (session %1), cannot be ripped"
-msgstr ""
+msgstr "Veri parçası (oturum %1), aktarılamaz"
 
 #: models/cdinfomodel.cpp:178
 #, qt-format
 msgctxt "Audex::CDInfoModel|"
 msgid "%n sector(s), LBA %1 – %2"
 msgid_plural "%n sector(s), LBA %1 – %2"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n dilim, LBA %1 — %2"
+msgstr[1] "%n dilim, LBA %1 — %2"
 
 #: models/cdinfomodel.cpp:181
 msgctxt "Audex::CDInfoModel|"
 msgid "Composer"
-msgstr ""
+msgstr "Besteci"
 
 #: models/cdinfomodel.cpp:182
 msgctxt "Audex::CDInfoModel|"
 msgid "Songwriter"
-msgstr ""
+msgstr "Söz yazarı"
 
 #: models/cdinfomodel.cpp:183
 msgctxt "Audex::CDInfoModel|"
 msgid "ISRC"
-msgstr ""
+msgstr "ISRC"
 
 #: models/cdinfomodel.cpp:184
 msgctxt "Audex::CDInfoModel|"
 msgid "Comment"
-msgstr ""
+msgstr "Yorum"
 
 #: models/cdinfomodel.cpp:188
 #, qt-format
 msgctxt "Audex::CDInfoModel|"
 msgid "%1: %2"
-msgstr ""
+msgstr "%1: %2"
 
 #: models/cdinfomodel.cpp:249
 msgctxt "Audex::CDInfoModel|"
 msgid "Rip"
-msgstr ""
+msgstr "Aktar"
 
 #: models/cdinfomodel.cpp:251
 msgctxt "Audex::CDInfoModel|"
 msgid "#"
-msgstr ""
+msgstr "№"
 
 #: models/cdinfomodel.cpp:253
 msgctxt "Audex::CDInfoModel|"
 msgid "Artist"
-msgstr ""
+msgstr "Sanatçı"
 
 #: models/cdinfomodel.cpp:255
 msgctxt "Audex::CDInfoModel|"
 msgid "Title"
-msgstr ""
+msgstr "Başlık"
 
 #: models/cdinfomodel.cpp:257
 msgctxt "Audex::CDInfoModel|"
 msgid "Length"
-msgstr ""
+msgstr "Uzunluk"
 
 #: online/accuraterip.cpp:296
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "No frame 450 match in %n probed track(s)."
 msgid_plural "No frame 450 match in %n probed track(s)."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Sınanan %n parçada 450. kare eşleşmesi yok."
+msgstr[1] "Sınanan %n parçada 450. kare eşleşmesi yok."
 
 #: online/accuraterip.cpp:303
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "Only %1 of %n probed track(s) match at offset %2."
 msgid_plural "Only %1 of %n probed track(s) match at offset %2."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Sınanan %n parçadan yalnızca %1 tanesi %2 ofsetinde eşleşiyor."
+msgstr[1] "Sınanan %n parçadan yalnızca %1 tanesi %2 ofsetinde eşleşiyor."
 
 #: online/accuraterip.cpp:330
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "Extracting track %1 failed: %2"
-msgstr ""
+msgstr "Parça %1 çıkarılamadı: %2"
 
 #: online/accuraterip.cpp:336
 #, qt-format
@@ -1760,7 +1855,11 @@ msgid_plural ""
 "Offset %1: %2 of %n probed track(s) match, track %3 accurately ripped "
 "(confidence %4)."
 msgstr[0] ""
+"Ofset %1: Sınanan %n parçadan %2 tanesi eşleşiyor, parça %3 doğru olarak "
+"aktarıldı (güven %4)."
 msgstr[1] ""
+"Ofset %1: Sınanan %n parçadan %2 tanesi eşleşiyor, parça %3 doğru olarak "
+"aktarıldı (güven %4)."
 
 #: online/accuraterip.cpp:341
 #, qt-format
@@ -1772,29 +1871,33 @@ msgid_plural ""
 "Offset %1 matched frame 450 in %n track(s), but track %2 does not match the "
 "database."
 msgstr[0] ""
+"%1 ofseti %n parçada 450. kareyle eşleşti; ancak parça %2 veri tabanıyla "
+"eşleşmiyor."
 msgstr[1] ""
+"%1 ofseti %n parçada 450. kareyle eşleşti; ancak parça %2 veri tabanıyla "
+"eşleşmiyor."
 
 #: online/accuraterip.cpp:364
 msgctxt "Audex::AccurateRip|"
 msgid "AccurateRip verification"
-msgstr ""
+msgstr "AccurateRip doğrulaması"
 
 #: online/accuraterip.cpp:368
 msgctxt "Audex::AccurateRip|"
 msgid "Disc not found in the AccurateRip database."
-msgstr ""
+msgstr "Disk, AccurateRip veri tabanında bulunamadı."
 
 #: online/accuraterip.cpp:408
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "Track %1"
-msgstr ""
+msgstr "Parça %1"
 
 #: online/accuraterip.cpp:415
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "%1: accurately ripped (%2, confidence %3 of %4 submissions)"
-msgstr ""
+msgstr "%1: Doğru olarak aktarıldı (%2, %4 gönderimden güven %3)"
 
 #: online/accuraterip.cpp:424
 #, qt-format
@@ -1803,456 +1906,458 @@ msgid ""
 "%1: accurately ripped, other pressing with offset %2 (confidence %3 of %4 "
 "submissions)"
 msgstr ""
+"%1: Doğru olarak aktarıldı, %2 ofsetli başka baskı (%4 gönderimden güven %3)"
 
 #: online/accuraterip.cpp:431
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "%1: NOT accurately ripped (database expects %2, confidence %3)"
-msgstr ""
+msgstr "%1: Doğru olarak AKTARILMADI (veri tabanı %2 bekliyor, güven %3)"
 
 #: online/accuraterip.cpp:437
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "%1: not in database"
-msgstr ""
+msgstr "%1: Veri tabanında yok"
 
 #: online/accuraterip.cpp:448
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "Warning: %n track(s) could NOT be verified as accurate."
 msgid_plural "Warning: %n track(s) could NOT be verified as accurate."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Uyarı: %n parçanın doğruluğu onaylanaMADI."
+msgstr[1] "Uyarı: %n parçanın doğruluğu onaylanaMADI."
 
 #: online/accuraterip.cpp:450
 msgctxt "Audex::AccurateRip|"
 msgid "All tracks accurately ripped."
-msgstr ""
+msgstr "Tüm parçalar doğru olarak aktarıldı."
 
 #: online/accuraterip.cpp:452
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "%n track(s) accurately ripped, %1 not present in the database."
 msgid_plural "%n track(s) accurately ripped, %1 not present in the database."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n parça doğru olarak aktarıldı, %1 tanesi veri tabanında yok."
+msgstr[1] "%n parça doğru olarak aktarıldı, %1 tanesi veri tabanında yok."
 
 #: online/accuraterip.cpp:454
 msgctxt "Audex::AccurateRip|"
 msgid "No track is present in the AccurateRip database."
-msgstr ""
+msgstr "AccurateRip veri tabanında hiçbir parça yok."
 
 #: online/accuraterip.cpp:523
 msgctxt "Audex::AccurateRip|"
 msgid "Not found on the server (404)."
-msgstr ""
+msgstr "Sunucuda bulunamadı (404)."
 
 #: online/blockingfetch.cpp:66 online/blockingfetch.cpp:100
 #, qt-format
 msgctxt "Audex::Online|"
 msgid "timeout after %1 s"
-msgstr ""
+msgstr "%1 sn sonra zaman aşımı"
 
 #: online/blockingfetch.cpp:98
 msgctxt "Audex::Online|"
 msgid "canceled"
-msgstr ""
+msgstr "İptal edildi"
 
 #: online/blockingfetch.cpp:108
 msgctxt "Audex::Online|"
 msgid "redirect not allowed"
-msgstr ""
+msgstr "Yeniden yönlendirmeye izin verilmiyor"
 
 #: online/coverartarchive.cpp:54
 msgctxt "Audex::CoverArtArchive|"
 msgid "not a Cover Art Archive listing"
-msgstr ""
+msgstr "Bir Cover Art Archive listesi değil"
 
 #: online/coverartfetcher.cpp:78 online/coverartfetcher.cpp:144
 msgctxt "Audex::CoverArtFetcher|"
 msgid "No network access manager"
-msgstr ""
+msgstr "Ağ erişim yöneticisi yok"
 
 #: online/coverartfetcher.cpp:78
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Invalid cover URL"
-msgstr ""
+msgstr "Geçersiz kapak URL’si"
 
 #: online/coverartfetcher.cpp:107
 #, qt-format
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Cover image exceeds %1 MiB"
-msgstr ""
+msgstr "Kapak görseli %1 MiB’yi aşıyor"
 
 #: online/coverartfetcher.cpp:125
 #, qt-format
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Cover download failed: %1"
-msgstr ""
+msgstr "Kapak indirme başarısız oldu: %1"
 
 #: online/coverartfetcher.cpp:131
 msgctxt "Audex::CoverArtFetcher|"
 msgid "The downloaded file is not an image"
-msgstr ""
+msgstr "İndirilen dosya bir görsel değil"
 
 #: online/coverartfetcher.cpp:144
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Invalid listing URL"
-msgstr ""
+msgstr "Geçersiz liste URL’si"
 
 #: online/coverartfetcher.cpp:167
 #, qt-format
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Cover listing failed: %1"
-msgstr ""
+msgstr "Kapak listeleme başarısız oldu: %1"
 
 #: online/coverartfetcher.cpp:172
 #, qt-format
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Cover listing unreadable: %1"
-msgstr ""
+msgstr "Kapak listesi okunamıyor: %1"
 
 #: online/ctdb.cpp:187
 msgctxt "Audex::Ctdb|"
 msgid "unexpected response"
-msgstr ""
+msgstr "Beklenmeyen yanıt"
 
 #: online/ctdb.cpp:212
 msgctxt "Audex::Ctdb|"
 msgid "untrusted CTDB recovery URL"
-msgstr ""
+msgstr "Güvenilmeyen CTDB kurtarma URL’si"
 
 #: online/ctdb.cpp:220
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "incomplete recovery data (%1 of %2 bytes)"
-msgstr ""
+msgstr "Eksik kurtarma verisi (%2 bayttan %1)"
 
 #: online/ctdb.cpp:261
 msgctxt "Audex::Ctdb|"
 msgid "CUETools database (CTDB) verification"
-msgstr ""
+msgstr "CUETools veri tabanı (CTDB) doğrulaması"
 
 #: online/ctdb.cpp:262
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "TOC ID %1"
-msgstr ""
+msgstr "TOC kimliği %1"
 
 #: online/ctdb.cpp:264
 msgctxt "Audex::Ctdb|"
 msgid "Disc not found in the CUETools database."
-msgstr ""
+msgstr "Disk, CUETools veri tabanında bulunamadı."
 
 #: online/ctdb.cpp:375
 msgctxt "Audex::Ctdb|"
 msgid "different audio length or format"
-msgstr ""
+msgstr "Farklı ses uzunluğu veya biçimi"
 
 #: online/ctdb.cpp:377
 msgctxt "Audex::Ctdb|"
 msgid "not compared, not all tracks were ripped"
-msgstr ""
+msgstr "Karşılaştırılmadı, tüm parçalar aktarılmadı"
 
 #: online/ctdb.cpp:387
 msgctxt "Audex::Ctdb|"
 msgid "no match"
-msgstr ""
+msgstr "Eşleşme yok"
 
 #: online/ctdb.cpp:389
 msgctxt "Audex::Ctdb|"
 msgid "accurately ripped"
-msgstr ""
+msgstr "Doğru olarak aktarıldı"
 
 #: online/ctdb.cpp:391
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "accurately ripped, other pressing with offset %1"
-msgstr ""
+msgstr "Doğru olarak aktarıldı, %1 ofsetli başka baskı"
 
 #: online/ctdb.cpp:427
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "Track %1"
-msgstr ""
+msgstr "Parça %1"
 
 #: online/ctdb.cpp:432
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "%1: accurately ripped (confidence %2 of %3)"
-msgstr ""
+msgstr "%1: Doğru olarak aktarıldı (güven %2/%3)"
 
 #: online/ctdb.cpp:435
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "%1: NOT accurately ripped"
-msgstr ""
+msgstr "%1: Doğru olarak AKTARILMADI"
 
 #: online/ctdb.cpp:438
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "%1: cannot be verified (no track checksums in the database)"
-msgstr ""
+msgstr "%1: Doğrulanamıyor (veri tabanında parça sağlama toplamı yok)"
 
 #: online/ctdb.cpp:443
 msgctxt "Audex::Ctdb|"
 msgid "Other pressings are only recognized when AccurateRip knows the disc."
-msgstr ""
+msgstr "Başka baskılar yalnızca AccurateRip diski biliyorsa tanınır."
 
 #: online/ctdb.cpp:448
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "Warning: %n track(s) do not match the CUETools database."
 msgid_plural "Warning: %n track(s) do not match the CUETools database."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Uyarı: %n parça CUETools veri tabanı ile eşleşmiyor."
+msgstr[1] "Uyarı: %n parça CUETools veri tabanı ile eşleşmiyor."
 
 #: online/ctdb.cpp:450
 msgctxt "Audex::Ctdb|"
 msgid "All tracks accurately ripped."
-msgstr ""
+msgstr "Tüm parçalar doğru olarak aktarıldı."
 
 #: online/ctdb.cpp:452
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "%n track(s) accurately ripped, %1 cannot be verified."
 msgid_plural "%n track(s) accurately ripped, %1 cannot be verified."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n parça doğru olarak aktarıldı, %1 tanesi doğrulanamıyor."
+msgstr[1] "%n parça doğru olarak aktarıldı, %1 tanesi doğrulanamıyor."
 
 #: online/gnudbprovider.cpp:153
 msgctxt "Audex::GnudbProvider|"
 msgid "gnudb needs an email address; see the settings"
-msgstr ""
+msgstr "gnudb bir e-posta adresi gerektiriyor; ayarlara bakın"
 
 #: online/gnudbprovider.cpp:157
 msgctxt "Audex::GnudbProvider|"
 msgid "No network access manager"
-msgstr ""
+msgstr "Ağ erişim yöneticisi yok"
 
 #: online/musicbrainzprovider.cpp:106
 msgctxt "Audex::MusicBrainzProvider|"
 msgid "No network access manager"
-msgstr ""
+msgstr "Ağ erişim yöneticisi yok"
 
 #: plugins/aiff/aiffencoder.cpp:128
 #, qt-format
 msgctxt "AiffEncoder|"
 msgid "%1 is not an AIFF file."
-msgstr ""
+msgstr "%1 bir AIFF dosyası değil."
 
 #: plugins/aiff/aiffencoder.cpp:133 plugins/aiff/aiffencoder.cpp:144
 #, qt-format
 msgctxt "AiffEncoder|"
 msgid "%1 contains no audio data."
-msgstr ""
+msgstr "%1 ses verisi içermiyor."
 
 #: plugins/aiff/aiffencoder.cpp:141
 #, qt-format
 msgctxt "AiffEncoder|"
 msgid "%1 is not 16 bit stereo PCM at 44.1 kHz."
-msgstr ""
+msgstr "%1, 44,1 kHz 16 bit stereo PCM değil."
 
 #: plugins/flac/flacencoder.cpp:33
 msgctxt "FlacEncoder|"
 msgid "Compression level"
-msgstr ""
+msgstr "Sıkıştırma düzeyi"
 
 #: plugins/flac/flacencoder.cpp:38
 msgctxt "FlacEncoder|"
 msgid ""
 "0 = fastest, 8 = smallest files. The audio data is identical for all levels."
 msgstr ""
+"0 = en hızlı, 8 = en küçük dosyalar. Ses verisi tüm düzeylerde aynıdır."
 
 #: plugins/flac/flacencoder.cpp:42
 msgctxt "FlacEncoder|"
 msgid "Verify while encoding"
-msgstr ""
+msgstr "Kodlarken doğrula"
 
 #: plugins/flac/flacencoder.cpp:45
 msgctxt "FlacEncoder|"
 msgid "Decode the output in parallel and compare it with the input."
-msgstr ""
+msgstr "Çıktının kodunu koşut olarak çöz ve girdiyle karşılaştır."
 
 #: plugins/flac/flacencoder.cpp:68
 msgctxt "FlacEncoder|"
 msgid "Cannot create the FLAC encoder."
-msgstr ""
+msgstr "FLAC kodlayıcısı oluşturulamıyor."
 
 #: plugins/flac/flacencoder.cpp:86
 msgctxt "FlacEncoder|"
 msgid "Cannot configure the FLAC encoder."
-msgstr ""
+msgstr "FLAC kodlayıcısı yapılandırılamıyor."
 
 #: plugins/flac/flacencoder.cpp:93
 #, qt-format
 msgctxt "FlacEncoder|"
 msgid "Cannot start the FLAC encoder: %1"
-msgstr ""
+msgstr "FLAC kodlayıcısı başlatılamıyor: %1"
 
 #: plugins/flac/flacencoder.cpp:112
 msgctxt "FlacEncoder|"
 msgid "The FLAC encoder is not open."
-msgstr ""
+msgstr "FLAC kodlayıcısı açık değil."
 
 #: plugins/flac/flacencoder.cpp:142
 msgctxt "FlacEncoder|"
 msgid "FLAC verification failed: the encoded audio differs from the input."
-msgstr ""
+msgstr "FLAC doğrulaması başarısız oldu: Kodlanan ses girdiden farklı."
 
 #: plugins/flac/flacencoder.cpp:143
 #, qt-format
 msgctxt "FlacEncoder|"
 msgid "FLAC encoder error: %1"
-msgstr ""
+msgstr "FLAC kodlayıcı hatası: %1"
 
 #: plugins/flac/flacencoder.cpp:177
 msgctxt "FlacEncoder|"
 msgid "Cannot create the FLAC decoder."
-msgstr ""
+msgstr "FLAC kod çözücüsü oluşturulamıyor."
 
 #: plugins/flac/flacencoder.cpp:182
 #, qt-format
 msgctxt "FlacEncoder|"
 msgid "Cannot open %1 for reading."
-msgstr ""
+msgstr "%1 okuma için açılamıyor."
 
 #: plugins/flac/flacencoder.cpp:186
 #, qt-format
 msgctxt "FlacEncoder|"
 msgid "%1 is not 16 bit stereo audio at 44.1 kHz."
-msgstr ""
+msgstr "%1, 44,1 kHz 16 bit stereo ses değil."
 
 #: plugins/flac/flacencoder.cpp:202
 msgctxt "FlacEncoder|"
 msgid "FLAC decoding failed: the MD5 checksum does not match."
-msgstr ""
+msgstr "FLAC kod çözme başarısız oldu: MD5 sağlama toplamı eşleşmiyor."
 
 #: plugins/flac/flacencoder.cpp:222
 #, qt-format
 msgctxt "FlacEncoder|"
 msgid "FLAC decoder error: %1"
-msgstr ""
+msgstr "FLAC kod çözücü hatası: %1"
 
 #: plugins/flac/flacencoder.cpp:230
 msgctxt "FlacEncoder|"
 msgid "Unexpected FLAC frame format."
-msgstr ""
+msgstr "Beklenmeyen FLAC kare biçimi."
 
 #: plugins/flac/flacencoder.cpp:256
 #, qt-format
 msgctxt "FlacEncoder|"
 msgid "FLAC decoding error: %1"
-msgstr ""
+msgstr "FLAC kod çözme hatası: %1"
 
 #: plugins/mp3/lameencoder.cpp:31
 msgctxt "LameEncoder|"
 msgid "Mode"
-msgstr ""
+msgstr "Kip"
 
 #: plugins/mp3/lameencoder.cpp:34
 msgctxt "LameEncoder|"
 msgid "Variable bitrate"
-msgstr ""
+msgstr "Değişken bit hızı"
 
 #: plugins/mp3/lameencoder.cpp:34
 msgctxt "LameEncoder|"
 msgid "Average bitrate"
-msgstr ""
+msgstr "Ortalama bit hızı"
 
 #: plugins/mp3/lameencoder.cpp:34
 msgctxt "LameEncoder|"
 msgid "Constant bitrate"
-msgstr ""
+msgstr "Sabit bit hızı"
 
 #: plugins/mp3/lameencoder.cpp:39
 msgctxt "LameEncoder|"
 msgid "VBR quality (V0 = best)"
-msgstr ""
+msgstr "VBR kalitesi (V0 = en iyi)"
 
 #: plugins/mp3/lameencoder.cpp:44
 msgctxt "LameEncoder|"
 msgid "V0 ≈ 245 kbit/s, V2 ≈ 190 kbit/s, V5 ≈ 130 kbit/s"
-msgstr ""
+msgstr "V0 ≈ 245 kbit/sn, V2 ≈ 190 kbit/sn, V5 ≈ 130 kbit/sn"
 
 #: plugins/mp3/lameencoder.cpp:48
 msgctxt "LameEncoder|"
 msgid "ABR/CBR bitrate (kbit/s)"
-msgstr ""
+msgstr "ABR/CBR bit hızı (kbit/sn)"
 
 #: plugins/mp3/lameencoder.cpp:53
 msgctxt "LameEncoder|"
 msgid "Constant bitrate uses the nearest MP3 bitrate."
-msgstr ""
+msgstr "Sabit bit hızı, en yakın MP3 bit hızını kullanır."
 
 #: plugins/mp3/lameencoder.cpp:84
 msgctxt "LameEncoder|"
 msgid "Cannot create the LAME encoder."
-msgstr ""
+msgstr "LAME kodlayıcısı oluşturulamıyor."
 
 #: plugins/mp3/lameencoder.cpp:111
 msgctxt "LameEncoder|"
 msgid "Invalid LAME encoder settings."
-msgstr ""
+msgstr "Geçersiz LAME kodlayıcı ayarları."
 
 #: plugins/mp3/lameencoder.cpp:126 plugins/mp3/lameencoder.cpp:137
 #, qt-format
 msgctxt "LameEncoder|"
 msgid "LAME encoder error %1."
-msgstr ""
+msgstr "LAME kodlayıcı hatası %1."
 
 #: plugins/mp3/lameencoder.cpp:133
 msgctxt "LameEncoder|"
 msgid "The LAME encoder is not open."
-msgstr ""
+msgstr "LAME kodlayıcısı açık değil."
 
 #: plugins/mp3/lameencoder.cpp:156
 msgctxt "LameEncoder|"
 msgid "Cannot write the MP3 file."
-msgstr ""
+msgstr "MP3 dosyası yazılamıyor."
 
 #: plugins/opus/opusencoder.cpp:31
 msgctxt "OpusEncoder|"
 msgid "Bitrate (kbit/s)"
-msgstr ""
+msgstr "Bit hızı (kbit/sn)"
 
 #: plugins/opus/opusencoder.cpp:36
 msgctxt "OpusEncoder|"
 msgid "Variable bitrate target. 128–192 kbit/s is transparent for most music."
-msgstr ""
+msgstr "Değişken bit hızı hedefi. 128–192 kbit/sn çoğu müzik için saydamdır."
 
 #: plugins/opus/opusencoder.cpp:40
 msgctxt "OpusEncoder|"
 msgid "Complexity"
-msgstr ""
+msgstr "Karmaşıklık"
 
 #: plugins/opus/opusencoder.cpp:67
 msgctxt "OpusEncoder|"
 msgid "Cannot create the Opus comment block."
-msgstr ""
+msgstr "Opus yorum bloku oluşturulamıyor."
 
 #: plugins/opus/opusencoder.cpp:73
 #, qt-format
 msgctxt "OpusEncoder|"
 msgid "Cannot create the Opus file: %1"
-msgstr ""
+msgstr "Opus dosyası oluşturulamıyor: %1"
 
 #: plugins/opus/opusencoder.cpp:79
 #, qt-format
 msgctxt "OpusEncoder|"
 msgid "Invalid Opus encoder settings: %1"
-msgstr ""
+msgstr "Geçersiz Opus kodlayıcı ayarları: %1"
 
 #: plugins/opus/opusencoder.cpp:88 plugins/opus/opusencoder.cpp:99
 #, qt-format
 msgctxt "OpusEncoder|"
 msgid "Opus encoder error: %1"
-msgstr ""
+msgstr "Opus kodlayıcı hatası: %1"
 
 #: plugins/opus/opusencoder.cpp:95
 msgctxt "OpusEncoder|"
 msgid "The Opus encoder is not open."
-msgstr ""
+msgstr "Opus kodlayıcısı açık değil."
 
 #: utils/discsource.cpp:59
 msgctxt "Audex::DiscSource|"
@@ -2260,224 +2365,226 @@ msgid ""
 "The drive stopped answering. Switch it off and on again (a USB drive: unplug "
 "it and plug it in again)."
 msgstr ""
+"Sürücü yanıt vermeyi durdurdu. Kapatıp yeniden açın (USB sürücüsü: Fişini "
+"çekip yeniden takın)."
 
 #: utils/discsource.cpp:189
 msgctxt "Audex::DiscSource|"
 msgid "Simulated drive"
-msgstr ""
+msgstr "Benzetim sürücüsü"
 
 #: utils/discsource.cpp:232
 #, qt-format
 msgctxt "Audex::DiscSource|"
 msgid "%1 is opened read-only; the read speed cannot be changed."
-msgstr ""
+msgstr "%1 salt okunur olarak açıldı; okuma hızı değiştirilemiyor."
 
 #: utils/imagerepair.cpp:56
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "%1 files cannot be read back."
-msgstr ""
+msgstr "%1 dosyaları yeniden okunamıyor."
 
 #: utils/imagerepair.cpp:66 utils/imagerepair.cpp:589
 msgctxt "Audex::ImageRepair|"
 msgid "canceled"
-msgstr ""
+msgstr "İptal edildi"
 
 #: utils/imagerepair.cpp:186
 msgctxt "Audex::ImageRepair|"
 msgid "CUETools database (CTDB) repair"
-msgstr ""
+msgstr "CUETools veri tabanı (CTDB) onarımı"
 
 #: utils/imagerepair.cpp:198
 msgctxt "Audex::ImageRepair|"
 msgid "Not possible for this image."
-msgstr ""
+msgstr "Bu kalıp için olanaklı değil."
 
 #: utils/imagerepair.cpp:204
 msgctxt "Audex::ImageRepair|"
 msgid "Not possible: the disc is too short or too long."
-msgstr ""
+msgstr "Olanaklı değil: Disk çok kısa veya çok uzun."
 
 #: utils/imagerepair.cpp:216
 msgctxt "Audex::ImageRepair|"
 msgid "The database has no recovery data for this disc."
-msgstr ""
+msgstr "Veri tabanında bu disk için kurtarma verisi yok."
 
 #: utils/imagerepair.cpp:221
 msgctxt "Audex::ImageRepair|"
 msgid "Reading the image for the repair..."
-msgstr ""
+msgstr "Onarım için kalıp okunuyor…"
 
 #: utils/imagerepair.cpp:233
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "Reading %1 failed: %2"
-msgstr ""
+msgstr "%1 okunamadı: %2"
 
 #: utils/imagerepair.cpp:235
 msgctxt "Audex::ImageRepair|"
 msgid "the image is too short"
-msgstr ""
+msgstr "Kalıp çok kısa"
 
 #: utils/imagerepair.cpp:248
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "[%1] (confidence %2)"
-msgstr ""
+msgstr "[%1] (güven %2)"
 
 #: utils/imagerepair.cpp:251
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "%1: too different"
-msgstr ""
+msgstr "%1: Çok farklı"
 
 #: utils/imagerepair.cpp:255
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "The image matches %1, nothing to repair."
-msgstr ""
+msgstr "Kalıp %1 ile eşleşiyor, onarılacak bir şey yok."
 
 #: utils/imagerepair.cpp:259
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "%1: no recovery data"
-msgstr ""
+msgstr "%1: Kurtarma verisi yok"
 
 #: utils/imagerepair.cpp:262
 msgctxt "Audex::ImageRepair|"
 msgid "Downloading the recovery data of the CUETools database..."
-msgstr ""
+msgstr "CUETools veri tabanının kurtarma verisi indiriliyor…"
 
 #: utils/imagerepair.cpp:266
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "%1: download failed (%2)"
-msgstr ""
+msgstr "%1: İndirme başarısız oldu (%2)"
 
 #: utils/imagerepair.cpp:273
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "%1: recovery data does not fit the entry"
-msgstr ""
+msgstr "%1: Kurtarma verisi girdiye uymuyor"
 
 #: utils/imagerepair.cpp:278
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "%1: too much damage"
-msgstr ""
+msgstr "%1: Çok fazla hasar"
 
 #: utils/imagerepair.cpp:289
 msgctxt "Audex::ImageRepair|"
 msgid "The image could not be repaired."
-msgstr ""
+msgstr "Kalıp onarılamadı."
 
 #: utils/imagerepair.cpp:293
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "Entry [%1] (confidence %2)"
-msgstr ""
+msgstr "Girdi [%1] (güven %2)"
 
 #: utils/imagerepair.cpp:295
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "Entry [%1] (confidence %2), other pressing with offset %3"
-msgstr ""
+msgstr "Girdi [%1] (güven %2), %3 ofsetli başka baskı"
 
 #: utils/imagerepair.cpp:299
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "Corrections: %1 values at %2"
-msgstr ""
+msgstr "Düzeltmeler: %2 konumunda %1 değer"
 
 #: utils/imagerepair.cpp:302
 msgctxt "Audex::ImageRepair|"
 msgid "Writing the repaired image..."
-msgstr ""
+msgstr "Onarılan kalıp yazılıyor…"
 
 #: utils/imagerepair.cpp:337
 msgctxt "Audex::ImageRepair|"
 msgid "the repaired audio does not match the entry"
-msgstr ""
+msgstr "Onarılan ses, girdiyle eşleşmiyor"
 
 #: utils/imagerepair.cpp:342
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "Writing the repaired image failed: %1"
-msgstr ""
+msgstr "Onarılan kalıp yazılamadı: %1"
 
 #: utils/imagerepair.cpp:348
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "Tagging the repaired image failed: %1"
-msgstr ""
+msgstr "Onarılan kalıp künyelenemedi: %1"
 
 #: utils/imagerepair.cpp:357
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "Backing up %1 failed; the repaired image is %2"
-msgstr ""
+msgstr "%1 yedeklenemedi; onarılan kalıp: %2"
 
 #: utils/imagerepair.cpp:365
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "Replacing %1 failed; the repaired image is %2"
-msgstr ""
+msgstr "%1 değiştirilemedi; onarılan kalıp: %2"
 
 #: utils/imagerepair.cpp:373
 msgctxt "Audex::ImageRepair|"
 msgid "Repaired: the image matches the database entry now."
-msgstr ""
+msgstr "Onarıldı: Kalıp artık veri tabanı girdisiyle eşleşiyor."
 
 #: utils/imagerepair.cpp:375
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "The unrepaired image was kept as %1"
-msgstr ""
+msgstr "Onarılmamış kalıp %1 olarak tutuldu"
 
 #: utils/imagerepair.cpp:434
 msgctxt "Audex::ImageRepair|"
 msgid "the audio read again reaches beyond the end of the image"
-msgstr ""
+msgstr "Yeniden okunan ses, kalıbın sonunun ötesine geçiyor"
 
 #: utils/imagerepair.cpp:448
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "replacing %1 failed; the complete image is %2"
-msgstr ""
+msgstr "%1 değiştirilemedi; tam kalıp: %2"
 
 #: utils/imagerepair.cpp:492
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "%1 cannot be read back."
-msgstr ""
+msgstr "%1 yeniden okunamıyor."
 
 #: utils/imagerepair.cpp:590
 msgctxt "Audex::ImageRepair|"
 msgid "the files are shorter than the disc"
-msgstr ""
+msgstr "Dosyalar diskten daha kısa"
 
 #: utils/ripjob.cpp:115
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "The output format \"%1\" is not available."
-msgstr ""
+msgstr "Çıkış biçimi “%1”, kullanılabilir değil."
 
 #: utils/ripjob.cpp:131
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Track %1 is not an audio track and is skipped."
-msgstr ""
+msgstr "Parça %1 bir ses parçası değil ve atlandı."
 
 #: utils/ripjob.cpp:147
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "No output file for track %1."
-msgstr ""
+msgstr "Parça %1 için çıktı dosyası yok."
 
 #: utils/ripjob.cpp:171
 msgctxt "Audex::RipJob|"
 msgid "No audio tracks selected."
-msgstr ""
+msgstr "Seçili ses parçası yok."
 
 #: utils/ripjob.cpp:176
 #, qt-format
@@ -2486,30 +2593,32 @@ msgid ""
 "Several tracks would be written to %1. Use a file name scheme that contains "
 "the track number."
 msgstr ""
+"Birkaç parça %1 dosyasına yazılacak. Parça numarasını içeren bir dosya adı "
+"şeması kullanın."
 
 #: utils/ripjob.cpp:181
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot create the output folder %1."
-msgstr ""
+msgstr "%1 çıktı klasörü oluşturulamıyor."
 
 #: utils/ripjob.cpp:185
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cover: %1"
-msgstr ""
+msgstr "Kapak: %1"
 
 #: utils/ripjob.cpp:188
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Opening %1..."
-msgstr ""
+msgstr "%1 açılıyor…"
 
 #: utils/ripjob.cpp:199
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot open the drive: %1"
-msgstr ""
+msgstr "Sürücü açılamıyor: %1"
 
 #: utils/ripjob.cpp:205
 #, qt-format
@@ -2525,7 +2634,15 @@ msgid_plural ""
 "for this: secure mode reports almost every sector as suspicious, fast mode "
 "delivers shifted audio."
 msgstr[0] ""
+"Bu sürücü doğru okumuyor: Sürücü sınaması, bir atlamadan sonra okumaların %n "
+"örneğe kadar kaydığını ölçtü (“hatasız akış” yok). Audex bunu telafi edemez: "
+"Güvenli kip hemen hemen her dilimi şüpheli olarak bildirir, hızlı kip kaymış "
+"ses verir."
 msgstr[1] ""
+"Bu sürücü doğru okumuyor: Sürücü sınaması, bir atlamadan sonra okumaların %n "
+"örneğe kadar kaydığını ölçtü (“hatasız akış” yok). Audex bunu telafi edemez: "
+"Güvenli kip hemen hemen her dilimi şüpheli olarak bildirir, hızlı kip kaymış "
+"ses verir."
 
 #: utils/ripjob.cpp:209
 msgctxt "Audex::RipJob|"
@@ -2534,6 +2651,9 @@ msgid ""
 "not tested). If so, secure mode reports almost every sector as suspicious "
 "and fast mode delivers shifted audio. The drive test measures it."
 msgstr ""
+"Sürücü doğru okumadığını bildiriyor (“hatasız akış” yok; sınanmadı). Bu "
+"doğruysa güvenli kip hemen hemen her dilimi şüpheli olarak bildirir ve hızlı "
+"kip kaymış ses verir. Sürücü sınaması bunu ölçer."
 
 #: utils/ripjob.cpp:215
 msgctxt "Audex::RipJob|"
@@ -2541,16 +2661,18 @@ msgid ""
 "Pregaps, indexes and ISRCs are not read: the drive test found no usable Q "
 "sub-channel on this drive."
 msgstr ""
+"Ön boşluklar, indeksler ve ISRC’ler okunmuyor: Sürücü sınaması bu sürücüde "
+"kullanılabilir Q alt kanalı bulamadı."
 
 #: utils/ripjob.cpp:218
 msgctxt "Audex::RipJob|"
 msgid "Reading pregaps, indexes and ISRCs from the Q sub-channel..."
-msgstr ""
+msgstr "Q alt kanalından ön boşluklar, indeksler ve ISRC’ler okunuyor…"
 
 #: utils/ripjob.cpp:218
 msgctxt "Audex::RipJob|"
 msgid "Reading pregaps and indexes from the Q sub-channel..."
-msgstr ""
+msgstr "Q alt kanalından ön boşluklar ve indeksler okunuyor…"
 
 #: utils/ripjob.cpp:244
 msgctxt "Audex::RipJob|"
@@ -2558,16 +2680,17 @@ msgid ""
 "The pregaps stay at the end of the previous track: they could not be read "
 "from the Q sub-channel."
 msgstr ""
+"Ön boşluklar önceki parçanın sonunda kalıyor: Q alt kanalından okunamadılar."
 
 #: utils/ripjob.cpp:297
 msgctxt "Audex::RipJob|"
 msgid "Measuring the drive cache..."
-msgstr ""
+msgstr "Sürücü ön belleği ölçülüyor…"
 
 #: utils/ripjob.cpp:305
 msgctxt "Audex::RipJob|"
 msgid "The drive did not answer while its cache was measured."
-msgstr ""
+msgstr "Ön belleği ölçülürken sürücü yanıt vermedi."
 
 #: utils/ripjob.cpp:310
 msgctxt "Audex::RipJob|"
@@ -2575,22 +2698,24 @@ msgid ""
 "The drive cache could not be defeated reliably; re-reads may be served from "
 "the cache."
 msgstr ""
+"Sürücü ön belleği güvenilir bir biçimde aşılamadı; yeniden okumalar ön "
+"bellekten sunulabilir."
 
 #: utils/ripjob.cpp:318
 msgctxt "Audex::RipJob|"
 msgid "Looking up the disc in the AccurateRip database..."
-msgstr ""
+msgstr "Disk, AccurateRip veri tabanında aranıyor…"
 
 #: utils/ripjob.cpp:322
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "AccurateRip lookup failed: %1"
-msgstr ""
+msgstr "AccurateRip araması başarısız oldu: %1"
 
 #: utils/ripjob.cpp:324
 msgctxt "Audex::RipJob|"
 msgid "Disc not found in the AccurateRip database."
-msgstr ""
+msgstr "Disk, AccurateRip veri tabanında bulunamadı."
 
 #. %1 is a number of samples, possibly negative
 #: utils/ripjob.cpp:338
@@ -2603,18 +2728,22 @@ msgid_plural ""
 "The AccurateRip database knows another pressing of this disc (offset %1 "
 "sample(s)); it is checked as well."
 msgstr[0] ""
+"AccurateRip veri tabanı bu diskin başka bir baskısını biliyor (ofset %1 "
+"örnek); o da denetleniyor."
 msgstr[1] ""
+"AccurateRip veri tabanı bu diskin başka bir baskısını biliyor (ofset %1 "
+"örnek); o da denetleniyor."
 
 #: utils/ripjob.cpp:347
 msgctxt "Audex::RipJob|"
 msgid "Looking up the disc in the CUETools database..."
-msgstr ""
+msgstr "Disk, CUETools veri tabanında aranıyor…"
 
 #: utils/ripjob.cpp:350
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CUETools database lookup failed: %1"
-msgstr ""
+msgstr "CUETools veri tabanı araması başarısız oldu: %1"
 
 #: utils/ripjob.cpp:362
 msgctxt "Audex::RipJob|"
@@ -2622,6 +2751,8 @@ msgid ""
 "Tracks cannot be replaced in this image afterwards; every track is read "
 "securely right away."
 msgstr ""
+"Bu kalıptaki parçalar sonradan değiştirilemez; her parça doğrudan güvenli "
+"biçimde okunuyor."
 
 #: utils/ripjob.cpp:391
 msgctxt "Audex::RipJob|"
@@ -2629,20 +2760,22 @@ msgid ""
 "Tracks that AccurateRip or the CUETools database confirm after one read are "
 "kept; the others are read again securely."
 msgstr ""
+"AccurateRip veya CUETools veri tabanının tek okumadan sonra onayladığı "
+"parçalar tutuluyor; diğerleri güvenli biçimde yeniden okunuyor."
 
 #: utils/ripjob.cpp:395
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Extracting %n track(s) to %1"
 msgid_plural "Extracting %n track(s) to %1"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n parça %1 konumuna çıkarılıyor"
+msgstr[1] "%n parça %1 konumuna çıkarılıyor"
 
 #: utils/ripjob.cpp:425
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Track %1 is HDCD encoded (%2)."
-msgstr ""
+msgstr "Parça %1 HDCD kodlu (%2)."
 
 #: utils/ripjob.cpp:436
 msgctxt "Audex::RipJob|"
@@ -2650,22 +2783,24 @@ msgid ""
 "CD+G graphics are not read: the drive test found no raw sub-channel on this "
 "drive."
 msgstr ""
+"CD+G grafikleri okunmuyor: Sürücü sınaması bu sürücüde ham alt kanal "
+"bulamadı."
 
 #: utils/ripjob.cpp:442 utils/ripjob.cpp:488
 msgctxt "Audex::RipJob|"
 msgid "The disc carries no CD+G graphics; no .cdg files are written."
-msgstr ""
+msgstr "Disk CD+G grafiği taşımıyor; .cdg dosyası yazılmıyor."
 
 #: utils/ripjob.cpp:445
 msgctxt "Audex::RipJob|"
 msgid "Reading the CD+G graphics..."
-msgstr ""
+msgstr "CD+G grafikleri okunuyor…"
 
 #: utils/ripjob.cpp:475
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G: %1"
-msgstr ""
+msgstr "CD+G: %1"
 
 #: utils/ripjob.cpp:477
 #, qt-format
@@ -2674,8 +2809,8 @@ msgid ""
 "CD+G: %n sector(s) could not be read; the graphics stored there are missing."
 msgid_plural ""
 "CD+G: %n sector(s) could not be read; the graphics stored there are missing."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "CD+G: %n dilim okunamadı; orada depolanan grafikler eksik."
+msgstr[1] "CD+G: %n dilim okunamadı; orada depolanan grafikler eksik."
 
 #: utils/ripjob.cpp:481
 #, qt-format
@@ -2687,7 +2822,11 @@ msgid_plural ""
 "CD+G: %n graphics pack(s), the sub-channel is %1 sector(s) off and de-"
 "interleaved by the drive."
 msgstr[0] ""
+"CD+G: %n grafik paketi, alt kanal %1 dilim kaymış ve serpiştirmesi sürücü "
+"tarafından kaldırılmış."
 msgstr[1] ""
+"CD+G: %n grafik paketi, alt kanal %1 dilim kaymış ve serpiştirmesi sürücü "
+"tarafından kaldırılmış."
 
 #: utils/ripjob.cpp:482
 #, qt-format
@@ -2699,20 +2838,24 @@ msgid_plural ""
 "CD+G: %n graphics pack(s), the sub-channel is %1 sector(s) off and not de-"
 "interleaved by the drive."
 msgstr[0] ""
+"CD+G: %n grafik paketi, alt kanal %1 dilim kaymış ve serpiştirmesi sürücü "
+"tarafından kaldırılmamış."
 msgstr[1] ""
+"CD+G: %n grafik paketi, alt kanal %1 dilim kaymış ve serpiştirmesi sürücü "
+"tarafından kaldırılmamış."
 
 #: utils/ripjob.cpp:486
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G: %n sector(s) read again, %1 still with errors."
 msgid_plural "CD+G: %n sector(s) read again, %1 still with errors."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "CD+G: %n dilim yeniden okundu, %1 tanesi hâlâ hatalı."
+msgstr[1] "CD+G: %n dilim yeniden okundu, %1 tanesi hâlâ hatalı."
 
 #: utils/ripjob.cpp:493
 msgctxt "Audex::RipJob|"
 msgid "The drive was disconnected, the rip was aborted."
-msgstr ""
+msgstr "Sürücünün bağlantısı kesildi, aktarım durduruldu."
 
 #: utils/ripjob.cpp:498
 msgctxt "Audex::RipJob|"
@@ -2720,6 +2863,8 @@ msgid ""
 "The drive was disconnected after the audio was read; the CD+G graphics were "
 "not read completely."
 msgstr ""
+"Ses okunduktan sonra sürücünün bağlantısı kesildi; CD+G grafikleri tümüyle "
+"okunmadı."
 
 #: utils/ripjob.cpp:504
 msgctxt "Audex::RipJob|"
@@ -2727,17 +2872,19 @@ msgid ""
 "The drive stopped answering, the rip was aborted. Switch the drive off and "
 "on again (a USB drive: unplug it) before using it."
 msgstr ""
+"Sürücü yanıt vermeyi durdurdu, aktarım durduruldu. Kullanmadan önce sürücüyü "
+"kapatıp yeniden açın (USB sürücüsü: Fişini çekin)."
 
 #: utils/ripjob.cpp:518
 msgctxt "Audex::RipJob|"
 msgid "Writing the tracks read again into the image..."
-msgstr ""
+msgstr "Yeniden okunan parçalar kalıba yazılıyor…"
 
 #: utils/ripjob.cpp:536
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Tracks %1 were replaced in the image by their secure extraction."
-msgstr ""
+msgstr "%1 numaralı parçalar, kalıpta güvenli çıkarımlarıyla değiştirildi."
 
 #: utils/ripjob.cpp:541
 #, qt-format
@@ -2746,24 +2893,26 @@ msgid ""
 "The tracks read again could not be written into the image (%1). It still "
 "contains their first read."
 msgstr ""
+"Yeniden okunan parçalar kalıba yazılamadı (%1). Kalıp hâlâ ilk okumalarını "
+"içeriyor."
 
 #: utils/ripjob.cpp:566
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the HDCD tag into %1: %2"
-msgstr ""
+msgstr "HDCD künyesi %1 dosyasına yazılamıyor: %2"
 
 #: utils/ripjob.cpp:593
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write %1: %2"
-msgstr ""
+msgstr "%1 yazılamıyor: %2"
 
 #: utils/ripjob.cpp:599
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G graphics saved to %1."
-msgstr ""
+msgstr "CD+G grafikleri %1 konumuna kaydedildi."
 
 #: utils/ripjob.cpp:600
 #, qt-format
@@ -2771,18 +2920,20 @@ msgctxt "Audex::RipJob|"
 msgid "CD+G graphics saved as %n .cdg file(s) next to the tracks."
 msgid_plural "CD+G graphics saved as %n .cdg file(s) next to the tracks."
 msgstr[0] ""
+"CD+G grafikleri, parçaların yanına %n .cdg dosyası olarak kaydedildi."
 msgstr[1] ""
+"CD+G grafikleri, parçaların yanına %n .cdg dosyası olarak kaydedildi."
 
 #: utils/ripjob.cpp:626
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "AccurateRip verification not performed: %1"
-msgstr ""
+msgstr "AccurateRip doğrulaması gerçekleştirilmedi: %1"
 
 #: utils/ripjob.cpp:652
 msgctxt "Audex::RipJob|"
 msgid "Repairing the image with the CUETools database..."
-msgstr ""
+msgstr "Kalıp, CUETools veri tabanı ile onarılıyor…"
 
 #: utils/ripjob.cpp:673
 #, qt-format
@@ -2791,60 +2942,60 @@ msgid ""
 "The image was repaired with the CUETools database (%n value(s) corrected)."
 msgid_plural ""
 "The image was repaired with the CUETools database (%n value(s) corrected)."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Kalıp, CUETools veri tabanı ile onarıldı (%n değer düzeltildi)."
+msgstr[1] "Kalıp, CUETools veri tabanı ile onarıldı (%n değer düzeltildi)."
 
 #: utils/ripjob.cpp:676
 msgctxt "Audex::RipJob|"
 msgid "Verifying the repaired image..."
-msgstr ""
+msgstr "Onarılan kalıp doğrulanıyor…"
 
 #: utils/ripjob.cpp:720
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "The repaired image could not be verified: %1"
-msgstr ""
+msgstr "Onarılan kalıp doğrulanamadı: %1"
 
 #: utils/ripjob.cpp:723
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "The image could not be repaired: %1"
-msgstr ""
+msgstr "Kalıp onarılamadı: %1"
 
 #: utils/ripjob.cpp:777
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the rip log %1: %2"
-msgstr ""
+msgstr "%1 aktarım günlüğü yazılamıyor: %2"
 
 #: utils/ripverify.cpp:166
 msgctxt "Audex::Verify|"
 msgid ""
 "This is not a rip log of Audex: it has no table of contents of the disc."
-msgstr ""
+msgstr "Bu bir Audex aktarım günlüğü değil: Diskin içindekiler tablosu yok."
 
 #: utils/ripverify.cpp:170
 msgctxt "Audex::Verify|"
 msgid "The rip log lists no tracks."
-msgstr ""
+msgstr "Aktarım günlüğü hiçbir parça listelemiyor."
 
 #: utils/ripverify.cpp:175
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "The rip log is incomplete: track %1 has no file or no range."
-msgstr ""
+msgstr "Aktarım günlüğü eksik: Parça %1 için dosya veya aralık yok."
 
 #: utils/ripverify.cpp:209
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Cannot read %1: %2"
-msgstr ""
+msgstr "%1 okunamıyor: %2"
 
 #: utils/ripverify.cpp:245
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "The file %1 was not found."
-msgstr ""
+msgstr "%1 dosyası bulunamadı."
 
 #: utils/ripverify.cpp:247
 #, qt-format
@@ -2853,144 +3004,146 @@ msgid ""
 "%1 files cannot be read back; only lossless files (FLAC, WAVE, AIFF) can be "
 "checked."
 msgstr ""
+"%1 dosyaları yeniden okunamıyor; yalnızca kayıpsız dosyalar (FLAC, WAVE, "
+"AIFF) denetlenebilir."
 
 #: utils/ripverify.cpp:291
 msgctxt "Audex::Verify|"
 msgid "Looking up the disc in the AccurateRip database..."
-msgstr ""
+msgstr "Disk, AccurateRip veri tabanında aranıyor…"
 
 #: utils/ripverify.cpp:313
 msgctxt "Audex::Verify|"
 msgid "Looking up the disc in the CUETools database..."
-msgstr ""
+msgstr "Disk, CUETools veri tabanında aranıyor…"
 
 #: utils/ripverify.cpp:325
 msgctxt "Audex::Verify|"
 msgid "canceled"
-msgstr ""
+msgstr "İptal edildi"
 
 #: utils/ripverify.cpp:345
 msgctxt "Audex::Verify|"
 msgid "Not checked with the databases: the file next to it is missing."
-msgstr ""
+msgstr "Veri tabanlarıyla denetlenmedi: Yanındaki dosya eksik."
 
 #: utils/ripverify.cpp:351
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Reading %1..."
-msgstr ""
+msgstr "%1 okunuyor…"
 
 #: utils/ripverify.cpp:352
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Reading %n file(s)..."
 msgid_plural "Reading %n file(s)..."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n dosya okunuyor…"
+msgstr[1] "%n dosya okunuyor…"
 
 #: utils/ripverify.cpp:358
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "The file could not be read: %1"
-msgstr ""
+msgstr "Dosya okunamadı: %1"
 
 #: utils/ripverify.cpp:381
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Verification of the rip log %1"
-msgstr ""
+msgstr "%1 aktarım günlüğünün doğrulaması"
 
 #: utils/ripverify.cpp:382
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Checked on %1, the log was written by %2"
-msgstr ""
+msgstr "%1 tarihinde denetlendi, günlüğü yazan: %2"
 
 #: utils/ripverify.cpp:385
 msgctxt "Audex::Verify|"
 msgid "Hidden track one audio"
-msgstr ""
+msgstr "Gizli parça sesi"
 
 #: utils/ripverify.cpp:385
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Track %1"
-msgstr ""
+msgstr "Parça %1"
 
 #: utils/ripverify.cpp:387
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "File %1"
-msgstr ""
+msgstr "Dosya %1"
 
 #: utils/ripverify.cpp:390
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Copy CRC %1, CHANGED (the log says %2)"
-msgstr ""
+msgstr "Kopya CRC %1, DEĞİŞMİŞ (günlükte %2)"
 
 #: utils/ripverify.cpp:391
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Copy CRC %1, unchanged"
-msgstr ""
+msgstr "Kopya CRC %1, değişmemiş"
 
 #: utils/ripverify.cpp:393
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Copy CRC %1 (none in the log)"
-msgstr ""
+msgstr "Kopya CRC %1 (günlükte yok)"
 
 #: utils/ripverify.cpp:400
 msgctxt "Audex::Verify|"
 msgid "AccurateRip verification"
-msgstr ""
+msgstr "AccurateRip doğrulaması"
 
 #: utils/ripverify.cpp:400 utils/ripverify.cpp:405
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Lookup failed: %1"
-msgstr ""
+msgstr "Arama başarısız oldu: %1"
 
 #: utils/ripverify.cpp:405
 msgctxt "Audex::Verify|"
 msgid "CUETools database (CTDB) verification"
-msgstr ""
+msgstr "CUETools veri tabanı (CTDB) doğrulaması"
 
 #: utils/ripverify.cpp:433
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "The databases could not be asked: %1"
-msgstr ""
+msgstr "Veri tabanları sorgulanamadı: %1"
 
 #: utils/ripverify.cpp:438
 msgctxt "Audex::Verify|"
 msgid "Not every track could be checked."
-msgstr ""
+msgstr "Her parça denetlenemedi."
 
 #: utils/ripverify.cpp:442
 msgctxt "Audex::Verify|"
 msgid ""
 "Result: every file is unchanged, and every track is confirmed by a database."
-msgstr ""
+msgstr "Sonuç: Her dosya değişmemiş ve her parça bir veri tabanınca onaylandı."
 
 #: utils/ripverify.cpp:442
 msgctxt "Audex::Verify|"
 msgid "Result: every file is unchanged."
-msgstr ""
+msgstr "Sonuç: Her dosya değişmemiş."
 
 #: utils/ripverify.cpp:445
 msgctxt "Audex::Verify|"
 msgid "Result: nothing is wrong, but not every track could be confirmed."
-msgstr ""
+msgstr "Sonuç: Yanlış bir şey yok; ancak her parça onaylanamadı."
 
 #: utils/ripverify.cpp:448
 msgctxt "Audex::Verify|"
 msgid "Result: the rip is not correct (anymore)."
-msgstr ""
+msgstr "Sonuç: Aktarım (artık) doğru değil."
 
 #: utils/ripverify.cpp:451
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Result: %1"
-msgstr ""
+msgstr "Sonuç: %1"

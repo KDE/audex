@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: playground-multimedia-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 01:01+0000\n"
-"PO-Revision-Date: 2026-12-20 12:58+0300\n"
+"PO-Revision-Date: 2026-12-26 00:40+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.12.0\n"
+"X-Generator: Poedit 3.10\n"
 
 #. i18n: ectx: Menu (file)
 #: audexui.rc:6
@@ -193,7 +193,7 @@ msgstr "Kitapçık"
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Medium"
-msgstr "Orta"
+msgstr "Ortam"
 
 #. i18n: the inlay behind the disc in a jewel case
 #: dialogs/coverchooserdialog.cpp:46
@@ -228,7 +228,7 @@ msgstr "Parça"
 #, kde-format
 msgctxt "@item cover art type"
 msgid "Liner"
-msgstr "Kapak yuvası"
+msgstr "İç kılıf"
 
 #: dialogs/coverchooserdialog.cpp:60
 #, kde-format
@@ -396,7 +396,7 @@ msgstr "Cover Art Archive: “%1” yayımı için olan görsel (%2)."
 #: dialogs/driveassistantdialog.cpp:34
 #, kde-format
 msgid "Read command size"
-msgstr "Komut boyutunu oku"
+msgstr "Okuma komutu boyutu"
 
 #. i18n: a cache in the drive that holds audio it has read; secure re-reads have to bypass it
 #: dialogs/driveassistantdialog.cpp:37
@@ -489,7 +489,7 @@ msgstr "Sürücüdeki diskte ses parçası yok."
 #: dialogs/driveassistantdialog.cpp:201
 #, kde-format
 msgid "not measured: this disc is not in the AccurateRip database"
-msgstr "Ölçülmedi: Bu disk, AccurateRip veri tabanında yok."
+msgstr "Ölçülmedi: Bu disk, AccurateRip veri tabanında yok"
 
 #: dialogs/driveassistantdialog.cpp:202
 #, kde-format
@@ -581,8 +581,8 @@ msgid ""
 "Done. Apply stores the results for this drive, fills in the settings that "
 "follow from them and enters the read offset %1."
 msgstr ""
-"Tamamlandı. Uygulamak, bu sürücü için olan sonuçları depolar; onlardan kalan "
-"ayarları doldurur ve %1 okuma ofsetine girer."
+"Tamamlandı. Uygulamak, bu sürücü için olan sonuçları depolar; onlardan doğan "
+"ayarları doldurur ve %1 okuma ofsetini girer."
 
 #. i18n: Apply is the button of this dialog; use its usual translation
 #: dialogs/driveassistantdialog.cpp:304
@@ -591,7 +591,7 @@ msgid ""
 "Done. Apply stores the results for this drive and fills in the settings that "
 "follow from them."
 msgstr ""
-"Tamamlandı. Uygulamak, bu sürücü için olan sonuçları depolar; onlardan kalan "
+"Tamamlandı. Uygulamak, bu sürücü için olan sonuçları depolar; onlardan doğan "
 "ayarları doldurur."
 
 #. i18n: ectx: property (text), widget (QLabel, label_intro)
@@ -720,23 +720,23 @@ msgid_plural ""
 "\n"
 "Please use another drive."
 msgstr[0] ""
-"Sürücü sınaması, bu sürücünün doğru okumadığını tespit etti: Diskteki başka "
-"bir konuma her geçişten sonra, okumaları %1 örneğe kadar kapalı (“hatasız "
-"akış” yok).\n"
+"Sürücü sınaması, bu sürücünün doğru okumadığını algıladı: Diskteki başka bir "
+"konuma her geçişten sonra, okumaları %1 örneğe kadar kayıyor (“hatasız akış” "
+"yok).\n"
 "\n"
-"Audex bunu telafi edemez. Güvenli kipte hemen hemen her sektör şüpheli "
-"olarak raporlanacaktır ve sesi aktarma saatlerce sürecektir; hızlı kipte ses "
+"Audex bunu telafi edemez. Güvenli kipte hemen hemen her dilim şüpheli olarak "
+"raporlanacaktır ve sesi aktarma saatlerce sürecektir; hızlı kipte ses "
 "kaydırılır ve AccurateRip bunu onaylamaz. İkisi de kullanılabilir bir kopya "
 "vermez.\n"
 "\n"
 "Lütfen başka bir sürücü kullanın."
 msgstr[1] ""
-"Sürücü sınaması, bu sürücünün doğru okumadığını tespit etti: Diskteki başka "
-"bir konuma her geçişten sonra, okumaları %1 örneğe kadar kapalı (“hatasız "
-"akış” yok).\n"
+"Sürücü sınaması, bu sürücünün doğru okumadığını algıladı: Diskteki başka bir "
+"konuma her geçişten sonra, okumaları %1 örneğe kadar kayıyor (“hatasız akış” "
+"yok).\n"
 "\n"
-"Audex bunu telafi edemez. Güvenli kipte hemen hemen her sektör şüpheli "
-"olarak raporlanacaktır ve sesi aktarma saatlerce sürecektir; hızlı kipte ses "
+"Audex bunu telafi edemez. Güvenli kipte hemen hemen her dilim şüpheli olarak "
+"raporlanacaktır ve sesi aktarma saatlerce sürecektir; hızlı kipte ses "
 "kaydırılır ve AccurateRip bunu onaylamaz. İkisi de kullanılabilir bir kopya "
 "vermez.\n"
 "\n"
@@ -752,9 +752,9 @@ msgid ""
 "The drive has not been tested yet. The drive test in the device settings "
 "measures it in about two minutes."
 msgstr ""
-"Bu sürücü doğru şekilde okunmadığını bildiriyor (“hatasız akış” yok). Bu "
-"doğruysa güvenli kip hemen hemen her sektörü şüpheli olarak rapor edecektir; "
-"hızlı kip ise sesin değişmesini sağlayacaktır.\n"
+"Bu sürücü doğru şekilde okumadığını bildiriyor (“hatasız akış” yok). Bu "
+"doğruysa güvenli kip hemen hemen her dilimi şüpheli olarak rapor edecektir; "
+"hızlı kip ise kaymış ses verir.\n"
 "\n"
 "Sürücü henüz sınanmadı. Aygıt ayarlarındaki sürücü sınaması, bunu yaklaşık "
 "iki dakika içinde ölçer."
@@ -871,21 +871,19 @@ msgid "CD+G"
 msgstr "CD+G"
 
 #: dialogs/extractingprogressdialog.cpp:404
-#, fuzzy, kde-format
-#| msgid "Differing sectors of the CD+G graphics again"
+#, kde-format
 msgid "Some sectors of the CD+G graphics again"
-msgstr "CD+G grafiklerinin dilimlerinin farkı yeniden alınıyor…"
+msgstr "Yeniden CD+G grafiklerinin bazı dilimleri"
 
 #: dialogs/extractingprogressdialog.cpp:406
-#, fuzzy, kde-format
-#| msgid "CD+G graphics, pass %1 of 2"
+#, kde-format
 msgid "CD+G graphics"
-msgstr "CD+G grafikleri, geçiş %1 / 2…"
+msgstr "CD+G grafikleri"
 
 #: dialogs/extractingprogressdialog.cpp:408
 #, kde-format
 msgid "CD+G graphics, pass %1 of 2"
-msgstr "CD+G grafikleri, geçiş %1 / 2…"
+msgstr "CD+G grafikleri, geçiş %1/2…"
 
 #: dialogs/extractingprogressdialog.cpp:463
 #, kde-format
@@ -1039,7 +1037,7 @@ msgstr "Klasörü Aç"
 #: dialogs/extractingprogressdialog.cpp:576
 #, kde-format
 msgid "Finished"
-msgstr "Bitti!"
+msgstr "Bitti"
 
 #: dialogs/extractingprogressdialog.cpp:580
 #, kde-format
@@ -1114,7 +1112,7 @@ msgstr "Günlüğü Kaydet"
 #: dialogs/logviewdialog.cpp:69
 #, kde-format
 msgid "The log could not be saved to %1."
-msgstr "Günlük, %1 konumuna kaydedilemedi"
+msgstr "Günlük, %1 konumuna kaydedilemedi."
 
 #: dialogs/metadatacandidatedialog.cpp:21
 #, kde-format
@@ -1352,8 +1350,7 @@ msgstr "Boşlukları alt çizgilere dönüştür"
 msgid ""
 "A length parameter in the scheme, e.g. ${trackno length=3}, takes precedence."
 msgstr ""
-"Şemadaki bir uzunluk parametresi; örneğin, ${parça-numarası length=3}, "
-"öncelik alır."
+"Şemadaki bir uzunluk parametresi; örneğin, ${trackno length=3}, öncelik alır."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_2digitstracknum)
 #: dialogs/profiledatawidgetUI.ui:181
@@ -1396,7 +1393,7 @@ msgstr ""
 #: dialogs/profiledatawidgetUI.ui:234
 #, kde-format
 msgid "Repair with the CUETools database if differences are found"
-msgstr "Farklılıklar bulunursa CUETools veri tabanını onar"
+msgstr "Farklılıklar bulunursa CUETools veri tabanı ile onar"
 
 #. i18n: keep &lt;name&gt;.unrepaired.&lt;suffix&gt; as it is
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_ctdb_repair_keep_original)
@@ -1407,7 +1404,7 @@ msgid ""
 "unrepaired.<suffix>\"."
 msgstr ""
 "Kalıbı, onarılan kalıbının yanında yedek olarak tut ve adına “<name>."
-"unrepaired.<suffix>” ekle"
+"unrepaired.<suffix>” ekleyin."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_ctdb_repair_keep_original)
 #: dialogs/profiledatawidgetUI.ui:262
@@ -1461,10 +1458,10 @@ msgstr ""
 "boşluklarının ve dizinlerinin kopyalanan dosyalar içinde bulunduğu yerleri "
 "gösterir. Bununla birlikte bir aktarım, AccurateRip ve CUETools veri "
 "tabanına göre daha sonra yeniden denetlenebilir veya özgünmüş gibi "
-"yazılabilir.</p><p>Parça başına bir dosya için ön boşluklar,“Parça "
-"dosyalarındaki ön boşluklar”ın olduğu yerdir. (Genel ayarlar) bunları koyar. "
-"“Q alt kanalından ön boşlukları ve indeksleri oku” olmadan; işaret "
-"sayfasında hiçbir boşluk yoktur.</p></body></html>"
+"yazılabilir.</p><p>Parça başına bir dosyada ön boşluklar, “Parça "
+"dosyalarındaki ön boşluklar” ayarının (Genel ayarlar) koyduğu yerdedir. “Q "
+"alt kanalından ön boşlukları ve indeksleri oku” olmadan; işaret sayfasında "
+"hiçbir boşluk yoktur.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_cue)
 #: dialogs/profiledatawidgetUI.ui:368
@@ -1569,7 +1566,7 @@ msgstr "Gregory S. Chudov"
 #: main.cpp:44
 #, kde-format
 msgid "CUETools; the CTDB verification and repair follow its implementation"
-msgstr "CUETools; CTDB doğrulama ve onarımı gerçeklemesi"
+msgstr "CUETools; CTDB doğrulaması ve onarımı, bunun gerçeklemesini izler"
 
 #: main.cpp:47
 #, kde-format
@@ -1579,7 +1576,7 @@ msgstr "René Mogensen"
 #: main.cpp:47
 #, kde-format
 msgid "gnudb.org; Provides online disc lookup database"
-msgstr "gnudb.org; çevrim içi disk arama veri tabanı"
+msgstr "gnudb.org; çevrim içi disk arama veri tabanını sağlar"
 
 #: main.cpp:48
 #, kde-format
@@ -1589,7 +1586,7 @@ msgstr "Thomas Schmitt"
 #: main.cpp:49
 #, kde-format
 msgid "libburn; the CD-R/RW manufacturer codes follow its table"
-msgstr "libburn; CD-R/RW üreticileri, bu tabloyu izler"
+msgstr "libburn; CD-R/RW üretici kodları, bunun tablosunu izler"
 
 #: main.cpp:52
 #, kde-format
@@ -1599,7 +1596,7 @@ msgstr "Chris Moeller"
 #: main.cpp:53
 #, kde-format
 msgid "FFmpeg's HDCD filter; the HDCD detection is ported from it"
-msgstr "FFmpeg’in HDCD süzgeci; HDCD algılama algoritması"
+msgstr "FFmpeg’in HDCD süzgeci; HDCD algılama algoritması bundan uyarlanmıştır"
 
 #: main.cpp:56
 #, kde-format
@@ -1710,7 +1707,7 @@ msgid ""
 "the CUETools database"
 msgstr ""
 "Bitmiş bir aktarımı yeniden okur ve onu aktarım günlüğüne ve AccurateRip "
-"artı CUETools veri tabanını bakarak denetler"
+"artı CUETools veri tabanlarına bakarak denetler"
 
 #: mainwindow.cpp:363
 #, kde-format
@@ -1740,7 +1737,7 @@ msgstr "Tüm Parçaları Seç"
 #: mainwindow.cpp:388
 #, kde-format
 msgid "Deselect All Tracks"
-msgstr "Seçili Parçaları Kaldır"
+msgstr "Tüm Parçaların Seçimini Kaldır"
 
 #: mainwindow.cpp:393
 #, kde-format
@@ -1796,7 +1793,7 @@ msgstr ""
 #: mainwindow.cpp:538
 #, kde-format
 msgid "Image rip"
-msgstr "Aktarım kalıbı"
+msgstr "Kalıp aktarımı"
 
 #: mainwindow.cpp:548
 #, kde-format
@@ -1816,7 +1813,7 @@ msgstr "Aktarımı Denetle"
 #: mainwindow.cpp:589
 #, kde-format
 msgid "Rip logs (*.log);;All files (*)"
-msgstr "Rip günlükleri (*.log);;Tüm dosyalar (*)"
+msgstr "Aktarım günlükleri (*.log);;Tüm dosyalar (*)"
 
 #: mainwindow.cpp:594
 #, kde-format
@@ -1836,22 +1833,22 @@ msgstr "Aktarım denetlenemedi."
 #: mainwindow.cpp:635
 #, kde-format
 msgid "Check Rip: Everything Is Fine"
-msgstr "Aktarımı denetle: Her şey yolunda"
+msgstr "Aktarımı Denetle: Her şey yolunda"
 
 #: mainwindow.cpp:638
 #, kde-format
 msgid "Check Rip: Not Confirmed"
-msgstr "Aktarımı denetle: Onaylanmadı"
+msgstr "Aktarımı Denetle: Onaylanmadı"
 
 #: mainwindow.cpp:641
 #, kde-format
 msgid "Check Rip: Not Correct"
-msgstr "Aktarımı denetle: Doğru değil"
+msgstr "Aktarımı Denetle: Doğru değil"
 
 #: mainwindow.cpp:644
 #, kde-format
 msgid "Check Rip: Not Checked Completely"
-msgstr "Aktarımı denetle: Tümüyle denetlenmedi"
+msgstr "Aktarımı Denetle: Tümüyle denetlenmedi"
 
 #: mainwindow.cpp:655
 #, kde-format
@@ -1881,7 +1878,7 @@ msgid ""
 "\n"
 "Divider:"
 msgstr ""
-"Bölme için bir dizge ayarla: Boşlukların farkında olun.\n"
+"Bölme için bir dizge ayarlayın: Boşlukların farkında olun.\n"
 "\n"
 "Bölücü:"
 
@@ -1901,18 +1898,20 @@ msgstr "Sanatçıları ve başlıkları birbirleriyle değiştir"
 #, kde-format
 msgid "Do you really want to capitalize all artists and titles?"
 msgstr ""
-"Tüm sanatçıları ve başlıkları gerçekten BÜYÜK harf yapmak istiyor musunuz?"
+"Tüm sanatçıların ve başlıkların ilk harflerini büyütmeyi gerçekten istiyor "
+"musunuz?"
 
 #: mainwindow.cpp:708
 #, kde-format
 msgid "Capitalize artists and titles"
-msgstr "Sanatçıları ve başlıkları BÜYÜK harf yap"
+msgstr "Sanatçıların ve başlıkların baş harfini büyüt"
 
 #: mainwindow.cpp:722
 #, kde-format
 msgid "Do you really want to autofill track artists?"
 msgstr ""
-"Parça sanatçılarını otomatik olarak doldurulmasını gerçekten istiyor musunuz?"
+"Parça sanatçılarının otomatik olarak doldurulmasını gerçekten istiyor "
+"musunuz?"
 
 #: mainwindow.cpp:723
 #, kde-format
@@ -1952,7 +1951,7 @@ msgstr "Bulunan optik sürücü yok"
 #: mainwindow.cpp:927
 #, kde-format
 msgid "Connect a CD drive or switch it on."
-msgstr "Bir CD sürücüsü bağlayın veya onu açın"
+msgstr "Bir CD sürücüsü bağlayın veya onu açın."
 
 #: mainwindow.cpp:930
 #, kde-format
@@ -1962,7 +1961,7 @@ msgstr "%1 içinde disk yok"
 #: mainwindow.cpp:930
 #, kde-format
 msgid "Insert an audio CD to rip it."
-msgstr "Aktarmak için bir ses CD’si takın"
+msgstr "Aktarmak için bir ses CD’si takın."
 
 #: mainwindow.cpp:934
 #, kde-format
@@ -1972,7 +1971,7 @@ msgstr "%1 içinde ses CD’si yok"
 #: mainwindow.cpp:935
 #, kde-format
 msgid "The disc in this drive has no audio tracks."
-msgstr "Bu sürücüdeki diskte ses parçası yok"
+msgstr "Bu sürücüdeki diskte ses parçası yok."
 
 #: mainwindow.cpp:939
 #, kde-format
@@ -2171,13 +2170,13 @@ msgstr ""
 #: models/profilemodel.cpp:532
 #, kde-format
 msgid "Image filename scheme is not defined."
-msgstr "Görsel dosya adı şeması tanımlı değil."
+msgstr "Kalıp dosya adı şeması tanımlı değil."
 
 #: models/profilemodel.cpp:533
 #, kde-format
 msgid "You have given no filename scheme for the image file. Please set one."
 msgstr ""
-"Görsel dosyası için bir dosya adı şeması yok. Lütfen bir tane ayarlayın."
+"Kalıp dosyası için bir dosya adı şeması yok. Lütfen bir tane ayarlayın."
 
 #: models/profilemodel.cpp:545
 #, kde-format
@@ -2187,7 +2186,7 @@ msgstr "İşaret sayfası adı boş olamaz."
 #: models/profilemodel.cpp:545
 #, kde-format
 msgid "You have given no name for the cue sheet. Please set one."
-msgstr "İşaret sayfası için bir ad yok. Lüften bir ad ayarlayın."
+msgstr "İşaret sayfası için bir ad yok. Lütfen bir ad ayarlayın."
 
 #: models/profilemodel.cpp:968
 #, kde-format
@@ -2410,7 +2409,7 @@ msgstr "Kapak, %1 konumuna kaydedildi."
 #: utils/riprequestbuilder.cpp:688
 #, kde-format
 msgid "Cannot save the cover to %1."
-msgstr "Kapak, %1 konumuna kaydedildi."
+msgstr "Kapak, %1 konumuna kaydedilemiyor."
 
 #: utils/riprequestbuilder.cpp:722
 #, kde-format
@@ -2492,18 +2491,20 @@ msgid ""
 "Position %1: replace_char_list_from and replace_char_list_to must have the "
 "same number of characters."
 msgstr ""
+"%1 konumunda replace_char_list_from ve replace_char_list_to aynı sayıda "
+"karaktere sahip olmalıdır."
 
 #. i18n: %1 is a program, e.g. opusenc
 #: utils/schemeparser.cpp:56
 #, kde-format
 msgid "%1 was not found. Is it installed?"
-msgstr ""
+msgstr "%1 bulunamadı. Kurulu mu?"
 
 #. i18n: %1 is a placeholder as written, e.g. ${title lowercase=true}
 #: utils/schemeparser.cpp:64
 #, kde-format
 msgid "%1: parameters are not supported in a command."
-msgstr ""
+msgstr "%1: Bir komutta parametreler desteklenmiyor."
 
 #. i18n: %1 is a placeholder as written in the command, e.g. $cover
 #: utils/schemeparser.cpp:67
@@ -2512,12 +2513,13 @@ msgid ""
 "%1 cannot be filled in: Audex embeds the cover itself and does not write a "
 "cover file."
 msgstr ""
+"%1 doldurulamıyor: Audex kapağı kendisi gömer ve bir kapak dosyası yazmaz."
 
 #. i18n: %1 is a placeholder as written, e.g. $tittle
 #: utils/schemeparser.cpp:74
 #, kde-format
 msgid "%1 is not a known placeholder."
-msgstr ""
+msgstr "%1, bilinen bir yer tutucu değil."
 
 #. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
 #: utils/schemeparser.cpp:93
@@ -2542,7 +2544,7 @@ msgid ""
 "tt></td><td>The current date (YYYY-MM-DD) and time (hh-mm-ss).</td></tr></"
 "table>"
 msgstr ""
-"<p>Aşağıdaki yer tutucular kendi özel anlamlarıyla değiştirilirler</"
+"<p>Aşağıdaki yer tutucular kendi özel anlamlarıyla değiştirilirler:</"
 "p><table><tr><th>Yer Tutucu</th><th>Açıklama</th></tr><tr><td><tt>$artist</"
 "tt></td><td>CD sanatçısı. CD’niz bir derleme ise bu etiket birçok durumda "
 "başlığı temsil eder.</td></tr><tr><td><tt>$title</tt></td><td>CD’nin "
@@ -2553,10 +2555,10 @@ msgstr ""
 "CD’li bir albümün CD numarası. Derlemeler genelde birden çok CD’den "
 "oluşurlar. <i>Not:</i> Geçerli CD için çoklu CD bayrağı <b>ayarlanmamışsa</"
 "b> bu değer boş olacaktır.</td></tr><tr><td><tt>$nooftracks</tt></"
-"td><td>CD’deki ses izlerinin toplam sayısı.</td></tr><tr><td><tt>$encoder</"
-"tt></td><td>Kodlayıcı adı ve sürümü.</td></tr><tr><td><tt>$audex</tt></"
-"td><td>Audex adı ve sürümü.</td></tr><tr><td><tt>$discid</tt>, <tt>$mcn</"
-"tt></td><td>CD’nin CDDB disk kimliği ve Media Catalog numarası.</td></"
+"td><td>CD’deki ses parçalarının toplam sayısı.</td></tr><tr><td><tt>"
+"$encoder</tt></td><td>Kodlayıcı adı ve sürümü.</td></tr><tr><td><tt>$audex</"
+"tt></td><td>Audex adı ve sürümü.</td></tr><tr><td><tt>$discid</tt>, <tt>"
+"$mcn</tt></td><td>CD’nin CDDB disk kimliği ve Media Catalog numarası.</td></"
 "tr><tr><td><tt>$today</tt>, <tt>$now</tt></td><td>Şu anki tarih (YYYY‒AA‒GG) "
 "ve zaman (ss‒dd‒ss).</td></tr></table>"
 
@@ -2614,34 +2616,24 @@ msgstr ""
 "tt>, <tt>replace_char_list_to</tt>. Bunlar karakter listeleridir. "
 "<tt>replace_char_list_from</tt>’un ilk karakteri, <tt>replace_char_list_to</"
 "tt>’in ilk karakteriyle değiştirilir.</td></tr><tr><td><tt>left</tt></"
-"td><td>sayı</td><td>Yer tutucu değerinin soldan n. karakterini alın.</td></"
+"td><td>sayı</td><td>Yer tutucu değerinin soldan n karakterini alın.</td></"
 "tr><tr><td><tt>length</tt></td><td>sayı</td><td>Yer tutucu değeri bir "
-"sayıysa onu verilen uzunluğa genişletin (örneğin, <tt>${parça-numarası "
-"length=3}</tt>). Dahası, ek <tt>fillchar</tt> anahtarıyla bir dolgu "
-"karakteri de tanımlayabilirsiniz. Varsayılan fillchar “0”dır.</td></"
-"tr><tr><td><tt>pre</tt></td><td>dizge</td><td>Değerden <b>önce</b> "
-"yerleştirilecek bir dizge.</td></tr><tr><td><tt>post</tt></td><td>dizge</"
-"td><td>Değerden <b>sonra</b> yerleştirilecek bir dizge.</td></"
-"tr><tr><td><tt>omit_if_empty</tt></td><td>true/false</td><td>Yer tutucu "
-"tümüyle dışarıda bırakılır, değeri boş ise <tt>pre</tt> ve <tt>post</tt> da "
-"buna dâhildir. Örneğin, <tt>${cdno omit_if_empty=true pre=\"CD \" post=\"/\"}"
-"</tt>, yalnızca CD numarası ayarlıysa bir CD klasörü ekler.</td></tr></"
-"table><p>Bir dolar işareti için <tt>$$</tt> yazın. Tırnak işareti içindeki "
-"başka bir tırnak içine alınmış alıntı iki kez yazılır; örneğin, "
-"<tt>pre='it''s '</tt>.</p>"
+"sayıysa onu verilen uzunluğa genişletin (örneğin, <tt>${trackno length=3}</"
+"tt>). Dahası, ek <tt>fillchar</tt> anahtarıyla bir dolgu karakteri de "
+"tanımlayabilirsiniz. Varsayılan fillchar “0”dır.</td></tr><tr><td><tt>pre</"
+"tt></td><td>dizge</td><td>Değerden <b>önce</b> yerleştirilecek bir dizge.</"
+"td></tr><tr><td><tt>post</tt></td><td>dizge</td><td>Değerden <b>sonra</b> "
+"yerleştirilecek bir dizge.</td></tr><tr><td><tt>omit_if_empty</tt></"
+"td><td>true/false</td><td>Yer tutucu tümüyle dışarıda bırakılır, değeri boş "
+"ise <tt>pre</tt> ve <tt>post</tt> da buna dâhildir. Örneğin, <tt>${cdno "
+"omit_if_empty=true pre=\"CD \" post=\"/\"}</tt>, yalnızca CD numarası "
+"ayarlıysa bir CD klasörü ekler.</td></tr></table><p>Bir dolar işareti için "
+"<tt>$$</tt> yazın. Tırnak içine alınmış bir değerdeki tırnak işareti iki kez "
+"yazılır; örneğin, <tt>pre='it''s '</tt>.</p>"
 
 #. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
 #: utils/schemeparser.cpp:142
-#, fuzzy, kde-format
-#| msgid ""
-#| "<table><tr><th>Placeholder</th><th>Description</th></tr><tr><td>$tartist</"
-#| "td><td>This is the artist of every track. It is especially useful on "
-#| "compilation CDs.</td></tr><tr><td>$ttitle</td><td>The track title. "
-#| "Normally each track on a CD has its own title, which is the name of the "
-#| "song.</td></tr><tr><td>$trackno</td><td>The track number. First track is "
-#| "1.</td></tr><tr><td><tt>$isrc</tt></td><td>The International Standard "
-#| "Recording Code (ISRC) of the track (only available if supported by your "
-#| "device).</td></tr></table>"
+#, kde-format
 msgid ""
 "<table><tr><th>Placeholder</th><th>Description</th></tr><tr><td><tt>"
 "$tartist</tt></td><td>This is the artist of every track. It is especially "
@@ -2652,13 +2644,14 @@ msgid ""
 "International Standard Recording Code (ISRC) of the track (only available if "
 "supported by your device).</td></tr></table>"
 msgstr ""
-"<table><tr><th>Yer Tutucu</th><th>Açıklama</th></tr><tr><td>$tartist</"
-"td><td>Bu, her izin sanatçısıdır. Özellikle derleme CD’lerde pek "
-"kullanışlıdır.</td></tr><tr><td>$ttitle</td><td>İz başlığı. Normalde, bir "
-"CD’deki her bir izin kendi başlığı vardır, bu da genelde şarkının adıdır.</"
-"td></tr><tr><td>$trackno</td><td>İz numarası. Birinci iz 1’dir.</td></"
-"tr><tr><td><tt>$isrc</tt></td><td>Parçanın Uluslarası Standart Kayıt Kodu "
-"(ISRC) (yalnızca aygıtınız destekliyorsa kullanılabilir).</td></tr></table>"
+"<table><tr><th>Yer Tutucu</th><th>Açıklama</th></tr><tr><td><tt>$tartist</"
+"tt></td><td>Bu, her parçanın sanatçısıdır. Özellikle derleme CD’lerde pek "
+"kullanışlıdır.</td></tr><tr><td><tt>$ttitle</tt></td><td>Parça başlığı. "
+"Normalde, bir CD’deki her bir parçanın kendi başlığı vardır, bu da genelde "
+"şarkının adıdır.</td></tr><tr><td><tt>$trackno</tt></td><td>Parça numarası. "
+"Birinci parça 1’dir.</td></tr><tr><td><tt>$isrc</tt></td><td>Parçanın "
+"Uluslararası Standart Kayıt Kodu (ISRC) (yalnızca aygıtınız destekliyorsa "
+"kullanılabilir).</td></tr></table>"
 
 #. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
 #: utils/schemeparser.cpp:155
@@ -2679,6 +2672,20 @@ msgid ""
 "Audex embeds the cover itself instead of writing a file. A command that uses "
 "them is refused before the rip starts.</p>"
 msgstr ""
+"<table><tr><th>Yer Tutucu</th><th>Açıklama</th></tr><tr><td><tt>$o</tt></"
+"td><td>Komutun yazması gereken dosya.</td></tr><tr><td><tt>$tartist</tt>, "
+"<tt>$ttitle</tt>, <tt>$trackno</tt>, <tt>$isrc</tt></td><td>Parça verisi. O "
+"parçanın dosyası açıldığında doldurulurlar. Tek dosyalık bir aktarımın (disk "
+"kalıbı) kendine ait bir parçası yoktur ve albüm verisini kullanır.</td></"
+"tr></table><p>Komut, sesi standart girdiden WAVE olarak alır: Çoğu kodlayıcı "
+"onu <tt>-</tt> ile, kimisi <tt>-i -</tt> veya <tt>pipe:0</tt> ile okur.</"
+"p><p>Komut bir kabukta çalıştırılmaz: Bir kez argümanlara ayrılır ve "
+"değerler sonrasında bu argümanların içine yerleştirilir. Bu nedenle bir "
+"parça başlığındaki tırnak işareti veya boşluk, komut satırını değiştiremez "
+"ve <tt>$$</tt> düz bir dolar işaretidir. Yer tutuculardaki parametreler (<tt>"
+"${title lowercase=true}</tt>) burada desteklenmez ve <tt>$cover</tt> "
+"doldurulamaz; çünkü Audex bir dosya yazmak yerine kapağı kendisi gömer. "
+"Bunları kullanan bir komut, aktarım başlamadan önce reddedilir.</p>"
 
 #. i18n: keep the HTML tags and the placeholders ($artist, ${title ...}) as they are
 #: utils/schemeparser.cpp:172
@@ -2697,6 +2704,18 @@ msgid ""
 "lowercase=true}</tt>) are not supported, and a name Audex does not know is "
 "left in the command as it is.</p>"
 msgstr ""
+"<table><tr><th>Yer Tutucu</th><th>Açıklama</th></tr><tr><td><tt>$files</tt></"
+"td><td>Yazılan ses dosyalarının listesi. Tek başına bir argüman olduğunda "
+"her dosya için bir argümana dönüşür; daha uzun bir argümanın içinde ise "
+"dosya adları boşluklarla birleştirilir.</td></tr><tr><td><tt>$dir</tt></"
+"td><td>Dosyaların yazıldığı çıktı dizini.</td></tr><tr><td><tt>$$</tt></"
+"td><td>Düz bir dolar işareti.</td></tr></table><p>Komut, başarıyla biten bir "
+"aktarımdan sonra çalışır. Bir kabukta çalıştırılmaz: Bir kez argümanlara "
+"ayrılır ve değerler sonrasında bu argümanların içine yerleştirilir; bu "
+"yüzden onlar için tırnak işareti gerekmez. Burada yalnızca yukarıdaki albüm "
+"değerleri kullanılabilir —tek bir parça ve <tt>$o</tt> yoktur— yer "
+"tutuculardaki parametreler (<tt>${title lowercase=true}</tt>) desteklenmez "
+"ve Audex’in bilmediği bir ad, komutta olduğu gibi bırakılır.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_suffix)
 #: widgets/aiffwidgetUI.ui:35 widgets/customwidgetUI.ui:103
@@ -2704,7 +2723,7 @@ msgstr ""
 #: widgets/opusencwidgetUI.ui:35 widgets/wavewidgetUI.ui:35
 #, kde-format
 msgid "Suffix:"
-msgstr "Sonek:"
+msgstr "Son ek:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_embedcover)
 #: widgets/aiffwidgetUI.ui:73
@@ -2713,6 +2732,8 @@ msgid ""
 "The tags and the cover are written as ID3v2, as music players and DJ "
 "software read them from AIFF files."
 msgstr ""
+"Künyeler ve kapak, müzik çalarların ve DJ yazılımlarının AIFF dosyalarından "
+"okuduğu gibi ID3v2 olarak yazılır."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_embedcover)
 #: widgets/aiffwidgetUI.ui:76 widgets/customwidgetUI.ui:86
@@ -2725,13 +2746,12 @@ msgstr "Kapağı müzik dosyasına göm"
 #: widgets/cddaheaderwidget.cpp:202 widgets/cddaheaderwidget.cpp:282
 #, kde-format
 msgid "Unknown Album"
-msgstr ""
+msgstr "Bilinmeyen Albüm"
 
 #: widgets/cddaheaderwidget.cpp:205 widgets/cddaheaderwidget.cpp:283
-#, fuzzy, kde-format
-#| msgid "Track Artist"
+#, kde-format
 msgid "Unknown Artist"
-msgstr "Parça Sanatçısı"
+msgstr "Bilinmeyen Sanatçı"
 
 #: widgets/cddaheaderwidget.cpp:251 widgets/cddaheaderwidget.cpp:278
 #, kde-format
@@ -2743,50 +2763,47 @@ msgstr "Algılanan ses CD’si yok"
 #, kde-format
 msgctxt "badge in the disc header"
 msgid "PRE-EMPHASIS"
-msgstr ""
+msgstr "ÖN VURGU"
 
 #: widgets/cddaheaderwidget.cpp:284
 #, kde-format
 msgctxt "accessible name of the disc header: album, artist"
 msgid "%1 by %2"
-msgstr ""
+msgstr "%2 — %1"
 
 #: widgets/cddaheaderwidget.cpp:292
-#, fuzzy, kde-format
-#| msgid "No cover found."
+#, kde-format
 msgid "No cover"
-msgstr "Kapak bulunamadı."
+msgstr "Kapak yok"
 
 #: widgets/cddaheaderwidget.cpp:292
 #, kde-format
 msgid "With cover"
-msgstr ""
+msgstr "Kapaklı"
 
 #: widgets/cddaheaderwidget.cpp:305
 #, kde-format
 msgctxt "disc number in the disc header"
 msgid "Disc %1 of %2"
-msgstr ""
+msgstr "Disk %1/%2"
 
 #: widgets/cddaheaderwidget.cpp:307
 #, kde-format
 msgctxt "disc number in the disc header"
 msgid "Disc %1"
-msgstr ""
+msgstr "Disk %1"
 
 #: widgets/cddaheaderwidget.cpp:319
-#, fuzzy, kde-format
-#| msgid "Track"
+#, kde-format
 msgid "%1 track"
 msgid_plural "%1 tracks"
-msgstr[0] "Parça"
-msgstr[1] "Parça"
+msgstr[0] "%1 parça"
+msgstr[1] "%1 parça"
 
 #: widgets/cddaheaderwidget.cpp:372
-#, fuzzy, kde-format
-#| msgid "Searching for covers..."
+#, kde-format
 msgid "Looking for a cover..."
-msgstr "Kapaklar aranıyor..."
+msgstr "Kapaklar aranıyor…"
 
 #: widgets/cddaheaderwidget.cpp:375
 #, kde-format
@@ -2794,54 +2811,55 @@ msgid "No cover found."
 msgstr "Kapak bulunamadı."
 
 #: widgets/cddaheaderwidget.cpp:376
-#, fuzzy, kde-format
-#| msgid "At least one job failed."
+#, kde-format
 msgid "Click to set one from a file."
-msgstr "En az bir işlem başarısız oldu."
+msgstr "Dosyadan bir tane ayarlamak için tıklayın."
 
 #: widgets/cddaheaderwidget.cpp:379
 #, kde-format
 msgid "The cover could not be loaded: %1"
-msgstr ""
+msgstr "Kapak yüklenemedi: %1"
 
 #: widgets/cddaheaderwidget.cpp:380
 #, kde-format
 msgid ""
 "Click to set one from a file, or use “Fetch Cover Again” in the context menu."
 msgstr ""
+"Bir dosyadan ayarlamak için tıklayın veya sağ tık menüsündeki “Kapağı "
+"Yeniden Getir”i kullanın."
 
 #: widgets/cddaheaderwidget.cpp:382
 #, kde-format
 msgid "No cover. Click to set one from a file."
-msgstr ""
+msgstr "Kapak yok. Bir dosyadan ayarlamak için tıklayın."
 
 #: widgets/cddaheaderwidget.cpp:386
 #, kde-format
 msgid "From the file %1."
-msgstr ""
+msgstr "%1 dosyasından."
 
 #. i18n: %1 is where the cover comes from, e.g. a web address
 #: widgets/cddaheaderwidget.cpp:389
 #, kde-format
 msgid "From %1."
-msgstr ""
+msgstr "Kaynak: %1."
 
 #: widgets/cddaheaderwidget.cpp:391
 #, kde-format
 msgid "Origin unknown."
-msgstr ""
+msgstr "Kökeni bilinmiyor."
 
 #. i18n: image format and file size of the cover, e.g. JPEG, 120 KB
 #: widgets/cddaheaderwidget.cpp:398
 #, kde-format
 msgid "%1, %2"
-msgstr ""
+msgstr "%1, %2"
 
 #. i18n: width, height, image format and file size of the cover
 #: widgets/cddaheaderwidget.cpp:400
 #, kde-format
 msgid "%1 × %2 pixels, %3, %4"
-msgstr ""
+msgstr "%1 × %2 piksel, %3, %4"
 
 #: widgets/cddaheaderwidget.cpp:488
 #, kde-format
@@ -2851,13 +2869,12 @@ msgstr "Kapak Yükle"
 #: widgets/cddaheaderwidget.cpp:488
 #, kde-format
 msgid "Images (*.jpg *.jpeg *.png *.gif *.webp *.bmp)"
-msgstr ""
+msgstr "Görseller (*.jpg *.jpeg *.png *.gif *.webp *.bmp)"
 
 #: widgets/cddaheaderwidget.cpp:492
-#, fuzzy, kde-format
-#| msgid "Cannot open file."
+#, kde-format
 msgid "Cannot load the cover."
-msgstr "Dosya açılamıyor."
+msgstr "Kapak yüklenemiyor."
 
 #: widgets/cddaheaderwidget.cpp:507
 #, kde-format
@@ -2865,10 +2882,9 @@ msgid "Save Cover"
 msgstr "Kapağı Kaydet"
 
 #: widgets/cddaheaderwidget.cpp:511
-#, fuzzy, kde-format
-#| msgid "Cannot save file"
+#, kde-format
 msgid "Cannot save the cover."
-msgstr "Dosya kaydedilemiyor"
+msgstr "Kapak kaydedilemiyor."
 
 #: widgets/cddaheaderwidget.cpp:559
 #, kde-format
@@ -2877,35 +2893,36 @@ msgid ""
 "playback. The rip keeps it unchanged; see the README for de-emphasis with "
 "FFmpeg."
 msgstr ""
+"Ses, tizleri yükseltilmiş olarak düzenlenmiş ve çalınırken ön vurgusunun "
+"kaldırılması gerekiyor. Aktarım onu değiştirmeden tutar; FFmpeg ile ön "
+"vurguyu kaldırmak için README’ye bakın."
 
 #: widgets/cddaheaderwidget.cpp:562
 #, kde-format
 msgid "Pre-emphasis on all tracks."
-msgstr ""
+msgstr "Tüm parçalarda ön vurgu."
 
 #: widgets/cddaheaderwidget.cpp:566
 #, kde-format
 msgid "Pre-emphasis on track %2."
 msgid_plural "Pre-emphasis on tracks %2."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%2. parçada ön vurgu."
+msgstr[1] "%2. parçalarda ön vurgu."
 
 #: widgets/cddaheaderwidget.cpp:661
-#, fuzzy, kde-format
-#| msgid "No cover found."
+#, kde-format
 msgid "No cover found"
-msgstr "Kapak bulunamadı."
+msgstr "Bulunan kapak yok"
 
 #: widgets/cddaheaderwidget.cpp:661
 #, kde-format
 msgid "Cover could not be loaded"
-msgstr ""
+msgstr "Kapak yüklenemedi"
 
 #: widgets/cddaheaderwidget.cpp:690
-#, fuzzy, kde-format
-#| msgid "Set Custom Cover..."
+#, kde-format
 msgid "Choose Cover..."
-msgstr "Özel Kapak Ayarla…"
+msgstr "Kapak Seç…"
 
 #: widgets/cddaheaderwidget.cpp:691
 #, kde-format
@@ -2913,12 +2930,13 @@ msgid ""
 "Shows all images the Cover Art Archive has for this album (needs MusicBrainz "
 "metadata)."
 msgstr ""
+"Cover Art Archive’ın bu albüm için sahip olduğu tüm görselleri gösterir "
+"(MusicBrainz üst verisi gerekir)."
 
 #: widgets/cddaheaderwidget.cpp:696
-#, fuzzy, kde-format
-#| msgid "Fetch Cover From Google"
+#, kde-format
 msgid "Fetch Cover Again"
-msgstr "Kapağı Google'dan Getir"
+msgstr "Kapağı Yeniden Getir"
 
 #: widgets/cddaheaderwidget.cpp:702
 #, kde-format
@@ -2936,10 +2954,9 @@ msgid "Show Full Size Cover..."
 msgstr "Kapağı Tam Boyut Göster…"
 
 #: widgets/cddaheaderwidget.cpp:717
-#, fuzzy, kde-format
-#| msgid "No Covers Found"
+#, kde-format
 msgid "Show Cover Source"
-msgstr "Kapak Bulunamadı"
+msgstr "Kapak Kaynağını Göster"
 
 #: widgets/cddaheaderwidget.cpp:718
 #, kde-format
@@ -2947,6 +2964,8 @@ msgid ""
 "Opens the page the cover comes from, e.g. the cover art of the release at "
 "MusicBrainz."
 msgstr ""
+"Kapağın geldiği sayfayı açar; örneğin, yayımın MusicBrainz’deki kapak "
+"görselini."
 
 #: widgets/cddaheaderwidget.cpp:723
 #, kde-format
@@ -2959,19 +2978,19 @@ msgid ""
 "CD+G disc: graphics in the sub-channel. Turn on \"Save CD+G graphics as .cdg "
 "files\" in the general settings to keep them."
 msgstr ""
+"CD+G diski: Alt kanalda grafikler var. Onları tutmak için genel ayarlarda “CD"
+"+G grafiklerini .cdg dosyaları olarak kaydet” seçeneğini açın."
 
 #: widgets/cddaheaderwidget.cpp:745
-#, fuzzy, kde-format
-#| msgid "Ripping whole disc (%1:%2)..."
+#, kde-format
 msgid "Recordable disc (%1)."
-msgstr "Tüm CD dönüştürülüyor (%1:%2)"
+msgstr "Yazılabilir disk (%1)."
 
 #. i18n: %1 is CD-R or CD-RW, %2 details of the disc such as its manufacturer
 #: widgets/cddaheaderwidget.cpp:747
-#, fuzzy, kde-format
-#| msgid "Ripping whole disc (%1:%2)..."
+#, kde-format
 msgid "Recordable disc (%1, %2)."
-msgstr "Tüm CD dönüştürülüyor (%1:%2)"
+msgstr "Yazılabilir disk (%1, %2)."
 
 #: widgets/cddaheaderwidget.cpp:749
 #, kde-format
@@ -2979,6 +2998,9 @@ msgid ""
 "Usually a copy: AccurateRip confirms it only if it was burned bit-exact from "
 "a pressing. Burned discs age and can be harder to read."
 msgstr ""
+"Genellikle bir kopyadır: AccurateRip onu yalnızca bir baskıdan bit bit aynı "
+"olarak yazılmışsa onaylar. Yazılmış diskler yaşlanır ve okunmaları daha güç "
+"olabilir."
 
 #: widgets/customwidget.cpp:38
 #, kde-format
@@ -2987,6 +3009,9 @@ msgid ""
 "a separate image file.</p><p>This works for all formats listed under \"Write "
 "tags to music file\" that can hold a picture.</p>"
 msgstr ""
+"<p>Kapak görselini müzik dosyasının içine koyar; böylece çalarlar, ayrı bir "
+"görsel dosyası olmadan onu gösterir.</p><p>Bu, “Müzik dosyasına künye yaz” "
+"altında listelenen ve görsel tutabilen tüm biçimlerde çalışır.</p>"
 
 #: widgets/customwidget.cpp:42
 #, kde-format
@@ -2997,6 +3022,12 @@ msgid ""
 "Audex is built with an older version of TagLib, the library it uses for "
 "tags. With TagLib 2 or newer, the cover goes into these files as well.</p>"
 msgstr ""
+"<p>Kapak görselini müzik dosyasının içine koyar; böylece çalarlar, ayrı bir "
+"görsel dosyası olmadan onu gösterir.</p><p>Bu; MP3, FLAC, Ogg Vorbis, Opus "
+"ve M4A için çalışır. Diğer biçimler (örneğin, WavPack veya APE) künyeleri "
+"alır; ancak kapağı almaz: Bu Audex, künyeler için kullandığı kitaplık olan "
+"TagLib’in eski bir sürümüyle yapılmıştır. TagLib 2 veya daha yenisiyle kapak "
+"bu dosyalara da girer.</p>"
 
 #: widgets/customwidget.cpp:64
 #, kde-format
@@ -3004,6 +3035,8 @@ msgid ""
 "No encoder presets found: encoderpresets.json is not installed, or not where "
 "Audex looks for its data."
 msgstr ""
+"Kodlayıcı hazır ayarı bulunamadı: encoderpresets.json kurulu değil veya "
+"Audex’in verilerini aradığı yerde değil."
 
 #. i18n: the encoder command, with placeholders such as $o
 #. i18n: ectx: property (text), widget (QLabel, label)
@@ -3014,10 +3047,9 @@ msgstr "Komut şeması:"
 
 #. i18n: ectx: property (text), widget (QPushButton, qpushbutton_preset)
 #: widgets/customwidgetUI.ui:62
-#, fuzzy, kde-format
-#| msgid "Load..."
+#, kde-format
 msgid "Load preset..."
-msgstr "Yükle…"
+msgstr "Hazır Ayar Yükle…"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_tags)
 #: widgets/customwidgetUI.ui:71
@@ -3034,13 +3066,22 @@ msgid ""
 "General settings. Players need the pre-emphasis marker to play such "
 "recordings correctly.</p>"
 msgstr ""
+"<p>Kodlayıcı bittikten sonra Audex; başlığı, sanatçıyı, albümü ve CD’nin "
+"diğer verilerini dosyaya yazar. Bunun için birçok müzik programının "
+"paylaştığı künyeleme kitaplığı olan TagLib’i kullanır.</p><p>TagLib; MP3, "
+"FLAC, Ogg Vorbis, Opus, M4A (AAC, ALAC), WavPack, Monkey's Audio (APE), "
+"Musepack, TTA, WMA, AIFF ve WAV biçimlerini bilir. Biçimi temel olarak son "
+"ekten tanır; bu yüzden son ek, biçimle eşleşmelidir. Kodlayıcının kendi "
+"yazdığı künyeler değiştirilir. Diğer biçimlerdeki dosyalar künyesiz kalır; "
+"aktarım günlüğü bunu belirtir.</p><p>Künyeler olmadan dosyalar, Genel "
+"ayarlarda belirlenen ön vurgu ve HDCD imlerini de yitirir. Çalarların bu tür "
+"kayıtları doğru çalması için ön vurgu imi gerekir.</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_tags)
 #: widgets/customwidgetUI.ui:74
-#, fuzzy, kde-format
-#| msgid "Write single file"
+#, kde-format
 msgid "Write tags to music file"
-msgstr "Tek dosyaya yaz"
+msgstr "Müzik dosyasına künye yaz"
 
 #: widgets/devicewidget.cpp:152
 #, kde-format
@@ -3050,11 +3091,11 @@ msgid ""
 "with it are not usable: secure mode reports almost every sector as "
 "suspicious, fast mode delivers shifted audio. Please use another drive."
 msgstr ""
-"Bu sürücü doğru bir şekilde okumuyor (“hatasız akış ”yok): Diskteki her "
-"atlamadan sonra okumaları kapalıdır ve Audex bunu telafi edemez. Ortaya "
-"çıkan aktarmalar kullanılamaz: Güvenli kip hemen hemen her sektörü şüpheli "
-"olarak bildirecektir; hızlı kip ise sesin değişmesini sağlar. Lütfen başka "
-"bir sürücü kullanın."
+"Bu sürücü doğru bir şekilde okumuyor (“hatasız akış” yok): Diskteki her "
+"atlamadan sonra okumalar kayar ve Audex bunu telafi edemez. Ortaya çıkan "
+"aktarmalar kullanılamaz: Güvenli kip hemen hemen her dilimi şüpheli olarak "
+"bildirecektir; hızlı kip ise kaymış ses verir. Lütfen başka bir sürücü "
+"kullanın."
 
 #: widgets/devicewidget.cpp:161
 #, kde-format
@@ -3062,13 +3103,15 @@ msgid ""
 "This drive has not been tested yet. The test needs an audio CD and takes "
 "about two minutes."
 msgstr ""
+"Bu sürücü henüz sınanmadı. Sınama, bir ses CD’si gerektirir ve yaklaşık iki "
+"dakika sürer."
 
 #: widgets/devicewidget.cpp:168
 #, kde-format
 msgid "%1 sector per read command"
 msgid_plural "%1 sectors per read command"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Okuma komutu başına %1 dilim"
+msgstr[1] "Okuma komutu başına %1 dilim"
 
 #. i18n: %1 is how many samples the reads of the drive are off
 #: widgets/devicewidget.cpp:172
@@ -3083,45 +3126,44 @@ msgstr[1] "Hatasız akış yok, %1 örnek doğru değil"
 #, kde-format
 msgid "Audio cache, %1 far read flushes it"
 msgid_plural "Audio cache, %1 far reads flush it"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Ses ön belleği, %1 uzak okuma onu boşaltıyor"
+msgstr[1] "Ses ön belleği, %1 uzak okuma onu boşaltıyor"
 
 #: widgets/devicewidget.cpp:177
-#, fuzzy, kde-format
-#| msgid "No audio CD detected"
+#, kde-format
 msgid "No audio cache"
-msgstr "Algılanan ses CD’si yok"
+msgstr "Ses ön belleği yok"
 
 #: widgets/devicewidget.cpp:179
 #, kde-format
 msgid "No C2 error pointers"
-msgstr ""
+msgstr "C2 hata işaretçisi yok"
 
 #: widgets/devicewidget.cpp:181
 #, kde-format
 msgid "Reliable C2 error pointers"
-msgstr ""
+msgstr "Güvenilir C2 hata işaretçileri"
 
 #: widgets/devicewidget.cpp:183
 #, kde-format
 msgid "Unreliable C2 error pointers"
-msgstr ""
+msgstr "Güvenilmez C2 hata işaretçileri"
 
 #. i18n: lead-in, lead-out: CD terms for the areas before the first and after the last track
 #: widgets/devicewidget.cpp:186
 #, kde-format
 msgid "Reads the lead-in and the lead-out"
-msgstr ""
+msgstr "Giriş ve çıkış alanlarını okur"
 
 #: widgets/devicewidget.cpp:188
 #, kde-format
 msgid "Reads the lead-out"
-msgstr ""
+msgstr "Çıkış alanını okur"
 
 #: widgets/devicewidget.cpp:190
 #, kde-format
 msgid "Reads the lead-in"
-msgstr ""
+msgstr "Giriş alanını okur"
 
 #. i18n: the drive cannot read into the lead-in or the lead-out
 #: widgets/devicewidget.cpp:193
@@ -3132,31 +3174,29 @@ msgstr "Fazladan okunamıyor"
 #: widgets/devicewidget.cpp:195
 #, kde-format
 msgid "No Q sub-channel"
-msgstr ""
+msgstr "Q alt kanalı yok"
 
 #: widgets/devicewidget.cpp:197
 #, kde-format
 msgid "No CD+G graphics (raw sub-channel)"
-msgstr ""
+msgstr "CD+G grafikleri yok (ham alt kanal)"
 
 #. i18n: %1 is the date and time of the drive test; the features of the drive follow, one per line
 #: widgets/devicewidget.cpp:200
-#, fuzzy, kde-format
-#| msgid "created on "
+#, kde-format
 msgid "Tested on %1:"
-msgstr "oluşturulma tarihi "
+msgstr "%1 tarihinde sınandı:"
 
 #: widgets/devicewidget.cpp:216
-#, fuzzy, kde-format
-#| msgid "Settings.."
+#, kde-format
 msgid "Detecting..."
-msgstr "Ayarlar.."
+msgstr "Algılanıyor…"
 
 #. i18n: ectx: property (text), widget (QPushButton, pushButton_detectOffset)
 #: widgets/devicewidget.cpp:248 widgets/devicewidgetUI.ui:265
 #, kde-format
 msgid "Detect with inserted CD"
-msgstr ""
+msgstr "Takılı CD ile Algıla"
 
 #. i18n: %1 is a number of samples, %2 a sentence with details of the measurement
 #: widgets/devicewidget.cpp:257
@@ -3165,41 +3205,41 @@ msgid ""
 "Read offset %1 detected and entered. %2 Confirm it with a second CD: a disc "
 "from another pressing can shift the result."
 msgstr ""
+"%1 okuma ofseti algılandı ve girildi. %2 İkinci bir CD ile onaylayın: Başka "
+"bir baskıdan olan bir disk sonucu kaydırabilir."
 
 #: widgets/devicewidget.cpp:262
 #, kde-format
 msgid "This disc is not in the AccurateRip database; try another one."
-msgstr ""
+msgstr "Bu disk AccurateRip veri tabanında yok; başka bir tane deneyin."
 
 #: widgets/devicewidget.cpp:263
 #, kde-format
 msgid "The read offset could not be detected: %1"
-msgstr ""
+msgstr "Okuma ofseti algılanamadı: %1"
 
 #: widgets/devicewidget.cpp:282
-#, fuzzy, kde-format
-#| msgid "(No disc detected)"
+#, kde-format
 msgid "No drive is selected."
-msgstr "(Algılanan disk yok)"
+msgstr "Seçili sürücü yok."
 
 #: widgets/devicewidget.cpp:297
-#, fuzzy, kde-format
-#| msgid "Fetch"
+#, kde-format
 msgid "Fetching..."
-msgstr "Getir"
+msgstr "Getiriliyor…"
 
 #: widgets/devicewidget.cpp:307
 #, kde-format
 msgid ""
 "This drive does not support C2 error pointers; the setting has no effect."
-msgstr ""
+msgstr "Bu sürücü C2 hata işaretçilerini desteklemiyor; ayarın bir etkisi yok."
 
 #. i18n: ectx: property (text), widget (QPushButton, pushButton_fetchOffset)
 #: widgets/devicewidget.cpp:315 widgets/devicewidget.cpp:343
 #: widgets/devicewidgetUI.ui:249
 #, kde-format
 msgid "Fetch from AccurateRip"
-msgstr ""
+msgstr "AccurateRip’ten Getir"
 
 #. i18n: %1 is the model name of the drive
 #: widgets/devicewidget.cpp:324
@@ -3208,6 +3248,8 @@ msgid ""
 "The drive \"%1\" was not found in the AccurateRip drive database. Look up a "
 "similar model name via the link below and enter the offset manually."
 msgstr ""
+"“%1” sürücüsü, AccurateRip sürücü veri tabanında bulunamadı. Aşağıdaki "
+"bağlantıdan benzer bir model adı arayın ve ofseti elle girin."
 
 #. i18n: %1 is a number of samples, possibly negative, %2 the drive model
 #: widgets/devicewidget.cpp:333
@@ -3219,29 +3261,33 @@ msgid_plural ""
 "The read offset of \"%2\" is %1 samples (AccurateRip drive database). The "
 "value has been entered."
 msgstr[0] ""
+"“%2” sürücüsünün okuma ofseti %1 örnektir (AccurateRip sürücü veri tabanı). "
+"Değer girildi."
 msgstr[1] ""
+"“%2” sürücüsünün okuma ofseti %1 örnektir (AccurateRip sürücü veri tabanı). "
+"Değer girildi."
 
 #: widgets/devicewidget.cpp:347
 #, kde-format
 msgid "Could not fetch the AccurateRip drive database: %1"
-msgstr ""
+msgstr "AccurateRip sürücü veri tabanı getirilemedi: %1"
 
 #: widgets/devicewidget.cpp:456
 #, kde-format
 msgid "Insert an audio CD into this drive first."
-msgstr ""
+msgstr "Önce bu sürücüye bir ses CD’si takın."
 
 #. i18n: ectx: property (text), widget (QLabel, label_device)
 #: widgets/devicewidgetUI.ui:23
 #, kde-format
 msgid "Settings for drive:"
-msgstr ""
+msgstr "Şu sürücü için ayarlar:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_features)
 #: widgets/devicewidgetUI.ui:42
 #, kde-format
 msgid "Drive features"
-msgstr ""
+msgstr "Sürücü Özellikleri"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, pushButton_assistant)
 #: widgets/devicewidgetUI.ui:66
@@ -3262,13 +3308,13 @@ msgstr ""
 #: widgets/devicewidgetUI.ui:69
 #, kde-format
 msgid "Test this drive..."
-msgstr ""
+msgstr "Bu Sürücüyü Sına…"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_accuracy)
 #: widgets/devicewidgetUI.ui:94
 #, kde-format
 msgid "Reading accuracy"
-msgstr ""
+msgstr "Okuma Doğruluğu"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_secureMode)
 #: widgets/devicewidgetUI.ui:100
@@ -3280,13 +3326,18 @@ msgid ""
 "after the first read is not read a second time (not for image profiles).</"
 "p></body></html>"
 msgstr ""
+"<html><head/><body><p>Her dilimi iki kez okur ve farklı olanı, kopyalar "
+"uyuşana dek yeniden okur. Daha yavaştır; ancak okuma hataları gözden kaçmaz. "
+"AccurateRip veya CTDB doğrulaması açıksa bir veri tabanının ilk okumadan "
+"sonra onayladığı parça ikinci kez okunmaz (kalıp profilleri için geçerli "
+"değildir).</p></body></html>"
 
 #. i18n: the reading mode that reads every sector at least twice; not a security feature
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_secureMode)
 #: widgets/devicewidgetUI.ui:103
 #, kde-format
 msgid "Secure mode"
-msgstr ""
+msgstr "Güvenli kip"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_useC2)
 #: widgets/devicewidgetUI.ui:128
@@ -3296,13 +3347,17 @@ msgid ""
 "trusted if the drive reports no C2 errors. In secure mode this replaces the "
 "second pass. Not all drives support C2 pointers.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Sürücünün C2 hata işaretçilerini kullan: Bir kopyaya "
+"yalnızca sürücü C2 hatası bildirmezse güvenilir. Güvenli kipte bu, ikinci "
+"geçişin yerini alır. Tüm sürücüler C2 işaretçilerini desteklemez.</p></"
+"body></html>"
 
 #. i18n: C2 error pointers: CD drive term, flags the drive sets for bytes it could not correct
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_useC2)
 #: widgets/devicewidgetUI.ui:131
 #, kde-format
 msgid "Use C2 error pointers"
-msgstr ""
+msgstr "C2 hata işaretçilerini kullan"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_cacheDefeat)
 #: widgets/devicewidgetUI.ui:138
@@ -3312,13 +3367,16 @@ msgid ""
 "serving them from its cache: before every re-read a sector far away is read. "
 "Recommended for secure mode.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Sürücüyü, dilimleri ön belleğinden sunmak yerine "
+"gerçekten yeniden okumaya zorla: Her yeniden okumadan önce uzaktaki bir "
+"dilim okunur. Güvenli kip için önerilir.</p></body></html>"
 
 #. i18n: make the drive read again instead of answering from its cache
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_cacheDefeat)
 #: widgets/devicewidgetUI.ui:141
 #, kde-format
 msgid "Defeat drive cache"
-msgstr ""
+msgstr "Sürücü ön belleğini aş"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_overread)
 #: widgets/devicewidgetUI.ui:150
@@ -3350,6 +3408,11 @@ msgid ""
 "data are decided by the comparison rounds. Every attempt on a damaged sector "
 "can take seconds.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Sürücünün hiç veremediği bir dilimin, Audex ondan "
+"vazgeçmeden önce kaç kez yeniden okunacağı. Güvenli kipte bu, yalnızca hiç "
+"veri döndürmeyen dilimlerin yeniden okunmasını sonlandırır; veri döndüren "
+"dilimlere karşılaştırma turları karar verir. Hasarlı bir dilimdeki her "
+"deneme saniyeler sürebilir.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_retries)
 #: widgets/devicewidgetUI.ui:165
@@ -3389,6 +3452,9 @@ msgid ""
 "AccurateRip drive database (accuraterip.com) and enters it into the spin box."
 "</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Bu sürücü modelinin okuma ofsetini AccurateRip sürücü "
+"veri tabanında (accuraterip.com) arar ve değer kutusuna girer.</p></body></"
+"html>"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, pushButton_detectOffset)
 #: widgets/devicewidgetUI.ui:262
@@ -3398,16 +3464,13 @@ msgid ""
 "Works with any disc that is in the AccurateRip database and takes about a "
 "minute.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Okuma ofsetini sürücüdeki CD ile ölçer. AccurateRip "
+"veri tabanında bulunan herhangi bir diskle çalışır ve yaklaşık bir dakika "
+"sürer.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_offsetHint)
 #: widgets/devicewidgetUI.ui:287
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>Some drives have a sample offset when reading audio "
-#| "CDs. To determine the correct offset for your drive model, you can check "
-#| "the <a href=\"https://www.accuraterip.com/driveoffsets.htm\"><span style="
-#| "\" text-decoration: underline; color:#2980b9;\">Accuraterip</span></a> "
-#| "database.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p><small>If the drive is not found automatically, detect "
 "the offset with a CD that is in the AccurateRip database, or look up the "
@@ -3415,18 +3478,16 @@ msgid ""
 "\">AccurateRip drive offset list</a> and enter the value manually.</small></"
 "p></body></html>"
 msgstr ""
-"<html><head/><body><p>Bazı sürücülerde, ses CD’lerini okurken bir örnek "
-"ofset bulunur. Sürücünüz için olan doğru ofseti algılamak için <a href="
-"\"https://www.accuraterip.com/driveoffsets.htm\"><span style=\" text-"
-"decoration: underline; color:#2980b9;\">Accuraterip</span></a> veri tabanını "
-"kullanabilirsiniz.</p></body></html>"
+"<html><head/><body><p><small>Sürücü kendiliğinden bulunamazsa ofseti "
+"AccurateRip veri tabanındaki bir CD ile algılayın veya modeli <a href="
+"\"https://www.accuraterip.com/driveoffsets.htm\">AccurateRip sürücü ofset "
+"listesinde</a> arayıp değeri elle girin.</small></p></body></html>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_speed)
 #: widgets/devicewidgetUI.ui:303
-#, fuzzy, kde-format
-#| msgid "Speed: 0x"
+#, kde-format
 msgid "Speed"
-msgstr "Hız: 0x"
+msgstr "Hız"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_readSpeed)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, spinBox_readSpeed)
@@ -3436,32 +3497,32 @@ msgid ""
 "<html><head/><body><p>Read speed in x (1x = 176.4 kB/s, 75 audio sectors per "
 "second). 0 lets the drive run at its maximum speed.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>× cinsinden okuma hızı (1× = 176,4 kB/sn, saniyede 75 "
+"ses dilimi). 0, sürücünün en yüksek hızında çalışmasına izin verir.</p></"
+"body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_readSpeed)
 #: widgets/devicewidgetUI.ui:312
 #, kde-format
 msgid "Read speed (0 = maximum):"
-msgstr ""
+msgstr "Okuma hızı (0 = en yüksek):"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_errorReadSpeed)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, spinBox_errorReadSpeed)
 #: widgets/devicewidgetUI.ui:338 widgets/devicewidgetUI.ui:354
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>Specify the maximum number of retry attempts when a "
-#| "faulty sector is encountered.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>Read speed in x while recovering errors. 0 keeps the "
 "normal read speed.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Hatalı bir dilim algılandığında yapılacak en çok "
-"yeniden deneme sayısını belirtin.</p></body></html>"
+"<html><head/><body><p>Hatalardan kurtulurken × cinsinden okuma hızı. 0, "
+"olağan okuma hızını korur.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_errorReadSpeed)
 #: widgets/devicewidgetUI.ui:341
 #, kde-format
 msgid "Read speed on errors (0 = unchanged):"
-msgstr ""
+msgstr "Hatalarda okuma hızı (0 = değişmez):"
 
 #: widgets/discmapwidget.cpp:30
 #, kde-format
@@ -3470,23 +3531,25 @@ msgid ""
 "Yellow: not confirmed, read again in secure mode · Red: could not be read "
 "reliably"
 msgstr ""
+"Mavi: Okundu · Yeşil: AccurateRip veya CUETools veri tabanı ile onaylandı · "
+"Sarı: Onaylanmadı, güvenli kipte yeniden okunuyor · Kırmızı: Güvenilir bir "
+"biçimde okunamadı"
 
 #: widgets/discmapwidget.cpp:255
-#, fuzzy, kde-format
-#| msgid "%1x%2"
+#, kde-format
 msgctxt "Percent value"
 msgid "%1%"
-msgstr "%1 × %2"
+msgstr "%​%1"
 
 #: widgets/discplaceholder.cpp:24
 #, kde-format
 msgid "Open Tray"
-msgstr ""
+msgstr "Tepsiyi Aç"
 
 #: widgets/discplaceholder.cpp:26
 #, kde-format
 msgid "Try Again"
-msgstr ""
+msgstr "Yeniden Dene"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: widgets/flacwidgetUI.ui:33
@@ -3512,19 +3575,19 @@ msgstr "En Yüksek"
 #: widgets/generalsettingswidget.cpp:52 widgets/generalsettingswidgetUI.ui:196
 #, kde-format
 msgid "Clear Cache"
-msgstr ""
+msgstr "Ön Belleği Temizle"
 
 #. i18n: %1 is the size of the cache, e.g. 2.4 MB
 #: widgets/generalsettingswidget.cpp:52
 #, kde-format
 msgid "Clear Cache (%1)"
-msgstr ""
+msgstr "Ön Belleği Temizle (%1)"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_reading)
 #: widgets/generalsettingswidgetUI.ui:21
 #, kde-format
 msgid "Reading the CD"
-msgstr ""
+msgstr "CD okunuyor"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_hdcdDetect)
 #: widgets/generalsettingswidgetUI.ui:27
@@ -3534,13 +3597,16 @@ msgid ""
 "information when a disc is detected and mark HDCD discs in the header.</p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>Bir disk algılandığında HDCD denetim bilgisi için "
+"birkaç saniyelik sesi tarayın ve HDCD disklerini başlıkta imleyin.</p></"
+"body></html>"
 
 #. i18n: HDCD (High Definition Compatible Digital): an encoding hidden in the audio of some CDs
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_hdcdDetect)
 #: widgets/generalsettingswidgetUI.ui:30
 #, kde-format
 msgid "Detect HDCD encoded discs"
-msgstr ""
+msgstr "HDCD kodlu diskleri algıla"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cdgDetect)
 #: widgets/generalsettingswidgetUI.ui:37
@@ -3551,20 +3617,22 @@ msgid ""
 "for drives on which the drive test found no raw sub-channel.</p></body></"
 "html>"
 msgstr ""
+"<html><head/><body><p>Bir disk algılandığında alt kanalın birkaç saniyesini "
+"oku ve CD+G grafikli (karaoke) diskleri başlıkta imle. Sürücü sınamasının "
+"ham alt kanal bulamadığı sürücülerde atlanır.</p></body></html>"
 
 #. i18n: CD+G: karaoke graphics stored in the sub-channel of a CD
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_cdgDetect)
 #: widgets/generalsettingswidgetUI.ui:40
 #, kde-format
 msgid "Detect CD+G graphics"
-msgstr ""
+msgstr "CD+G grafiklerini algıla"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_metadata)
 #: widgets/generalsettingswidgetUI.ui:50
-#, fuzzy, kde-format
-#| msgid "&Metadata"
+#, kde-format
 msgid "Metadata"
-msgstr "Ü&st Veri"
+msgstr "Üst Veri"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cddbLookupAuto)
 #: widgets/generalsettingswidgetUI.ui:56
@@ -3574,12 +3642,16 @@ msgid ""
 "read: inserted, in the drive when Audex starts, or after switching the "
 "drive. Metadata that was cleared is not looked up again.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Bir disk okunduğunda sanatçı, albüm ve parça "
+"başlıklarını ara: Takıldığında, Audex başladığında sürücüdeyken veya sürücü "
+"değiştirildikten sonra. Temizlenen üst veri yeniden aranmaz.</p></body></"
+"html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_cddbLookupAuto)
 #: widgets/generalsettingswidgetUI.ui:59
 #, kde-format
 msgid "Fetch metadata automatically"
-msgstr ""
+msgstr "Üst veriyi kendiliğinden getir"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_metadataProvider)
 #: widgets/generalsettingswidgetUI.ui:68
@@ -3591,18 +3663,23 @@ msgid ""
 "entries are less consistent than MusicBrainz and it requires a contact "
 "address.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Bir disk arandığında Audex’in sorduğu kaynak. CD metni "
+"diskin kendisinden gelir ve ağ gerektirmez. gnudb, freedb veri tabanını "
+"sürdürür: Birçok eski derlemeyi ve yerel yayımı bilir; ancak girdileri "
+"MusicBrainz’e göre daha az tutarlıdır ve bir iletişim adresi ister.</p></"
+"body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_metadataProvider)
 #: widgets/generalsettingswidgetUI.ui:71
 #, kde-format
 msgid "Preferred metadata provider:"
-msgstr ""
+msgstr "Yeğlenen üst veri sağlayıcısı:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_gnudbEmail)
 #: widgets/generalsettingswidgetUI.ui:114
 #, kde-format
 msgid "Email address for gnudb:"
-msgstr ""
+msgstr "gnudb için e-posta adresi:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_gnudbEmail)
 #: widgets/generalsettingswidgetUI.ui:124
@@ -3612,12 +3689,15 @@ msgid ""
 "blocks requests without one. The address is only sent to gnudb when fetching "
 "data.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>gnudb, sorgular için bir iletişim adresi ister ve "
+"adresi olmayan istekleri engeller. Adres, yalnızca veri getirilirken "
+"gnudb’ye gönderilir.</p></body></html>"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_gnudbEmail)
 #: widgets/generalsettingswidgetUI.ui:127
 #, kde-format
 msgid "you@example.org"
-msgstr ""
+msgstr "siz@ornek.org"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_onlineCache)
 #: widgets/generalsettingswidgetUI.ui:138
@@ -3627,12 +3707,15 @@ msgid ""
 "Archive are cached locally for faster re-lookups. Using the Fetch menu "
 "forces a fresh online lookup.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>MusicBrainz, gnudb ve Cover Art Archive yanıtları, "
+"daha hızlı yeniden aramalar için yerel olarak ön belleğe alınır. Getir "
+"menüsünü kullanmak, yeni bir çevrim içi aramayı zorlar.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_onlineCache)
 #: widgets/generalsettingswidgetUI.ui:141
 #, kde-format
 msgid "Keep metadata in cache"
-msgstr ""
+msgstr "Üst veriyi ön bellekte tut"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:148
@@ -3643,54 +3726,53 @@ msgid ""
 "</p><p><b>Never delete</b> keeps entries until the cache is cleared, without "
 "a size limit.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Bir ön bellek girdisinin ne kadar tutulacağı. Daha "
+"eski girdiler yenilenir. Ayrıca ön bellek 200 MiB’yi aştığında en eski "
+"girdiler silinir.</p><p><b>Asla silme</b>, ön bellek temizlenene dek "
+"girdileri boyut sınırı olmadan tutar.</p></body></html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:152
 #, kde-format
 msgid "1 week"
-msgstr ""
+msgstr "1 hafta"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:157
 #, kde-format
 msgid "1 month"
-msgstr ""
+msgstr "1 ay"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:162
 #, kde-format
 msgid "3 months"
-msgstr ""
+msgstr "3 ay"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:167
 #, kde-format
 msgid "1 year"
-msgstr ""
+msgstr "1 yıl"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_onlineCacheAge)
 #: widgets/generalsettingswidgetUI.ui:172
 #, kde-format
 msgid "Never delete"
-msgstr ""
+msgstr "Asla silme"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, pushButton_clearCache)
 #: widgets/generalsettingswidgetUI.ui:193
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p><span style=\" font-style:italic;\">Speed: 0×</"
-#| "span></p></body></html>"
+#, kde-format
 msgid "<html><head/><body><p>Clear metadata cache now.</p></body></html>"
 msgstr ""
-"<html><head/><body><p><span style=\" font-style:italic;\">Hız: 0,00×</span></"
-"p></body></html>"
+"<html><head/><body><p>Üst veri ön belleğini şimdi temizle.</p></body></html>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_cover)
 #: widgets/generalsettingswidgetUI.ui:208
-#, fuzzy, kde-format
-#| msgid "Cover File"
+#, kde-format
 msgid "Cover"
-msgstr "Kapak Dosyası"
+msgstr "Kapak"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_coverLookupAuto)
 #: widgets/generalsettingswidgetUI.ui:214
@@ -3700,18 +3782,20 @@ msgid ""
 "automatically. After a manual lookup the cover is always fetched.</p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>Üst veri kendiliğinden arandığında kapağı da getirin. "
+"Elle yapılan bir aramadan sonra kapak her zaman getirilir.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_coverLookupAuto)
 #: widgets/generalsettingswidgetUI.ui:217
 #, kde-format
 msgid "Fetch the cover with the automatic lookup"
-msgstr ""
+msgstr "Kapağı kendiliğinden yapılan aramayla getir"
 
 #. i18n: ectx: property (text), widget (QLabel, label_coverSize)
 #: widgets/generalsettingswidgetUI.ui:226
 #, kde-format
 msgid "Size:"
-msgstr ""
+msgstr "Boyut:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:236
@@ -3720,30 +3804,32 @@ msgid ""
 "<html><head/><body><p>The Cover Art Archive offers every cover in these "
 "sizes. Originals are often scans of several megabytes.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Cover Art Archive, her kapağı bu boyutlarda sunar. "
+"Özgün olanlar çoğunlukla birkaç megabaytlık taramalardır.</p></body></html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:240
 #, kde-format
 msgid "250 × 250 pixels"
-msgstr ""
+msgstr "250 × 250 piksel"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:245
 #, kde-format
 msgid "500 × 500 pixels"
-msgstr ""
+msgstr "500 × 500 piksel"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:250
 #, kde-format
 msgid "1200 × 1200 pixels"
-msgstr ""
+msgstr "1200 × 1200 piksel"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_coverSize)
 #: widgets/generalsettingswidgetUI.ui:255
 #, kde-format
 msgid "Original size"
-msgstr ""
+msgstr "Özgün boyut"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_coverReleaseGroupFallback)
 #: widgets/generalsettingswidgetUI.ui:278
@@ -3753,12 +3839,15 @@ msgid ""
 "issues, have no cover of their own at MusicBrainz. Then the cover chosen for "
 "all releases of the album is used.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Birçok yayımın, örneğin başka baskıların veya yeniden "
+"yayımların, MusicBrainz’de kendi kapağı yoktur. O zaman albümün tüm "
+"yayımları için seçilen kapak kullanılır.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_coverReleaseGroupFallback)
 #: widgets/generalsettingswidgetUI.ui:281
 #, kde-format
 msgid "Use the release group's cover if the release has none"
-msgstr ""
+msgstr "Yayımın kapağı yoksa yayım grubunun kapağını kullan"
 
 #. i18n: ectx: property (text), widget (QLabel, label_coverSource)
 #: widgets/generalsettingswidgetUI.ui:288
@@ -3767,6 +3856,8 @@ msgid ""
 "Covers come from the <a href=\"https://coverartarchive.org/\">Cover Art "
 "Archive</a> and are fetched for albums found at MusicBrainz."
 msgstr ""
+"Kapaklar <a href=\"https://coverartarchive.org/\">Cover Art Archive</a>’dan "
+"gelir ve MusicBrainz’de bulunan albümler için getirilir."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_ripping)
 #: widgets/generalsettingswidgetUI.ui:307
@@ -3784,8 +3875,8 @@ msgid ""
 "drive test found no usable Q sub-channel.</p></body></html>"
 msgstr ""
 "<html><head/><body><p>Kopyalamadan önce Q alt kanalı, ön boşlukları (INDEX "
-"00) ve diğer indeksleri bulmak için okunur. İşaret sayfasına ve rip "
-"günlüğüne giriyorlar. Parça başına birkaç saniye sürer. Sürücü testinin "
+"00) ve diğer indeksleri bulmak için okunur. İşaret sayfasına ve aktarım "
+"günlüğüne yazılır. Parça başına birkaç saniye sürer. Sürücü sınamasının "
 "kullanılabilir bir Q alt kanalı bulamadığı sürücüler için dışarıda bırakıldı."
 "</p></body></html>"
 
@@ -3810,17 +3901,16 @@ msgstr ""
 #. i18n: ISRC: International Standard Recording Code; media catalog number: the barcode of the disc
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_readIsrcMcn)
 #: widgets/generalsettingswidgetUI.ui:344
-#, fuzzy, kde-format
-#| msgid "Can read Media Catalog Number (MCN)"
+#, kde-format
 msgid "Read ISRCs and the media catalog number"
-msgstr "Ortam Katalog Numarası’nı (MCM) okuyabilir"
+msgstr "Ortam Katalog Numarası’nı ve ISRC’leri oku"
 
 #. i18n: pregap: CD term for the part before index 1 of a track, often silence
 #. i18n: ectx: property (text), widget (QLabel, label_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:371
 #, kde-format
 msgid "Pregaps in track files:"
-msgstr "Parça dosyalarındaki ön boşluklar"
+msgstr "Parça dosyalarındaki ön boşluklar:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:381
@@ -3833,18 +3923,24 @@ msgid ""
 "database check the tracks as the TOC defines them either way. Images always "
 "contain the whole disc.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Her parça kendi dosyasını aldığında bir parçanın ön "
+"boşluğunun (INDEX 00) nereye gideceği. Çoğu aktarım yazılımı onu önceki "
+"parçanın sonuna koyar; kendi parçasında olduğunda ise dosya, müziğinden "
+"önceki duraklama (veya konuşmalı giriş, alkış) ile başlar. AccurateRip ve "
+"CUETools veri tabanı her iki durumda da parçaları TOC’nin tanımladığı gibi "
+"denetler. Kalıplar her zaman tüm diski içerir.</p></body></html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:385
 #, kde-format
 msgid "At the end of the previous track"
-msgstr ""
+msgstr "Önceki parçanın sonunda"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_gapHandling)
 #: widgets/generalsettingswidgetUI.ui:390
 #, kde-format
 msgid "At the start of their own track"
-msgstr ""
+msgstr "Kendi parçasının başında"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cdgRead)
 #: widgets/generalsettingswidgetUI.ui:413
@@ -3856,12 +3952,17 @@ msgid ""
 "image. Players such as VLC, mpv or karaoke software show them with the audio "
 "file of the same name.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>“CD+G grafiklerini algıla” seçeneğinin grafik bulduğu "
+"diskler için: Sesten sonra alt kanalı oku ve CD+G grafiklerini ses "
+"dosyalarının yanına, parça başına bir .cdg dosyası veya kalıp için bir tane "
+"olarak kaydet. VLC, mpv veya karaoke yazılımları gibi çalarlar, bunları aynı "
+"adlı ses dosyasıyla birlikte gösterir.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_cdgRead)
 #: widgets/generalsettingswidgetUI.ui:416
 #, kde-format
 msgid "Save CD+G graphics as .cdg files"
-msgstr ""
+msgstr "CD+G grafiklerini .cdg dosyaları olarak kaydet"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_accurateRipVerify)
 #: widgets/generalsettingswidgetUI.ui:423
@@ -3872,12 +3973,16 @@ msgid ""
 "mode, a track the database confirms after the first read is not read a "
 "second time.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Aktarılan parçaları AccurateRip veri tabanı "
+"(accuraterip.com) ile karşılaştırır ve sonucu aktarım günlüğüne yazar. "
+"Güvenli kipte, veri tabanının ilk okumadan sonra onayladığı parça ikinci kez "
+"okunmaz.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_accurateRipVerify)
 #: widgets/generalsettingswidgetUI.ui:426
 #, kde-format
 msgid "Verify ripped tracks with AccurateRip"
-msgstr ""
+msgstr "Aktarılan parçaları AccurateRip ile doğrula"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_ctdbVerify)
 #: widgets/generalsettingswidgetUI.ui:433
@@ -3888,24 +3993,28 @@ msgid ""
 "and writes the result to the rip log. In secure mode, a track the database "
 "confirms after the first read is not read a second time.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Aktarılan parçaları, AccurateRip’te eksik olan "
+"diskleri de bilen CUETools veri tabanı (db.cuetools.net) ile karşılaştırır "
+"ve sonucu aktarım günlüğüne yazar. Güvenli kipte, veri tabanının ilk "
+"okumadan sonra onayladığı parça ikinci kez okunmaz.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ctdbVerify)
 #: widgets/generalsettingswidgetUI.ui:436
 #, kde-format
 msgid "Verify ripped tracks with the CUETools database"
-msgstr ""
+msgstr "Aktarılan parçaları CUETools veri tabanı ile doğrula"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_tagging)
 #: widgets/generalsettingswidgetUI.ui:446
 #, kde-format
 msgid "Tagging"
-msgstr ""
+msgstr "Künyeleme"
 
 #. i18n: ectx: property (text), widget (QLabel, label_preEmphasisTag)
 #: widgets/generalsettingswidgetUI.ui:452
 #, kde-format
 msgid "Tag for tracks with pre-emphasis:"
-msgstr ""
+msgstr "Ön vurgulu parçalar için künye:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_preEmphasisTag)
 #: widgets/generalsettingswidgetUI.ui:462
@@ -3916,6 +4025,10 @@ msgid ""
 "processing can de-emphasize them. An image gets it only if all tracks are "
 "flagged. Leave empty to write no tag.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Diskin ön vurgu ile işaretlediği parçalara yazılan "
+"künyenin adı (değeri “1”); böylece çalarlar veya sonraki işlemler ön vurguyu "
+"kaldırabilir. Bir kalıp, onu yalnızca tüm parçalar işaretliyse alır. Künye "
+"yazmamak için boş bırakın.</p></body></html>"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_preEmphasisTag)
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, kcfg_hdcdTag)
@@ -3923,13 +4036,13 @@ msgstr ""
 #: widgets/generalsettingswidgetUI.ui:485
 #, kde-format
 msgid "No tag"
-msgstr ""
+msgstr "Künye yok"
 
 #. i18n: ectx: property (text), widget (QLabel, label_hdcdTag)
 #: widgets/generalsettingswidgetUI.ui:472
 #, kde-format
 msgid "Tag for HDCD encoded tracks:"
-msgstr ""
+msgstr "HDCD kodlu parçalar için künye:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_hdcdTag)
 #: widgets/generalsettingswidgetUI.ui:482
@@ -3942,6 +4055,12 @@ msgid ""
 "encoded. Needs &quot;Detect HDCD encoded discs&quot;. Leave empty to write "
 "no tag.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>HDCD denetim bilgisi taşıyan parçalara yazılan "
+"künyenin adı (değeri “1”); böylece daha sonra bulunup kodları çözülebilir "
+"(ses, diskte olduğu gibi kaydedilir). Audex aktarım sırasında her parçayı "
+"denetler; bir kalıp, parçalarından biri HDCD kodluysa künyeyi alır. “HDCD "
+"kodlu diskleri algıla” seçeneği gerekir. Künye yazmamak için boş bırakın.</"
+"p></body></html>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_embedCoverScale)
 #: widgets/generalsettingswidgetUI.ui:492
@@ -3952,25 +4071,29 @@ msgid ""
 "and every file carries its own copy. The cover file of a profile is not "
 "affected.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Daha büyük kapaklar, müzik dosyalarına gömülmeden önce "
+"küçültülür. Birçok çalar ve araç radyosu büyük kapakları gösteremez ve her "
+"dosya kendi kopyasını taşır. Bir profilin kapak dosyası etkilenmez.</p></"
+"body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_embedCoverScale)
 #: widgets/generalsettingswidgetUI.ui:495
 #, kde-format
 msgid "Scale embedded covers down to at most:"
-msgstr ""
+msgstr "Gömülü kapakları en çok şu boyuta küçült:"
 
 #. i18n: unit after the number of a spin box; keep the leading space if your language puts one there
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_embedCoverMaxSize)
 #: widgets/generalsettingswidgetUI.ui:504
 #, kde-format
 msgid " px"
-msgstr ""
+msgstr " pks"
 
 #. i18n: ectx: property (text), widget (QLabel, label_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:535
 #, kde-format
 msgid "Format of embedded covers:"
-msgstr ""
+msgstr "Gömülü kapakların biçimi:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:547
@@ -3981,30 +4104,34 @@ msgid ""
 "it has; other formats become JPEG, or PNG if they are transparent.</p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>JPEG fotoğrafları küçük tutar; PNG kayıpsızdır; ancak "
+"fotoğraflar için çok daha büyüktür. “JPEG veya PNG olarak tut”, kapağı sahip "
+"olduğu biçimde bırakır; diğer biçimler JPEG, saydamsa PNG olur.</p></body></"
+"html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:551
 #, kde-format
 msgid "Keep JPEG or PNG"
-msgstr ""
+msgstr "JPEG veya PNG olarak tut"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:556
 #, kde-format
 msgid "JPEG"
-msgstr ""
+msgstr "JPEG"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_embedCoverFormat)
 #: widgets/generalsettingswidgetUI.ui:561
 #, kde-format
 msgid "PNG"
-msgstr ""
+msgstr "PNG"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_after)
 #: widgets/generalsettingswidgetUI.ui:587
 #, kde-format
 msgid "After ripping"
-msgstr ""
+msgstr "Aktarımdan sonra"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_overwriteExistingFiles)
 #: widgets/generalsettingswidgetUI.ui:593
@@ -4013,6 +4140,8 @@ msgid ""
 "<html><head/><body><p>Replace existing files without asking. Off: Audex "
 "lists the files and asks before the rip starts.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Var olan dosyaları sormadan değiştir. Kapalıyken: "
+"Audex dosyaları listeler ve aktarım başlamadan önce sorar.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_overwriteExistingFiles)
 #: widgets/generalsettingswidgetUI.ui:596
@@ -4022,10 +4151,9 @@ msgstr "Var olan dosyaların üzerine yaz"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ejectCDTray)
 #: widgets/generalsettingswidgetUI.ui:603
-#, fuzzy, kde-format
-#| msgid "Eject CD tray after finished extraction"
+#, kde-format
 msgid "Eject CD tray after finish"
-msgstr "Çıkarma tamamlandıktan sonra CD’yi çıkar"
+msgstr "Aktarım tamamlandıktan sonra CD’yi çıkar"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: widgets/generalsettingswidgetUI.ui:613
@@ -4049,7 +4177,7 @@ msgstr "Kalite/Bit Hızı"
 #: widgets/lamewidgetUI.ui:57
 #, kde-format
 msgid "This preset should provide perceptual transparency to most people."
-msgstr "Bu önayar, birçok kişiye algısal saydamlık sağlamalıdır."
+msgstr "Bu hazır ayar, birçok kişiye algısal saydamlık sağlamalıdır."
 
 #. i18n: name of a preset of the LAME MP3 encoder
 #. i18n: ectx: property (text), widget (QRadioButton, radioButton_medium)
@@ -4065,22 +4193,21 @@ msgid ""
 "If you have extremely good hearing and similar equipment, this preset will "
 "generally provide slightly higher quality than the \"standard\" mode"
 msgstr ""
-"Son derece iyi işitiyorsanız ve yeterli ekipmana sahipseniz bu önayar "
+"Son derece iyi işitiyorsanız ve yeterli ekipmana sahipseniz bu hazır ayar, "
 "genellikle “standart” kipten biraz daha yüksek kalite sağlar"
 
 #. i18n: name of a preset of the LAME MP3 encoder
 #. i18n: ectx: property (text), widget (QRadioButton, radioButton_extreme)
 #: widgets/lamewidgetUI.ui:76
-#, fuzzy, kde-format
-#| msgid "Extreme (220...260 kbits/s)"
+#, kde-format
 msgid "Extreme (220...260 kbit/s)"
-msgstr "Yüksek (220…260 kbits/sn)"
+msgstr "Yüksek (220…260 kbit/sn)"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, radioButton_standard)
 #: widgets/lamewidgetUI.ui:102
 #, kde-format
 msgid "This preset should generally be transparent to most people."
-msgstr "Bu önayar, genellikle birçok kişiye saydam gelmelidir."
+msgstr "Bu hazır ayar, genellikle birçok kişiye saydam gelmelidir."
 
 #. i18n: name of a preset of the LAME MP3 encoder
 #. i18n: ectx: property (text), widget (QRadioButton, radioButton_standard)
@@ -4096,7 +4223,7 @@ msgid ""
 "This preset will usually be overkill, but if you want to have the absolute "
 "highest quality with no regard to filesize, this is the way to go."
 msgstr ""
-"Bu önayar genellikle gereğinden fazla olacaktır; ancak dosya boyutuna "
+"Bu hazır ayar, genellikle gereğinden fazla olacaktır; ancak dosya boyutuna "
 "bakılmaksızın mutlak en yüksek kaliteye sahip olmak istiyorsanız gidilecek "
 "yol budur."
 
@@ -4114,6 +4241,8 @@ msgid ""
 "Every frame gets the same bitrate. Otherwise the bitrate varies around the "
 "target (ABR)."
 msgstr ""
+"Her kare aynı bit hızını alır. Aksi durumda bit hızı hedef değerin "
+"çevresinde değişir (ABR)."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_cbr)
 #: widgets/lamewidgetUI.ui:147
@@ -4146,10 +4275,9 @@ msgid "Delete profile"
 msgstr "Profili sil"
 
 #: widgets/profilewidget.cpp:121
-#, fuzzy, kde-format
-#| msgid "Load Profiles"
+#, kde-format
 msgid "Save Profiles"
-msgstr "Profilleri Yükle"
+msgstr "Profilleri Kaydet"
 
 #: widgets/profilewidget.cpp:128
 #, kde-format
@@ -4189,7 +4317,7 @@ msgstr "Kaydet…"
 #: widgets/schemeedit.cpp:64
 #, kde-format
 msgid "Insert placeholder"
-msgstr ""
+msgstr "Yer tutucu ekle"
 
 #: widgets/schemeedit.cpp:74
 #, kde-format
@@ -4202,7 +4330,7 @@ msgstr "Yardım"
 msgctxt ""
 "example of an encoder command: - is standard input, $o the output file"
 msgid "e.g. opusenc --quiet - $o"
-msgstr ""
+msgstr "örn. opusenc --quiet - $o"
 
 #. i18n: a scheme is a file name pattern with placeholders such as $artist
 #: widgets/schemeedit.cpp:115
@@ -4214,13 +4342,12 @@ msgstr "Lütfen bir şema ayarlayın"
 #, kde-format
 msgctxt "@action:inmenu placeholder name, the text it inserts"
 msgid "%1 (%2)"
-msgstr ""
+msgstr "%1 (%2)"
 
 #: widgets/schemeedit.cpp:143
-#, fuzzy, kde-format
-#| msgid "Album Title"
+#, kde-format
 msgid "Album"
-msgstr "Albüm Başlığı"
+msgstr "Albüm"
 
 #: widgets/schemeedit.cpp:144
 #, kde-format
@@ -4257,7 +4384,7 @@ msgstr "Parça Sayısı"
 #: widgets/schemeedit.cpp:152
 #, kde-format
 msgid "Today"
-msgstr ""
+msgstr "Bugün"
 
 #: widgets/schemeedit.cpp:155
 #, kde-format
@@ -4282,10 +4409,9 @@ msgstr "Parça №"
 
 #. i18n: the placeholders of the encoder command
 #: widgets/schemeedit.cpp:164
-#, fuzzy, kde-format
-#| msgid "Command Scheme:"
+#, kde-format
 msgid "Command"
-msgstr "Komut şeması:"
+msgstr "Komut"
 
 #: widgets/schemeedit.cpp:165
 #, kde-format
@@ -4296,1468 +4422,24 @@ msgstr "Çıktı Dosyası"
 #: widgets/schemeedit.cpp:168
 #, kde-format
 msgid "Hook"
-msgstr ""
+msgstr "Kanca"
 
 #: widgets/schemeedit.cpp:169
-#, fuzzy, kde-format
-#| msgid "Write single file"
+#, kde-format
 msgid "Written Files"
-msgstr "Tek dosyaya yaz"
+msgstr "Yazılan Dosyalar"
 
 #: widgets/schemeedit.cpp:170
-#, fuzzy, kde-format
-#| msgid "Output File"
+#, kde-format
 msgid "Output Directory"
-msgstr "Çıktı Dosyası"
+msgstr "Çıktı Dizini"
 
 #: widgets/schemeedit.cpp:172
-#, fuzzy, kde-format
-#| msgid "Filenames"
+#, kde-format
 msgid "File"
-msgstr "Dosya Adları"
+msgstr "Dosya"
 
 #: widgets/schemeedit.cpp:173
 #, kde-format
 msgid "Suffix"
-msgstr "Sonek"
-
-#~ msgid "Delete partial files after cancel"
-#~ msgstr "İptal sonrası kısımsal dosyaları sil"
-
-#~ msgid "Eject CD tray after extraction finished"
-#~ msgstr "Parçalar aktarıldıktan sonra CD’yi çıkar"
-
-#~ msgid "Perform CDDB lookup automatically"
-#~ msgstr "Otomatik olarak CDDB araması gerçekleştir"
-
-#~ msgid "Perform cover lookup (amazon) automatically"
-#~ msgstr "Otomatik olarak kapakları ara"
-
-#~ msgid "Number of covers to fetch"
-#~ msgstr "Getirilecek kapak sayısı"
-
-#~ msgid "Full paranoia mode (secure mode)"
-#~ msgstr "Tam kuşku kipi (güvenli kip)"
-
-#~ msgid "Retries on read error"
-#~ msgstr "Okuma hatasında yeniden dene"
-
-#~ msgid "Sample shift"
-#~ msgstr "Örnek kayma"
-
-#~ msgid "Base path to store music files"
-#~ msgstr "Müzik dosyalarının depolanacağı temel yol"
-
-#~ msgid "Upload files to server"
-#~ msgstr "Dosyaları sunucuya yükle"
-
-#~ msgid "URL of server"
-#~ msgstr "Sunucunun URL’si"
-
-#~ msgctxt "@title:menu"
-#~ msgid "CDDB"
-#~ msgstr "CDDB"
-
-#~ msgid "No profile selected. Operation abort."
-#~ msgstr "Seçili profil yok. İşlem durduruldu."
-
-#~ msgid "Start ripping and encoding with profile \"%1\"..."
-#~ msgstr "“%1” profiliyle dönüştürmeyi ve kodlamayı başlat…"
-
-#~ msgid "Can't find path \"%1\"."
-#~ msgstr "“%1” yolu bulunamıyor."
-
-#~ msgid "Please check your path (write access?)"
-#~ msgstr "Lütfen yolu gözden geçirin (yazma hakkınız var mı?)"
-
-#~ msgid "Free space on \"%1\" is less than 200 MiB."
-#~ msgstr "“%1” üzerindeki boş alan 200 MiB’tan daha az."
-
-#~ msgid "Warning! File \"%1\" already exists. Overwriting."
-#~ msgstr "Dikkat! “%1” dosyası hâlihazırda var. Üzerine yazılıyor."
-
-#~ msgid "Warning! File \"%1\" already exists. Skipping."
-#~ msgstr "Dikkat! “%1” dosyası hâlihazırda var. Atlanıyor."
-
-#~ msgid "Folder \"%1\" successfully created."
-#~ msgstr "“%1” klasörü başarıyla oluşturuldu."
-
-#~ msgid "Free space on \"%1\" is less than 800 MiB."
-#~ msgstr "“%1” üzerindeki boş alan 800 MiB’tan daha az."
-
-#~ msgid "Temporary folder \"%1\" error (%2)."
-#~ msgstr "Geçici klasör “%1” hatası (%2)."
-
-#~ msgid "Please check."
-#~ msgstr "Lütfen denetleyin."
-
-#~ msgid "Free space on temporary folder \"%1\" is less than 800 MiB."
-#~ msgstr "“%1” geçici klasöründeki boş alan 800 MiB’tan daha az."
-
-#~ msgid "Temporary folder \"%1\" needs at least 200 MiB of free space."
-#~ msgstr "“%1” geçici klasörü, en az 200 MiB boş alana gereksinim duyuyor."
-
-#~ msgid "Please free space or set another path."
-#~ msgstr "Lütfen yer açın veya başka bir yol ayarlayın."
-
-#~ msgid "Eject CD tray"
-#~ msgstr "CD’yi çıkar"
-
-#~ msgid "Cover \"%1\" successfully saved."
-#~ msgstr "“%1” kapağı başarılı bir şekilde kaydedildi."
-
-#~ msgid "Please check your path and permissions"
-#~ msgstr "Lütfen yolunuzu ve yetkilerinizi denetleyin"
-
-#~ msgid "Playlist \"%1\" successfully created."
-#~ msgstr "Çalma listesi “%1” başarıyla oluşturuldu."
-
-#~ msgid "Unable to save playlist \"%1\"."
-#~ msgstr "Çalma listesi “%1” kaydedilemedi."
-
-#~ msgid "Info file \"%1\" successfully created."
-#~ msgstr "Bilgi dosyası “%1” başarıyla oluşturuldu."
-
-#~ msgid "Unable to save info file \"%1\"."
-#~ msgstr "Bilgi dosyası “%1” kaydedilemedi."
-
-#~ msgid "Hashlist \"%1\" successfully created."
-#~ msgstr "Sağlama listesi “%1” başarıyla oluşturuldu."
-
-#~ msgid "Unable to save hashlist \"%1\"."
-#~ msgstr "Sağlama listesi “%1” kaydedilemedi."
-
-#~ msgid "Cue sheet \"%1\" successfully created."
-#~ msgstr "Ses çizelgesi “%1” başarıyla oluşturuldu."
-
-#~ msgid "Unable to save cue sheet \"%1\"."
-#~ msgstr "Ses çizelgesi “%1” kaydedilemedi."
-
-#~ msgid "Log file \"%1\" successfully stored."
-#~ msgstr "Günlük dosyası “%1” başarıyla depolandı."
-
-#~ msgid "Unable to save log file \"%1\"."
-#~ msgstr "Günlük dosyası “%1” kaydedilemedi."
-
-#~ msgid "Unable to open folder \"%1\"."
-#~ msgstr "“%1” klasörü açılamadı."
-
-#~ msgid "0x00000000"
-#~ msgstr "0x00000000"
-
-#~ msgid "Command Scheme Wizard"
-#~ msgstr "Komut Şeması Sihirbazı"
-
-#~ msgid "Command scheme help"
-#~ msgstr "Komut Şeması Yardımı"
-
-#~ msgid "Album Example:"
-#~ msgstr "Albüm örneği:"
-
-#~ msgid "Sampler Example:"
-#~ msgstr "Örnekleyici Kipi:"
-
-#~ msgid "Input File"
-#~ msgstr "Girdi Dosyası"
-
-#~ msgid "Ripping whole CD as single track"
-#~ msgstr "Tüm CD’yi tek bir parça olacak şekilde dönüştür"
-
-#~ msgid "Encoding"
-#~ msgstr "Kodlanıyor"
-
-#~ msgid "Ripping Track 0 of %1"
-#~ msgstr "0/%1 parça dönüştürülüyor"
-
-#~ msgid "Encoding Track 0 of %1"
-#~ msgstr "Parça Kodlanıyor 0/%1"
-
-#~ msgid "Ripping track…"
-#~ msgstr "Parça dönüştürülüyor…"
-
-#~ msgid "Ripping track %1 of %2…"
-#~ msgstr "%1/%2 parça dönüştürülüyor…"
-
-#~ msgid "Overall progress"
-#~ msgstr "Toplam ilerleme"
-
-#~ msgid "Overall progress (ripping track %1 of %2)"
-#~ msgstr "Toplam ilerleme (%1/%2 parça dönüştürülüyor)"
-
-#~ msgid "Ripping whole CD as single track…"
-#~ msgstr "Tüm CD tek bir parça şeklinde dönüştürülüyor…"
-
-#~ msgid "<i>Waiting for an encoding job…</i>"
-#~ msgstr "<i>Bir kodlama işi bekleniyor…</i>"
-
-#~ msgid "Encoding track…"
-#~ msgstr "Parça kodlanıyor…"
-
-#~ msgid "Encoding track %1 of %2…"
-#~ msgstr "%1/%2 parça kodlanıyor…"
-
-#~ msgid "<i>Speed: %1×</i>"
-#~ msgstr "<i>Hız: %1×</i>"
-
-#~ msgid "All jobs successfully done."
-#~ msgstr "Tüm işlemler başarılı bir biçimde tamamlandı."
-
-#~ msgid "Show Encoding Log…"
-#~ msgstr "Kodlama Günlüğünü Göster…"
-
-#~ msgid ""
-#~ "Ripping speed was extremely slow for the last 5 minutes.\n"
-#~ "Do you want to continue extraction?"
-#~ msgstr ""
-#~ "Son 5 dakikadan bu yana dönüştürme hızı bayağı yavaştı.\n"
-#~ "Çıkarmayı sürdürmek istiyor musunuz?"
-
-#~ msgid "Encoding log"
-#~ msgstr "Günlük kodlanıyor"
-
-#~ msgid "..."
-#~ msgstr "…"
-
-#~ msgid "Ripping Track 8 of 12"
-#~ msgstr "8/12 parça dönüştürülüyor"
-
-#~ msgid "%p%"
-#~ msgstr "%%p"
-
-#~ msgid "Encoding Track 8 of 12"
-#~ msgstr "8/12 Parça Kodlanıyor"
-
-#~ msgid "KSqueezedTextLabel"
-#~ msgstr "KSqueezedTextLabel"
-
-#~ msgid "Scheme Wizard"
-#~ msgstr "Şema Sihirbazı"
-
-#~ msgid "Filename scheme help"
-#~ msgstr "Dosya adı şeması yardımı"
-
-#~ msgid "Example:"
-#~ msgstr "Örnek:"
-
-#~ msgid "JPEG (Joint Photographic Experts Group)"
-#~ msgstr "JPEG (Birleşik Fotoğraf Uzmanları Grubu)"
-
-#~ msgid "PNG (Portable Network Graphics)"
-#~ msgstr "PNG (Taşınabilir Ağ Grafikleri)"
-
-#~ msgid "BMP (Windows Bitmap)"
-#~ msgstr "BMP (Windows Biteşlem)"
-
-#~ msgid "Format:"
-#~ msgstr "Biçim:"
-
-#~ msgid "SFV (Simple File Verification)"
-#~ msgstr "SFV (Basit Dosya Doğrulaması)"
-
-#~ msgid "MD5 (Message-Digest Algorithm 5)"
-#~ msgstr "MD5 (İleti Özeti Algoritması 5)"
-
-#~ msgid "SHA-256 (Secure Hash Algorithm)"
-#~ msgstr "SHA-256 (Güvenli Sağlama Algoritması)"
-
-#~ msgid "Info Settings"
-#~ msgstr "Bilgi Ayarları"
-
-#~ msgid "Text info scheme help"
-#~ msgstr "Metin bilgisi şeması yardımı"
-
-#~ msgid "Load Text Template"
-#~ msgstr "Metin Şablonu Yükle"
-
-#~ msgid "Save Text Template"
-#~ msgstr "Metin Şablonunu Kaydet"
-
-#~ msgid "Information text:"
-#~ msgstr "Bilgi metni:"
-
-#~ msgid "Write timestamps"
-#~ msgstr "Zaman damgalarını yaz"
-
-#~ msgid "Single File Settings"
-#~ msgstr "Tek Dosya Ayarları"
-
-#~ msgid ""
-#~ "This setting overrides any parameterized variable settings in the scheme"
-#~ msgstr ""
-#~ "Bu ayar, şemada parametrelendirilmiş değişkenlerin herhangi birisinin "
-#~ "üzerine yazar"
-
-#~ msgid "Create hashlist"
-#~ msgstr "Sağlama listesi oluştur"
-
-#~ msgid "Create info file"
-#~ msgstr "Bilgi dosyası oluştur"
-
-#~ msgid "Filename Scheme Wizard"
-#~ msgstr "Dosya Adı Şeması Sihirbazı"
-
-#~ msgid "Unable to create ProfileModel object."
-#~ msgstr "ProfileModel nesnesi oluşturulamıyor."
-
-#~ msgid ""
-#~ "Internal error. Check your hardware. If all okay please make bug report."
-#~ msgstr ""
-#~ "İç hata. Donanımınızı denetleyin. Her şey düzgünse bir hata raporu "
-#~ "oluşturun."
-
-#~ msgid "Unable to create CDDAModel object."
-#~ msgstr "CDDAModel nesnesi oluşturulamıyor."
-
-#~ msgid "No disc information set. Do you really want to continue?"
-#~ msgstr "Disk bilgisi ayarlanmamış. Sürdürmeyi gerçekten istiyor musunuz?"
-
-#~ msgid "Disc information not found"
-#~ msgstr "Disk bilgisi bulunamadı"
-
-#~ msgid ""
-#~ "Single file rip selected but not all audio tracks to rip selected. Do you "
-#~ "really want to continue?"
-#~ msgstr ""
-#~ "Tek dosya dönüştürme seçili; ancak dönüştürme için tüm ses parçaları "
-#~ "seçili değil. Sürdürmeyi gerçekten istiyor musunuz?"
-
-#~ msgid "Not all audio tracks selected for single file rip"
-#~ msgstr "Tek dosya dönüştürme için tüm ses parçaları seçili değil"
-
-#~ msgid "CDDB settings"
-#~ msgstr "CDDB ayarları"
-
-#~ msgid "Remote Server"
-#~ msgstr "Uzak Sunucu"
-
-#~ msgid ""
-#~ "CDDB lookup failed, with the following error:\n"
-#~ "%1"
-#~ msgstr ""
-#~ "CDDB arama başarız oldu, hata:\n"
-#~ "%1"
-
-#~ msgid "Submit"
-#~ msgstr "Gönder"
-
-#~ msgid "Unable to create devices object."
-#~ msgstr "Aygıtlar nesnesi oluşturulamıyor."
-
-#~ msgid ""
-#~ "This is an internal error. Check your hardware. If all okay please make "
-#~ "bug report."
-#~ msgstr ""
-#~ "Bu bir iç hata. Donanımınızı denetleyin. Her şey düzgünse bir hata raporu "
-#~ "oluşturun."
-
-#~ msgid "Unable to create KCDDB object."
-#~ msgstr "KCDDB nesnesi oluşturulamıyor."
-
-#~ msgid "Common image formats"
-#~ msgstr "Genel görsel biçimleri"
-
-#~ msgid "CDDB transaction already in progress."
-#~ msgstr "CDDB işlemi hâlihazırda sürüyor."
-
-#~ msgid ""
-#~ "A CDDB transaction is already in progress. Please wait until it has "
-#~ "finished and try again."
-#~ msgstr ""
-#~ "CDDB işlemi hâlihazırda sürüyor. Lütfen bitene kadar bekleyin ve yeniden "
-#~ "deneyin."
-
-#~ msgid ""
-#~ "There is an error with the CDDB server. Please wait or contact the "
-#~ "administrator of the CDDB server."
-#~ msgstr ""
-#~ "CDDB sunucusunda hata oluştu. Lütfen bekleyin veya CDDB sunucunun "
-#~ "yöneticisi ile irtibata geçin."
-
-#~ msgid ""
-#~ "Cannot find the CDDB server. Check your network. Maybe the CDDB server is "
-#~ "offline."
-#~ msgstr ""
-#~ "CDDB sunucusu bulunamıyor. Ağ bağlantınızı denetleyin. Belki CDDB "
-#~ "sunucusu çevrim dışıdır."
-
-#~ msgid ""
-#~ "Please wait, maybe the server is busy, or contact the CDDB server "
-#~ "administrator."
-#~ msgstr ""
-#~ "Lütfen bekleyi, sunucu yoğun olabilir veya CDDB sunucu yöneticisi ile "
-#~ "irtibata geçin."
-
-#~ msgid "Please contact the CDDB server administrator."
-#~ msgstr "Lütfen CDDB sunucu yöneticisi ile irtibata geçin."
-
-#~ msgid "This should not happen. Please make a bug report."
-#~ msgstr "Bu olmamalı. Lütfen bir hata raporu oluşturun."
-
-#~ msgid "Please make a bug report and contact the CDDB server administrator."
-#~ msgstr ""
-#~ "Lütfen bir hata raporu oluşturun ve CDDB sunucusu yöneticisi ile irtibata "
-#~ "geçin."
-
-#~ msgid "Unable to create CDIO object."
-#~ msgstr "CDIO nesnesi oluşturulamıyor."
-
-#~ msgid "This means no data found in the CDDB database."
-#~ msgstr "Bu, CDDB veri tabanında hiç veri bulunamadı anlamına gelir."
-
-#~ msgid "Select CDDB Entry"
-#~ msgstr "CDDB Girdisi Seç"
-
-#~ msgid "Select a CDDB entry:"
-#~ msgstr "Bir CDDB girdisi seç:"
-
-#~ msgid "Rip"
-#~ msgstr "Dönüştür"
-
-#~ msgid "Artist"
-#~ msgstr "Sanatçı"
-
-#~ msgid "Title"
-#~ msgstr "Başlık"
-
-#~ msgid "Length"
-#~ msgstr "Süre"
-
-#~ msgid "The playlist file format is unknown."
-#~ msgstr "Çalma listesi dosyası biçimi bilinmiyor."
-
-#~ msgid ""
-#~ "Your given playlist file format is unknown. Please choose on of these "
-#~ "formats: M3U, PLS or XSPF."
-#~ msgstr ""
-#~ "Verdiğiniz çalma listesi dosyası biçimi geçersiz. Lütfen şu biçimlerden "
-#~ "birini seçin: M3U, PLS veya XSPF."
-
-#~ msgid "Info text name must not be empty."
-#~ msgstr "Bilgi metni adı boş olamaz."
-
-#~ msgid "You have given no name for the info text file. Please set one."
-#~ msgstr "Bilgi metni dosyası için ad yok. Lütfen bir ad ayarlayın."
-
-#~ msgid "Info text file name suffix must not be empty."
-#~ msgstr "Bilgi metni dosyası adının soneki boş olmaz."
-
-#~ msgid "You have given no suffix for the info text file. Please set one."
-#~ msgstr "Bilgi metni dosyası için sonek yok. Lütfen bir sonek ayarlayın."
-
-#~ msgid "The hashlist file format is unknown."
-#~ msgstr "Sağlama listesi dosya biçimi geçersiz."
-
-#~ msgid ""
-#~ "Your given hashlist file format is unknown. Please choose one of these "
-#~ "formats: SFV, MD5, SHA-256."
-#~ msgstr ""
-#~ "Verdiğiniz sağlama listesi dosya biçimi geçersiz. Lütfen şu biçimlerden "
-#~ "birini seçin: SFV, MD5, SHA-256."
-
-#~ msgid "Hashlist name must not be empty."
-#~ msgstr "Sağlama listesi adı boş olamaz."
-
-#~ msgid "You have given no name for the hashlist. Please set one."
-#~ msgstr "Sağlama listesi için bir ad yok. Lütfen bir ad ayarlayın."
-
-#~ msgid "Filename name must not be empty."
-#~ msgstr "Dosya adı boş olamaz."
-
-#~ msgid "You have given no name for the single audio file. Please set one."
-#~ msgstr "Tek ses dosyası için bir ad yok. Lütfen bir ad ayarlayın."
-
-#~ msgid "Sample shift: %1"
-#~ msgstr "Örnek kayma: %1"
-
-#~ msgid "Ripping with shift of %1 samples"
-#~ msgstr "%1 örneğin kaydırılmasıyla dönüştürülüyor"
-
-#~ msgid "Paranoia mode enabled"
-#~ msgstr "Kuşku kipi etkin"
-
-#~ msgid "Paranoia mode disabled"
-#~ msgstr "Kuşku kipi devre dışı"
-
-#~ msgid "Start ripping track %1..."
-#~ msgstr "Parça %1 dönüştürmesi başlatılıyor…"
-
-#~ msgid "Error occured while reading sector %1 (track time pos %2): %3"
-#~ msgstr "Dilim %1 okunurken hata oluştu (parça zaman konumu %2): %3"
-
-#~ msgid "An error occured while ripping track %1 at position %2. See log."
-#~ msgstr ""
-#~ "%2 konumunda parça %1 dönüştürülürken bir hata oluştu. Günlüğe bakın."
-
-#~ msgid "An error occured while ripping at position %1. See log."
-#~ msgstr "%1 konumunda dönüştürme sırasında bir hata oluştu. Günlüğe bakın."
-
-#~ msgid "Error reading sector %1 (track time pos %2)"
-#~ msgstr "Dilim %1 okunurken hata (parça zaman konumu %2)"
-
-#~ msgid "Error reading sector %1 (%2): **Filling whole sector with silence**"
-#~ msgstr ""
-#~ "Dilim %1 okunurken hata (%2): **Tüm dilim sessizlikle dolduruluyor**"
-
-#~ msgid "Paranoia status report for track %1:"
-#~ msgstr "Parça %1 için kuşku durumu raporu:"
-
-#~ msgid "Paranoia status report:"
-#~ msgstr "Kuşku durumu raporu:"
-
-#~ msgid "Ripping was canceled due to an error."
-#~ msgstr "Bir hatadan dolayı dönüştürme iptal edildi."
-
-#~ msgid "User canceled extracting."
-#~ msgstr "Kullanıcı çıkarmayı iptal etti."
-
-#~ msgid "Extraction interrupted"
-#~ msgstr "Çıkarma yarıda kesildi."
-
-#~ msgid "Ripping OK (Track %1)."
-#~ msgstr "Dönüştürme tamamlandı (parça %1)."
-
-#~ msgid "Ripping of track %1 successfully finished"
-#~ msgstr "Parça %1 dönüştürmesi başarıyla bitti."
-
-#~ msgid "Ripping successfully finished"
-#~ msgstr "Dönüştürme başarıyla bitti."
-
-#~ msgid "Device error."
-#~ msgstr "Aygıt hatası."
-
-#~ msgid "Check your device on \"%1\"."
-#~ msgstr "“%1” üzerindeki aygıtınızı denetleyin."
-
-#~ msgid "Disc error."
-#~ msgstr "Disk hatası."
-
-#~ msgid "Unable to open disc. Is there an audio disc in the drive \"%1\"."
-#~ msgstr "Disk açılamıyor. “%1” sürücüsünde bir ses diski var mı?"
-
-#~ msgid "cdparanoia could not find a way to read audio from the drive \"%1\"."
-#~ msgstr "cdparanoia, “%1” sürücüsünden ses okumak için bir yol bulamadı."
-
-#~ msgid "Unspecified drive error on \"%1\"."
-#~ msgstr "“%1” üzerinde belirlenemeyen sürücü hatası."
-
-#~ msgid "Drive/Disc error."
-#~ msgstr "Sürücü/disk hatası."
-
-#~ msgid "Unspecified drive or disc error on \"%1\"."
-#~ msgstr "“%1” üzerinde belirlenemeyen sürücü veya disk hatası."
-
-#~ msgid ""
-#~ "Track --, Start sector: 000000, Size in sectors: 000150, Type: Lead-in"
-#~ msgstr ""
-#~ "Parça --, Başlangıç dilimi: 000000, Dilimlerdeki boyut: 000150, Tür: Giriş"
-
-#~ msgid "Audio"
-#~ msgstr "Ses"
-
-#~ msgid "Non-Audio"
-#~ msgstr "Ses dışı"
-
-#~ msgid "Lead-out"
-#~ msgstr "Çıkış"
-
-#~ msgid "Track %1, Start sector: %2, Size in sectors: %3, Type: %4"
-#~ msgstr "Parça %1, Başlangıç dilimi: %2, Dilimlerdeki boyut: %3, Tür: %4"
-
-#~ msgid "Ogg Vorbis"
-#~ msgstr "Ogg Vorbis"
-
-#~ msgid "MP4 (AAC)"
-#~ msgstr "MP4 (AAC)"
-
-#~ msgid "Command scheme is empty."
-#~ msgstr "Komut şeması boş."
-
-#~ msgid "Encoding track %1..."
-#~ msgstr "Parça %1 kodlanıyor…"
-
-#~ msgid "Deleted partial file \"%1\"."
-#~ msgstr "Kısımsal “%1” dosyası silindi."
-
-#~ msgid "User canceled encoding."
-#~ msgstr "Kullanıcı kodlamayı iptal etti."
-
-#~ msgid "Encoding OK (\"%1\")."
-#~ msgstr "Kodlama tamamlandı (“%1”)."
-
-#~ msgid "An error occurred while encoding file \"%1\"."
-#~ msgstr "“%1” dosyası kodlanırken bir hata oluştu."
-
-#~ msgid "Please check your profile."
-#~ msgstr "Lütfen profilinizi denetleyin."
-
-#~ msgid "%1 failed to start."
-#~ msgstr "%1 başlatılamadı."
-
-#~ msgid ""
-#~ "Either it is missing, or you may have insufficient permissions to invoke "
-#~ "the program."
-#~ msgstr "Programı başlatmak için eksik veya yetersiz izinleriniz olabilir."
-
-#~ msgid "%1 crashed some time after starting successfully."
-#~ msgstr "%1 başarılı şekilde başladıktan bir süre sonra çöktü."
-
-#~ msgid "%1 timed out. This should not happen."
-#~ msgstr "%1 zaman aşımına uğradı. Bu olmamalı."
-
-#~ msgid "An error occurred when attempting to write to %1."
-#~ msgstr "%1 üzerine yazmaya çalışılırken bir hata oluştu."
-
-#~ msgid ""
-#~ "For example, the process may not be running, or it may have closed its "
-#~ "input channel."
-#~ msgstr ""
-#~ "Örneği, süreç çalışmayabilir veya kendini girdiye kapatmış olabilir."
-
-#~ msgid "An error occurred when attempting to read from %1."
-#~ msgstr "%1 üzerinden okumaya çalışılırken bir hata oluştu."
-
-#~ msgid "For example, the process may not be running."
-#~ msgstr "Örneğin, süreç çalışmayabilir."
-
-#~ msgid "An unknown error occurred to %1. This should not happen."
-#~ msgstr "%1 üzerinde bilinmeyen bir hata oluştu. Bu olmamalı."
-
-#~ msgid "Illegal character found at index %1: '%2'"
-#~ msgstr "%1 indeksinde izin verilmeyen karakter bulundu: “%2”"
-
-#~ msgid ""
-#~ "replace_char_list parameter needs two more parameters "
-#~ "replace_char_list_from and replace_char_list_to with equal size."
-#~ msgstr ""
-#~ "replace_char_list parametresine iki adet parametre daha gerek: "
-#~ "replace_char_list_from ve eşit boyutlu replace_char_list_to."
-
-#~ msgid "Could not create temporary cover file: %1"
-#~ msgstr "Geçici kapak dosyası oluşturulamadı: %1"
-
-#~ msgid ""
-#~ "<table><tr><th>Placeholder</th><th>Specific parameter</"
-#~ "th><th>Description</th></tr><tr><td><tt>$i</tt></td><td></td><td>The "
-#~ "temporary WAVE file (RIFF WAVE) created by Audex from CD audio track. "
-#~ "This is the input file for your command line encoder.</td></"
-#~ "tr><tr><td><tt>$o</tt></td><td></td><td>The full output filename and "
-#~ "path. Use it as the output for your command line encoder.</td></"
-#~ "tr><tr><td><tt>$cover</tt></td><td><tt>format,x,y</tt></td><td>Filename "
-#~ "of the cover file. If no cover is set, this will be empty. Mostly useful "
-#~ "in conjunction with the <tt>pre</tt> parameter. Image can be scaled with "
-#~ "the <tt>x</tt> and <tt>y</tt> parameters. Possible image <tt>formats</tt> "
-#~ "are JPEG, PNG, GIF or BMP (Default: JPEG). <i><b>Note:</b> LAME discards "
-#~ "cover files larger than 128 KiB.</i></td></tr></table>"
-#~ msgstr ""
-#~ "<table><tr><th>Yer Tutucu</th><th>Belirli Parametre</th><th>Açıklama</"
-#~ "th></tr><tr><td><tt>$i</tt></td><td></td><td>CD ses izinden Audeks "
-#~ "tarafından oluşturulan geçici WAVE (RIFF WAVE) dosyası. Bu, komut satırı "
-#~ "kodlayıcınız için olan girdi dosyasıdır.</td></tr><tr><td><tt>$o</tt></"
-#~ "td><td></td><td>Tam çıktı dosyası adı ve yolu. Komut satırı kodlayıcınız "
-#~ "için çıktı olarak kullanın.</td></tr><tr><td><tt>$cover</tt></"
-#~ "td><td><tt>format,x,y</tt></td><td>Kapak dosyasının dosya adı. Bir kapak "
-#~ "ayarlanmamışsa bu boş olur. Genelde <tt>pre</tt> parametresiyle birlikte "
-#~ "kullanıldığında yararlıdır. Görsel, <tt>x</tt> ve <tt>y</tt> "
-#~ "parametreleriyle ölçeklendirilebilir. Olası görsel <tt>biçimleri</tt> "
-#~ "JPEG, PNG, GIF veya BMP’dir (Varsayılan: JPEG). <i><b>Not:</b> LAME, 128 "
-#~ "KiB’den büyük kapak dosyalarını atar.</i></td></tr></table>"
-
-#~ msgid ""
-#~ "<table><tr><th>Placeholder</th><th>Specific parameter</"
-#~ "th><th>Description</th></tr><tr><td>$size</td><td><tt>iec,precision</tt></"
-#~ "td><td>Prints the overall size of all extracted (encoded) music files "
-#~ "(incl. the cover image file). With <tt>iec</tt> calculate (k)ibi, (m)ebi "
-#~ "or (g)ibi. The additional parameter <tt>precision</tt> can define the "
-#~ "number of decimal places.</td></tr><tr><td>$length</td><td></"
-#~ "td><td>Prints the relevant overall length of all extracted tracks. The "
-#~ "format is min:sec.</td></tr><tr><td>$nooftracks</td><td></td><td>Prints "
-#~ "the total number of extracted tracks.</td></tr><tr><td>$discid</"
-#~ "td><td>base</td><td>Prints the CDDB discid in hexadecimal format.</td></"
-#~ "tr><tr><td><tt>$mcn</tt></td><td></td><td>The Media Catalog Number (MCN) "
-#~ "of the CD (only available if supported by your device).</td></tr><tr><td>"
-#~ "$now</td><td><tt>format,locale</tt></td><td>Prints the current date and/"
-#~ "or time. The parameter format specifies the output. Please consult "
-#~ "official qt documentation (<tt>https://doc.qt.io/qt-5/qtime."
-#~ "html#toString</tt>, <tt>https://doc.qt.io/qt-6/qdate.html#toString</tt>) "
-#~ "for the supported specifiers within the format string. With the "
-#~ "additional key <tt>locale</tt> you can specify a language setting. By "
-#~ "default your system locales are used. The locale has the format "
-#~ "<tt>language_TERRITORY</tt>, e.g. <tt>en_EN</tt>. <tt>language</tt> is a "
-#~ "lowercase, two-letter, ISO 639 language code and <tt>TERRITORY</tt> an "
-#~ "uppercase, two-letter, ISO 3166 territory code.</td></tr><tr><td>$br</"
-#~ "td><td></td><td>Prints a linebreak.</td></tr></table>"
-#~ msgstr ""
-#~ "<table><tr><th>Yer Tutucu</th><th>Belirli Parametre</th><th>Açıklama</"
-#~ "th></tr><tr><td>$size</td><td><tt>iec,precision</tt></td><td>Çıkarılan "
-#~ "(kodlanan) tüm müzik dosyalarının ortalama boyutunu yazdırır (kapak "
-#~ "görseli dosyası içerilir). <tt>iec</tt> ile (k)ibi, (m)ebi veya (g)ibi "
-#~ "hesaplanır. Ek <tt>precision</tt> parametresi, ondalık sayısını "
-#~ "tanımlayabilir.</td></tr><tr><td>$length</td><td></td><td>Çıkarılan tüm "
-#~ "izlerin ilgili ortalama uzunluğunu yazdırır. Biçim, dak:san’dir.</td></"
-#~ "tr><tr><td>$nooftracks</td><td></td><td>Çıkarılan toplam iz sayısını "
-#~ "yazdırır.</td></tr><tr><td>$discid</td><td>base</td><td>CDDB disk "
-#~ "kimliğini onaltılık biçimde yazdırır.</td></tr><tr><td><tt>$mcn</tt></"
-#~ "td><td></td><td>CD’nin Ortam Katalog Numarası (MCN) (yalnızca aygıtınız "
-#~ "destekliyorsa kullanılabilir).</td></tr><tr><td>$now</td><td><tt>format,"
-#~ "locale</tt></td><td>Şu anki tarihi ve zamanı yazdırır. Parametre biçimi, "
-#~ "çıktıyı belirtir. Biçim dizgesinde desteklenen belirteçler için resmî Qt "
-#~ "belgelendirmesine başvurun (<tt>https://doc.qt.io/qt-5/qtime."
-#~ "html#toString</tt>, <tt>https://doc.qt.io/qt-6/qdate.html#toString</tt>). "
-#~ "Ek <tt>locale</tt> anahtarı ile bir dil ayarı belirtebilirsiniz. "
-#~ "Varsayılan olarak sistem yerel ayarlarınız kullanılır. Yerel ayar, "
-#~ "<tt>dil_BÖLGE</tt> biçimini kullanır; örneğin, <tt>tr_CY</tt>. <tt>dil</"
-#~ "tt>, küçük harfli, iki harften oluşan bir ISO 639 dil kodu olup "
-#~ "<tt>BÖLGE</tt>, BÜYÜK harfli, iki harften oluşan bir ISO 3166 bölge "
-#~ "kodudur.</td></tr><tr><td>$br</td><td></td><td>Bir satır sonu yazdırır.</"
-#~ "td></tr></table>"
-
-#~ msgid "Uploading file %1 to server. Please wait..."
-#~ msgstr "%1 dosyası sunucuya yükleniyor. Lütfen bekleyin…"
-
-#~ msgid "Finished uploading file %1 to server."
-#~ msgstr "%1 dosyasının sunucuya yüklenmesi tamamlandı."
-
-#~ msgid "CD Number: "
-#~ msgstr "CD numarası: "
-
-#~ msgid "Device"
-#~ msgstr "Aygıt"
-
-#~ msgid ""
-#~ "<html><head/><body><p>Use some special techniques to reduce the chance of "
-#~ "unnoticed reading errors. Leads to a more secure reading process at the "
-#~ "expense of ripping speed, so it might be also called \"secure mode\".</"
-#~ "p></body></html>"
-#~ msgstr ""
-#~ "<html><head/><body><p>Fark edilmeyen okuma hataları olasılığını azaltmak "
-#~ "için bazı özel teknikler kullanın. Kopyalama hızı pahasına daha güvenli "
-#~ "bir okuma sürecine yol açtığından buna “güvenli kip” de denilebilir.</p></"
-#~ "body></html>"
-
-#~ msgid ""
-#~ "<html><head/><body><p>Skip reading errors for a sector (sector length: "
-#~ "1/75 second) after retrying to read it. Please specify the number of "
-#~ "retry attempts under <span style=\" font-style:italic;\">Retries on read "
-#~ "error</span>. If skipped, null samples will be written for the faulty "
-#~ "sectors.</p></body></html>"
-#~ msgstr ""
-#~ "<html><head/><body><p>Bir dilim için olan okuma hatalarını onu okumayı "
-#~ "yeniden denedikten sonra atlayın (dilim uzunluğu: 1/75 saniye). Lütfen "
-#~ "yapılacak yeniden deneme sayısını <span style=\" font-style:italic;"
-#~ "\">Okuma hatasında yeniden dene</span> bölümünde belirtin. Atlanırsa "
-#~ "hatalı dilimler için boş örnekler yazılacaktır.</p></body></html>"
-
-#~ msgid "Quality"
-#~ msgstr "Kalite"
-
-#~ msgid "Perform cover lookup automatically"
-#~ msgstr "Otomatik olarak kapak aramayı gerçekleştir"
-
-#~ msgid "Number of covers to fetch:"
-#~ msgstr "Getirilecek kapak sayısı:"
-
-#~ msgid "Target bitrate ~"
-#~ msgstr "Hedef bit hızı ~"
-
-#~ msgid "kbit/s"
-#~ msgstr "kbit/sn"
-
-#~ msgid "Set minimum bitrate"
-#~ msgstr "En düşük bit hızını ayarla"
-
-#~ msgid "Set maximum bitrate"
-#~ msgstr "En fazla bit hızını ayarla"
-
-#~ msgid ""
-#~ "<p>Do you wish to rescan your system for codecs (Lame, Opus, FLAC, etc.)?"
-#~ "</p><p><font style=\"font-style:italic;\">This will attempt to create "
-#~ "some sample profiles based upon any found codecs.</font></p>"
-#~ msgstr ""
-#~ "<p>Sisteminizi kod çözücü bileşenleri (Lame, Opus, FLAC vb.) için yeniden "
-#~ "taramak istiyor musunuz?</p><p><font style=\"font-style:italic;\">Bu, "
-#~ "bulunan herhangi bir kod çözücü bileşenine dayanan bazı örnek profiller "
-#~ "oluşturmaya çalışacaktır.</font></p>"
-
-#~ msgid "Codec Scan"
-#~ msgstr "Kod Çözücü Tarama"
-
-#~ msgid "No new codecs found"
-#~ msgstr "Yeni kod çözücüler bulunamadı"
-
-#~ msgid "1 new profile added"
-#~ msgid_plural "%1 new profiles added"
-#~ msgstr[0] "1 yeni profil eklendi"
-#~ msgstr[1] "%1 yeni profil eklendi"
-
-#~ msgid "URL:"
-#~ msgstr "URL:"
-
-#~ msgid "x"
-#~ msgstr "x"
-
-#~ msgid "TOC:"
-#~ msgstr "İçindekiler:"
-
-#~ msgid "Start ripping track %1 with length %2..."
-#~ msgstr "%2 uzunluğundaki %1 parçasını dönüştürme başlatılıyor…"
-
-#~ msgid "Start ripping whole cd with length %1..."
-#~ msgstr "%1 uzunluğundaki bütün CD’yi dönüştürme başlatılıyor…"
-
-#~ msgid "Sample offset:"
-#~ msgstr "Örnek ofset:"
-
-#~ msgid "Retries on read error:"
-#~ msgstr "Okuma hatasında yeniden dene:"
-
-#~ msgid "Xiph.Org Foundation"
-#~ msgstr "Xiph.Org Vakfı"
-
-#~ msgid ""
-#~ "Special thanks to Xiph.Org Foundation for providing compact disc ripper"
-#~ msgstr ""
-#~ "Kompakt disk dönüştürücüyü sağladığı için Xiph.Org vakfına ayrıca "
-#~ "teşekkürler ederiz"
-
-#~ msgid ""
-#~ "Check your device. Is it really \"%1\"? Also check your permissions on "
-#~ "\"%1\"."
-#~ msgstr ""
-#~ "Aygıtınızı denetleyin. Gerçekten şu mu: “%1”? Ayrıca “%1” üzerindeki "
-#~ "izinlerinizi de denetleyin."
-
-#~ msgid "Device error (2)."
-#~ msgstr "Aygıt hatası (2)."
-
-#~ msgid "Device error (3)."
-#~ msgstr "Aygıt hatası (3)."
-
-#~ msgid "Non-Audio: Data mode 2"
-#~ msgstr "Ses dışı: Veri kipi 2"
-
-#~ msgid ", form 1"
-#~ msgstr ", form 1"
-
-#~ msgid ", form 2"
-#~ msgstr ", form 2"
-
-#~ msgid "Non-Audio: Data mode 1"
-#~ msgstr "Ses dışı: Veri kipi 1"
-
-#~ msgid "Non-Audio: Playstation 1"
-#~ msgstr "Ses dışı: Playstation 1"
-
-#~ msgid "Non-Audio: Unknown format"
-#~ msgstr "Ses dışı: Bilinmeyen biçim"
-
-#~ msgid ""
-#~ "Could not get device hardware information (vendor, model and firmware "
-#~ "revision)."
-#~ msgstr ""
-#~ "Aygıt donanım bilgisi alınamadı (satıcı, model ve donanım yazılımı "
-#~ "revizyonu)."
-
-#~ msgid "Internal device error."
-#~ msgstr "İçsel aygıt hatası."
-
-#~ msgid "Drive Vendor: %1, Drive Model: %2, Drive Revision: %3"
-#~ msgstr "Sürücü satıcısı: %1, Sürücü modeli: %2, Sürücü revizyonu: %3"
-
-#~ msgid "Error occured while seeking at sector %1: %2"
-#~ msgstr "Dilim %1 konumunda arama yaparken hata oluştu: %2"
-
-#~ msgid "An error occured while ripping track %1. See log."
-#~ msgstr "Parça %1 dönüştürülürken bir hata oluştu. Günlüğe bakın."
-
-#~ msgid "An error occured while ripping. See log."
-#~ msgstr "Dönüştürme sırasında bir hata oluştu. Günlüğe bakın."
-
-#~ msgid "Correction sample offset: %1"
-#~ msgstr "Düzeltme örneği ofseti: %1"
-
-#~ msgid "Fetching extra information from disc..."
-#~ msgstr "Diskten ek bilgi getiriliyor…"
-
-#~ msgid "Fetching subchannel infos from disc"
-#~ msgstr "Diskten alt kanal bilgisi getiriliyor"
-
-#~ msgid "Ripping track %1 (%2:%3)..."
-#~ msgstr "Parça %1 dönüştürülüyor (%2:%3)…"
-
-#~ msgid "Start reading whole disc with %1 sectors"
-#~ msgstr "%1 dilimle tüm disk okunmaya başlandı"
-
-#~ msgid "Track %1 with start sector %2"
-#~ msgstr "%2 başlangıç dilimiyle parça %1"
-
-#~ msgid "First sector: %1, Last sector: %2"
-#~ msgstr "İlk dilim: %1, Son dilim: %2"
-
-#~ msgid "Vendor:"
-#~ msgstr "Satıcı:"
-
-#~ msgid "Your device can read the Media Catalog Number (MCN) of the disc."
-#~ msgstr "Aygıtınız artık diskin Ortam Katalog Numarası’nı (MCM) okuyabilir."
-
-#~ msgid "Revision:"
-#~ msgstr "Revizyon:"
-
-#~ msgid "Model:"
-#~ msgstr "Model:"
-
-#~ msgid ""
-#~ "Your device can read the International Standard Recording Code of every "
-#~ "single track."
-#~ msgstr ""
-#~ "Aygıtınız artık her parçanın Uluslarası Standart Kayıt Kodu’nu okuyabilir."
-
-#~ msgid "Can read Intern. Standard Recording Code (ISRC)"
-#~ msgstr "Uluslararası Standart Kayıt Kodu’nu (ISRC) okuyabilir"
-
-#~ msgid "KDE CDDA Extractor"
-#~ msgstr "KDE CDDA Aktarıcısı"
-
-#~ msgid "Can read subchannel data (CD-Text, MCN, ISRC)"
-#~ msgstr "Alt kanal verisi okuyabilir (CD-Text, MCN, ISRC)"
-
-#~ msgid "Full paranoia mode (reduce chance of read errors)"
-#~ msgstr "Tam paranoya kipi (okuma hatası olasılığını azaltır)"
-
-#~ msgid ""
-#~ "Ripping speed was extremely slow for the last 5 minutes.\n"
-#~ "Due to extraction quality, audex is configured to never skip any detected "
-#~ "error. If your disc is really broken extraction may never end!\n"
-#~ "In some cases, it might be that only this drive has difficulty ripping "
-#~ "audio data from this disc. Maybe try another one.\n"
-#~ "\n"
-#~ "However, do you want to continue extraction?"
-#~ msgstr ""
-#~ "Dönüştürme hızı son 5 dakikadır çok yavaşladı.\n"
-#~ "Özütleme kalitesinden ötürü, audeks hiçbir zaman saptanan hatayı "
-#~ "atlamayacak şekilde yapılandırılmıştır. Diskiniz gerçekten bozuksa "
-#~ "aktarım hiç bitmez!\n"
-#~ "Bazı durumlarda, yalnızca bu sürücünün ses verisini bu diskten "
-#~ "kopyalamasında zorluk çekiliyor olabilir. Başka bir tane deneyin.\n"
-#~ "\n"
-#~ "Bununla birlikte, aktarımı sürdürmek istiyor musunuz?"
-
-#~ msgid "Encoding protocol"
-#~ msgstr "Kodlama protokolü"
-
-#~ msgid "Ripping protocol"
-#~ msgstr "Dönüştürme protokolü"
-
-#~ msgid "Profile index already exists."
-#~ msgstr "Profil indeksi halihazırda var."
-
-#~ msgid ""
-#~ "Your profile index %1 already exists in the set of profiles. Please "
-#~ "choose a unique one."
-#~ msgstr ""
-#~ "Profil indeksiniz %1 halihazırda var. Lütfen benzersiz bir tane seçin."
-
-#~| msgid ""
-#~| "Fixed edge jitter (absolute sector %1, relative sector %2, track time "
-#~| "pos %3:%4)"
-#~ msgid "Fixed edge jitter (sector %1, time pos %2)"
-#~ msgstr "Kenar sapması onarıldı (dilim %1, zaman konumu %2)"
-
-#~| msgid ""
-#~| "Fixed atom jitter (absolute sector %1, relative sector %2, track time "
-#~| "pos %3:%4)"
-#~ msgid "Fixed atom jitter (sector %1, time pos %2)"
-#~ msgstr "Atom sapması düzeltildi (dilim %1, zaman konumu %2)"
-
-#~ msgid "Scratch detected at track %1 at position %2."
-#~ msgstr "%2 konumunda parça %1 üzerinde çizik algılandı."
-
-#~| msgid ""
-#~| "SCRATCH DETECTED (absolute sector %1, relative sector %2, track time pos "
-#~| "%3:%4)"
-#~ msgid "SCRATCH DETECTED (sector %1, time pos %2)"
-#~ msgstr "ÇİZİK ALGILANDI (dilim %1, zaman konumu %2)"
-
-#~| msgid "First sector: %1, Last sector: %2"
-#~ msgid "Repair (sector %1, time pos %2)"
-#~ msgstr "Onarım (dilim %1, zaman konumu %2)"
-
-#~ msgid "Skip sectors at track %1 at position %2."
-#~ msgstr "%2 konumunda parça %1 üzerindeki dilimleri atlayın."
-
-#~| msgid "First sector: %1, Last sector: %2"
-#~ msgid "Drift (sector %1, time pos %2)"
-#~ msgstr "Kayma (dilim %1, zaman konumu %2)"
-
-#~| msgid ""
-#~| "Backoff (absolute sector %1, relative sector %2, track time pos %3:%4)"
-#~ msgid "Backoff (sector %1, time pos %2)"
-#~ msgstr "Geri çekilme (dilim %1, zaman konumu %2)"
-
-#~| msgid ""
-#~| "Fixup dropped (absolute sector %1, relative sector %2, track time pos %3:"
-#~| "%4)"
-#~ msgid "Fixup dropped (sector %1, time pos %2)"
-#~ msgstr "Onarım bırakıldı (dilim %1, zaman konumu %2)"
-
-#~| msgid ""
-#~| "Fixup duped (absolute sector %1, relative sector %2, track time pos %3:"
-#~| "%4)"
-#~ msgid "Fixup duped (sector %1, time pos %2)"
-#~ msgstr "Onarım kopyalandı (dilim %1, zaman konumu %2)"
-
-#~ msgid "Read error detected at track %1 position %2."
-#~ msgstr "%2 konumunda parça %1 üzerinde okuma hatası algılandı."
-
-#~| msgid ""
-#~| "READ ERROR (absolute sector %1, relative sector %2, track time pos %3:%4)"
-#~ msgid "READ ERROR (sector %1, time pos %2)"
-#~ msgstr "OKUMA HATASI (dilim %1, zaman konumu %2)"
-
-#~ msgid ""
-#~ "This preset should generally be transparent to most people on most music "
-#~ "and is already quite high in quality."
-#~ msgstr ""
-#~ "Bu önayar, birçok müziği birçok kişiye saydam ve oldukça yüksek kalitede "
-#~ "sağlar."
-
-#~ msgid ""
-#~ "Scratch detected (absolute sector %1, relative sector %2, track time pos "
-#~ "%3:%4)"
-#~ msgstr ""
-#~ "Çizik algılandı (mutlak dilim %1, ilişkili dilim %2, parça süresi %3:%4)"
-
-#~ msgid ""
-#~ "Repair (absolute sector %1, relative sector %2, track time pos %3:%4)"
-#~ msgstr "Onar (mutlak dilim %1, ilişkili dilim %2, parça süresi %3:%4)"
-
-#~ msgid ""
-#~ "Skip sectors (absolute sector %1, relative sector %2, track time pos %3:"
-#~ "%4)"
-#~ msgstr ""
-#~ "Dilimleri atla (mutlak dilim %1, ilişkili dilim %2, parça süresi %3:%4)"
-
-#~ msgid "SKIP (absolute sector %1, relative sector %2, track time pos %3:%4)"
-#~ msgstr "ATLA (mutlak dilim %1, ilişkili dilim %2, parça süresi %3:%4)"
-
-#~ msgid ""
-#~ "Read error detected (absolute sector %1, relative sector %2, track time "
-#~ "pos %3:%4)"
-#~ msgstr ""
-#~ "Okuma hatası algılandı (absolute sector %1, relative sector %2, track "
-#~ "time pos %3:%4)"
-
-#~ msgid "Unable to create CDDA paranoia object."
-#~ msgstr "CDDB paranoia nesnesi oluşturulamadı."
-
-#~ msgid "Wikipedia localization"
-#~ msgstr "Vikipedi yerelleştirmesi"
-
-#~ msgid ""
-#~ "<p>The following variables will be replaced with their particular meaning "
-#~ "in every track name.</p><p><table border=\"1\"><tr><th><em>Variable</em></"
-#~ "th><th><em>Description</em></th></tr><tr><td>$artist</td><td>The artist "
-#~ "of the CD. If your CD is a compilation, then this tag represents the "
-#~ "title in most cases.</td></tr><tr><td>$title</td><td>The title of the CD. "
-#~ "If your CD is a compilation, then this tag represents the subtitle in "
-#~ "most cases.</td></tr><tr><td>$date</td><td>The release date of the CD. In "
-#~ "almost all cases this is the year.</td></tr><tr><td>$genre</td><td>The "
-#~ "genre of the CD.</td></tr><tr><td>$cdno</td><td>The CD number of a multi-"
-#~ "CD album. Often compilations consist of several CDs. <i>Note:</i> If the "
-#~ "multi-CD flag is <b>not</b> set for the current CD, than this value will "
-#~ "be just empty.</td></tr><tr><td>$tartist</td><td>This is the artist of "
-#~ "every individual track. It is especially useful on compilation CDs.</td></"
-#~ "tr><tr><td>$ttitle</td><td>The track title. Normally each track on a CD "
-#~ "has its own title, which is the name of the song.</td></tr><tr><td>"
-#~ "$trackno</td><td>The track number. First track is 1.</td></tr><tr><td>"
-#~ "$cover</td><td>The cover file.</td></tr><tr><td>$nooftracks</td><td>The "
-#~ "total number of audio tracks of the CD.</td></tr><tr><td>$i</td><td>The "
-#~ "temporary WAV file (input file) created by Audex from CD audio track. You "
-#~ "can use it as a normal input file for your command line encoder.</td></"
-#~ "tr><tr><td>$o</td><td>The full output filename and path (output file). "
-#~ "Use it as the output for your command line encoder.</td></tr><tr><td>"
-#~ "$encoder</td><td>Encoder name and version.</td></tr><tr><td>$audex</"
-#~ "td><td>Audex name and version.</td></tr></table></p>"
-#~ msgstr ""
-#~ "<p>Aşağıdaki değişkenler her parça adında kendi özel anlamlarıyla "
-#~ "değiştirilir.</p><p><table border=\"1\"><tr><th><em>Değişken</em></"
-#~ "th><th><em>Açıklama</em></th></tr><tr><td>$artist</td><td>CD'nin "
-#~ "sanatçısı. CD'niz derleme ise bu etiket çoğu durumda başlığı temsil eder."
-#~ "</td></tr><tr><td>$title</td><td>CD'nin başlığı. CD'niz derleme ise bu "
-#~ "etiket çoğu durumda altyazı olarak gösterir.</td></tr><tr><td>$date</"
-#~ "td><td>CD'nin çıkış tarihi. Hemen hemen her durumda bu yıldır.</td></"
-#~ "tr><tr><td>$genre</td><td>CD'nin türü.</td></tr><tr><td>$cdno</td><td>Çok "
-#~ "CD'li albümlerdeki CD numarası. Genellikle derlemeler birden çok CD'den "
-#~ "oluşurlar. <i>Not:</i> Mevcut CD için çoklu-CD bayrağı <b>değil</b> ise "
-#~ "bu değer boş kalacaktır.</td></tr><tr><td>$tartist</td><td>Her bir "
-#~ "parçanın sanatçısı. Özellikle derleme CD'lerinde yararlıdır.</td></"
-#~ "tr><tr><td>$ttitle</td><td>Parçanın başlığı. Normalde CD'deki her "
-#~ "şarkının adı olarak kendi başlığı vardır.</td></tr><tr><td>$trackno</"
-#~ "td><td>Parça numarası. İlk parça 1'dir.</td></tr><tr><td>$cover</"
-#~ "td><td>Kapak dosyası.</td></tr><tr><td>$nooftracks</td><td>CD'deki ses "
-#~ "parçalarının toplam sayısı.</td></tr><tr><td>$i</td><td>Audeks tarafından "
-#~ "CD'deki ses parçasından oluşturulmuş geçici WAV dosyası (girdi dosyası). "
-#~ "Komut satırı kodlayıcınız için normal bir girdi dosyası olarak "
-#~ "kullanabilirsiniz.</td></tr><tr><td>$o</td><td>Tam çıktı dosya adı ve "
-#~ "yolu (çıktı dosyası). Komut satırı kodlayıcısının çıktısı olarak "
-#~ "kullanbilirsiniz.</td></tr><tr><td>$encoder</td><td>Kodlayıcının adı ve "
-#~ "sürümü.</td></tr><tr><td>$audex</td><td>Audeks adı ve sürümü.</td></tr></"
-#~ "table></p>"
-
-#~ msgid ""
-#~ "<p>Variables in Audex can have parameters. E.g.</p><pre>${cover format="
-#~ "\"JPG\" x=\"300\" y=\"300\" preparam=\"-ti \"}</pre><p>In this example a "
-#~ "temporary filename of a copy in jpeg format and sizeof 300x300 pixels of "
-#~ "the cover will be inserted.If no size is set, the size of the original "
-#~ "cover image file will be taken.If no cover is set, this variable will be "
-#~ "omitted.Possible formats are \"JPG\", \"PNG\" and \"GIF\" (Default: \"JPG"
-#~ "\").</p>\n"
-#~ "<p><i><b>Note:</b> LAME discards cover files larger than 128 KiB.</i></"
-#~ "p><hr /><p>\"preparam\" and \"postparam\" define parameters inserted "
-#~ "before (pre) or behind (post) the variable. These values are <b>only</"
-#~ "b>shown if a value is set. Works with all commandline variables."
-#~ msgstr ""
-#~ "<p>Audeks'teki değişkenlerin parametreleri olabilir. Örn.</p><pre>${cover "
-#~ "format=\"JPG\" x=\"300\" y=\"300\" preparam=\"-ti \"}</pre><p>Bu örnekte, "
-#~ "kapağın JPEG biçiminde ve 300 × 300 piksel boyutunda bir kopyasının "
-#~ "geçici dosya adı eklenecektir. Herhangi bir boyut ayarlanmadıysa özgün "
-#~ "kapak görseli dosyasının boyutu alınacaktır. Kapak ayarlanmadıysa bu "
-#~ "değişken çıkarılır. Olası formatlar \"JPG\", \"PNG\" ve \"GIF\"tir "
-#~ "(Öntanımlı: \"JPG\").</p>\n"
-#~ "<p><i><b>Not:</b> LAME, 128 KiB'ten daha büyük kapak görseli dosyalarını "
-#~ "atar.</i></p><hr /><p>\"preparam\" ve \"postparam\", değişkenin önüne "
-#~ "veya arkasına eklenen parametreleri tanımlar. Bu değişken yalnızca "
-#~ "değerler <b>ayarlanmışsa</b> gösterilirler. Tüm komut satırı "
-#~ "değişkenleriyle çalışır."
-
-#~ msgid "About parameters"
-#~ msgstr "Parametreler hakkında"
-
-#~ msgid ""
-#~ "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
-#~ "REC-html40/strict.dtd\"><html><head><style type=\"text/css\">p, li "
-#~ "{ white-space: pre-wrap; }</style></head><body>Variables will be replaced "
-#~ "by a special value and can even contain parameters.<br />For example the "
-#~ "variable <div style=\"font-family:monospace; background: #b3c1d6; color: "
-#~ "black\"><pre>$artist</pre></div>or the equivalent<div style=\"font-family:"
-#~ "monospace; background: #b3c1d6; color: black\"><pre>${artist}</pre></"
-#~ "div>will be replaced by the relevant artist of the cd. Variables may also "
-#~ "have attribute, for example:<div style=\"font-family:monospace; "
-#~ "background: #b3c1d6; color: black\"><pre>${today format=\"yyyy-MM-dd\"}</"
-#~ "pre></div>This would print the current date. Setting the format will "
-#~ "control how this is done. The example (above)would result int the date "
-#~ "being printed as 2010-10-07 (if this was the current date). See below for "
-#~ "more details.<br /><br />You can make use of the following variables:<br /"
-#~ "><table border=1><thead><tr><th>Variable</th><th>Parameter</"
-#~ "th><th>Description</th><th>Example</th></tr></thead><tbody><tr><td>"
-#~ "$artist</td><td></td><td>Prints the relevant artist of the extracted cd.</"
-#~ "td><td>${artist }</td></tr><tr><td>$title</td><td></td><td>Prints the "
-#~ "relevant title of the extracted cd.</td><td></td></tr><tr><td>$date</"
-#~ "td><td></td><td>Prints the relevant date (usually release year) of the "
-#~ "extracted cd.</td><td></td></tr><tr><td>$genre;</td><td></td><td>Prints "
-#~ "the relevant genre of the extracted cd.</td><td></td></tr><tr><td>$size</"
-#~ "td><td>iec,precision</td><td>Prints the overall size of all extracted "
-#~ "(compressed) music files (incl. the cover). The attribute iec can be one "
-#~ "of the following: b, k, m, g. b means byte, k KiB, m MiB and g GiB. The "
-#~ "attribute precision gives the number of decimal places. Default "
-#~ "attributes are iec=\"m\" and precision=\"2\"</td><td>${size iec=\"k\" "
-#~ "precision=\"2\"}</td></tr><tr><td>$length</td><td></td><td>Prints the "
-#~ "relevant overall length of all extracted tracks. The format is min:sec.</"
-#~ "td><td></td></tr><tr><td>$nooftracks</td><td></td><td>Prints the total "
-#~ "number of extracted tracks.</td><td></td></tr><tr><td>$discid</"
-#~ "td><td>base</td><td>Prints the discid of the current cd. The attribute "
-#~ "base is the base of the number. The default is 16 (hexadecimal).</td><td>"
-#~ "${discid base=\"16\"}</td></tr><tr><td>$today</td><td>format</"
-#~ "td><td>Prints the current date. The attribute format specifies the "
-#~ "output. <i>Please have a look at the official qt documentation for the "
-#~ "format variables.</i></td><td>${today format=\"yyyy-MM-dddd\"}</td></"
-#~ "tr><tr><td>$now</td><td>format</td><td>Prints the current date and/or "
-#~ "time. The attribute format specifies the output. <i>Please have a look at "
-#~ "the official qt documentation for the format variables.</i></td><td>${now "
-#~ "format=\"yyyy-MM-dddd hh:mm:ss\"}</td></tr><tr><td>$encoder</td><td></"
-#~ "td><td>Prints encoder name and version.</td></tr><tr><td>$audex</td><td></"
-#~ "td><td>Prints Audex name and version.</td></tr><tr><td>$br</td><td></"
-#~ "td><td>Prints a linebreak.</td><td></td></tr></tbody></table></body></"
-#~ "html>"
-#~ msgstr ""
-#~ "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
-#~ "REC-html40/strict.dtd\"><html><head><style type=\"text/css\">p, li "
-#~ "{ white-space: pre-wrap; }</style></head><body>Değişkenler bir özel "
-#~ "değerle değiştirilir ve hatta parametreler de içerebilir.<br />Örneğin, "
-#~ "<div style=\"font-family:monospace; background: #b3c1d6; color: black"
-#~ "\"><pre>$artist</pre></div>veya eşdeğeri<div style=\"font-family:"
-#~ "monospace; background: #b3c1d6; color: black\"><pre>${artist}</pre></"
-#~ "div>değişkeni, CD'nin ilgili sanatçısı ile değiştirilecektir. Değişkenler "
-#~ "özniteliklere de sahip olabilir; örneğin:<div style=\"font-family:"
-#~ "monospace; background: #b3c1d6; color: black\"><pre>${today format=\"yyyy-"
-#~ "MM-dd\"}</pre></div>Bu, geçerli tarihi yazdırır. Biçimi ayarlamak, bunun "
-#~ "nasıl yapılacağını belirtmenizi sağlar. Yukarıdaki örnek, tarihi "
-#~ "2010-10-07 biçiminde yazdırır (eğer bugünkü tarih bu idiyse). Ayrıntılar "
-#~ "için aşağıya bakın.<br /><br />Aşağıdaki değişkenleri kullanabilirsiniz:"
-#~ "<br /><table border=1><thead><tr><th>Değişken</th><th>Parametre</"
-#~ "th><th>Açıklama</th><th>Örnek</th></tr></thead><tbody><tr><td>$artist</"
-#~ "td><td></td><td>Verisi çıkarılan CD'deki ilgili sanatçıyı yazdırır.</"
-#~ "td><td>${artist}</td></tr><tr><td>$title</td><td></td><td>Verisi "
-#~ "çıkarılan CD'nin başlığını yazdırır.</td><td></td></tr><tr><td>$date</"
-#~ "td><td></td><td>Verisi çıkarılan CD'nin tarihini yazdırır.</td><td></td></"
-#~ "tr><tr><td>$genre;</td><td></td><td>Verisi çıkarılan CD'nin müzik türünü "
-#~ "yazdırır.</td><td></td></tr><tr><td>$size</td><td>iec,precision</"
-#~ "td><td>Çıkarılan müzik dosyalarının takribi boyutunu yazdırır (kapak "
-#~ "dahil). iec özniteliği şunlardan biri olabilir: b, k, m, g. b bayt, k "
-#~ "KiB, m MiB ve g GiB anlamına gelir. Öznitelik kesinliği verilen ondalık "
-#~ "sayısıyla belirtilir. Öntanımlı öznitelikler iec=\"m\" ve precision="
-#~ "\"2\"</td><td>${size iec=\"k\" precision=\"2\"}</td></tr><tr><td>$length</"
-#~ "td><td></td><td>Tüm çıkarılan izlerin takribi uzunluğunu yazdırır. Biçim: "
-#~ "min:sec.</td><td></td></tr><tr><td>$nooftracks</td><td></td><td>Toplam "
-#~ "çıkarılan iz sayısını yazdırır.</td><td></td></tr><tr><td>$discid</"
-#~ "td><td>base</td><td>Geçerli CD'nin discid'sini yazdırır. Öznitelik tabanı "
-#~ "sayının tabanıdır. Öntanımlı değer 16'dır (onaltılık).</td><td>${discid "
-#~ "base=\"16\"}</td></tr><tr><td>$today</td><td>format</td><td>Geçerli "
-#~ "tarihi yazdırır. Çıktıyı, öznitelik biçimi belirler. <i>Biçim "
-#~ "değişkenleri için lütfen resmi Qt belgelendirmesine bakın.</i></td><td>"
-#~ "${today format=\"yyyy-MM-dddd\"}</td></tr><tr><td>$now</td><td>format</"
-#~ "td><td>Geçerli tarihi ve/veya zamanı yazdırır. <i>Biçim değişkenleri için "
-#~ "lütfen resmi Qt belgelendirmesine bakın.</i></td><td>${now format=\"yyyy-"
-#~ "MM-dddd hh:mm:ss\"}</td></tr><tr><td>$encoder</td><td></td><td>Kodlayıcı "
-#~ "adını ve sürümünü yazdırır.</td></tr><tr><td>$audex</td><td></"
-#~ "td><td>Audeks adını ve sürümünü yazdırır.</td></tr><tr><td>$br</td><td></"
-#~ "td><td>Bir satır sonu yazdırır.</td><td></td></tr></tbody></table></"
-#~ "body></html>"
-
-#~ msgid "About variables"
-#~ msgstr "Değişkenler hakkında"
-
-#~ msgid ""
-#~ "<p>The following variables will be replaced with their particular meaning "
-#~ "in every track name.</p><p><table border=\"1\"><tr><th><em>Variable</em></"
-#~ "th><th><em>Description</em></th></tr><tr><td>$artist</td><td>The artist "
-#~ "of the CD. If your CD is a compilation, then this tag represents the "
-#~ "title in most cases.</td></tr><tr><td>$title</td><td>The title of the CD. "
-#~ "If your CD is a compilation, then this tag represents the subtitle in "
-#~ "most cases.</td></tr><tr><td>$date</td><td>The release date of the CD. In "
-#~ "almost all cases this is the year.</td></tr><tr><td>$genre</td><td>The "
-#~ "genre of the CD.</td></tr><tr><td>$cdno</td><td>The CD number of a multi-"
-#~ "CD album. Often compilations consist of several CDs. <i>Note:</i> If the "
-#~ "multi-CD flag is <b>not</b> set for the current CD, than this value will "
-#~ "be just empty.</td></tr><tr><td>$tartist</td><td>This is the artist of "
-#~ "every individual track. It is especially useful on compilation CDs.</td></"
-#~ "tr><tr><td>$ttitle</td><td>The track title. Normally each track on a CD "
-#~ "has its own title, which is the name of the song.</td></tr><tr><td>"
-#~ "$trackno</td><td>The track number. First track is 1.</td></tr><tr><td>"
-#~ "$nooftracks</td><td>The total number of audio tracks of the CD.</td></"
-#~ "tr><tr><td>$suffix</td><td>The filename extension.</td></tr><tr><td>"
-#~ "$audex</td><td>Audex name and version.</td></tr></table></p>"
-#~ msgstr ""
-#~ "<p>Aşağıdaki değişkenler her parça adında kendi özel anlamlarıyla "
-#~ "değiştirilecektir.</p><p><table border=\"1\"><tr><th><em>Değişken</em></"
-#~ "th><th><em>Açıklama</em></th></tr><tr><td>$artist</td><td>CD'nin "
-#~ "sanatçısı. CD'niz derleme ise bu etiket çoğu durumda başlığı temsil eder."
-#~ "</td></tr><tr><td>$title</td><td>CD'nin başlığı. CD'niz derleme ise bu "
-#~ "etiket çoğu durumda altyazı olarak gösterir.</td></tr><tr><td>$date</"
-#~ "td><td>CD'nin çıkış tarihi. Hemen hemen her durumda bu yıldır.</td></"
-#~ "tr><tr><td>$genre</td><td>CD'nin türü.</td></tr><tr><td>$cdno</td><td>Çok "
-#~ "CD'li albümlerdeki CD numarası. Genellikle derlemeler birden çok CD'den "
-#~ "oluşurlar. <i>Not:</i> Mevcut CD için çoklu-CD bayrağı <b>değil</b> ise "
-#~ "bu değer boş kalacaktır.</td></tr><tr><td>$tartist</td><td>Her bir "
-#~ "parçanın sanatçısı. Özellikle derleme CD'lerinde yararlıdır.</td></"
-#~ "tr><tr><td>$ttitle</td><td>Parçanın başlığı. Normalde CD'deki her "
-#~ "şarkının adı olarak kendi başlığı vardır.</td></tr><tr><td>$trackno</"
-#~ "td><td>Parça numarası. İlk parça 1'dir.</td></tr><tr><td>$nooftracks</"
-#~ "td><td>CD'deki ses parçalarının toplam sayısı.</td></tr><tr><td>$suffix</"
-#~ "td><td>Dosya adı uzantısı.</td></tr><tr><td>$audex</td><td>Audeks adı ve "
-#~ "sürümü.</td></tr></table></p>"
-
-#~ msgid ""
-#~ "<p>Variables in Audex can have parameters. E.g.</p><pre>$artist/$title/"
-#~ "${trackno length=\"2\" fillchar=\"0\"} - $ttile.$suffix</pre><p>This "
-#~ "means, that the tracknumber will be forced to a length of 2 digits. If "
-#~ "the number is less than 10, it will be filled up with \"0\".</p><pre>"
-#~ "$artist/${title lowercase=\"true\"}/$trackno - $ttile.$suffix<br />"
-#~ "$artist/${title uppercase=\"true\"}/$trackno - $ttile.$suffix</pre><p>The "
-#~ "title will be uppercased or lowercased. This works with the other "
-#~ "variables, too.</p><pre>${artist left=\"1\"}/$artist/$title/$trackno - "
-#~ "$ttile.$suffix</pre><p>Take one character from the left, which is the "
-#~ "first one.</p><hr /><p><b><i>To have a complete overview of parameters go "
-#~ "to the Audex webpage.</i></b></p>"
-#~ msgstr ""
-#~ "<p>Audeks içindeki değişkenler, parametre alabilirler. Örn.</p><pre>"
-#~ "$artist/$title/${trackno length=\"2\" fillchar=\"0\"} - $ttile.$suffix</"
-#~ "pre><p>Bunun anlamı, parça numarasının 2 basamaklı olması gerektiğidir. "
-#~ "Eğer sayı 10'dan küçük ise başına \"0\" getirilir.</p><pre>$artist/"
-#~ "${title lowercase=\"true\"}/$trackno - $ttile.$suffix<br />$artist/"
-#~ "${title uppercase=\"true\"}/$trackno - $ttile.$suffix</pre><p>Başlık "
-#~ "büyük ve küçük harfli olabilir. Bu, diğer değişkenler ile de çalışabilir "
-#~ "durumdadır.</p><pre>${artist left=\"1\"}/$artist/$title/$trackno - $ttile."
-#~ "$suffix</pre><p>Soldan bir karakter alır, bu da ilk karakter demektir.</"
-#~ "p><hr /><p><b><i>Parametrelere genel bir bakış için Audeks web sayfasına "
-#~ "göz atabilirsiniz.</i></b></p>"
-
-#~ msgid "About filename schemes"
-#~ msgstr "Dosya adı şemaları hakkında"
-
-#~ msgid ""
-#~ "<p>Variables in Audex can have parameters. E.g.</p><pre>$title (${cdno "
-#~ "length=\"2\" fillchar=\"0\"}).$suffix</pre><p>This means, that the cd "
-#~ "number will be forced to a length of 2 digits. If the number is less than "
-#~ "10, it will be filled up with \"0\".</p><pre>${title lowercase=\"true\"}."
-#~ "$suffix<br />${title uppercase=\"true\"}.$suffix</pre><p>The title will "
-#~ "be uppercased or lowercased. This works with the other variables, too.</"
-#~ "p><pre>${artist left=\"1\"} - $title.$suffix</pre><p>Take one character "
-#~ "from the left, which is the first one.</p><hr /><p><b><i>To have a "
-#~ "complete overview of parameters go to the Audex webpage.</i></b></p>"
-#~ msgstr ""
-#~ "<p>Audeks içindeki değişkenler, parametre alabilirler. Örn.</p><pre>"
-#~ "$title (${cdno length=\"2\" fillchar=\"0\"}).$suffix</pre><p>Bunun "
-#~ "anlamı, parça numarasının 2 basamaklı olması gerektiğidir. Eğer sayı "
-#~ "10'dan küçük ise başına \"0\" getirilir.</p><pre>${title lowercase=\"true"
-#~ "\"}.$suffix<br />${title uppercase=\"true\"}.$suffix</pre><p>Başlık büyük "
-#~ "ve küçük harfli olabilir. Bu, diğer değişkenler ile de çalışabilir "
-#~ "durumdadır.</p><pre>${artist left=\"1\"} - $title.$suffix</pre><p>Soldan "
-#~ "bir karakter alır, buda ilk karakter demektir.</p><hr /"
-#~ "><p><b><i>Parametrelere genel bir bakış için Audeks web sayfasına göz "
-#~ "atabilirsiniz.</i></b></p>"
-
-#~ msgid "About schemes"
-#~ msgstr "Şemalar hakkında"
-
-#~ msgid "Cover pattern:"
-#~ msgstr "Kapak dizgisi:"
-
-#~ msgid "Name/Pattern:"
-#~ msgstr "Ad/Dizgi:"
-
-#~ msgid "Pattern:"
-#~ msgstr "Dizgi:"
-
-#~ msgid "Pattern Wizard"
-#~ msgstr "Dizgi Sihirbazı"
-
-#~ msgid " (Mobile Quality)"
-#~ msgstr " (Taşınabilir Kalitesi)"
-
-#~ msgid " (Normal Quality)"
-#~ msgstr " (Normal Kalite)"
-
-#~ msgid " (Extreme Quality)"
-#~ msgstr " (Yüksek Kalite)"
-
-#~ msgid "Please check if the file really exists."
-#~ msgstr "Lütfen dosyanın gerçekten olup olmadığını denetleyin."
-
-#~ msgid "Please check your file. Maybe you do not have proper permissions."
-#~ msgstr "Lütfen dosyayı denetleyin. Düzgün izinlere sahip olmayabilir."
-
-#~ msgid "Unsupported image format"
-#~ msgstr "Desteklenmeyen görsel biçimi"
-
-#~ msgid ""
-#~ "Please check your file. Maybe it is corrupted. Otherwise try to convert "
-#~ "your cover image with an external program to a common file format like "
-#~ "JPEG."
-#~ msgstr ""
-#~ "Lütfen dosyayı denetleyin. Bozulmuş olabilir. Aksi taktirde harici bir "
-#~ "programla kapak görselinizi, JPEG gibi yaygın bir dosya biçimine "
-#~ "dönüştürmeyi deneyin."
-
-#~ msgid "Please check your permissions."
-#~ msgstr "Lütfen izinlerinizi denetleyin."
-
-#~ msgid "Please check your permissions. Do you have enough space?"
-#~ msgstr "Lütfen izinlerinizi denetleyin. Yeterli boş alanınız var mı?"
-
-#~ msgid ""
-#~ "Please use common image formats like JPEG or PNG as they are supported on "
-#~ "almost all systems."
-#~ msgstr ""
-#~ "Lütfen, JPEG veya PNG gibi yaygın görsel biçimlerini kullanın; bunlar "
-#~ "neredeyse tüm sistemler tarafından desteklenmektedirler."
-
-#~ msgid ""
-#~ "Please check your permissions. Do you have enough space on your device?"
-#~ msgstr "Lütfen izinlerinizi denetleyin. Aygıtınızda yeterli alan var mı?"
-
-#~ msgid "Fetching Thumbnail %1 / %2..."
-#~ msgstr "Küçük görseller getiriliyor %1 / %2..."
-
-#~ msgid "Found 1 Cover"
-#~ msgid_plural "Found %1 Covers"
-#~ msgstr[0] "1 Kapak Bulundu"
-#~ msgstr[1] "%1 Kapak Bulundu"
-
-#~ msgid "Usable Variables For Text Template"
-#~ msgstr "Metin Şablonu İçin Kullanılabilir Değişkenler"
-
-#~ msgid "freedb.org"
-#~ msgstr "freedb.org"
-
-#~ msgid ""
-#~ "Special thanks to freedb.org for providing a free CDDB-like CD database"
-#~ msgstr ""
-#~ "CDDB gibi özgür CD veritabanlarını sağladığı için freedb.org'a ayrıca "
-#~ "teşekkür ederiz"
-
-#~ msgid "There was an error communicating with Google."
-#~ msgstr "Google ile iletişim kurulurken bir hata oluştu."
-
-#~ msgid "Try again later. Otherwise make a bug report."
-#~ msgstr "Daha sonra yeniden deneyin. Aksi halde bir hata raporu oluşturun."
-
-#~ msgid "Google server: Empty response."
-#~ msgstr "Google sunucusu: Boş yanıt."
-
-#~ msgid "Try again later. Make a bug report."
-#~ msgstr "Daha sonra yeniden deneyin. Bir hata raporu oluşturun."
-
-#~ msgid "Released: "
-#~ msgstr "Yayım Tarihi: "
-
-#~ msgid "Genre: "
-#~ msgstr "Tür: "
-
-#~ msgid "Wikipedia"
-#~ msgstr "Vikipedi"
-
-#~ msgid ""
-#~ "Check your artist name and title. Otherwise you can load a custom cover "
-#~ "from an image file."
-#~ msgstr ""
-#~ "Sanatçı adı ve başlığı denetleyin. Aksi halde bir görsel dosyasından özel "
-#~ "bir kapak yükleyebilirsiniz."
-
-#~ msgid "Fetch cover from Google..."
-#~ msgstr "Kapağı Google'dan Getir..."
-
-#~ msgid "English"
-#~ msgstr "İngilizce"
-
-#~ msgid "Deutsch"
-#~ msgstr "Almanca"
-
-#~ msgid "Français"
-#~ msgstr "Fransızca"
-
-#~ msgid "Polski"
-#~ msgstr "Lehçe"
-
-#~ msgid "日本語"
-#~ msgstr "Japonca"
-
-#~ msgid "Italiano"
-#~ msgstr "İtalyanca"
-
-#~ msgid "Nederlands"
-#~ msgstr "Hollandaca"
-
-#~ msgid "Español"
-#~ msgstr "İspanyolca"
-
-#~ msgid "Português"
-#~ msgstr "Portekizce"
-
-#~ msgid "Svenska"
-#~ msgstr "İsveççe"
-
-#~ msgid "Català"
-#~ msgstr "Català"
-
-#~ msgid "Localization:"
-#~ msgstr "Yerelleştirme:"
+msgstr "Son Ek"

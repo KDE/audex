@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-22 12:48+0200\n"
+"PO-Revision-Date: 2026-12-25 18:56+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -157,7 +157,7 @@ msgstr "немає"
 #: cli/disc.cpp:89
 msgctxt "Audex::Cli|"
 msgid "Checking for HDCD and CD+G graphics..."
-msgstr "Перевіряємо наявність HDCD і графіки CD+G..."
+msgstr "Перевіряємо наявність HDCD і графіки CD+G…"
 
 #: cli/disc.cpp:92
 #, qt-format
@@ -242,7 +242,7 @@ msgstr "На диску немає звукових доріжок."
 #: cli/disc.cpp:149
 msgctxt "Audex::Cli|"
 msgid "Looking up the disc in the AccurateRip database..."
-msgstr "Шукаємо диск у базі даних AccurateRip..."
+msgstr "Шукаємо диск у базі даних AccurateRip…"
 
 #: cli/disc.cpp:157
 #, qt-format
@@ -711,20 +711,20 @@ msgstr "УВАГА: %1"
 msgctxt "Audex::Cli|"
 msgid "Ripping %n track(s) from %1 to %2 (secure)..."
 msgid_plural "Ripping %n track(s) from %1 to %2 (secure)..."
-msgstr[0] "Видобування %n доріжки від %1 до %2 (безпечно)..."
-msgstr[1] "Видобування %n доріжок від %1 до %2 (безпечно)..."
-msgstr[2] "Видобування %n доріжок від %1 до %2 (безпечно)..."
-msgstr[3] "Видобування %n доріжки від %1 до %2 (безпечно)..."
+msgstr[0] "Видобування %n доріжки від %1 до %2 (безпечно)…"
+msgstr[1] "Видобування %n доріжок від %1 до %2 (безпечно)…"
+msgstr[2] "Видобування %n доріжок від %1 до %2 (безпечно)…"
+msgstr[3] "Видобування %n доріжки від %1 до %2 (безпечно)…"
 
 #: cli/rip.cpp:284
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Ripping %n track(s) from %1 to %2 (fast)..."
 msgid_plural "Ripping %n track(s) from %1 to %2 (fast)..."
-msgstr[0] "Видобування %n доріжки від %1 до %2 (швидко)..."
-msgstr[1] "Видобування %n доріжок від %1 до %2 (швидко)..."
-msgstr[2] "Видобування %n доріжок від %1 до %2 (швидко)..."
-msgstr[3] "Видобування %n доріжки від %1 до %2 (швидко)..."
+msgstr[0] "Видобування %n доріжки від %1 до %2 (швидко)…"
+msgstr[1] "Видобування %n доріжок від %1 до %2 (швидко)…"
+msgstr[2] "Видобування %n доріжок від %1 до %2 (швидко)…"
+msgstr[3] "Видобування %n доріжки від %1 до %2 (швидко)…"
 
 #: cli/rip.cpp:303
 #, qt-format
@@ -948,30 +948,19 @@ msgid "the drive does not deliver the raw sub-channel"
 msgstr "пристрій не надає необробленого підканалу"
 
 #: core/cdg.cpp:570 core/cdg.cpp:615
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cdg|"
-#| msgid ""
-#| "Reading %n sector(s) of the CD+G sub-channel again: the two reads "
-#| "differ..."
-#| msgid_plural ""
-#| "Reading %n sector(s) of the CD+G sub-channel again: the two reads "
-#| "differ..."
+#, qt-format
 msgctxt "Audex::Cdg|"
 msgid "Reading %n sector(s) of the CD+G sub-channel again..."
 msgid_plural "Reading %n sector(s) of the CD+G sub-channel again..."
-msgstr[0] ""
-"Повторне читання %n сектора підканалу CD+G: різниця у двох читаннях..."
-msgstr[1] ""
-"Повторне читання %n секторів підканалу CD+G: різниця у двох читаннях..."
-msgstr[2] ""
-"Повторне читання %n секторів підканалу CD+G: різниця у двох читаннях..."
-msgstr[3] ""
-"Повторне читання %n сектора підканалу CD+G: різниця у двох читаннях..."
+msgstr[0] "Повторне читання %n сектора підканалу CD+G…"
+msgstr[1] "Повторне читання %n секторів підканалу CD+G…"
+msgstr[2] "Повторне читання %n секторів підканалу CD+G…"
+msgstr[3] "Повторне читання %n сектора підканалу CD+G…"
 
 #: core/cdg.cpp:593
 msgctxt "Audex::Cdg|"
 msgid "Reading the CD+G sub-channel (2 of 2)..."
-msgstr "Читання підканалу CD+G (2 з 2)..."
+msgstr "Читання підканалу CD+G (2 з 2)…"
 
 #: core/cdg.cpp:648
 #, qt-format
@@ -1625,13 +1614,13 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Error recovery for sectors %1..%2: %3 of %4 resolved after %5 reads"
-msgstr ""
+msgstr "Помилка відновлення секторів %1..%2: %3 з %4 визначено після %5 спроб"
 
 #: core/ripengine.cpp:1140
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Suspicious position at LBA %1 (drive sector %2): %3"
-msgstr ""
+msgstr "Підозрілива позиція в LBA %1 (сектор пристрою %2): %3"
 
 #: core/ripengine.cpp:1142
 msgctxt "Audex::RipEngine|"
@@ -2530,7 +2519,7 @@ msgstr "У базі даних немає даних для відновленн
 #: utils/imagerepair.cpp:221
 msgctxt "Audex::ImageRepair|"
 msgid "Reading the image for the repair..."
-msgstr "Читання образу для відновлення..."
+msgstr "Читання образу для відновлення…"
 
 #: utils/imagerepair.cpp:233
 #, qt-format
@@ -2570,7 +2559,7 @@ msgstr "%1: немає даних для відновлення"
 #: utils/imagerepair.cpp:262
 msgctxt "Audex::ImageRepair|"
 msgid "Downloading the recovery data of the CUETools database..."
-msgstr "Отримуємо дані для відновлення з бази даних CUETools..."
+msgstr "Отримуємо дані для відновлення з бази даних CUETools…"
 
 #: utils/imagerepair.cpp:266
 #, qt-format
@@ -2616,7 +2605,7 @@ msgstr "Виправлення: %1 значень у %2"
 #: utils/imagerepair.cpp:302
 msgctxt "Audex::ImageRepair|"
 msgid "Writing the repaired image..."
-msgstr "Записування відновлювального образу..."
+msgstr "Записування відновлювального образу…"
 
 #: utils/imagerepair.cpp:337
 msgctxt "Audex::ImageRepair|"
@@ -2727,7 +2716,7 @@ msgstr "Обкладинка: %1"
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Opening %1..."
-msgstr "Відкриття %1..."
+msgstr "Відкриття %1…"
 
 #: utils/ripjob.cpp:199
 #, qt-format
@@ -2805,7 +2794,7 @@ msgstr ""
 #: utils/ripjob.cpp:318
 msgctxt "Audex::RipJob|"
 msgid "Looking up the disc in the AccurateRip database..."
-msgstr "Шукаємо диск у базі даних AccurateRip..."
+msgstr "Шукаємо диск у базі даних AccurateRip…"
 
 #: utils/ripjob.cpp:322
 #, qt-format
@@ -2887,12 +2876,9 @@ msgid "The disc carries no CD+G graphics; no .cdg files are written."
 msgstr ""
 
 #: utils/ripjob.cpp:445
-#, fuzzy
-#| msgctxt "Audex::Cli|"
-#| msgid "Checking for HDCD and CD+G graphics..."
 msgctxt "Audex::RipJob|"
 msgid "Reading the CD+G graphics..."
-msgstr "Перевіряємо наявність HDCD і графіки CD+G..."
+msgstr "Читання графіки CD+G…"
 
 #: utils/ripjob.cpp:475
 #, qt-format
@@ -3025,7 +3011,7 @@ msgstr ""
 #: utils/ripjob.cpp:652
 msgctxt "Audex::RipJob|"
 msgid "Repairing the image with the CUETools database..."
-msgstr "Відновлення образу за допомогою бази даних CUETools..."
+msgstr "Відновлення образу за допомогою бази даних CUETools…"
 
 #: utils/ripjob.cpp:673
 #, qt-format
@@ -3042,7 +3028,7 @@ msgstr[3] ""
 #: utils/ripjob.cpp:676
 msgctxt "Audex::RipJob|"
 msgid "Verifying the repaired image..."
-msgstr "Перевірка відновленого образу..."
+msgstr "Перевірка відновленого образу…"
 
 #: utils/ripjob.cpp:720
 #, qt-format
@@ -3104,7 +3090,7 @@ msgstr ""
 #: utils/ripverify.cpp:291
 msgctxt "Audex::Verify|"
 msgid "Looking up the disc in the AccurateRip database..."
-msgstr "Шукаємо диск у базі даних AccurateRip..."
+msgstr "Шукаємо диск у базі даних AccurateRip…"
 
 #: utils/ripverify.cpp:313
 msgctxt "Audex::Verify|"
@@ -3125,17 +3111,17 @@ msgstr "Не перевірено у базах даних: немає пара�
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Reading %1..."
-msgstr "Читання %1..."
+msgstr "Читання %1…"
 
 #: utils/ripverify.cpp:352
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Reading %n file(s)..."
 msgid_plural "Reading %n file(s)..."
-msgstr[0] "Читання %n файла..."
-msgstr[1] "Читання %n файлів..."
-msgstr[2] "Читання %n файлів..."
-msgstr[3] "Читання %n файла..."
+msgstr[0] "Читання %n файла…"
+msgstr[1] "Читання %n файлів…"
+msgstr[2] "Читання %n файлів…"
+msgstr[3] "Читання %n файла…"
 
 #: utils/ripverify.cpp:358
 #, qt-format
