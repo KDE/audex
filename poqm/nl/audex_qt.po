@@ -1,8 +1,9 @@
 # SPDX-FileCopyrightText: 2026 Freek de Kruijf <freekdekruijf@kde.nl>
+# SPDX-FileCopyrightText: 2026 Joep Truijens <joep.truijens@hermesmail.nl>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-25 17:49+0100\n"
+"PO-Revision-Date: 2026-12-26 17:56+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -227,39 +228,39 @@ msgstr ""
 #: cli/disc.cpp:145 cli/rip.cpp:179
 msgctxt "Audex::Cli|"
 msgid "The disc has no audio tracks."
-msgstr "De schijf bevat geen audiotracks."
+msgstr "De schijf heeft geen audiotracks."
 
 #: cli/disc.cpp:149
 msgctxt "Audex::Cli|"
 msgid "Looking up the disc in the AccurateRip database..."
-msgstr "De schijf opzoeken in de AccurateRip-database..."
+msgstr "De schijf in de AccurateRip-database opzoeken..."
 
 #: cli/disc.cpp:157
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "AccurateRip lookup failed: %1"
-msgstr "AccurateRip-opzoeking mislukt: %1"
+msgstr "Opzoeken in AccurateRip mislukt: %1"
 
 #: cli/disc.cpp:160
 msgctxt "Audex::Cli|"
 msgid "This disc is not in the AccurateRip database. Try a more common one."
-msgstr ""
+msgstr "De schijf is niet in de AccurateRip-database. Probeer een algemenere."
 
 #: cli/disc.cpp:164
 msgctxt "Audex::Cli|"
 msgid "Measuring the read offset..."
-msgstr ""
+msgstr "De lees-offset meten..."
 
 #: cli/disc.cpp:175
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "The read offset could not be measured with this disc. %1"
-msgstr ""
+msgstr "De lees-offset kon niet worden gemeten met deze schijf. %1"
 
 #: cli/disc.cpp:191 cli/disc.cpp:193 cli/disc.cpp:200
 msgctxt "Audex::Cli|"
 msgid "Drive list"
-msgstr ""
+msgstr "Stationslijst"
 
 #: cli/disc.cpp:191
 msgctxt "Audex::Cli|"
@@ -275,21 +276,21 @@ msgstr "niet bereikbaar (%1)"
 #: cli/disc.cpp:193
 msgctxt "Audex::Cli|"
 msgid "this model is not listed at AccurateRip"
-msgstr ""
+msgstr "dit model is niet vermeld in AccurateRip"
 
 #. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model
 #: cli/disc.cpp:197
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\" (agrees)"
-msgstr ""
+msgstr "%1 voor \"%2\" (gaat akkoord)"
 
 #. %1 is the translation of "%1 sample(s)", e.g. "+6 samples": the read offset with its sign and unit; %2 is the drive model
 #: cli/disc.cpp:199
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\" (differs)"
-msgstr ""
+msgstr "%1 voor \"%2\" (verschilt)"
 
 #. %1 is the read offset with its unit, e.g. "+6 samples"
 #: cli/disc.cpp:203
@@ -297,6 +298,7 @@ msgstr ""
 msgctxt "Audex::Cli|"
 msgid "AccurateRip lists %1 for this model. Measure again with another disc."
 msgstr ""
+"AccurateRip vermeldt %1 voor dit model. Meet opnieuw met een andere schijf."
 
 #: cli/disc.cpp:207
 msgctxt "Audex::Cli|"
@@ -304,6 +306,8 @@ msgid ""
 "The drive did not tell its model; the offset is not saved. Pass it to "
 "\"audex-cli rip\" with --offset."
 msgstr ""
+"Het station vertelde niet welk model het is; de offset is niet opgeslagen. "
+"Geef deze door aan \"audex-cli rip\" met --offset."
 
 #: cli/disc.cpp:221
 #, qt-format
@@ -322,8 +326,8 @@ msgstr "Opgeslagen"
 msgctxt "Audex::Cli|"
 msgid "%1 for \"%2\", measured with %n disc(s)"
 msgid_plural "%1 for \"%2\", measured with %n disc(s)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 voor \"%2\", gemeten met %n schijf"
+msgstr[1] "%1 voor \"%2\", gemeten met %n schijven"
 
 #: cli/disc.cpp:228
 #, qt-format
@@ -344,12 +348,20 @@ msgid_plural ""
 "database entries come from another pressing gives a different result; "
 "measure again with another disc."
 msgstr[0] ""
+"Eerder was de opgeslagen offset %1 (gemeten met %n schijf). Een schijf "
+"waarvan de database-vermeldingen van een andere persing komen geven een "
+"ander resultaat; meet opnieuw met een andere schijf."
 msgstr[1] ""
+"Eerder was de opgeslagen offset %1 (gemeten met %n schijven). Een schijf "
+"waarvan de database-vermeldingen van een andere persing komen geven een "
+"ander resultaat; meet opnieuw met een andere schijf."
 
 #: cli/disc.cpp:238
 msgctxt "Audex::Cli|"
 msgid "Measured with one disc so far. Confirm it with one or two other discs."
 msgstr ""
+"Tot nu toe met een schijf gemeten. Bevestig het met een of twee andere "
+"schijven."
 
 #: cli/disc.cpp:243
 #, qt-format
@@ -360,7 +372,7 @@ msgstr "Opmerking: %1"
 #: cli/main.cpp:43
 msgctxt "Audex::Cli|"
 msgid "Usage: audex-cli <command> [options]"
-msgstr ""
+msgstr "Gebruik: audex-cli <command> [options]"
 
 #: cli/main.cpp:45
 msgctxt "Audex::Cli|"
@@ -370,18 +382,20 @@ msgstr "Commando's:"
 #: cli/main.cpp:46
 msgctxt "Audex::Cli|"
 msgid "Show information about the drive and the inserted disc"
-msgstr ""
+msgstr "Laat informatie zien over het station en de ingevoerde schijf"
 
 #: cli/main.cpp:47
 msgctxt "Audex::Cli|"
 msgid "Measure the read offset of the drive with AccurateRip and save it"
-msgstr ""
+msgstr "Meet de lees-offset van het station met AccurateRip en sla het op"
 
 #: cli/main.cpp:48
 msgctxt "Audex::Cli|"
 msgid ""
 "Rip the disc as WAV files with cue sheet and log, verified with AccurateRip"
 msgstr ""
+"Rip de schijf als WAV-bestanden met cue-sheet en log, geverifieerd met "
+"AccurateRip"
 
 #: cli/main.cpp:49
 msgctxt "Audex::Cli|"
@@ -389,12 +403,16 @@ msgid ""
 "Check finished rips against their rip log, AccurateRip and the CUETools "
 "database"
 msgstr ""
+"Controleer afgeronde rips tegen hun rip-log, AccurateRip en de CUETools-"
+"database"
 
 #: cli/main.cpp:51
 msgctxt "Audex::Cli|"
 msgid ""
 "Use 'audex-cli <command> --help' to show options for a specific command."
 msgstr ""
+"Gebruik 'audex-cli <command> --help' om opties te zien voor een specifiek "
+"commando."
 
 #: cli/main.cpp:118
 msgctxt "Audex::Cli|"
@@ -402,36 +420,41 @@ msgid ""
 "Checks finished rips: the files are read back and compared with the copy "
 "CRCs of the rip log. AccurateRip and the CUETools database are checked again."
 msgstr ""
+"Controleer afgeronde rips: de bestanden worden teruggelezen en vergeleken "
+"met de kopie-CRCs van het rip-log. AccurateRip en de CUETools-database "
+"worden opnieuw gecontroleerd."
 
 #: cli/main.cpp:122
 msgctxt "Audex::Cli|"
 msgid "Rip log(s) of Audex."
-msgstr ""
+msgstr "Rips log(s) van Audex."
 
 #: cli/main.cpp:123
 msgctxt "Audex::Cli|"
 msgid "Only compare the files with the log without querying online databases."
 msgstr ""
+"Vergelijk alleen de bestanden met de log zonder online databases te "
+"raadplegen."
 
 #: cli/main.cpp:124
 msgctxt "Audex::Cli|"
 msgid "Look for the files in <folder> (one log only)."
-msgstr ""
+msgstr "Kijk voor de bestanden in <folder> (alleen één log)."
 
 #: cli/main.cpp:125
 msgctxt "Audex::Cli|"
 msgid "Minimum database confidence required for a track (default: 2)."
-msgstr ""
+msgstr "Minimale database-vertrouwen vereist voor een nummer (standaard: 2)."
 
 #: cli/main.cpp:126
 msgctxt "Audex::Cli|"
 msgid "Print the results as JSON."
-msgstr ""
+msgstr "Geef de resultaten weer als JSON."
 
 #: cli/main.cpp:127
 msgctxt "Audex::Cli|"
 msgid "Print only the result of each log."
-msgstr ""
+msgstr "Weergeef alleen de resultaten van ieder log."
 
 #: cli/rip.cpp:39
 msgctxt "Audex::Cli|"
@@ -439,53 +462,55 @@ msgid ""
 "AccurateRip is turned off (--no-accuraterip): nothing confirms that this rip "
 "is correct."
 msgstr ""
+"AccurateRip is uitgeschakeld (--no-accuraterip): niks bevestigd dat deze rip "
+"correct is."
 
 #: cli/rip.cpp:71
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Empty entry in the track list \"%1\"."
-msgstr ""
+msgstr "Lege eenheid in de tracklijst \"%1\""
 
 #: cli/rip.cpp:79
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "\"%1\" is not a track number."
-msgstr ""
+msgstr "\"%1\" is geen tracknummer."
 
 #: cli/rip.cpp:83
 msgctxt "Audex::Cli|"
 msgid "The disc has no hidden track (0)."
-msgstr ""
+msgstr "De schijf heeft geen verborgen tracks (0)."
 
 #: cli/rip.cpp:83
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "The disc has no track %1."
-msgstr ""
+msgstr "De schijf heeft geen track %1."
 
 #: cli/rip.cpp:87
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Track %1 is a data track."
-msgstr ""
+msgstr "Track %1 is een datatrack."
 
 #: cli/rip.cpp:95
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "\"%1\" is not a range of tracks."
-msgstr ""
+msgstr "\"%1\" is geen bereik van tracks."
 
 #: cli/rip.cpp:99
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "The range %1 goes beyond the tracks of the disc."
-msgstr ""
+msgstr "Het bereik %1 gaat voorbij de tracks van de schijf."
 
 #: cli/rip.cpp:109
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "The track list \"%1\" contains no audio track."
-msgstr ""
+msgstr "De tracklist \"%1\" bevat geen audiotrack."
 
 #: cli/rip.cpp:126
 msgctxt "Audex::Cli|"
@@ -494,12 +519,17 @@ msgid ""
 "and verifies them with AccurateRip. Pregaps, indexes, ISRCs and the catalog "
 "number are read from the Q sub-channel."
 msgstr ""
+"Ript de schijf als WAVE-bestanden, één per track, met een cue-sheet en een "
+"rip-log, en verifieert ze met AccurateRip. Pregaps, indexen, ISRCs en het "
+"catalogusnummer worden gelezen van het Q-subkanaal."
 
 #: cli/rip.cpp:132
 msgctxt "Audex::Cli|"
 msgid ""
 "Tracks to rip, e.g. 1,2,5-7,9 or 3- (default: all; 0 is the hidden track)."
 msgstr ""
+"Tracks om te rippen, bijv. 1,2,5-7,9 of 3- (standaard: alle; 0 is de "
+"verborgen track)."
 
 #: cli/rip.cpp:133
 msgctxt "Audex::Cli|value of --tracks"
@@ -509,7 +539,7 @@ msgstr "lijst"
 #: cli/rip.cpp:135
 msgctxt "Audex::Cli|"
 msgid "Folder for the files (default: the current one)."
-msgstr ""
+msgstr "Map voor de bestanden (standaard: de huidige)."
 
 #: cli/rip.cpp:136
 msgctxt "Audex::Cli|value of --output"
@@ -522,6 +552,8 @@ msgid ""
 "Read offset of the drive in samples (default: the one \"audex-cli offset\" "
 "saved for the drive model)."
 msgstr ""
+"Lees de offset van het station in monsters (standaard: de \"audex-cli offset"
+"\" opgeslagen voor het stationsmodel)."
 
 #: cli/rip.cpp:140
 msgctxt "Audex::Cli|value of --offset"
@@ -531,27 +563,28 @@ msgstr "monsters"
 #: cli/rip.cpp:141
 msgctxt "Audex::Cli|"
 msgid "Do not verify with AccurateRip (not recommended)."
-msgstr ""
+msgstr "Verifieer niet met AccurateRip (niet aanbevolen)."
 
 #: cli/rip.cpp:142
 msgctxt "Audex::Cli|"
 msgid "Read every sector once instead of securely."
-msgstr ""
+msgstr "Lees iedere sector een keer in plaats van veilig."
 
 #: cli/rip.cpp:143
 msgctxt "Audex::Cli|"
 msgid "Use the C2 error pointers of the drive (only if they are reliable)."
 msgstr ""
+"Gebruik de C2 foutaanwijzer van het station (alleen als ze betrouwbaar zijn)."
 
 #: cli/rip.cpp:144
 msgctxt "Audex::Cli|"
 msgid "Read into the lead-in and lead-out (if the drive can)."
-msgstr ""
+msgstr "Lees in de inleiding en de uitloop (als het station dat ondersteund)."
 
 #: cli/rip.cpp:145
 msgctxt "Audex::Cli|"
 msgid "Read speed (default: the maximum)."
-msgstr ""
+msgstr "Leessnelheid (standaard: het maximum)."
 
 #: cli/rip.cpp:147
 msgctxt "Audex::Cli|"
@@ -559,12 +592,16 @@ msgid ""
 "Put each pregap at the start of its own track's file (default: at the end of "
 "the previous one)."
 msgstr ""
+"Plaats iedere pregap aan het begin van het bestand van zijn eigen track "
+"(standaard: aan het einde van de vorige)."
 
 #: cli/rip.cpp:148
 msgctxt "Audex::Cli|"
 msgid ""
 "Save CD+G graphics as .cdg files next to the tracks, if the disc has them."
 msgstr ""
+"Bewaar CD+G graphics als .cdg bestanden naast de tracks, als de schijf ze "
+"heeft."
 
 #: cli/rip.cpp:149
 msgctxt "Audex::Cli|"
@@ -575,23 +612,24 @@ msgstr "Bestaande bestanden overschrijven."
 msgctxt "Audex::Cli|"
 msgid "No progress and no messages, only warnings and the result."
 msgstr ""
+"Geen voortgang en geen berichten, alleen waarschuwingen en het resultaat."
 
 #: cli/rip.cpp:157
 msgctxt "Audex::Cli|"
 msgid "--speed needs a number (0 = the maximum)."
-msgstr ""
+msgstr "--speed vereist een getal (0 = het maximum)."
 
 #: cli/rip.cpp:164
 msgctxt "Audex::Cli|"
 msgid "--offset needs a number of samples, e.g. +6 or -1164."
-msgstr ""
+msgstr "--offset vereist een aantal monsters, bijv. +6 of -1164."
 
 #. %1 is the read offset with its unit, e.g. "+6 samples", %2 the drive model
 #: cli/rip.cpp:189
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Read offset %1, saved for \"%2\"."
-msgstr ""
+msgstr "Lees-offset %1, opgeslagen voor \"%2\"."
 
 #: cli/rip.cpp:194
 msgctxt "Audex::Cli|"
@@ -599,17 +637,21 @@ msgid ""
 "The read offset of this drive is not known. Measure it with \"audex-cli "
 "offset\" (saved for the drive model) or pass it with --offset."
 msgstr ""
+"De lees-offset van dit station is onbekend. Meet het met \"audex-cli offset"
+"\" (opgeslagen voor het stationsmodel) of stuur het door met --offset."
 
 #: cli/rip.cpp:198
 msgctxt "Audex::Cli|"
 msgid "The drive reports no C2 error pointers; --c2 cannot be used."
 msgstr ""
+"Het station ondersteund geen C2 foutaanwijzers; --c2 kan niet gebruikt "
+"worden."
 
 #: cli/rip.cpp:222
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Cannot create the folder %1."
-msgstr ""
+msgstr "Kan de map %1 niet aanmaken."
 
 #: cli/rip.cpp:240
 #, qt-format
@@ -618,12 +660,15 @@ msgid ""
 "These files exist already (--overwrite replaces them):\n"
 "  %1"
 msgstr ""
+"Deze bestanden bestaan al (--overwrite vervangt ze):\n"
+"  %1"
 
 #: cli/rip.cpp:268
 msgctxt "Audex::Cli|"
 msgid ""
 "turned off with --no-accuraterip; nothing confirms that this rip is correct"
 msgstr ""
+"uitgeschakeld met --no-accuraterip; niks bevestigt dat deze rip correct is"
 
 #: cli/rip.cpp:280
 #, qt-format
@@ -636,16 +681,16 @@ msgstr "WAARSCHUWING: %1"
 msgctxt "Audex::Cli|"
 msgid "Ripping %n track(s) from %1 to %2 (secure)..."
 msgid_plural "Ripping %n track(s) from %1 to %2 (secure)..."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n track van %1 naar %2 rippen (veilig)..."
+msgstr[1] "%n tracks van %1 naar %2 rippen (veilig)..."
 
 #: cli/rip.cpp:284
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Ripping %n track(s) from %1 to %2 (fast)..."
 msgid_plural "Ripping %n track(s) from %1 to %2 (fast)..."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n track van %1 naar %2 rippen (snel)..."
+msgstr[1] "%n tracks van %1 naar %2 rippen (veilig)..."
 
 #: cli/rip.cpp:303
 #, qt-format
@@ -657,7 +702,7 @@ msgstr "Track %1 van %2, %3 %"
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "CD+G graphics, pass %1, %2 %"
-msgstr ""
+msgstr "CD+G graphics, doorgeven %1, %2 %"
 
 #: cli/rip.cpp:320
 #, qt-format
@@ -675,18 +720,19 @@ msgstr "Waarschuwing: %1"
 msgctxt "Audex::Cli|"
 msgid "Canceled. Finished tracks are kept; the log tells what was done."
 msgstr ""
+"Afgebroken. Afgeronde tracks worden bewaard; de log verteld wat er is gedaan."
 
 #: cli/rip.cpp:345
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "The rip failed: %1"
-msgstr ""
+msgstr "De rip mislukte: %1"
 
 #: cli/rip.cpp:365
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "Warning: cannot write %1: %2"
-msgstr ""
+msgstr "Waarschuwing: can niet %1 schrijven: %2"
 
 #: cli/rip.cpp:372
 msgctxt "Audex::Cli|"
@@ -698,8 +744,8 @@ msgstr "Tracks"
 msgctxt "Audex::Cli|tracks"
 msgid "%n written to %1"
 msgid_plural "%n written to %1"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n geschreven naar %1"
+msgstr[1] "%n geschreven naar %1"
 
 #: cli/rip.cpp:373
 msgctxt "Audex::Cli|"
@@ -710,20 +756,20 @@ msgstr "Cue-sheet"
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 (no pregaps: the drive gave no Q sub-channel)"
-msgstr ""
+msgstr "%1 (geen pregaps: het station gaf geen Q-subkanaal)"
 
 #: cli/rip.cpp:378
 msgctxt "Audex::Cli|"
 msgid "no graphics on the disc, no .cdg files"
-msgstr ""
+msgstr "geen graphics op de schijf, geen .cdg bestanden"
 
 #: cli/rip.cpp:379
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%n .cdg file(s) next to the tracks"
 msgid_plural "%n .cdg file(s) next to the tracks"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n .cdg bestand naast de tracks"
+msgstr[1] "%n .cdg bestanden naast de tracks"
 
 #: cli/rip.cpp:380
 msgctxt "Audex::Cli|"
@@ -733,7 +779,7 @@ msgstr "Log"
 #: cli/rip.cpp:380
 msgctxt "Audex::Cli|"
 msgid "not written"
-msgstr ""
+msgstr "niet geschreven"
 
 #: cli/rip.cpp:381
 msgctxt "Audex::Cli|"
@@ -745,8 +791,8 @@ msgstr "Lezen"
 msgctxt "Audex::Cli|"
 msgid "%n suspicious position(s), see the log"
 msgid_plural "%n suspicious position(s), see the log"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n verdachte positie, zie de log"
+msgstr[1] "%n verdachte posities, zie de log"
 
 #: cli/rip.cpp:383
 msgctxt "Audex::Cli|"
@@ -756,29 +802,29 @@ msgstr "geen fouten"
 #: cli/rip.cpp:386
 msgctxt "Audex::Cli|"
 msgid "NOT CHECKED (--no-accuraterip)"
-msgstr ""
+msgstr "NIET GECONTROLEERD (--no-accuraterip)"
 
 #: cli/rip.cpp:389
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "not checked, the lookup failed (%1)"
-msgstr ""
+msgstr "niet gecontroleerd, het opzoeken is mislukt (%1)"
 
 #: cli/rip.cpp:392
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%n track(s) NOT accurate"
 msgid_plural "%n track(s) NOT accurate"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n track NIET accuraat"
+msgstr[1] "%n tracks NIET accuraat"
 
 #: cli/rip.cpp:395
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "all %n track(s) accurately ripped"
 msgid_plural "all %n track(s) accurately ripped"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n track accuraat geript"
+msgstr[1] "alle %n tracks accuraat geript"
 
 #: cli/rip.cpp:397
 #, qt-format
@@ -790,181 +836,195 @@ msgid_plural ""
 "all %n track(s) accurately ripped; the hidden track is not in the database "
 "(it never is)"
 msgstr[0] ""
+"%n track accuraat geript; de verborgen track is niet in de database (dat is "
+"het nooit)"
 msgstr[1] ""
+"alle %n tracks accuraat geript; de verborgen track is niet in de database "
+"(dat is het nooit)"
 
 #: cli/rip.cpp:401
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "%1 of %n track(s) confirmed, the others are not in the database"
 msgid_plural "%1 of %n track(s) confirmed, the others are not in the database"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 van %n track bevestigd, de andere zijn niet in de database"
+msgstr[1] "%1 van %n tracks bevestigd, de andere zijn niet in de database"
 
 #: cli/rip.cpp:410
 #, qt-format
 msgctxt "Audex::Cli|"
 msgid "WARNING: %1 \"audex-cli verify %2\" can check it later."
-msgstr ""
+msgstr "WAARSCHUWING: %1 \"audex-cli verify %2\" kan het later controleren."
 
 #: core/cacheprobe.cpp:69
 msgctxt "Audex::CacheProbe|"
 msgid "The drive did not answer a read in time; measurement stopped."
 msgstr ""
+"Het station beantwoordde een leesopdracht niet op tijd; de meting is gestopt."
 
 #: core/cacheprobe.cpp:103
 #, qt-format
 msgctxt "Audex::CacheProbe|"
 msgid "Block of %1 sectors at LBA %2: first read %3 us, re-read %4 us (cached)"
 msgstr ""
+"Blok van %1 sectoren bij LBA %2: eerste leesopdracht %3 us, opnieuw lezen %4 "
+"us (in cache)"
 
 #: core/cacheprobe.cpp:104
 #, qt-format
 msgctxt "Audex::CacheProbe|"
 msgid "Block of %1 sectors at LBA %2: first read %3 us, re-read %4 us"
 msgstr ""
+"Blok van %1 sectoren bij LBA %2: eerste leesopdracht %3 us, opnieuw lezen %4 "
+"us"
 
 #: core/cacheprobe.cpp:126
 #, qt-format
 msgctxt "Audex::CacheProbe|"
 msgid "Re-read after %n far read(s): %1 us"
 msgid_plural "Re-read after %n far read(s): %1 us"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Herlezen na %n verre leesopdracht: %1 us"
+msgstr[1] "Herlezen na %n verre leesopdrachten: %1 us"
 
 #: core/cdg.cpp:506
 msgctxt "Audex::Cdg|"
 msgid "the drive did not answer a read of the raw sub-channel in time"
 msgstr ""
+"het station beantwoorde een leesantwoord van het ruwe subkanaal niet op tijd"
 
 #: core/cdg.cpp:510
 msgctxt "Audex::Cdg|"
 msgid "the drive does not deliver the raw sub-channel"
-msgstr ""
+msgstr "het station levert het ruwe subkanaal niet"
 
 #: core/cdg.cpp:570 core/cdg.cpp:615
 #, qt-format
 msgctxt "Audex::Cdg|"
 msgid "Reading %n sector(s) of the CD+G sub-channel again..."
 msgid_plural "Reading %n sector(s) of the CD+G sub-channel again..."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n sector van het CD+G-subkanaal opnieuw lezen..."
+msgstr[1] "%n sectoren van het CD+G-subkanaal opnieuw lezen..."
 
 #: core/cdg.cpp:593
 msgctxt "Audex::Cdg|"
 msgid "Reading the CD+G sub-channel (2 of 2)..."
-msgstr ""
+msgstr "Het CD+G-subkanaal lezen (2 van de 2)..."
 
 #: core/cdg.cpp:648
 #, qt-format
 msgctxt "Audex::Cdg|"
 msgid "the sub-channel could be read up to LBA %1 only"
-msgstr ""
+msgstr "het subkanaal kon alleen tot LBA %1 worden gelezen"
 
 #: core/cdtext.cpp:55
 msgctxt "Audex::CdText|"
 msgid "MS-JIS (Shift_JIS) text cannot be decoded: no codec available"
 msgstr ""
+"MS-JIS (Shift_JIS) tekst kan niet gedecodeerd worden: geen codering "
+"beschikbaar"
 
 #: core/cdtext.cpp:57
 #, qt-format
 msgctxt "Audex::CdText|"
 msgid "Unsupported CD-Text character code 0x%1, text ignored"
-msgstr ""
+msgstr "Niet ondersteunde CD-Text karaktercode 0x%1, tekst genegeerd"
 
 #: core/cdtext.cpp:194
 msgctxt "Audex::CdText|"
 msgid "The drive delivered no valid CD-Text checksums; data used unchecked"
 msgstr ""
+"Het station leverde geen geldige CD-Text controlesommen; gebruikte gegevens "
+"niet gecontroleerd"
 
 #: core/cdtext.cpp:205
 #, qt-format
 msgctxt "Audex::CdText|"
 msgid "%n CD-Text pack(s) dropped because of CRC errors"
 msgid_plural "%n CD-Text pack(s) dropped because of CRC errors"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n CD-Textpakket laten vallen vanwege CRC fouten"
+msgstr[1] "%n CD-Textpakketten laten vallen vanwege CRC fouten"
 
 #: core/drivefeatures.cpp:192 core/drivefeatures.cpp:269
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: the drive did not answer in time"
-msgstr ""
+msgstr "niet getest: het station reageerde niet op tijd"
 
 #: core/drivefeatures.cpp:192
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: no usable position on this disc"
-msgstr ""
+msgstr "niet getest: geen bruikbare positie op deze schijf"
 
 #: core/drivefeatures.cpp:243
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%1 sectors per command: failed"
-msgstr ""
+msgstr "%1 sectoren per opdracht: mislukt"
 
 #: core/drivefeatures.cpp:246
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%1 sectors per command: ok"
-msgstr ""
+msgstr "%1 sectoren per opdracht: oké"
 
 #: core/drivefeatures.cpp:251
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "up to %n sector(s) per command (no limit found)"
 msgid_plural "up to %n sector(s) per command (no limit found)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "tot %n sector per opdracht (geen limiet gevonden)"
+msgstr[1] "tot %n sectoren per opdracht (geen limiet gevonden)"
 
 #: core/drivefeatures.cpp:252
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "up to %n sector(s) per command"
 msgid_plural "up to %n sector(s) per command"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "tot %n sector per opdracht"
+msgstr[1] "tot %n sectoren per opdracht"
 
 #: core/drivefeatures.cpp:255
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested"
-msgstr ""
+msgstr "niet getest"
 
 #: core/drivefeatures.cpp:265 core/drivefeatures.cpp:404
 #: core/drivefeatures.cpp:659
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: stopped"
-msgstr ""
+msgstr "niet getest: gestopt"
 
 #: core/drivefeatures.cpp:276
 msgctxt "Audex::DriveFeatures|"
 msgid "none: every read reaches the disc"
-msgstr ""
+msgstr "geen: iedere leesopdracht heeft de schijf bereikt"
 
 #: core/drivefeatures.cpp:281
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "caches audio, %n far read(s) flush it"
 msgid_plural "caches audio, %n far read(s) flush it"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "cachet geluid, %n verre leesopdracht heeft het geleegd"
+msgstr[1] "cachet geluid, %n verre leesopdrachten hebben het geleegd"
 
 #: core/drivefeatures.cpp:282
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "caches audio, %n far read(s) did not flush it"
 msgid_plural "caches audio, %n far read(s) did not flush it"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "cachet geluid, %n verre leesopdracht heeft het niet geleegd"
+msgstr[1] "cachet geluid, %n verre leesopdrachten hebben het niet geleegd"
 
 #: core/drivefeatures.cpp:313
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: the two reads have no samples in common"
-msgstr ""
+msgstr "LBA %1: de twee leesopdrachten hebben geen overeenkomende monsters"
 
 #: core/drivefeatures.cpp:316
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: both reads deliver the same samples"
-msgstr ""
+msgstr "LBA %1: beide leesopdrachten leveren dezelfde monsters"
 
 #. %1 is a sector address, %2 a number of samples, possibly negative
 #: core/drivefeatures.cpp:321
@@ -972,8 +1032,8 @@ msgstr ""
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: the second read is shifted by %2 sample(s)"
 msgid_plural "LBA %1: the second read is shifted by %2 sample(s)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "LBA %1: de tweede leesopdracht is verschoven met %2 monster"
+msgstr[1] "LBA %1: de tweede leesopdracht is verschoven met %2 monsters"
 
 #: core/drivefeatures.cpp:327
 #, qt-format
@@ -985,41 +1045,48 @@ msgid_plural ""
 "no: reads are up to %n sample(s) off after a seek; Audex cannot compensate "
 "for this, rips with this drive are not reliable"
 msgstr[0] ""
+"nee: leesopdrachten wijken af tot %n monster na een zoekopdracht; Audex kan "
+"hier niet voor compenseren, rips met dit station zijn niet betrouwbaar"
 msgstr[1] ""
+"nee: leesopdrachten wijken af tot %n monsters na een zoekopdracht; Audex kan "
+"hier niet voor compenseren, rips met dit station zijn niet betrouwbaar"
 
 #: core/drivefeatures.cpp:332
 msgctxt "Audex::DriveFeatures|"
 msgid "yes: repeated reads line up exactly"
-msgstr ""
+msgstr "ja: herhaalde leesopdrachten komen precies overeen"
 
 #: core/drivefeatures.cpp:334
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: %1 of %2 positions could not be compared"
-msgstr ""
+msgstr "niet getest: %1 van %2 posities kon niet vergeleken worden"
 
 #: core/drivefeatures.cpp:349
 msgctxt "Audex::DriveFeatures|"
 msgid "not supported by this drive"
-msgstr ""
+msgstr "niet ondersteund door dit station"
 
 #: core/drivefeatures.cpp:384
 msgctxt "Audex::DriveFeatures|"
 msgid "advertised by the drive, but reads with C2 pointers get no answer"
 msgstr ""
+"aangeboden door het station, maar leesopdrachten met C2-wijzers krijgen geen "
+"antwoord"
 
 #: core/drivefeatures.cpp:385
 msgctxt "Audex::DriveFeatures|"
 msgid "advertised by the drive, but reads with C2 pointers fail"
 msgstr ""
+"aangeboden door het station, maar leesopdrachten met C2-wijzers mislukken"
 
 #: core/drivefeatures.cpp:386
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: read of %n sector(s) with C2 pointers: %2"
 msgid_plural "LBA %1: read of %n sector(s) with C2 pointers: %2"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "LBA %1: leesopdracht van %n sector met C2-wijzers: %2"
+msgstr[1] "LBA %1: leesopdracht van %n sectoren met C2-wijzers: %2"
 
 #: core/drivefeatures.cpp:388 core/drivefeatures.cpp:394
 msgctxt "Audex::DriveFeatures|"
@@ -1030,86 +1097,89 @@ msgstr "geen gegevens"
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "LBA %1: read with C2 pointers failed: %2"
-msgstr ""
+msgstr "LBA %1: lees met C2-wijzers mislukt: %2"
 
 #: core/drivefeatures.cpp:404
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: the block could not be read repeatedly"
-msgstr ""
+msgstr "niet getest: het blok kon niet herhaaldelijk worden gelezen"
 
 #: core/drivefeatures.cpp:429
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%n read(s) of LBA %1: %2 faulty, %3 of them flagged by C2"
 msgid_plural "%n read(s) of LBA %1: %2 faulty, %3 of them flagged by C2"
-msgstr[0] ""
+msgstr[0] "%n leesopdracht van LBA %1: %2 defect, %3 van ze gemarkeerd door C2"
 msgstr[1] ""
+"%n leesopdrachten van LBA %1: %2 defect, %3 van ze gemarkeerd door C2"
 
 #: core/drivefeatures.cpp:431
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%n read(s) carried C2 pointers although the data was correct"
 msgid_plural "%n read(s) carried C2 pointers although the data was correct"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n leesopdracht droeg C2-wijzers hoewel de gegevens correct waren"
+msgstr[1] "%n leesopdrachten droeg C2-wijzers hoewel de gegevens correct waren"
 
 #: core/drivefeatures.cpp:434
 msgctxt "Audex::DriveFeatures|"
 msgid "supported, but C2 errors are reported for correct data"
-msgstr ""
+msgstr "ondersteund, maar C2 fouten zijn gerapporteerd voor juiste gegevens"
 
 #: core/drivefeatures.cpp:435
 msgctxt "Audex::DriveFeatures|"
 msgid ""
 "supported; this disc produced no read errors, so nothing could be checked"
 msgstr ""
+"ondersteund; deze schijf produceerde geen leesfouten, dus kon niks worden "
+"gecontroleerd"
 
 #: core/drivefeatures.cpp:438
 msgctxt "Audex::DriveFeatures|"
 msgid "supported and reliable: every faulty read was flagged"
-msgstr ""
+msgstr "ondersteund en betrouwbaar: iedere foutieve leesopdracht is gemarkeerd"
 
 #: core/drivefeatures.cpp:441
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "unreliable: %1 of %2 faulty reads were not flagged"
-msgstr ""
+msgstr "onbetrouwbaar: %1 van %2 foutieve leesopdrachten waren niet gemarkeerd"
 
 #: core/drivefeatures.cpp:458
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in (LBA %1): %2"
-msgstr ""
+msgstr "inleiding (LBA %1): %2"
 
 #: core/drivefeatures.cpp:458
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out (LBA %1): %2"
-msgstr ""
+msgstr "uitloop (LBA %1): %2"
 
 #: core/drivefeatures.cpp:460
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in (LBA %1): readable, digital silence"
-msgstr ""
+msgstr "inleiding (LBA %1): leesbaar, digitale stilte"
 
 #: core/drivefeatures.cpp:460
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out (LBA %1): readable, digital silence"
-msgstr ""
+msgstr "uitloop (LBA %1): leesbaar, digitale stilte"
 
 #: core/drivefeatures.cpp:462
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in (LBA %1): readable"
-msgstr ""
+msgstr "inleiding (LBA %1): leesbaar"
 
 #: core/drivefeatures.cpp:462
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out (LBA %1): readable"
-msgstr ""
+msgstr "uitloop (LBA %1): leesbaar"
 
 #: core/drivefeatures.cpp:469
 msgctxt "Audex::DriveFeatures|"
@@ -1117,92 +1187,103 @@ msgid ""
 "lead-in not tested: the audio area does not start at the beginning of the "
 "disc"
 msgstr ""
+"inleiding niet getest: het audiogebied begint niet bij het begin van de "
+"schijf"
 
 #: core/drivefeatures.cpp:475
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-out not tested: the drive stopped answering after the lead-in read"
 msgstr ""
+"uitloop niet getest: het station stopte met antwoorden na de inleiding-"
+"leesopdracht"
 
 #: core/drivefeatures.cpp:479
 msgctxt "Audex::DriveFeatures|"
 msgid "lead-in and lead-out can be read"
-msgstr ""
+msgstr "inleiding en uitloop kunnen gelezen worden"
 
 #: core/drivefeatures.cpp:482
 msgctxt "Audex::DriveFeatures|"
 msgid "only the lead-out can be read"
-msgstr ""
+msgstr "alleen de uitloop kan gelezen worden"
 
 #: core/drivefeatures.cpp:485
 msgctxt "Audex::DriveFeatures|"
 msgid "only the lead-in can be read"
-msgstr ""
+msgstr "alleen de inleiding kan worden gelezen"
 
 #: core/drivefeatures.cpp:488
 msgctxt "Audex::DriveFeatures|"
 msgid "not possible: the drive refuses to read outside the audio area"
-msgstr ""
+msgstr "niet mogelijk: het station weigert te lezen buiten het audio-gebied"
 
 #: core/drivefeatures.cpp:512
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered: the drive does not answer reads of the Q sub-channel"
 msgstr ""
+"niet geleverd: het station beantwoordt leesopdrachten van het Q-subkanaal"
 
 #: core/drivefeatures.cpp:513
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with formatted Q sub-channel: no answer in time (timeout)"
 msgstr ""
+"LEES CD met geformatteerd Q-subkanaal: geen antwoord op tijd gekregen (time-"
+"out)"
 
 #: core/drivefeatures.cpp:515
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered by this drive"
-msgstr ""
+msgstr "niet geleverd door dit station"
 
 #: core/drivefeatures.cpp:516
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with formatted Q sub-channel returned no data"
-msgstr ""
+msgstr "LEES CD met geformatteerd Q-subkanaal leidde tot geen gegevens"
 
 #: core/drivefeatures.cpp:531
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "%1 of %2 frames valid, %3 with the requested position"
-msgstr ""
+msgstr "%1 van %2 frames geldig, %3 met de aangevraagde positie"
 
 #: core/drivefeatures.cpp:534
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered: pregaps, indexes and ISRCs can be read"
-msgstr ""
+msgstr "geleverd: pregaps, indexen en ISRCs kunnen gelezen worden"
 
 #: core/drivefeatures.cpp:534
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, but the frames are unusable"
-msgstr ""
+msgstr "geleverd, maar de frames zijn onbruikbaar"
 
 #: core/drivefeatures.cpp:559
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered: the drive does not answer reads of the raw sub-channel"
 msgstr ""
+"niet geleverd: het station beantwoord geen leesopdrachten van het ruwe "
+"subkanaal"
 
 #: core/drivefeatures.cpp:560
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with raw P-W sub-channel: no answer in time (timeout)"
 msgstr ""
+"LEES CD met ruwe P-W subkanaal: geen antwoord op tijd gekregen (time-out)"
 
 #: core/drivefeatures.cpp:562
 msgctxt "Audex::DriveFeatures|"
 msgid "not delivered by this drive: CD+G graphics cannot be read"
 msgstr ""
+"niet geleverd door dit station: CD+G-graphics kunnen niet gelezen worden"
 
 #: core/drivefeatures.cpp:563
 msgctxt "Audex::DriveFeatures|"
 msgid "READ CD with raw P-W sub-channel returned no data"
-msgstr ""
+msgstr "LEES CD met ruw P-W subkanaal resulteerde in geen gegevens"
 
 #: core/drivefeatures.cpp:581
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, but unusable: no valid Q frame in it"
-msgstr ""
+msgstr "geleverd, maar niet bruikbaar: geen geldig Q-frame erin"
 
 #: core/drivefeatures.cpp:591
 #, qt-format
@@ -1210,16 +1291,17 @@ msgctxt "Audex::DriveFeatures|"
 msgid ""
 "%1 of %2 blocks with a valid Q frame, the sub-channel is %3 sector(s) off"
 msgstr ""
+"%1 van %2 blokken met een geldig Q-frame, het subkanaal wijkt %3 sectoren af"
 
 #: core/drivefeatures.cpp:597
 msgctxt "Audex::DriveFeatures|"
 msgid "No CD+G graphics at this position of the disc."
-msgstr ""
+msgstr "Geen CD+G-graphics op dit punt op de schijf."
 
 #: core/drivefeatures.cpp:599
 msgctxt "Audex::DriveFeatures|"
 msgid "CD+G graphics on this disc, delivered already de-interleaved."
-msgstr ""
+msgstr "CD+G-graphics op deze schijf, geleverde al ontvlochten"
 
 #: core/drivefeatures.cpp:601
 msgctxt "Audex::DriveFeatures|"
@@ -1227,17 +1309,21 @@ msgid ""
 "CD+G graphics on this disc, delivered as on the disc (de-interleaved by "
 "Audex)."
 msgstr ""
+"CD+G-graphics op deze schijf, geleverd zoals op de schijf (ontvlochten door "
+"Audex)."
 
 #: core/drivefeatures.cpp:603
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered: CD+G graphics can be read"
-msgstr ""
+msgstr "geleverd: CD+G-graphics kunnen gelezen worden"
 
 #: core/drivefeatures.cpp:603
 #, qt-format
 msgctxt "Audex::DriveFeatures|"
 msgid "delivered, %1 sector(s) off (corrected): CD+G graphics can be read"
 msgstr ""
+"geleverd, wijkt %1 sector(en) af (gecorrigeerd): CD+G-graphics kunnen "
+"gelezen worden"
 
 #: core/drivefeatures.cpp:623
 msgctxt "Audex::DriveFeatures|"
@@ -1267,7 +1353,7 @@ msgstr "Lees-offset"
 #: core/drivefeatures.cpp:631
 msgctxt "Audex::DriveFeatures|"
 msgid "R-W sub-channel"
-msgstr ""
+msgstr "R-W-subkanaal"
 
 #: core/drivefeatures.cpp:632
 msgctxt "Audex::DriveFeatures|"
@@ -1277,35 +1363,37 @@ msgstr "Te vaak gelezen"
 #: core/drivefeatures.cpp:633
 msgctxt "Audex::DriveFeatures|"
 msgid "C2 error pointers"
-msgstr "C2 foutaanwijzers"
+msgstr "C2-foutaanwijzers"
 
 #: core/drivefeatures.cpp:659
 msgctxt "Audex::DriveFeatures|"
 msgid "not tested: the drive stopped answering after a timeout"
-msgstr ""
+msgstr "niet getest: het station hield op met antwoorden na een time-out"
 
 #: core/ripengine.cpp:273
 msgctxt "Audex::RipEngine|"
 msgid "C2 error pointers requested, but not supported by the drive. Ignoring."
 msgstr ""
+"C2-foutaanwijzers aangevraagd, maar niet ondersteund door het station. "
+"Negeren."
 
 #: core/ripengine.cpp:283
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Unable to set read speed to %1x."
-msgstr ""
+msgstr "Kan de leessnelheid niet instellen naar %1x."
 
 #: core/ripengine.cpp:507
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Track %1 confirmed after one read."
-msgstr ""
+msgstr "Track %1 bevestigd na één leesopdracht."
 
 #: core/ripengine.cpp:513 core/ripengine.cpp:550
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Track %1 could not be discarded for a secure extraction"
-msgstr ""
+msgstr "Track %1 kon niet weggegooid worden voor een veilige extractie"
 
 #: core/ripengine.cpp:518
 #, qt-format
@@ -1314,6 +1402,8 @@ msgid ""
 "Track %1 holds audio the checksums of another track did not confirm; it is "
 "extracted again in secure mode."
 msgstr ""
+"Track %1 houdt audio, de controlesommen van een ander spoor bevestigden "
+"niet; het is opnieuw geëxtraheerd in veilige modus."
 
 #: core/ripengine.cpp:520
 #, qt-format
@@ -1321,6 +1411,8 @@ msgctxt "Audex::RipEngine|"
 msgid ""
 "Track %1 not confirmed after one read; it is extracted again in secure mode."
 msgstr ""
+"Track %1 is niet bevestigd na een leesopdracht, het is opnieuw geëxtraheerd "
+"in veilige modus."
 
 #: core/ripengine.cpp:555
 #, qt-format
@@ -1329,29 +1421,37 @@ msgid ""
 "Track %1 holds audio the checksums of track %2 did not confirm; it is "
 "extracted again in secure mode."
 msgstr ""
+"Track %1 heeft audio die de controlesommen van track %2 niet bevestigen; het "
+"is opnieuw geëxtraheerd in veilige modus."
 
 #: core/ripengine.cpp:611
 msgctxt "Audex::RipEngine|"
 msgid "The drive was disconnected while reading"
-msgstr ""
+msgstr "Het station was ontkoppeld tijdens het lezen"
 
 #: core/ripengine.cpp:624
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "The drive stopped answering: %1 read commands in a row timed out"
 msgstr ""
+"Het station stopte met antwoorden: %1 leesopdrachten hadden achtereenvolgend "
+"een time-out"
 
 #: core/ripengine.cpp:688
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Drive cannot read into the lead-in (%1). Using silence instead."
 msgstr ""
+"Het station kan de inleiding (%1) niet lezen. Stilte wordt in plaats daarvan "
+"gebruikt."
 
 #: core/ripengine.cpp:689
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Drive cannot read into the lead-out (%1). Using silence instead."
 msgstr ""
+"Het station kan de uitloop niet lezen (%1). Stilte wordt in plaats daarvan "
+"gebruikt."
 
 #: core/ripengine.cpp:711
 #, qt-format
@@ -1360,16 +1460,18 @@ msgid ""
 "Audio area is too short for %1 cache defeat reads %2 sectors apart; re-reads "
 "may be served from the drive cache."
 msgstr ""
+"Het audiogebied is te kort voor %1 cache vervangende leesopdrachten %2 "
+"sectoren ver; herlezingen kunnen geleverd worden van de stationscache."
 
 #: core/ripengine.cpp:746
 msgctxt "Audex::RipEngine|"
 msgid "Writing the extracted audio failed"
-msgstr ""
+msgstr "Het schrijven van de geëxtraheerde audio is mislukt"
 
 #: core/ripengine.cpp:770 core/ripengine.cpp:915
 msgctxt "Audex::RipEngine|"
 msgid "C2 errors"
-msgstr ""
+msgstr "C2-fouten"
 
 #: core/ripengine.cpp:797
 msgctxt "Audex::RipEngine|"
@@ -1381,31 +1483,31 @@ msgstr "leesfout"
 msgctxt "Audex::RipEngine|"
 msgid "Sector %1 recovered after %n retry(s)."
 msgid_plural "Sector %1 recovered after %n retry(s)."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Sector %1 hersteld na %n poging."
+msgstr[1] "Sector %1 hersteld na %n pogingen."
 
 #: core/ripengine.cpp:823
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "C2 errors reported in every copy (best: %1 bytes)"
-msgstr ""
+msgstr "C2-fouten gerapporteerd in iedere kopie (beste: %1 bytes)"
 
 #: core/ripengine.cpp:827
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "unreadable after %1 retries (%2)"
-msgstr ""
+msgstr "onleesbaar na %1 nieuwe pogingen (%2)"
 
 #: core/ripengine.cpp:915
 msgctxt "Audex::RipEngine|"
 msgid "copies differ"
-msgstr ""
+msgstr "kopieën verschillen"
 
 #: core/ripengine.cpp:1077
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "unreadable in %1 attempts"
-msgstr ""
+msgstr "onleesbaar in %1 pogingen"
 
 #: core/ripengine.cpp:1088
 #, qt-format
@@ -1413,6 +1515,8 @@ msgctxt "Audex::RipEngine|"
 msgid ""
 "no reliable copy: best copy seen %1 times in %2 reads, %3 different copies"
 msgstr ""
+"geen betrouwbare kopie: de beste kopie is %1 keer gezien in %2 "
+"leesopdrachten, %3 verschillende kopieën"
 
 #: core/ripengine.cpp:1094
 #, qt-format
@@ -1421,18 +1525,21 @@ msgid ""
 "Error recovery for sectors %1..%2: %3 of %4 resolved after %5 reads, %6 "
 "given up (no data at all)"
 msgstr ""
+"Foutcorrectie voor sectoren %1..%2: %3 van %4 opgehaald na %5 "
+"leesopdrachten, %6 opgegeven (geen gegevens)"
 
 #: core/ripengine.cpp:1095
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Error recovery for sectors %1..%2: %3 of %4 resolved after %5 reads"
 msgstr ""
+"Foutcorrectie voor sectoren %1..%2: %3 van %4 opgelost na %5 leesopdrachten"
 
 #: core/ripengine.cpp:1140
 #, qt-format
 msgctxt "Audex::RipEngine|"
 msgid "Suspicious position at LBA %1 (drive sector %2): %3"
-msgstr ""
+msgstr "Verdachte positie bij LBA %1 (schijfsector %2): %3"
 
 #: core/ripengine.cpp:1142
 msgctxt "Audex::RipEngine|"
@@ -1440,6 +1547,8 @@ msgid ""
 "More suspicious positions follow; they are not logged one by one, the rip "
 "log lists them."
 msgstr ""
+"Meer verdachte posities volgen; deze worden niet afzonderlijk gelogd, de "
+"riplog vermeldt ze."
 
 #: device/drivelock.cpp:124
 #, qt-format
@@ -1451,64 +1560,64 @@ msgstr "Kan %1 niet openen: %2"
 #, qt-format
 msgctxt "Audex::DriveLock|"
 msgid "%1 is in use by another Audex program (Audex or audex-cli)."
-msgstr ""
+msgstr "%1 wordt gebruikt door een ander Audex programma (Audex of audex-cli)."
 
 #: device/drivelock.cpp:132
 #, qt-format
 msgctxt "Audex::DriveLock|"
 msgid "Cannot lock %1: %2"
-msgstr ""
+msgstr "Can %1 niet vergrendelen: %2"
 
 #: encoding/encodedoutputs.cpp:267
 #, qt-format
 msgctxt "Audex::EncodedOutputs|"
 msgid "the encoder did not create %1"
-msgstr ""
+msgstr "de encoder maakte %1 niet"
 
 #: encoding/encodedoutputs.cpp:278
 #, qt-format
 msgctxt "Audex::EncodedOutputs|"
 msgid "cannot rename %1"
-msgstr ""
+msgstr "kan %1 niet hernoemen"
 
 #: encoding/encodedoutputs.cpp:384 encoding/encodedoutputs.cpp:393
 msgctxt "Audex::EncodedOutputs|"
 msgid "Encoding was aborted."
-msgstr ""
+msgstr "Coderen was afgebroken."
 
 #: encoding/encodedoutputs.cpp:391
 #, qt-format
 msgctxt "Audex::EncodedOutputs|"
 msgid "%1 is already complete; segments of one file must be consecutive."
-msgstr ""
+msgstr "%1 is al afgerond; segmenten van een bestand moeten opvolgend zijn."
 
 #: encoding/registry.cpp:134
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1 is not a WAVE file."
-msgstr ""
+msgstr "%1 is geen WAVE-bestand"
 
 #: encoding/registry.cpp:139
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1 contains no audio data."
-msgstr ""
+msgstr "%1 bevat geen audiogegevens"
 
 #: encoding/registry.cpp:147
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1 is not 16 bit stereo PCM at 44.1 kHz."
-msgstr ""
+msgstr "%1 is niet 16 bit stereo PCM met een frequentie van 44,1 kHz."
 
 #: encoding/registry.cpp:238
 msgctxt "Audex::Encoding|"
 msgid "No encoder command configured."
-msgstr ""
+msgstr "Geen opdracht voor de encoder geconfigureerd."
 
 #: encoding/registry.cpp:240
 msgctxt "Audex::Encoding|"
 msgid "The encoder command must contain $o for the output file."
-msgstr ""
+msgstr "De encoder moet $o bevatten voor het uitvoerbestand."
 
 #: encoding/registry.cpp:249
 #, qt-format
@@ -1519,77 +1628,77 @@ msgstr "Kan \"%1\" niet starten: %2"
 #: encoding/registry.cpp:261
 msgctxt "Audex::Encoding|"
 msgid "The encoder is not running."
-msgstr ""
+msgstr "De encoder draait niet."
 
 #: encoding/registry.cpp:266 encoding/registry.cpp:300
 msgctxt "Audex::Encoding|"
 msgid "Encoding was aborted."
-msgstr ""
+msgstr "Het coderen was afgebroken."
 
 #: encoding/registry.cpp:272
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "The encoder failed (exit code %1): %2"
-msgstr ""
+msgstr "De encoder heeft gefaald (exit code %1): %2"
 
 #: encoding/registry.cpp:297
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "Cannot send data to the encoder: %1"
-msgstr ""
+msgstr "Kan geen gegevens naar de encoder sturen: %1"
 
 #: encoding/registry.cpp:304
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "The encoder stopped accepting data: %1 %2"
-msgstr ""
+msgstr "De encoder stopte met gegevens accepteren: %1 %2"
 
 #: encoding/registry.cpp:350
 msgctxt "Audex::Encoding|"
 msgid "File suffix"
-msgstr ""
+msgstr "Bestandsextensie"
 
 #: encoding/registry.cpp:413
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1: not an Audex encoder plugin"
-msgstr ""
+msgstr "%1: geen Audex-encoderplugin"
 
 #: encoding/registry.cpp:419
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1: cannot be loaded (%2)"
-msgstr ""
+msgstr "%1: kan niet geladen worden (%2)"
 
 #: encoding/registry.cpp:423
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1: \"%2\" already loaded, skipped"
-msgstr ""
+msgstr "%1: \"%2\" al geladen, overgeslagen"
 
 #: encoding/registry.cpp:428
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1: %2 (%3)"
-msgstr ""
+msgstr "%1: %2 (%3)"
 
 #: encoding/tagwriter.cpp:250
 msgctxt "Audex::TagWriter|"
 msgid "The file has no Vorbis comment block."
-msgstr ""
+msgstr "Het bestand heeft geen Vorbis-commentaarblok."
 
 #: encoding/tagwriter.cpp:255 encoding/tagwriter.cpp:295
 #: encoding/tagwriter.cpp:324 encoding/tagwriter.cpp:347
 #: encoding/tagwriter.cpp:355 encoding/tagwriter.cpp:379
 msgctxt "Audex::TagWriter|"
 msgid "Cannot save the tags."
-msgstr ""
+msgstr "Kan de labels niet opslaan."
 
 #: encoding/tagwriter.cpp:279
 #, qt-format
 msgctxt "Audex::TagWriter|"
 msgid "TagLib does not know .%1 files, they stay untagged."
-msgstr ""
+msgstr "TagLib kent .%1 bestanden niet, ze blijven ongelabeld."
 
 #: encoding/tagwriter.cpp:318 encoding/tagwriter.cpp:330
 #: encoding/tagwriter.cpp:337 encoding/tagwriter.cpp:344
@@ -1597,12 +1706,12 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::TagWriter|"
 msgid "Cannot read %1 for tagging."
-msgstr ""
+msgstr "Kan %1 niet inlezen om labels toe te voegen."
 
 #: metadata/cdinfo.cpp:75
 msgctxt "Audex::CDInfo|"
 msgid "pressed CD"
-msgstr ""
+msgstr "geperste cd"
 
 #: metadata/cdinfo.cpp:83
 msgctxt "Audex::CDInfo|medium"
@@ -1612,46 +1721,46 @@ msgstr "onbekend"
 #: metadata/gnudb.cpp:220 metadata/gnudb.cpp:435
 msgctxt "Audex::Gnudb|"
 msgid "gnudb: unexpected answer"
-msgstr ""
+msgstr "gnudb: onverwacht antwoord"
 
 #: metadata/gnudb.cpp:331
 msgctxt "Audex::Gnudb|"
 msgid "gnudb: the entry contains no titles"
-msgstr ""
+msgstr "gnudb: dit item bevat geen titels"
 
 #: metadata/lookup.cpp:78
 msgctxt "Audex::MetadataLookup|"
 msgid "Provider was deleted"
-msgstr ""
+msgstr "Toeleverancier is verwijderd"
 
 #: metadata/metadata.cpp:56
 #, qt-format
 msgctxt "Audex::CoverArt|"
 msgid "%1 is not an image."
-msgstr ""
+msgstr "%1 is geen afbeelding."
 
 #: metadata/metadata.cpp:64
 msgctxt "Audex::CoverArt|"
 msgid "There is no cover to save."
-msgstr ""
+msgstr "Er is geen hoes om op te slaan."
 
 #: metadata/musicbrainz.cpp:99
 #, qt-format
 msgctxt "Audex::MusicBrainz|"
 msgid "Invalid MusicBrainz response: %1"
-msgstr ""
+msgstr "Ongeldig antwoord van MusicBrainz: %1"
 
 #. length of a track in the track list: %1 minutes, %2 seconds with two digits
 #: models/cdinfomodel.cpp:34
 #, qt-format
 msgctxt "Audex::CDInfoModel|track length"
 msgid "%1:%2"
-msgstr ""
+msgstr "%1:%2"
 
 #: models/cdinfomodel.cpp:115
 msgctxt "Audex::CDInfoModel|"
 msgid "Hidden track"
-msgstr ""
+msgstr "Verborgen track"
 
 #: models/cdinfomodel.cpp:117
 #, qt-format
@@ -1668,21 +1777,21 @@ msgstr "Track %1"
 #: models/cdinfomodel.cpp:174
 msgctxt "Audex::CDInfoModel|"
 msgid "Hidden track one audio (before track 1)"
-msgstr ""
+msgstr "Verborgen track één audio (voor track 1)"
 
 #: models/cdinfomodel.cpp:176
 #, qt-format
 msgctxt "Audex::CDInfoModel|"
 msgid "Data track (session %1), cannot be ripped"
-msgstr ""
+msgstr "Gegevenstrack (sessie %1), kan niet geript worden"
 
 #: models/cdinfomodel.cpp:178
 #, qt-format
 msgctxt "Audex::CDInfoModel|"
 msgid "%n sector(s), LBA %1 – %2"
 msgid_plural "%n sector(s), LBA %1 – %2"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n sector, LBA %1 – %2"
+msgstr[1] "%n sectoren, LBA %1 – %2"
 
 #: models/cdinfomodel.cpp:181
 msgctxt "Audex::CDInfoModel|"
@@ -1692,7 +1801,7 @@ msgstr "Componist"
 #: models/cdinfomodel.cpp:182
 msgctxt "Audex::CDInfoModel|"
 msgid "Songwriter"
-msgstr "Songwriter"
+msgstr "Liedschrijver"
 
 #: models/cdinfomodel.cpp:183
 msgctxt "Audex::CDInfoModel|"
@@ -1708,7 +1817,7 @@ msgstr "Commentaar"
 #, qt-format
 msgctxt "Audex::CDInfoModel|"
 msgid "%1: %2"
-msgstr ""
+msgstr "%1: %2"
 
 #: models/cdinfomodel.cpp:249
 msgctxt "Audex::CDInfoModel|"
@@ -1718,7 +1827,7 @@ msgstr "Rip"
 #: models/cdinfomodel.cpp:251
 msgctxt "Audex::CDInfoModel|"
 msgid "#"
-msgstr ""
+msgstr "#"
 
 #: models/cdinfomodel.cpp:253
 msgctxt "Audex::CDInfoModel|"
@@ -1740,22 +1849,22 @@ msgstr "Lengte"
 msgctxt "Audex::AccurateRip|"
 msgid "No frame 450 match in %n probed track(s)."
 msgid_plural "No frame 450 match in %n probed track(s)."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Geen frame 450 komt overeen in %n onderzochte track."
+msgstr[1] "Geen frame 450 komt overeen in %n onderzochte tracks."
 
 #: online/accuraterip.cpp:303
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "Only %1 of %n probed track(s) match at offset %2."
 msgid_plural "Only %1 of %n probed track(s) match at offset %2."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Slechts %1 van %n onderzochte track komt overeen op offset %2."
+msgstr[1] "Slechts %1 van %n onderzochte tracks komt overeen op offset %2."
 
 #: online/accuraterip.cpp:330
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "Extracting track %1 failed: %2"
-msgstr ""
+msgstr "Extraheren van track %1 mislukte: %2"
 
 #: online/accuraterip.cpp:336
 #, qt-format
@@ -1767,7 +1876,11 @@ msgid_plural ""
 "Offset %1: %2 of %n probed track(s) match, track %3 accurately ripped "
 "(confidence %4)."
 msgstr[0] ""
+"Offset %1: %2 van %n onderzochte track, track %3 accuraat geript (zekerheid: "
+"%4)."
 msgstr[1] ""
+"Offset %1: %2 van %n onderzochte tracks, track %3 accuraat geript "
+"(zekerheid: %4)."
 
 #: online/accuraterip.cpp:341
 #, qt-format
@@ -1779,17 +1892,21 @@ msgid_plural ""
 "Offset %1 matched frame 450 in %n track(s), but track %2 does not match the "
 "database."
 msgstr[0] ""
+"Offset %1 kwam overeen met frame 450 in %n track, maar track %2 komt niet "
+"overeen met de database."
 msgstr[1] ""
+"Offset %1 kwam overeen met frame 450 in %n tracks, maar track %2 komt niet "
+"overeen met de database."
 
 #: online/accuraterip.cpp:364
 msgctxt "Audex::AccurateRip|"
 msgid "AccurateRip verification"
-msgstr ""
+msgstr "AccurateRip-verificatie"
 
 #: online/accuraterip.cpp:368
 msgctxt "Audex::AccurateRip|"
 msgid "Disc not found in the AccurateRip database."
-msgstr ""
+msgstr "Schijf niet gevonden in de AccurateRip-database."
 
 #: online/accuraterip.cpp:408
 #, qt-format
@@ -1801,7 +1918,7 @@ msgstr "Track %1"
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "%1: accurately ripped (%2, confidence %3 of %4 submissions)"
-msgstr ""
+msgstr "%1: accuraat geript (%2, zekerheid %3 van %4 inzendingen)"
 
 #: online/accuraterip.cpp:424
 #, qt-format
@@ -1810,55 +1927,57 @@ msgid ""
 "%1: accurately ripped, other pressing with offset %2 (confidence %3 of %4 "
 "submissions)"
 msgstr ""
+"%1: accuraat geript, andere persing met offset %2 (zekerheid %3 van %4 "
+"inzendingen)"
 
 #: online/accuraterip.cpp:431
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "%1: NOT accurately ripped (database expects %2, confidence %3)"
-msgstr ""
+msgstr "%1: NIET accuraat geript (database verwacht %2, zekerheid %3)"
 
 #: online/accuraterip.cpp:437
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "%1: not in database"
-msgstr ""
+msgstr "%1: niet in database"
 
 #: online/accuraterip.cpp:448
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "Warning: %n track(s) could NOT be verified as accurate."
 msgid_plural "Warning: %n track(s) could NOT be verified as accurate."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Waarschuwing: %n track kon NIET als accuraat worden geverifieerd."
+msgstr[1] "Waarschuwing: %n tracks kon NIET als accuraat worden geverifieerd."
 
 #: online/accuraterip.cpp:450
 msgctxt "Audex::AccurateRip|"
 msgid "All tracks accurately ripped."
-msgstr ""
+msgstr "Alle tracks accuraat geript."
 
 #: online/accuraterip.cpp:452
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "%n track(s) accurately ripped, %1 not present in the database."
 msgid_plural "%n track(s) accurately ripped, %1 not present in the database."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n track accuraat geript, %1 niet aanwezig in de database."
+msgstr[1] "%n tracks accuraat geript, %1 niet aanwezig in de database."
 
 #: online/accuraterip.cpp:454
 msgctxt "Audex::AccurateRip|"
 msgid "No track is present in the AccurateRip database."
-msgstr ""
+msgstr "Geen track is aanwezig in de AccurateRip database."
 
 #: online/accuraterip.cpp:523
 msgctxt "Audex::AccurateRip|"
 msgid "Not found on the server (404)."
-msgstr ""
+msgstr "Niet gevonden op de server (404)."
 
 #: online/blockingfetch.cpp:66 online/blockingfetch.cpp:100
 #, qt-format
 msgctxt "Audex::Online|"
 msgid "timeout after %1 s"
-msgstr ""
+msgstr "time-out na %1 s"
 
 #: online/blockingfetch.cpp:98
 msgctxt "Audex::Online|"
@@ -1868,56 +1987,56 @@ msgstr "geannuleerd"
 #: online/blockingfetch.cpp:108
 msgctxt "Audex::Online|"
 msgid "redirect not allowed"
-msgstr ""
+msgstr "doorverwijzing niet toegestaan"
 
 #: online/coverartarchive.cpp:54
 msgctxt "Audex::CoverArtArchive|"
 msgid "not a Cover Art Archive listing"
-msgstr ""
+msgstr "geen Cover Art Archive vermelding"
 
 #: online/coverartfetcher.cpp:78 online/coverartfetcher.cpp:144
 msgctxt "Audex::CoverArtFetcher|"
 msgid "No network access manager"
-msgstr ""
+msgstr "Geen netwerktoegang beheerder"
 
 #: online/coverartfetcher.cpp:78
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Invalid cover URL"
-msgstr ""
+msgstr "Ongeldige hoes-URL"
 
 #: online/coverartfetcher.cpp:107
 #, qt-format
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Cover image exceeds %1 MiB"
-msgstr ""
+msgstr "Hoesafbeelding overschrijdt %1 MiB"
 
 #: online/coverartfetcher.cpp:125
 #, qt-format
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Cover download failed: %1"
-msgstr ""
+msgstr "Download van hoes mislukte: %1"
 
 #: online/coverartfetcher.cpp:131
 msgctxt "Audex::CoverArtFetcher|"
 msgid "The downloaded file is not an image"
-msgstr ""
+msgstr "Het gedownloade bestand is geen afbeelding"
 
 #: online/coverartfetcher.cpp:144
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Invalid listing URL"
-msgstr ""
+msgstr "De URL van de vermelding is ongeldig"
 
 #: online/coverartfetcher.cpp:167
 #, qt-format
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Cover listing failed: %1"
-msgstr ""
+msgstr "Hoes vermelding mislukte: %1"
 
 #: online/coverartfetcher.cpp:172
 #, qt-format
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Cover listing unreadable: %1"
-msgstr ""
+msgstr "Hoes vermelding onleesbaar: %1"
 
 #: online/ctdb.cpp:187
 msgctxt "Audex::Ctdb|"
@@ -1927,39 +2046,39 @@ msgstr "onverwacht antwoord"
 #: online/ctdb.cpp:212
 msgctxt "Audex::Ctdb|"
 msgid "untrusted CTDB recovery URL"
-msgstr ""
+msgstr "onvertrouwde CTDB herstel-URL"
 
 #: online/ctdb.cpp:220
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "incomplete recovery data (%1 of %2 bytes)"
-msgstr ""
+msgstr "incomplete herstelgegevens (%1 van %2 bytes)"
 
 #: online/ctdb.cpp:261
 msgctxt "Audex::Ctdb|"
 msgid "CUETools database (CTDB) verification"
-msgstr ""
+msgstr "CUETools-database (CTDB) verificatie"
 
 #: online/ctdb.cpp:262
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "TOC ID %1"
-msgstr ""
+msgstr "TOC ID %1"
 
 #: online/ctdb.cpp:264
 msgctxt "Audex::Ctdb|"
 msgid "Disc not found in the CUETools database."
-msgstr ""
+msgstr "Schijf niet gevonden in de CUETools-database."
 
 #: online/ctdb.cpp:375
 msgctxt "Audex::Ctdb|"
 msgid "different audio length or format"
-msgstr ""
+msgstr "verschillende lengte of indeling van audio"
 
 #: online/ctdb.cpp:377
 msgctxt "Audex::Ctdb|"
 msgid "not compared, not all tracks were ripped"
-msgstr ""
+msgstr "niet vergeleken, niet alle tracks waren geript"
 
 #: online/ctdb.cpp:387
 msgctxt "Audex::Ctdb|"
@@ -1969,13 +2088,13 @@ msgstr "geen overeenkomst"
 #: online/ctdb.cpp:389
 msgctxt "Audex::Ctdb|"
 msgid "accurately ripped"
-msgstr ""
+msgstr "accuraat geript"
 
 #: online/ctdb.cpp:391
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "accurately ripped, other pressing with offset %1"
-msgstr ""
+msgstr "accuraat geript, andere persing met offset %1"
 
 #: online/ctdb.cpp:427
 #, qt-format
@@ -1987,78 +2106,80 @@ msgstr "Track %1"
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "%1: accurately ripped (confidence %2 of %3)"
-msgstr ""
+msgstr "%1 accuraat geript (zekerheid %2 van %3)"
 
 #: online/ctdb.cpp:435
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "%1: NOT accurately ripped"
-msgstr ""
+msgstr "%1 NIET accuraat geript"
 
 #: online/ctdb.cpp:438
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "%1: cannot be verified (no track checksums in the database)"
 msgstr ""
+"%1 kan niet geverifieerd worden (geen controlesommen van de track in de "
+"database)"
 
 #: online/ctdb.cpp:443
 msgctxt "Audex::Ctdb|"
 msgid "Other pressings are only recognized when AccurateRip knows the disc."
-msgstr ""
+msgstr "Andere persingen worden alleen herkend als AccurateRip de schijf kent."
 
 #: online/ctdb.cpp:448
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "Warning: %n track(s) do not match the CUETools database."
 msgid_plural "Warning: %n track(s) do not match the CUETools database."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Waarschuwing: %n track komt niet overeen met de CUETools-database."
+msgstr[1] "Waarschuwing: %n tracks komt niet overeen met de CUETools-database."
 
 #: online/ctdb.cpp:450
 msgctxt "Audex::Ctdb|"
 msgid "All tracks accurately ripped."
-msgstr ""
+msgstr "Alle tracks zijn accuraat geript."
 
 #: online/ctdb.cpp:452
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "%n track(s) accurately ripped, %1 cannot be verified."
 msgid_plural "%n track(s) accurately ripped, %1 cannot be verified."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%n track accuraat geript, %1 kan niet geverifieerd worden."
+msgstr[1] "%n tracks accuraat geript, %1 kan niet geverifieerd worden."
 
 #: online/gnudbprovider.cpp:153
 msgctxt "Audex::GnudbProvider|"
 msgid "gnudb needs an email address; see the settings"
-msgstr ""
+msgstr "gnudb vereist een e-mailadres; zie de instellingen"
 
 #: online/gnudbprovider.cpp:157
 msgctxt "Audex::GnudbProvider|"
 msgid "No network access manager"
-msgstr ""
+msgstr "Geen netwerktoegang beheerder"
 
 #: online/musicbrainzprovider.cpp:106
 msgctxt "Audex::MusicBrainzProvider|"
 msgid "No network access manager"
-msgstr ""
+msgstr "Geen netwerktoegang beheerder"
 
 #: plugins/aiff/aiffencoder.cpp:128
 #, qt-format
 msgctxt "AiffEncoder|"
 msgid "%1 is not an AIFF file."
-msgstr ""
+msgstr "%1is geen AIFF-bestand."
 
 #: plugins/aiff/aiffencoder.cpp:133 plugins/aiff/aiffencoder.cpp:144
 #, qt-format
 msgctxt "AiffEncoder|"
 msgid "%1 contains no audio data."
-msgstr ""
+msgstr "%1 bevat geen audiogegevens"
 
 #: plugins/aiff/aiffencoder.cpp:141
 #, qt-format
 msgctxt "AiffEncoder|"
 msgid "%1 is not 16 bit stereo PCM at 44.1 kHz."
-msgstr ""
+msgstr "%1 is niet 16 bit stereo PCM met een frequentie van 44,1 kHz."
 
 #: plugins/flac/flacencoder.cpp:33
 msgctxt "FlacEncoder|"
@@ -2070,87 +2191,90 @@ msgctxt "FlacEncoder|"
 msgid ""
 "0 = fastest, 8 = smallest files. The audio data is identical for all levels."
 msgstr ""
+"0 = snelste, 8 = kleinste bestanden. De audiogegevens zijn identiek voor "
+"alle niveaus."
 
 #: plugins/flac/flacencoder.cpp:42
 msgctxt "FlacEncoder|"
 msgid "Verify while encoding"
-msgstr ""
+msgstr "Verifieer tijdens het coderen"
 
 #: plugins/flac/flacencoder.cpp:45
 msgctxt "FlacEncoder|"
 msgid "Decode the output in parallel and compare it with the input."
-msgstr ""
+msgstr "Decodeer de uitvoer parallel en vergelijk het met de invoer."
 
 #: plugins/flac/flacencoder.cpp:68
 msgctxt "FlacEncoder|"
 msgid "Cannot create the FLAC encoder."
-msgstr ""
+msgstr "Kan de FLAC-encoder niet maken."
 
 #: plugins/flac/flacencoder.cpp:86
 msgctxt "FlacEncoder|"
 msgid "Cannot configure the FLAC encoder."
-msgstr ""
+msgstr "Kan de FLAC-encoder niet configureren."
 
 #: plugins/flac/flacencoder.cpp:93
 #, qt-format
 msgctxt "FlacEncoder|"
 msgid "Cannot start the FLAC encoder: %1"
-msgstr ""
+msgstr "Kan de FLAC-encoder niet starten: %1"
 
 #: plugins/flac/flacencoder.cpp:112
 msgctxt "FlacEncoder|"
 msgid "The FLAC encoder is not open."
-msgstr ""
+msgstr "De FLAC-encoder draait niet."
 
 #: plugins/flac/flacencoder.cpp:142
 msgctxt "FlacEncoder|"
 msgid "FLAC verification failed: the encoded audio differs from the input."
 msgstr ""
+"FLAC-verificatie mislukte: de gecodeerde audio verschilt van de invoer."
 
 #: plugins/flac/flacencoder.cpp:143
 #, qt-format
 msgctxt "FlacEncoder|"
 msgid "FLAC encoder error: %1"
-msgstr ""
+msgstr "FLAC-encoder fout: %1"
 
 #: plugins/flac/flacencoder.cpp:177
 msgctxt "FlacEncoder|"
 msgid "Cannot create the FLAC decoder."
-msgstr ""
+msgstr "Kan de FLAC-decoder niet maken."
 
 #: plugins/flac/flacencoder.cpp:182
 #, qt-format
 msgctxt "FlacEncoder|"
 msgid "Cannot open %1 for reading."
-msgstr ""
+msgstr "Can %1 niet openen om te lezen."
 
 #: plugins/flac/flacencoder.cpp:186
 #, qt-format
 msgctxt "FlacEncoder|"
 msgid "%1 is not 16 bit stereo audio at 44.1 kHz."
-msgstr ""
+msgstr "%1 is niet 16 bit stereo geluid met een frequentie van 44,1 kHz."
 
 #: plugins/flac/flacencoder.cpp:202
 msgctxt "FlacEncoder|"
 msgid "FLAC decoding failed: the MD5 checksum does not match."
-msgstr ""
+msgstr "FLAC decoderen mislukte: de MD5-controlesom komt niet overeen."
 
 #: plugins/flac/flacencoder.cpp:222
 #, qt-format
 msgctxt "FlacEncoder|"
 msgid "FLAC decoder error: %1"
-msgstr ""
+msgstr "FLAC-decoder fout: %1"
 
 #: plugins/flac/flacencoder.cpp:230
 msgctxt "FlacEncoder|"
 msgid "Unexpected FLAC frame format."
-msgstr ""
+msgstr "Onverwacht FLAC-frameformaat."
 
 #: plugins/flac/flacencoder.cpp:256
 #, qt-format
 msgctxt "FlacEncoder|"
 msgid "FLAC decoding error: %1"
-msgstr ""
+msgstr "FLAC-decoderingsfout: %1"
 
 #: plugins/mp3/lameencoder.cpp:31
 msgctxt "LameEncoder|"
@@ -2175,53 +2299,53 @@ msgstr "Constante bitrate"
 #: plugins/mp3/lameencoder.cpp:39
 msgctxt "LameEncoder|"
 msgid "VBR quality (V0 = best)"
-msgstr ""
+msgstr "VBR-kwaliteit (V0 = het beste)"
 
 #: plugins/mp3/lameencoder.cpp:44
 msgctxt "LameEncoder|"
 msgid "V0 ≈ 245 kbit/s, V2 ≈ 190 kbit/s, V5 ≈ 130 kbit/s"
-msgstr ""
+msgstr "V0 ≈ 245 kbit/s, V2 ≈ 190 kbit/s, V5 ≈ 130 kbit/s"
 
 #: plugins/mp3/lameencoder.cpp:48
 msgctxt "LameEncoder|"
 msgid "ABR/CBR bitrate (kbit/s)"
-msgstr ""
+msgstr "ABR/CBR bitsnelheid (kbit/s)"
 
 #: plugins/mp3/lameencoder.cpp:53
 msgctxt "LameEncoder|"
 msgid "Constant bitrate uses the nearest MP3 bitrate."
-msgstr ""
+msgstr "Constante bitsnelheid gebruikt de dichtstbijzijnde MP3-bitsnelheid."
 
 #: plugins/mp3/lameencoder.cpp:84
 msgctxt "LameEncoder|"
 msgid "Cannot create the LAME encoder."
-msgstr ""
+msgstr "Kan de LAME-encoder niet maken."
 
 #: plugins/mp3/lameencoder.cpp:111
 msgctxt "LameEncoder|"
 msgid "Invalid LAME encoder settings."
-msgstr ""
+msgstr "Ongeldige LAME-encoder instellingen."
 
 #: plugins/mp3/lameencoder.cpp:126 plugins/mp3/lameencoder.cpp:137
 #, qt-format
 msgctxt "LameEncoder|"
 msgid "LAME encoder error %1."
-msgstr ""
+msgstr "LAME-encoder fout %1."
 
 #: plugins/mp3/lameencoder.cpp:133
 msgctxt "LameEncoder|"
 msgid "The LAME encoder is not open."
-msgstr ""
+msgstr "De LAME-encoder is niet open."
 
 #: plugins/mp3/lameencoder.cpp:156
 msgctxt "LameEncoder|"
 msgid "Cannot write the MP3 file."
-msgstr ""
+msgstr "Kan de MP3-bestanden niet schrijven."
 
 #: plugins/opus/opusencoder.cpp:31
 msgctxt "OpusEncoder|"
 msgid "Bitrate (kbit/s)"
-msgstr ""
+msgstr "Bitsnelheid (kbit/s)"
 
 #: plugins/opus/opusencoder.cpp:36
 msgctxt "OpusEncoder|"
@@ -2672,7 +2796,7 @@ msgstr "De CD+G-graphics worden gelezen..."
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G: %1"
-msgstr "CD+G: %1"
+msgstr ""
 
 #: utils/ripjob.cpp:477
 #, qt-format
@@ -2994,10 +3118,14 @@ msgstr ""
 #: utils/ripverify.cpp:448
 msgctxt "Audex::Verify|"
 msgid "Result: the rip is not correct (anymore)."
-msgstr ""
+msgstr "Resultaat: de rip is (niet langer) correct."
 
 #: utils/ripverify.cpp:451
 #, qt-format
 msgctxt "Audex::Verify|"
 msgid "Result: %1"
 msgstr "Resultaat: %1"
+
+#~ msgctxt "Audex::Cdg|"
+#~ msgid "Reading the CD+G sub-channel (1 of 2)..."
+#~ msgstr "Het CD+G-subkanaal lezen (1 van de 2)..."
