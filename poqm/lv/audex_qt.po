@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: audex\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"PO-Revision-Date: 2026-12-27 17:20+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -904,23 +904,13 @@ msgid "the drive does not deliver the raw sub-channel"
 msgstr "diskdzinis neizsniedz neapstrādāto apakškanālu"
 
 #: core/cdg.cpp:570 core/cdg.cpp:615
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cdg|"
-#| msgid ""
-#| "Reading %n sector(s) of the CD+G sub-channel again: the two reads "
-#| "differ..."
-#| msgid_plural ""
-#| "Reading %n sector(s) of the CD+G sub-channel again: the two reads "
-#| "differ..."
+#, qt-format
 msgctxt "Audex::Cdg|"
 msgid "Reading %n sector(s) of the CD+G sub-channel again..."
 msgid_plural "Reading %n sector(s) of the CD+G sub-channel again..."
-msgstr[0] ""
-"Vēlreiz nolasa %n CD+G apakškanāla sektoru: abas nolasīšanas atšķiras..."
-msgstr[1] ""
-"Vēlreiz nolasa %n CD+G apakškanāla sektorus: abas nolasīšanas atšķiras..."
-msgstr[2] ""
-"Vēlreiz nolasa %n CD+G apakškanāla sektoru: abas nolasīšanas atšķiras..."
+msgstr[0] "Vēlreiz nolasa %n CD+G apakškanāla sektoru..."
+msgstr[1] "Vēlreiz nolasa %n CD+G apakškanāla sektorus..."
+msgstr[2] "Vēlreiz nolasa %n CD+G apakškanāla sektoru..."
 
 #: core/cdg.cpp:593
 msgctxt "Audex::Cdg|"
@@ -2848,12 +2838,9 @@ msgid "The disc carries no CD+G graphics; no .cdg files are written."
 msgstr "Diskā nav CD+G grafikas; .cdg datnes netiek ierakstītas."
 
 #: utils/ripjob.cpp:445
-#, fuzzy
-#| msgctxt "Audex::RipJob|"
-#| msgid "Reading the CD+G graphics (the sub-channel, twice)..."
 msgctxt "Audex::RipJob|"
 msgid "Reading the CD+G graphics..."
-msgstr "Nolasa CD+G grafiku (apakškanālu, divreiz)..."
+msgstr "Nolasa CD+G grafiku..."
 
 #: utils/ripjob.cpp:475
 #, qt-format
@@ -2869,8 +2856,11 @@ msgid ""
 msgid_plural ""
 "CD+G: %n sector(s) could not be read; the graphics stored there are missing."
 msgstr[0] ""
+"CD+G: neizdevās nolasīt %n sektoru; trūkst tajā saglabātās grafikas."
 msgstr[1] ""
+"CD+G: neizdevās nolasīt %n sektorus; trūkst tajos saglabātās grafikas."
 msgstr[2] ""
+"CD+G: neizdevās nolasīt %n sektoru; trūkst tajos saglabātās grafikas."
 
 #: utils/ripjob.cpp:481
 #, qt-format
@@ -2915,9 +2905,9 @@ msgstr[2] ""
 msgctxt "Audex::RipJob|"
 msgid "CD+G: %n sector(s) read again, %1 still with errors."
 msgid_plural "CD+G: %n sector(s) read again, %1 still with errors."
-msgstr[0] "CD+G: %n sektors nolasīts vēlreiz, %1 bez sakritības."
-msgstr[1] "CD+G: %n sektori nolasīti vēlreiz, %1 bez sakritības."
-msgstr[2] "CD+G: %n sektoru nolasīts vēlreiz, %1 bez sakritības."
+msgstr[0] "CD+G: %n sektors nolasīts vēlreiz, %1 joprojām ar kļūdām."
+msgstr[1] "CD+G: %n sektori nolasīti vēlreiz, %1 joprojām ar kļūdām."
+msgstr[2] "CD+G: %n sektoru nolasīts vēlreiz, %1 joprojām ar kļūdām."
 
 #: utils/ripjob.cpp:493
 msgctxt "Audex::RipJob|"
