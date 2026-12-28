@@ -412,6 +412,16 @@ ctest --test-dir build -R '^audex_i18n_tests_' --output-on-failure
 
 **Note:** The integration test validates the translation setup, not the completeness of the production catalogs.
 
+### Recording a Drive
+
+For a bug that depends on the drive or the disc, Audex can record every command it sends to the drive together with the answer:
+```sh
+AUDEX_RECORD_DRIVE=1 audex      # audex-cli works as well
+```
+The recordings are text files in `~/.cache/audex/recordings`, one each time the drive is opened (disc read, rip, drive test); the last 20 are kept. When a rip ends, its recording moves to the folder of the ripped files as `audex-recording.log`. After a crash or a hang it stays in the cache, and its last line is the command that did it.
+
+A recording contains no audio, only which sectors were different when they were read again. It does tell which disc it was, like the rip log. The format is described in `device/recorder.h`.
+
 ### Platform Support
 
 The extraction engine builds as a static library (`audexengine`) depending on Qt Core, Gui, Network and TagLib. Non-Linux builds compile SCSI device access as a stub while maintaining full simulation test coverage (e.g. on FreeBSD).
@@ -422,9 +432,11 @@ What is planned: To enable full FreeBSD support, probably only a CAM transport (
 
 ## Roadmap
 
-- Better MusicBrainz integration.
-- Native FreeBSD CAM transport (`camlib`/`pass(4)`) support.
-- CTDB repair enhancements using suspicious sector locations.
+- MusicBrainz: Enhanced metadata integration
+- FreeBSD: Native support via CAM transport (camlib/pass(4))
+- CTDB: Improved repair functionality using suspicious sector locations
+- CD-Text: Export support as raw binary data
+- Subchannels: Optimized R–W data handling
 
 ---
 
