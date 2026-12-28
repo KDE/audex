@@ -38,9 +38,14 @@ QMutex &folderMutex()
     return mutex;
 }
 
+QString folderIf(bool on)
+{
+    return on || qEnvironmentVariableIsSet("AUDEX_RECORD_DRIVE") ? Recorder::defaultFolder() : QString();
+}
+
 QString &folder()
 {
-    static QString path = qEnvironmentVariableIsSet("AUDEX_RECORD_DRIVE") ? Recorder::defaultFolder() : QString();
+    static QString path = folderIf(false);
     return path;
 }
 
@@ -72,6 +77,11 @@ void Recorder::setFolder(const QString &path)
 {
     const QMutexLocker lock(&folderMutex());
     folder() = path;
+}
+
+void Recorder::setEnabled(bool on)
+{
+    setFolder(folderIf(on));
 }
 
 std::shared_ptr<Recorder> Recorder::create(const QString &device)

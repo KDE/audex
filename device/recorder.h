@@ -46,6 +46,7 @@ public:
     // Where to put recordings, {} = do not record. Off at first, unless
     // AUDEX_RECORD_DRIVE is set. Thread-safe, for the drives opened from then on.
     static void setFolder(const QString &folder);
+    static void setEnabled(bool on); // the default folder; AUDEX_RECORD_DRIVE overrules false
     static QString defaultFolder(); // ~/.cache/audex/recordings
 
     // A new recording; the oldest ones are removed. Null if turned off or if

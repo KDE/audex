@@ -106,6 +106,34 @@ AUDEX_TEST("recording: nothing unless it is turned on")
     AUDEX_CHECK(t, Scsi::Recorder::create(u"/dev/sr0"_s) == nullptr);
 }
 
+AUDEX_TEST("recording: turned on by the setting or the environment")
+{
+    const QTemporaryDir cache;
+    const QByteArray cacheBefore = qgetenv("XDG_CACHE_HOME");
+    const bool wasSet = qEnvironmentVariableIsSet("AUDEX_RECORD_DRIVE");
+    qputenv("XDG_CACHE_HOME", cache.path().toLocal8Bit());
+    for (const bool environment : {false, true}) {
+        if (environment)
+            qputenv("AUDEX_RECORD_DRIVE", "1");
+        else
+            qunsetenv("AUDEX_RECORD_DRIVE");
+        for (const bool setting : {true, false}) {
+            Scsi::Recorder::setEnabled(setting);
+            const QString device = u"/dev/sr%1"_s.arg(int(environment) * 2 + int(setting)); // the names only differ in ms
+            const std::shared_ptr<Scsi::Recorder> recorder = Scsi::Recorder::create(device);
+            AUDEX_CHECK(t, (recorder != nullptr) == (setting || environment));
+            AUDEX_CHECK(t, !recorder || recorder->path().startsWith(cache.filePath(u"audex/recordings/"_s)));
+        }
+    }
+    if (!wasSet)
+        qunsetenv("AUDEX_RECORD_DRIVE");
+    if (cacheBefore.isNull())
+        qunsetenv("XDG_CACHE_HOME");
+    else
+        qputenv("XDG_CACHE_HOME", cacheBefore);
+    Scsi::Recorder::setFolder({});
+}
+
 AUDEX_TEST("recording: commands and their answers, sectors only by what changes")
 {
     const Folder folder;

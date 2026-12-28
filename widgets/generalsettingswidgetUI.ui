@@ -41,6 +41,16 @@ SPDX-License-Identifier: GPL-3.0-or-later
         </property>
        </widget>
       </item>
+      <item>
+       <widget class="QCheckBox" name="kcfg_recordDrive">
+        <property name="toolTip">
+         <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Logs all drive commands and responses to ~/.cache/audex/recordings and moves the file to the rip folder as audex-recording.log afterward. Contains no audio, &lt;i&gt;only&lt;/i&gt; disc title and folder names.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+        <property name="text">
+         <string extracomment="Writes the commands sent to the CD drive to a log file">Log drive commands</string>
+        </property>
+       </widget>
+      </item>
      </layout>
     </widget>
    </item>

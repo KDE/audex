@@ -414,7 +414,7 @@ ctest --test-dir build -R '^audex_i18n_tests_' --output-on-failure
 
 ### Recording a Drive
 
-For a bug that depends on the drive or the disc, Audex can record every command it sends to the drive together with the answer:
+For a bug that depends on the drive or the disc, Audex can record every command it sends to the drive together with the answer. Turn on *Record drive commands for bug reports* in the general settings, or start it with:
 ```sh
 AUDEX_RECORD_DRIVE=1 audex      # audex-cli works as well
 ```

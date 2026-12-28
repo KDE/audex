@@ -10,6 +10,7 @@
 #include <algorithm>
 
 #include "core/cdg.h"
+#include "device/recorder.h"
 #include "encoding/registry.h"
 #include "models/cdinfomodel.h"
 #include "models/profilemodel.h"
@@ -145,6 +146,12 @@ MainWindow::MainWindow(QWidget *parent)
     m_profileModel->ensureAvailableCurrentProfile();
 
     m_cddaModel = new Audex::CDInfoModel(this);
+
+    const auto applyRecording = [] {
+        Audex::Scsi::Recorder::setEnabled(Preferences::recordDrive());
+    };
+    applyRecording(); // before the drive is used
+    connect(Preferences::self(), &Preferences::configChanged, this, applyRecording);
 
     m_discController = new DiscController(this);
     connect(m_discController, &DiscController::discDetected, this, &MainWindow::disc_detected);
