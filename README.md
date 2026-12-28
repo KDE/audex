@@ -1,6 +1,6 @@
 # Audex
 
-Audex is an audio CD ripper featuring a dedicated secure extraction engine, AccurateRip and CUETools Database (CTDB) verification, and automatic image repair.
+Audex is an audio CD ripper engineered for **bit-perfect** extractions, combining a dedicated secure reading engine with **AccurateRip** and **CUETools Database** (CTDB) verification and automatic **image repair**.
 
 | ![Audex main window with a loaded disc: metadata, track list and output profile](screenshots/main-window.png) | ![Time-lapse of a secure rip: reading, verification against AccurateRip and CTDB, encoding and the rip log](screenshots/rip-timelapse.gif) |
 |:---:|:---:|
@@ -38,7 +38,7 @@ Audex is an audio CD ripper featuring a dedicated secure extraction engine, Accu
 - **Verification:** Integrated AccurateRip (v1/v2) and CUETools Database (CTDB) verification.
 - **Hardware Integration:** Per-device read offset correction, overread into lead-in/lead-out and optional C2 error pointer support.
 - **Disc Layout Support:** Supports Hidden Track One Audio (HTOA / Track 0), Enhanced CD / CD-Extra, Mixed Mode CDs, CD-Text, CD-G and Q sub-channel scanning.
-- **Sub-channel Extraction:** Dual-pass sub-channel reading with error-matching recovery, automatic de-interleaving and Q-channel offset correction.
+- **Sub-channel Extraction:** Error detection via CRC and parity, correction and re-reading of faulty sectors, automatic de-interleaving and Q-channel offset correction.
 - **Pregap Handling:** Pregaps can be placed at the end of the preceding track or at the start of their own track.
 
 ### Encoding & Tagging
@@ -82,7 +82,7 @@ All of them also work in a sandbox (Flatpak, Snap).
 
 ### Custom Encoders
 
-Other formats (such as Ogg Vorbis, AAC, ALAC, WavPack, or Monkey's Audio) rely on custom encoders—command-line tools that accept WAVE input via stdout/stdin. Because sandboxed Audex instances cannot execute external binaries, custom encoding is unsupported. It is recommended to rip to FLAC first and to convert the files post-rip outside the sandbox. FLAC preserves the lossless audio, metadata tags and embedded cover art.
+Other formats (such as Ogg Vorbis, AAC, ALAC, WavPack, or Monkey's Audio) rely on custom encoders—command-line tools that accept WAVE input via stdin. Because sandboxed Audex packages (e.g., Flatpak, Snap) cannot execute external binaries, custom encoding is unavailable there. Instead, rip to FLAC first and convert the files outside the sandbox afterward; FLAC preserves lossless audio, metadata tags, and embedded cover art.
 
 ### Drive Access
 
@@ -433,10 +433,15 @@ What is planned: To enable full FreeBSD support, probably only a CAM transport (
 ## Roadmap
 
 - MusicBrainz: Enhanced metadata integration
+- Discogs: Additional metadata source
+- CTDB: Submit verified rips (opt-in)
 - FreeBSD: Native support via CAM transport (camlib/pass(4))
 - CTDB: Improved repair functionality using suspicious sector locations
+- Damaged discs: Combine rips from several drives into one
 - CD-Text: Export support as raw binary data
-- Subchannels: Optimized R–W data handling
+- Sub-channel:
+  - Read audio and sub-channel data in a single pass
+  - Support saving extracted sub-channel data (R-W) as raw binary data
 
 ---
 
