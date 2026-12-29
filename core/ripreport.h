@@ -10,6 +10,7 @@
 #include <QMap>
 #include <QStringList>
 
+#include "drivefeatures.h"
 #include "ripengine.h"
 #include "toc.h"
 
@@ -23,6 +24,8 @@ struct ReportContext {
     QString medium; // "pressed CD", "CD-R (lead-in 97:24:01, ...)"
     QString gapHandling; // track files: where the pre-gaps went (empty for an image)
     Rip::RipOptions options;
+    StreamInfo stream;
+    bool noCache = false; // found by the drive test
     Cdda::Toc toc;
     QStringList fileNames; // per segment
     QStringList driveNotes; // capability warnings etc.

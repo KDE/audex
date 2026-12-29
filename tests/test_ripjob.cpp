@@ -412,6 +412,22 @@ AUDEX_TEST("rip job: without an answer of the databases every track is read secu
     }
 }
 
+AUDEX_TEST("rip job: the log tells whether the drive reads accurately")
+{
+    for (const bool accurate : {true, false}) {
+        const QTemporaryDir dir;
+        RipRequest rq = request(testDisc(), dir, false);
+        rq.stream = {accurate ? Rip::Feature::Yes : Rip::Feature::No, true, accurate ? 0 : 12};
+        rq.noCache = true;
+        rq.options.cacheDefeat = false;
+        const Outcome o = run(rq);
+        AUDEX_CHECK(t, o.finished && o.summary.completed);
+        AUDEX_CHECK(t, o.summary.extraction.status == (accurate ? JobStatus::Success : JobStatus::Warning));
+        AUDEX_CHECK_MSG(t, o.log.contains(accurate ? u"Accurate stream         : Yes (measured"_s : u"Accurate stream         : No (measured"_s), o.log);
+        AUDEX_CHECK_MSG(t, o.log.contains(u"Defeat audio cache      : No (not needed"_s), o.log);
+    }
+}
+
 AUDEX_TEST("rip job: canceled while another reader has the drive")
 {
     const QTemporaryDir dir;

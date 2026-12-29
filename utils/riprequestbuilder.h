@@ -100,12 +100,7 @@ public:
     // are a few samples off after every seek, which Audex does not realign.
     // Secure rips then flag almost every sector, fast rips are shifted.
     // Measured by the drive test, or, untested, as the drive reports it.
-    struct StreamWarning {
-        bool warn = false;
-        bool measured = false; // by the drive test; otherwise reported by the drive
-        int jitterSamples = 0; // measured
-    };
-    StreamWarning streamWarning() const;
+    Audex::Rip::StreamInfo streamInfo() const;
 
     QString outputDirectory() const; // folder of the (first) audio file
     bool isImageFile() const;

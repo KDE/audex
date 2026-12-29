@@ -33,6 +33,13 @@ enum class Feature {
     No
 };
 
+// "Accurate stream": reads are not off after a seek
+struct StreamInfo {
+    Feature accurate = Feature::Unknown;
+    bool measured = false; // by the drive test; otherwise reported by the drive
+    int jitterSamples = 0; // measured
+};
+
 struct FeatureCheck {
     QString id; // burst, stream, cache, c2, overread, subchannel
     QString name;

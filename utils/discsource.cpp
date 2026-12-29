@@ -229,7 +229,7 @@ DiscReadResult readDisc(const DriveEntry &drive)
     result.driveModel = id.model;
     result.c2Known = id.capabilities.has_value();
     result.c2Capable = id.capabilities && id.capabilities->c2Pointers;
-    if (id.capabilities) { // the rip warns about a drive without it (RipRequestBuilder::streamWarning())
+    if (id.capabilities) { // the rip warns about a drive without it (RipRequestBuilder::streamInfo())
         const QMutexLocker lock(&stalledMutex());
         reportedStreams().insert(drive.id, id.capabilities->accurateStream);
     }

@@ -481,19 +481,15 @@ bool RipRequestBuilder::validate(QString *error, QStringList *existingFiles, QSt
     return true;
 }
 
-RipRequestBuilder::StreamWarning RipRequestBuilder::streamWarning() const
+Audex::Rip::StreamInfo RipRequestBuilder::streamInfo() const
 {
-    StreamWarning w;
     const Audex::Rip::DriveFeatures f = DeviceSettings::features(m_driveUdi);
-    if (f.accurateStream == Audex::Rip::Feature::No) {
-        w.warn = true;
-        w.measured = true;
-        w.jitterSamples = f.jitterSamples;
-    } else if (f.accurateStream == Audex::Rip::Feature::Unknown) {
-        const std::optional<bool> reported = Audex::reportedAccurateStream(m_drive.id);
-        w.warn = reported.has_value() && !*reported;
-    }
-    return w;
+    if (f.accurateStream != Audex::Rip::Feature::Unknown)
+        return {f.accurateStream, true, f.jitterSamples};
+    Audex::Rip::StreamInfo stream;
+    if (const std::optional<bool> reported = Audex::reportedAccurateStream(m_drive.id))
+        stream.accurate = *reported ? Audex::Rip::Feature::Yes : Audex::Rip::Feature::No;
+    return stream;
 }
 
 RipRequestBuilder::DiskSpace RipRequestBuilder::diskSpace() const
@@ -567,10 +563,8 @@ Audex::RipRequest RipRequestBuilder::request() const
     rq.cdgSkipped = wantsCdg() && noRawSubchannel;
     rq.cdgDetected = m_disc.cdg().value_or(false);
 
-    const StreamWarning stream = streamWarning();
-    rq.inaccurateStream = stream.warn;
-    rq.inaccurateStreamMeasured = stream.measured;
-    rq.jitterSamples = stream.jitterSamples;
+    rq.stream = streamInfo();
+    rq.noCache = DeviceSettings::features(m_driveUdi).caching == Audex::Rip::Feature::No;
 
     rq.outputDirectory = outputDirectory();
     rq.logFilePath = logFilePath();

@@ -141,8 +141,8 @@ int ExtractingProgressDialog::exec()
     }
 
     // a drive that does not read accurately makes the rip worthless: say so plainly
-    const RipRequestBuilder::StreamWarning stream = builder.streamWarning();
-    if (stream.warn) {
+    const Audex::Rip::StreamInfo stream = builder.streamInfo();
+    if (stream.accurate == Audex::Rip::Feature::No) {
         const QString text = stream.measured
             ? i18np(
                   "The drive test found that this drive does not read accurately: after every jump to another position on the disc, "

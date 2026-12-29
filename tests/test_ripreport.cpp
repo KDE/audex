@@ -65,6 +65,34 @@ AUDEX_TEST("rip log: C2 error pointers the drive does not have")
     }
 }
 
+AUDEX_TEST("rip log: what is known of the stream and the cache of the drive")
+{
+    using Rip::Feature;
+    const auto line = [](const Rip::ReportContext &ctx, QStringView key) {
+        const QStringList lines = Rip::formatReport(ctx, {}).filter(key.toString());
+        return lines.size() == 1 ? lines.first().section(u": "_s, 1) : QString();
+    };
+    const auto stream = [&line](const Rip::StreamInfo &info) {
+        Rip::ReportContext ctx;
+        ctx.stream = info;
+        return line(ctx, u"Accurate stream  ");
+    };
+    AUDEX_EQUAL(t, stream({}), u"unknown"_s);
+    AUDEX_EQUAL(t, stream({Feature::Yes, true, 0}), u"Yes (measured by the drive test)"_s);
+    AUDEX_EQUAL(t, stream({Feature::Yes, false, 0}), u"Yes (reported by the drive, not tested)"_s);
+    AUDEX_EQUAL(t, stream({Feature::No, true, 12}), u"No (measured by the drive test, reads up to 12 samples off): this extraction is not reliable"_s);
+    AUDEX_EQUAL(t, stream({Feature::No, false, 0}), u"No (reported by the drive, not tested): this extraction may not be reliable"_s);
+
+    for (const bool noCache : {false, true}) {
+        Rip::ReportContext ctx;
+        ctx.noCache = noCache;
+        ctx.options.cacheDefeat = true;
+        AUDEX_CHECK(t, line(ctx, u"Defeat audio cache").startsWith(u"Yes ("_s));
+        ctx.options.cacheDefeat = false;
+        AUDEX_EQUAL(t, line(ctx, u"Defeat audio cache"), noCache ? u"No (not needed, the drive test found no cache)"_s : u"No"_s);
+    }
+}
+
 AUDEX_TEST("rip log: the read line stands before the copy CRC")
 {
     Rip::ReportContext ctx;

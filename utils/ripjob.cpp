@@ -138,7 +138,7 @@ void RipJob::run()
     RipSummary summary;
     summary.extraction.status = JobStatus::Failed;
     const RipRequest &rq = m_request;
-    bool extractionWarning = rq.inaccurateStream;
+    bool extractionWarning = rq.stream.accurate == Rip::Feature::No;
     summary.verificationRequested = rq.accurateRipLookup || rq.ctdbLookup || !rq.accurateRipSkipped.isEmpty();
     const CDInfo &disc = rq.disc;
     const Cdda::Toc &toc = disc.toc();
@@ -252,13 +252,13 @@ void RipJob::run()
         noteDisc(*recorder, rq, toc);
 
     // Audex does not realign reads that are off after a seek
-    if (rq.inaccurateStream)
+    if (rq.stream.accurate == Rip::Feature::No)
         say(Rip::LogLevel::Warning,
-            rq.inaccurateStreamMeasured
+            rq.stream.measured
                 ? tr("This drive does not read accurately: the drive test measured reads up to %n sample(s) off after a seek (no \"accurate stream\"). "
                      "Audex cannot compensate for this: secure mode reports almost every sector as suspicious, fast mode delivers shifted audio.",
                      nullptr,
-                     rq.jitterSamples)
+                     rq.stream.jitterSamples)
                 : tr("The drive reports that it does not read accurately (no \"accurate stream\"; not tested). If so, secure mode reports almost "
                      "every sector as suspicious and fast mode delivers shifted audio. The drive test measures it."));
 
@@ -792,10 +792,8 @@ void RipJob::run()
     ctx.confirmedBy = confirmedBy;
     ctx.repaired = repairChecked;
     ctx.crcBeforeRepair = crcBeforeRepair;
-    if (rq.inaccurateStream)
-        ctx.driveNotes << (rq.inaccurateStreamMeasured
-                               ? u"no accurate stream, reads up to %1 samples off (drive test): this extraction is not reliable"_s.arg(rq.jitterSamples)
-                               : u"the drive reports no accurate stream (not tested): this extraction may not be reliable"_s);
+    ctx.stream = rq.stream;
+    ctx.noCache = rq.noCache;
     ctx.options = options;
     ctx.toc = toc;
     ctx.fileNames = fileNames;

@@ -271,8 +271,8 @@ int rip(const QStringList &arguments)
     rq.scanIsrcMcn = true;
     rq.pregapsWithTrack = parser.isSet(pregapsWithTrack);
     rq.readCdg = parser.isSet(cdg); // the rip checks first whether the disc has graphics
-    if (const std::optional<bool> stream = reportedAccurateStream(drive.id); stream && !*stream)
-        rq.inaccurateStream = true;
+    if (const std::optional<bool> stream = reportedAccurateStream(drive.id))
+        rq.stream.accurate = *stream ? Rip::Feature::Yes : Rip::Feature::No;
     rq.logFilePath = logPath;
     rq.filePaths = filePaths;
 

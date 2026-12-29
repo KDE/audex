@@ -15,6 +15,7 @@
 #include <atomic>
 #include <mutex>
 
+#include "core/drivefeatures.h"
 #include "core/ripengine.h"
 #include "core/subchannel.h"
 #include "encoding/registry.h"
@@ -104,10 +105,9 @@ struct RipRequest {
     // wanted, but the drive test found no raw sub-channel
     bool cdgSkipped = false;
 
-    // the drive does not read accurately (see RipRequestBuilder::streamWarning())
-    bool inaccurateStream = false;
-    bool inaccurateStreamMeasured = false; // by the drive test, with jitterSamples
-    int jitterSamples = 0;
+    // whether the drive reads accurately (see RipRequestBuilder::streamInfo())
+    Rip::StreamInfo stream;
+    bool noCache = false; // found by the drive test, for the rip log
 
     // Write the rip log to this file (empty: no log file). It is written for
     // a canceled or failed rip as well.

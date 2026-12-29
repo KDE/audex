@@ -26,6 +26,28 @@ QString yesNo(bool b)
 {
     return b ? u"Yes"_s : u"No"_s;
 }
+
+QString streamDescription(const StreamInfo &stream)
+{
+    switch (stream.accurate) {
+    case Feature::Yes:
+        return stream.measured ? u"Yes (measured by the drive test)"_s : u"Yes (reported by the drive, not tested)"_s;
+    case Feature::No:
+        return stream.measured ? u"No (measured by the drive test, reads up to %1 samples off): this extraction is not reliable"_s.arg(stream.jitterSamples)
+                               : u"No (reported by the drive, not tested): this extraction may not be reliable"_s;
+    case Feature::Unknown:
+        break;
+    }
+    return u"unknown"_s;
+}
+
+QString cacheDescription(const ReportContext &ctx)
+{
+    const Rip::RipOptions &o = ctx.options;
+    if (o.cacheDefeat)
+        return u"Yes (distance %1 sectors, %2 far read(s))"_s.arg(o.cacheDefeatDistance).arg(o.cacheDefeatReads);
+    return ctx.noCache ? u"No (not needed, the drive test found no cache)"_s : u"No"_s;
+}
 }
 
 QString modeDescription(const Rip::RipOptions &o)
@@ -72,13 +94,13 @@ QStringList formatReport(const ReportContext &ctx, const Rip::RipResult &result)
         l << u"Medium      : %1"_s.arg(ctx.medium);
     l << QString();
     l << u"Read mode               : %1"_s.arg(modeDescription(o));
+    l << u"Accurate stream         : %1"_s.arg(streamDescription(ctx.stream));
     l << u"Read offset correction  : %1"_s.arg(o.readOffset);
     if (!ctx.gapHandling.isEmpty())
         l << u"Gap handling            : %1"_s.arg(ctx.gapHandling);
     l << u"Overread lead-in/out    : %1"_s.arg(yesNo(o.overread));
     l << u"Use C2 error pointers   : %1"_s.arg(c2Missing ? u"No (not supported by the drive)"_s : yesNo(o.useC2));
-    l << u"Defeat audio cache      : %1"_s.arg(o.cacheDefeat ? u"Yes (distance %1 sectors, %2 far read(s))"_s.arg(o.cacheDefeatDistance).arg(o.cacheDefeatReads)
-                                                             : u"No"_s);
+    l << u"Defeat audio cache      : %1"_s.arg(cacheDescription(ctx));
     l << u"Read speed              : %1"_s.arg(o.readSpeed > 0 ? u"%1x"_s.arg(o.readSpeed) : u"maximum"_s);
     l << u"Speed during recovery   : %1"_s.arg(o.errorReadSpeed > 0 ? u"%1x"_s.arg(o.errorReadSpeed) : u"unchanged"_s);
     for (int shift : o.accurateRipShifts)
