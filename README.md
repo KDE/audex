@@ -447,7 +447,9 @@ What is planned: To enable full FreeBSD support, probably only a CAM transport (
 
 ## Author's Note
 
-The release of Audex 2027 fulfills a long-term vision for Audex. It combines a completely modern, custom extraction engine developed over 10 years (since 2015) with the refined Audex GUI.
+Audex 27.04 fulfills a long-term vision: Twenty years after I started Audex, it combines an entirely new extraction engine of its own with the familiar GUI.
+
+The engine goes back to a private prototype I started in 2015. Over the past year I completed it with AI tools as an aid, mostly for refactoring, tests and bug hunting. I reviewed and review every single change before it went in. It is tested on three real drives with a selection of technically interesting audio CDs (e.g. HDCD and CD+G) and on simulated drives with as many kinds of read errors as possible.
 
 - **Homepage:** <https://apps.kde.org/audex>
 - **Bug Tracker:** <https://bugs.kde.org/enter_bug.cgi?product=audex>
