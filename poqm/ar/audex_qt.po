@@ -2496,7 +2496,7 @@ msgctxt "OpusEncoder|"
 msgid "The Opus encoder is not open."
 msgstr "مرمّز Opus غير مفتوح."
 
-#: utils/discsource.cpp:59
+#: utils/discsource.cpp:60
 msgctxt "Audex::DiscSource|"
 msgid ""
 "The drive stopped answering. Switch it off and on again (a USB drive: unplug "
@@ -2505,12 +2505,12 @@ msgstr ""
 "توقّف المشغّل عن الاستجابة. أطفئه ثم شغّله مجددًا (لمشغّل USB: افصله ثم وصّله "
 "مجددًا)."
 
-#: utils/discsource.cpp:189
+#: utils/discsource.cpp:190
 msgctxt "Audex::DiscSource|"
 msgid "Simulated drive"
 msgstr "مشغّل محاكى"
 
-#: utils/discsource.cpp:232
+#: utils/discsource.cpp:237
 #, qt-format
 msgctxt "Audex::DiscSource|"
 msgid "%1 is opened read-only; the read speed cannot be changed."
@@ -2700,30 +2700,30 @@ msgctxt "Audex::ImageRepair|"
 msgid "the files are shorter than the disc"
 msgstr "الملفات أقصر من القرص"
 
-#: utils/ripjob.cpp:115
+#: utils/ripjob.cpp:165
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "The output format \"%1\" is not available."
 msgstr "صيغة الإخراج \"%1\" غير متاحة."
 
-#: utils/ripjob.cpp:131
+#: utils/ripjob.cpp:181
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Track %1 is not an audio track and is skipped."
 msgstr "المقطع %1 ليس مقطعًا صوتيًا وتم تخطيه."
 
-#: utils/ripjob.cpp:147
+#: utils/ripjob.cpp:197
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "No output file for track %1."
 msgstr "لا ملف إخراج للمقطع %1."
 
-#: utils/ripjob.cpp:171
+#: utils/ripjob.cpp:221
 msgctxt "Audex::RipJob|"
 msgid "No audio tracks selected."
 msgstr "لم تُحدَّد أي مقاطع صوتية."
 
-#: utils/ripjob.cpp:176
+#: utils/ripjob.cpp:226
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -2731,31 +2731,31 @@ msgid ""
 "the track number."
 msgstr "ستُكتب عدة مقاطع إلى %1. استخدم مخطط أسماء ملفات يحتوي على رقم المقطع."
 
-#: utils/ripjob.cpp:181
+#: utils/ripjob.cpp:231
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot create the output folder %1."
 msgstr "تعذّر إنشاء مجلد الإخراج %1."
 
-#: utils/ripjob.cpp:185
+#: utils/ripjob.cpp:235
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cover: %1"
 msgstr "الغلاف: %1"
 
-#: utils/ripjob.cpp:188
+#: utils/ripjob.cpp:238
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Opening %1..."
 msgstr "يجري فتح %1..."
 
-#: utils/ripjob.cpp:199
+#: utils/ripjob.cpp:249
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot open the drive: %1"
 msgstr "لا يمكن فتح المشغّل: %1"
 
-#: utils/ripjob.cpp:205
+#: utils/ripjob.cpp:258
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -2793,7 +2793,7 @@ msgstr[5] ""
 "البحث (لا \\\"تيار دقيق\\\"). لا يستطيع Audex تعويض ذلك: الوضع الآمن يبلّغ عن "
 "كل قطاع تقريبًا كمشبوه، والوضع السريع يسلّم صوتًا مُزاحًا."
 
-#: utils/ripjob.cpp:209
+#: utils/ripjob.cpp:262
 msgctxt "Audex::RipJob|"
 msgid ""
 "The drive reports that it does not read accurately (no \"accurate stream\"; "
@@ -2804,7 +2804,7 @@ msgstr ""
 "فالوضع الآمن يبلّغ عن كل قطاع تقريبًا كمشبوه والوضع السريع يسلّم صوتًا مُزاحًا. "
 "يقيس ذلك اختبار المشغّل."
 
-#: utils/ripjob.cpp:215
+#: utils/ripjob.cpp:268
 msgctxt "Audex::RipJob|"
 msgid ""
 "Pregaps, indexes and ISRCs are not read: the drive test found no usable Q "
@@ -2813,17 +2813,17 @@ msgstr ""
 "لا تُقرأ الفجوات المسبقة والفهارس وISRCs: لم يجد اختبار المشغّل قناة Q فرعية "
 "صالحة على هذا المشغّل."
 
-#: utils/ripjob.cpp:218
+#: utils/ripjob.cpp:271
 msgctxt "Audex::RipJob|"
 msgid "Reading pregaps, indexes and ISRCs from the Q sub-channel..."
 msgstr "قراءة الفجوات المسبقة والفهارس وISRCs من قناة Q الفرعية..."
 
-#: utils/ripjob.cpp:218
+#: utils/ripjob.cpp:271
 msgctxt "Audex::RipJob|"
 msgid "Reading pregaps and indexes from the Q sub-channel..."
 msgstr "قراءة الفجوات المسبقة والفهارس من قناة Q الفرعية..."
 
-#: utils/ripjob.cpp:244
+#: utils/ripjob.cpp:297
 msgctxt "Audex::RipJob|"
 msgid ""
 "The pregaps stay at the end of the previous track: they could not be read "
@@ -2831,41 +2831,41 @@ msgid ""
 msgstr ""
 "تبقى الفجوات المسبقة في نهاية المقطع السابق: تعذّرت قراءتها من قناة Q الفرعية."
 
-#: utils/ripjob.cpp:297
+#: utils/ripjob.cpp:352
 msgctxt "Audex::RipJob|"
 msgid "Measuring the drive cache..."
 msgstr "قياس خبيئة المشغّل..."
 
-#: utils/ripjob.cpp:305
+#: utils/ripjob.cpp:360
 msgctxt "Audex::RipJob|"
 msgid "The drive did not answer while its cache was measured."
 msgstr "لم يستجب المشغّل أثناء قياس خبيئته."
 
-#: utils/ripjob.cpp:310
+#: utils/ripjob.cpp:365
 msgctxt "Audex::RipJob|"
 msgid ""
 "The drive cache could not be defeated reliably; re-reads may be served from "
 "the cache."
 msgstr "تعذّر تجاوز خبيئة المشغّل بموثوقية؛ قد تُخدَم إعادة القراءة من الخبيئة."
 
-#: utils/ripjob.cpp:318
+#: utils/ripjob.cpp:373
 msgctxt "Audex::RipJob|"
 msgid "Looking up the disc in the AccurateRip database..."
 msgstr "البحث عن القرص في قاعدة بيانات AccurateRip..."
 
-#: utils/ripjob.cpp:322
+#: utils/ripjob.cpp:377
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "AccurateRip lookup failed: %1"
 msgstr "فشل البحث في AccurateRip: %1"
 
-#: utils/ripjob.cpp:324
+#: utils/ripjob.cpp:379
 msgctxt "Audex::RipJob|"
 msgid "Disc not found in the AccurateRip database."
 msgstr "لم يُعثر على القرص في قاعدة بيانات AccurateRip."
 
 #. %1 is a number of samples, possibly negative
-#: utils/ripjob.cpp:338
+#: utils/ripjob.cpp:393
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -2893,25 +2893,25 @@ msgstr[5] ""
 "تعرف قاعدة بيانات AccurateRip طبعة أخرى من هذا القرص (إزاحة %1 عيّنة)؛ تُفحص "
 "كذلك."
 
-#: utils/ripjob.cpp:347
+#: utils/ripjob.cpp:402
 msgctxt "Audex::RipJob|"
 msgid "Looking up the disc in the CUETools database..."
 msgstr "البحث عن القرص في قاعدة بيانات CUETools..."
 
-#: utils/ripjob.cpp:350
+#: utils/ripjob.cpp:405
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CUETools database lookup failed: %1"
 msgstr "فشل البحث في قاعدة بيانات CUETools: %1"
 
-#: utils/ripjob.cpp:362
+#: utils/ripjob.cpp:417
 msgctxt "Audex::RipJob|"
 msgid ""
 "Tracks cannot be replaced in this image afterwards; every track is read "
 "securely right away."
 msgstr "لا يمكن استبدال المقاطع في هذه الصورة لاحقًا؛ يُقرأ كل مقطع بأمان فورًا."
 
-#: utils/ripjob.cpp:391
+#: utils/ripjob.cpp:446
 msgctxt "Audex::RipJob|"
 msgid ""
 "Tracks that AccurateRip or the CUETools database confirm after one read are "
@@ -2920,7 +2920,7 @@ msgstr ""
 "تُحتفظ بالمقاطع التي تؤكدها AccurateRip أو قاعدة بيانات CUETools بعد قراءة "
 "واحدة؛ وتُقرأ الأخرى مجددًا بأمان."
 
-#: utils/ripjob.cpp:395
+#: utils/ripjob.cpp:450
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Extracting %n track(s) to %1"
@@ -2932,25 +2932,25 @@ msgstr[3] "استخراج %n مقاطع إلى %1"
 msgstr[4] "استخراج %n مقطعًا إلى %1"
 msgstr[5] "استخراج %n مقطع إلى %1"
 
-#: utils/ripjob.cpp:425
+#: utils/ripjob.cpp:482
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Track %1 is HDCD encoded (%2)."
 msgstr "المقطع %1 مُرمّز بـ HDCD (%2)."
 
-#: utils/ripjob.cpp:436
+#: utils/ripjob.cpp:493
 msgctxt "Audex::RipJob|"
 msgid ""
 "CD+G graphics are not read: the drive test found no raw sub-channel on this "
 "drive."
 msgstr "لا تُقرأ رسوم CD+G: لم يجد اختبار المشغّل قناة فرعية خام على هذا المشغّل."
 
-#: utils/ripjob.cpp:442 utils/ripjob.cpp:488
+#: utils/ripjob.cpp:499 utils/ripjob.cpp:545
 msgctxt "Audex::RipJob|"
 msgid "The disc carries no CD+G graphics; no .cdg files are written."
 msgstr "لا يحمل القرص رسوم CD+G؛ لا تُكتب ملفات .cdg."
 
-#: utils/ripjob.cpp:445
+#: utils/ripjob.cpp:502
 #, fuzzy
 #| msgctxt "Audex::RipJob|"
 #| msgid "Reading the CD+G graphics (the sub-channel, twice)..."
@@ -2958,13 +2958,13 @@ msgctxt "Audex::RipJob|"
 msgid "Reading the CD+G graphics..."
 msgstr "قراءة رسوم CD+G (القناة الفرعية، مرتين)..."
 
-#: utils/ripjob.cpp:475
+#: utils/ripjob.cpp:532
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G: %1"
 msgstr "CD+G: %1"
 
-#: utils/ripjob.cpp:477
+#: utils/ripjob.cpp:534
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -2978,7 +2978,7 @@ msgstr[3] ""
 msgstr[4] ""
 msgstr[5] ""
 
-#: utils/ripjob.cpp:481
+#: utils/ripjob.cpp:538
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -3006,7 +3006,7 @@ msgstr[5] ""
 "CD+G: %n حزمة رسوم، القناة الفرعية منحرفة بـ %1 قطاع ومُفكّكة التشابك بواسطة "
 "المشغّل."
 
-#: utils/ripjob.cpp:482
+#: utils/ripjob.cpp:539
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -3034,7 +3034,7 @@ msgstr[5] ""
 "CD+G: %n حزمة رسوم، القناة الفرعية منحرفة بـ %1 قطاع وغير مُفكّكة التشابك "
 "بواسطة المشغّل."
 
-#: utils/ripjob.cpp:486
+#: utils/ripjob.cpp:543
 #, fuzzy, qt-format
 #| msgctxt "Audex::RipJob|"
 #| msgid "CD+G: %n sector(s) read again, %1 without agreement."
@@ -3049,19 +3049,19 @@ msgstr[3] "CD+G: %n قطاعات أُعيدت قراءتها، %1 دون اتف�
 msgstr[4] "CD+G: %n قطاعًا أُعيدت قراءته، %1 دون اتفاق."
 msgstr[5] "CD+G: %n قطاع أُعيدت قراءته، %1 دون اتفاق."
 
-#: utils/ripjob.cpp:493
+#: utils/ripjob.cpp:550
 msgctxt "Audex::RipJob|"
 msgid "The drive was disconnected, the rip was aborted."
 msgstr "فُصل المشغّل، وأُجهض الاستخراج."
 
-#: utils/ripjob.cpp:498
+#: utils/ripjob.cpp:555
 msgctxt "Audex::RipJob|"
 msgid ""
 "The drive was disconnected after the audio was read; the CD+G graphics were "
 "not read completely."
 msgstr "فُصل المشغّل بعد قراءة الصوت؛ لم تُقرأ رسوم CD+G بالكامل."
 
-#: utils/ripjob.cpp:504
+#: utils/ripjob.cpp:561
 msgctxt "Audex::RipJob|"
 msgid ""
 "The drive stopped answering, the rip was aborted. Switch the drive off and "
@@ -3070,18 +3070,18 @@ msgstr ""
 "توقّف المشغّل عن الاستجابة، وأُجهض الاستخراج. أطفئ المشغّل ثم شغّله مجددًا (لمشغّل "
 "USB: افصله) قبل استخدامه."
 
-#: utils/ripjob.cpp:518
+#: utils/ripjob.cpp:575
 msgctxt "Audex::RipJob|"
 msgid "Writing the tracks read again into the image..."
 msgstr "كتابة المقاطع المقروءة مجددًا في الصورة..."
 
-#: utils/ripjob.cpp:536
+#: utils/ripjob.cpp:593
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Tracks %1 were replaced in the image by their secure extraction."
 msgstr "استُبدلت المقاطع %1 في الصورة باستخراجها الآمن."
 
-#: utils/ripjob.cpp:541
+#: utils/ripjob.cpp:598
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -3091,25 +3091,25 @@ msgstr ""
 "تعذّرت كتابة المقاطع المقروءة مجددًا في الصورة (%1). ما زالت تحتوي قراءتها "
 "الأولى."
 
-#: utils/ripjob.cpp:566
+#: utils/ripjob.cpp:623
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the HDCD tag into %1: %2"
 msgstr "تعذّرت كتابة وسم HDCD في %1: %2"
 
-#: utils/ripjob.cpp:593
+#: utils/ripjob.cpp:650
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write %1: %2"
 msgstr "تعذّرت كتابة %1: %2"
 
-#: utils/ripjob.cpp:599
+#: utils/ripjob.cpp:656
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G graphics saved to %1."
 msgstr "حُفظت رسوم CD+G في %1."
 
-#: utils/ripjob.cpp:600
+#: utils/ripjob.cpp:657
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G graphics saved as %n .cdg file(s) next to the tracks."
@@ -3121,18 +3121,18 @@ msgstr[3] "حُفظت رسوم CD+G كـ%n ملفات ‎.cdg بجوار الم�
 msgstr[4] "حُفظت رسوم CD+G كـ%n ملفًا ‎.cdg بجوار المقاطع."
 msgstr[5] "حُفظت رسوم CD+G كـ%n ملف ‎.cdg بجوار المقاطع."
 
-#: utils/ripjob.cpp:626
+#: utils/ripjob.cpp:683
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "AccurateRip verification not performed: %1"
 msgstr "لم يُجرَ استيثاق AccurateRip: %1"
 
-#: utils/ripjob.cpp:652
+#: utils/ripjob.cpp:709
 msgctxt "Audex::RipJob|"
 msgid "Repairing the image with the CUETools database..."
 msgstr "إصلاح الصورة بقاعدة بيانات CUETools..."
 
-#: utils/ripjob.cpp:673
+#: utils/ripjob.cpp:730
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid ""
@@ -3146,24 +3146,24 @@ msgstr[3] "أُصلحت الصورة بقاعدة بيانات CUETools (صُح�
 msgstr[4] "أُصلحت الصورة بقاعدة بيانات CUETools (صُحّحت %n قيمة)."
 msgstr[5] "أُصلحت الصورة بقاعدة بيانات CUETools (صُحّحت %n قيمة)."
 
-#: utils/ripjob.cpp:676
+#: utils/ripjob.cpp:733
 msgctxt "Audex::RipJob|"
 msgid "Verifying the repaired image..."
 msgstr "استيثاق الصورة المُصلحة..."
 
-#: utils/ripjob.cpp:720
+#: utils/ripjob.cpp:777
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "The repaired image could not be verified: %1"
 msgstr "تعذّر استيثاق الصورة المُصلحة: %1"
 
-#: utils/ripjob.cpp:723
+#: utils/ripjob.cpp:780
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "The image could not be repaired: %1"
 msgstr "تعذّر إصلاح الصورة: %1"
 
-#: utils/ripjob.cpp:777
+#: utils/ripjob.cpp:834
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the rip log %1: %2"
