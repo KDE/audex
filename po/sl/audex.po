@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: audex\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 00:57+0000\n"
-"PO-Revision-Date: 2026-12-25 07:32+0100\n"
+"POT-Creation-Date: 2026-12-30 01:06+0000\n"
+"PO-Revision-Date: 2026-12-29 07:12+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -2444,66 +2444,66 @@ msgid "Cannot write to the output folder %1."
 msgstr "V izhodno mapo %1 ni mogoče pisati."
 
 #. i18n: %1 is a file, %2 the reason the system gives
-#: utils/riprequestbuilder.cpp:668 utils/riprequestbuilder.cpp:725
+#: utils/riprequestbuilder.cpp:662 utils/riprequestbuilder.cpp:719
 #, kde-format
 msgid "Cannot write %1: %2"
 msgstr "Ne morem pisati na napravo %1: %2"
 
-#: utils/riprequestbuilder.cpp:679
+#: utils/riprequestbuilder.cpp:673
 #, kde-format
 msgid "The cover cannot be decoded and is not saved."
 msgstr "Ovitka ni mogoče dekodirati in ni shranjen."
 
-#: utils/riprequestbuilder.cpp:685
+#: utils/riprequestbuilder.cpp:679
 #, kde-format
 msgid "Cover saved to %1."
 msgstr "Naslovnica shranjena na %1."
 
-#: utils/riprequestbuilder.cpp:688
+#: utils/riprequestbuilder.cpp:682
 #, kde-format
 msgid "Cannot save the cover to %1."
 msgstr "Naslovnice ni mogoče shraniti v %1."
 
-#: utils/riprequestbuilder.cpp:722
+#: utils/riprequestbuilder.cpp:716
 #, kde-format
 msgid "Playlist saved to %1."
 msgstr "Seznam predvajanja shranjen v %1."
 
-#: utils/riprequestbuilder.cpp:731
+#: utils/riprequestbuilder.cpp:725
 #, kde-format
 msgid "Cannot write the playlist: no audio files were saved."
 msgstr ""
 "Seznama predvajanja ni mogoče zapisati: nobena zvočna datoteka ni bila "
 "shranjena."
 
-#: utils/riprequestbuilder.cpp:761
+#: utils/riprequestbuilder.cpp:755
 #, kde-format
 msgid "Cannot write the CUE sheet: no audio files were saved."
 msgstr ""
 "Datoteke CUE ni mogoče zapisati: nobena zvočna datoteka ni bila shranjena."
 
-#: utils/riprequestbuilder.cpp:773 utils/riprequestbuilder.cpp:795
+#: utils/riprequestbuilder.cpp:767 utils/riprequestbuilder.cpp:789
 #, kde-format
 msgid "Cannot start command: %1"
 msgstr "Ni mogoče zagnati ukaza: %1"
 
-#: utils/riprequestbuilder.cpp:789
+#: utils/riprequestbuilder.cpp:783
 #, kde-format
 msgid "Command started: %1"
 msgstr "Zagnan ukaz: %1"
 
-#: utils/riprequestbuilder.cpp:803
+#: utils/riprequestbuilder.cpp:797
 #, kde-format
 msgid "Command finished: %1"
 msgstr "Ukaz dokončan: %1"
 
-#: utils/riprequestbuilder.cpp:805
+#: utils/riprequestbuilder.cpp:799
 #, kde-format
 msgid "The command failed (exit code %1): %2"
 msgstr "Ukaz ni uspel (izhodna koda %1): %2"
 
 #. i18n: %2 is the command line, %3 what the command wrote as error output
-#: utils/riprequestbuilder.cpp:808
+#: utils/riprequestbuilder.cpp:802
 #, kde-format
 msgid "The command failed (exit code %1): %2 — %3"
 msgstr "Ukaz ni uspel (izhodna koda %1): %2 — %3"
@@ -3725,13 +3725,16 @@ msgid ""
 "afterward. Contains no audio, <i>only</i> disc title and folder names.</p></"
 "body></html>"
 msgstr ""
+"Beleži vse ukaze za pogon in odzive nanje v ~/.cache/audex/recordings, nato "
+"pa datoteko premakne v mapo za zajem pod imenom audex-recording.log. Ne "
+"vsebuje zvočnih podatkov, <i>samo</i> naslov diska in imena map."
 
 #. i18n: Writes the commands sent to the CD drive to a log file
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_recordDrive)
 #: widgets/generalsettingswidgetUI.ui:50
 #, kde-format
 msgid "Log drive commands"
-msgstr ""
+msgstr "Beleži ukaze pogona"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_metadata)
 #: widgets/generalsettingswidgetUI.ui:60

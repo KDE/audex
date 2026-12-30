@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: playground-multimedia-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 00:57+0000\n"
-"PO-Revision-Date: 2026-12-26 00:40+0300\n"
+"POT-Creation-Date: 2026-12-30 01:06+0000\n"
+"PO-Revision-Date: 2026-12-29 14:54+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Poedit 3.10\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. i18n: ectx: Menu (file)
 #: audexui.rc:6
@@ -2391,63 +2391,63 @@ msgid "Cannot write to the output folder %1."
 msgstr "%1 çıktı klasörüne yazılamıyor."
 
 #. i18n: %1 is a file, %2 the reason the system gives
-#: utils/riprequestbuilder.cpp:668 utils/riprequestbuilder.cpp:725
+#: utils/riprequestbuilder.cpp:662 utils/riprequestbuilder.cpp:719
 #, kde-format
 msgid "Cannot write %1: %2"
 msgstr "%1 yazılamıyor: %2"
 
-#: utils/riprequestbuilder.cpp:679
+#: utils/riprequestbuilder.cpp:673
 #, kde-format
 msgid "The cover cannot be decoded and is not saved."
 msgstr "Kapak kodu çözülemedi ve kaydedilmedi."
 
-#: utils/riprequestbuilder.cpp:685
+#: utils/riprequestbuilder.cpp:679
 #, kde-format
 msgid "Cover saved to %1."
 msgstr "Kapak, %1 konumuna kaydedildi."
 
-#: utils/riprequestbuilder.cpp:688
+#: utils/riprequestbuilder.cpp:682
 #, kde-format
 msgid "Cannot save the cover to %1."
 msgstr "Kapak, %1 konumuna kaydedilemiyor."
 
-#: utils/riprequestbuilder.cpp:722
+#: utils/riprequestbuilder.cpp:716
 #, kde-format
 msgid "Playlist saved to %1."
 msgstr "Çalma listesi, %1 konumuna kaydedildi."
 
-#: utils/riprequestbuilder.cpp:731
+#: utils/riprequestbuilder.cpp:725
 #, kde-format
 msgid "Cannot write the playlist: no audio files were saved."
 msgstr "Çalma listesi yazılamıyor: Kaydedilen ses dosyası yok."
 
-#: utils/riprequestbuilder.cpp:761
+#: utils/riprequestbuilder.cpp:755
 #, kde-format
 msgid "Cannot write the CUE sheet: no audio files were saved."
 msgstr "İşaret sayfası yazılamıyor: Kaydedilen ses dosyası yok."
 
-#: utils/riprequestbuilder.cpp:773 utils/riprequestbuilder.cpp:795
+#: utils/riprequestbuilder.cpp:767 utils/riprequestbuilder.cpp:789
 #, kde-format
 msgid "Cannot start command: %1"
 msgstr "Komut başlatılamıyor: %1"
 
-#: utils/riprequestbuilder.cpp:789
+#: utils/riprequestbuilder.cpp:783
 #, kde-format
 msgid "Command started: %1"
 msgstr "Komut başlatıldı: %1"
 
-#: utils/riprequestbuilder.cpp:803
+#: utils/riprequestbuilder.cpp:797
 #, kde-format
 msgid "Command finished: %1"
 msgstr "Komut bitti: %1"
 
-#: utils/riprequestbuilder.cpp:805
+#: utils/riprequestbuilder.cpp:799
 #, kde-format
 msgid "The command failed (exit code %1): %2"
 msgstr "Komut başarısız oldu (çıkış kodu %1): %2"
 
 #. i18n: %2 is the command line, %3 what the command wrote as error output
-#: utils/riprequestbuilder.cpp:808
+#: utils/riprequestbuilder.cpp:802
 #, kde-format
 msgid "The command failed (exit code %1): %2 — %3"
 msgstr "Komut başarısız oldu (çıkış kodu %1): %2 — %3"
@@ -3637,13 +3637,17 @@ msgid ""
 "afterward. Contains no audio, <i>only</i> disc title and folder names.</p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>Tüm sürücü komutlarını ve yanıtlarını ~/.cache/audex/"
+"recordings konumuna günlükler ve ardından dosyayı audex-recording.log olarak "
+"aktarım klasörüne taşır. Ses içermez; <i>yalnızca</i> disk başlığını ve "
+"klasör adlarını içerir.</p></body></html>"
 
 #. i18n: Writes the commands sent to the CD drive to a log file
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_recordDrive)
 #: widgets/generalsettingswidgetUI.ui:50
 #, kde-format
 msgid "Log drive commands"
-msgstr ""
+msgstr "Sürücü komutlarını günlükle"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_metadata)
 #: widgets/generalsettingswidgetUI.ui:60

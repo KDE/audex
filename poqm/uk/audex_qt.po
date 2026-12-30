@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-25 18:56+0200\n"
+"PO-Revision-Date: 2026-12-29 22:29+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -1628,6 +1628,8 @@ msgid ""
 "More suspicious positions follow; they are not logged one by one, the rip "
 "log lists them."
 msgstr ""
+"Нижче вказано більше підозріливих позицій; їх не записано до журналу одна за "
+"одною, їхній список наведено у журналі видобування."
 
 #: device/drivelock.cpp:124
 #, qt-format
@@ -1639,7 +1641,7 @@ msgstr "Не вдалося відкрити %1: %2"
 #, qt-format
 msgctxt "Audex::DriveLock|"
 msgid "%1 is in use by another Audex program (Audex or audex-cli)."
-msgstr ""
+msgstr "%1 вже використано іншою програмою Audex (Audex або audex-cli)."
 
 #: device/drivelock.cpp:132
 #, qt-format
@@ -1730,7 +1732,7 @@ msgstr "Не вдалося надіслати дані кодувальнику
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "The encoder stopped accepting data: %1 %2"
-msgstr ""
+msgstr "Кодувальний припинив приймати дані: %1 %2"
 
 #: encoding/registry.cpp:350
 msgctxt "Audex::Encoding|"
@@ -1741,37 +1743,37 @@ msgstr "Суфікс назв файлів"
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1: not an Audex encoder plugin"
-msgstr ""
+msgstr "%1: не є додатком кодування Audex"
 
 #: encoding/registry.cpp:419
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1: cannot be loaded (%2)"
-msgstr ""
+msgstr "%1: не може бути завантажено (%2)"
 
 #: encoding/registry.cpp:423
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1: \"%2\" already loaded, skipped"
-msgstr ""
+msgstr "%1: «%2» вже завантажено, пропущено"
 
 #: encoding/registry.cpp:428
 #, qt-format
 msgctxt "Audex::Encoding|"
 msgid "%1: %2 (%3)"
-msgstr ""
+msgstr "%1: %2 (%3)"
 
 #: encoding/tagwriter.cpp:250
 msgctxt "Audex::TagWriter|"
 msgid "The file has no Vorbis comment block."
-msgstr ""
+msgstr "У файлі немає блоку коментарів Vorbis."
 
 #: encoding/tagwriter.cpp:255 encoding/tagwriter.cpp:295
 #: encoding/tagwriter.cpp:324 encoding/tagwriter.cpp:347
 #: encoding/tagwriter.cpp:355 encoding/tagwriter.cpp:379
 msgctxt "Audex::TagWriter|"
 msgid "Cannot save the tags."
-msgstr ""
+msgstr "Не вдалося зберегти мітки."
 
 #: encoding/tagwriter.cpp:279
 #, qt-format
@@ -3042,7 +3044,7 @@ msgctxt "Audex::RipJob|"
 msgid "The image could not be repaired: %1"
 msgstr "Не вдалося відновити образ: %1"
 
-#: utils/ripjob.cpp:834
+#: utils/ripjob.cpp:832
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the rip log %1: %2"

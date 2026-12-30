@@ -12,8 +12,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: audex\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 00:57+0000\n"
-"PO-Revision-Date: 2026-12-25 05:07-0300\n"
+"POT-Creation-Date: 2026-12-30 01:06+0000\n"
+"PO-Revision-Date: 2026-12-29 06:06-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -2421,65 +2421,65 @@ msgid "Cannot write to the output folder %1."
 msgstr "Não é possível gravar na pasta de saída %1."
 
 #. i18n: %1 is a file, %2 the reason the system gives
-#: utils/riprequestbuilder.cpp:668 utils/riprequestbuilder.cpp:725
+#: utils/riprequestbuilder.cpp:662 utils/riprequestbuilder.cpp:719
 #, kde-format
 msgid "Cannot write %1: %2"
 msgstr "Não é possível gravar em %1: %2"
 
-#: utils/riprequestbuilder.cpp:679
+#: utils/riprequestbuilder.cpp:673
 #, kde-format
 msgid "The cover cannot be decoded and is not saved."
 msgstr "A capa não pode ser decodificada e não é salva."
 
-#: utils/riprequestbuilder.cpp:685
+#: utils/riprequestbuilder.cpp:679
 #, kde-format
 msgid "Cover saved to %1."
 msgstr "Capa salva em %1."
 
-#: utils/riprequestbuilder.cpp:688
+#: utils/riprequestbuilder.cpp:682
 #, kde-format
 msgid "Cannot save the cover to %1."
 msgstr "Não é possível salvar a capa em %1."
 
-#: utils/riprequestbuilder.cpp:722
+#: utils/riprequestbuilder.cpp:716
 #, kde-format
 msgid "Playlist saved to %1."
 msgstr "Lista de reprodução salva em %1."
 
-#: utils/riprequestbuilder.cpp:731
+#: utils/riprequestbuilder.cpp:725
 #, kde-format
 msgid "Cannot write the playlist: no audio files were saved."
 msgstr ""
 "Não é possível gravar a lista de reprodução: nenhum arquivo de áudio foi "
 "salvo."
 
-#: utils/riprequestbuilder.cpp:761
+#: utils/riprequestbuilder.cpp:755
 #, kde-format
 msgid "Cannot write the CUE sheet: no audio files were saved."
 msgstr "Não é possível gravar a folha CUE: nenhum arquivo de áudio foi salvo."
 
-#: utils/riprequestbuilder.cpp:773 utils/riprequestbuilder.cpp:795
+#: utils/riprequestbuilder.cpp:767 utils/riprequestbuilder.cpp:789
 #, kde-format
 msgid "Cannot start command: %1"
 msgstr "Não é possível iniciar o comando: %1"
 
-#: utils/riprequestbuilder.cpp:789
+#: utils/riprequestbuilder.cpp:783
 #, kde-format
 msgid "Command started: %1"
 msgstr "Comando iniciado: %1"
 
-#: utils/riprequestbuilder.cpp:803
+#: utils/riprequestbuilder.cpp:797
 #, kde-format
 msgid "Command finished: %1"
 msgstr "Comando concluído: %1"
 
-#: utils/riprequestbuilder.cpp:805
+#: utils/riprequestbuilder.cpp:799
 #, kde-format
 msgid "The command failed (exit code %1): %2"
 msgstr "O comando falhou (código de saída %1): %2"
 
 #. i18n: %2 is the command line, %3 what the command wrote as error output
-#: utils/riprequestbuilder.cpp:808
+#: utils/riprequestbuilder.cpp:802
 #, kde-format
 msgid "The command failed (exit code %1): %2 — %3"
 msgstr "O comando falhou (código de saída %1): %2 — %3"
@@ -3701,13 +3701,17 @@ msgid ""
 "afterward. Contains no audio, <i>only</i> disc title and folder names.</p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>Registra todos os comandos e respostas da unidade em "
+"~/.cache/audex/recordings e, em seguida, move o arquivo para a pasta de "
+"extração com o nome audex-recording.log. Não contém áudio, <i>apenas</i> o "
+"título do disco e os nomes das pastas.</p></body></html>"
 
 #. i18n: Writes the commands sent to the CD drive to a log file
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_recordDrive)
 #: widgets/generalsettingswidgetUI.ui:50
 #, kde-format
 msgid "Log drive commands"
-msgstr ""
+msgstr "Registrar comandos da unidade"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_metadata)
 #: widgets/generalsettingswidgetUI.ui:60
