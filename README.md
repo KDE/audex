@@ -54,6 +54,17 @@ Audex is an audio CD ripper engineered for **bit-perfect** extractions, combinin
 - **Metadata Caching:** Lookups are cached locally in `~/.cache/audex/metadata` using full TOC requests to avoid disc ID collisions.
 - **Output Profiles:** Flexible profiles control track splitting or full-disc image output, file/folder naming, cue sheets, M3U playlists, log files and post-rip automation scripts.
 
+### Secure Mode and Verification
+
+In secure mode (off by default, enabled per drive), Audex reads a track only once if the result can be proven: its checksum is compared with AccurateRip and, if enabled, the CUETools Database (CTDB). A confirmed track needs no second read, which saves time and reduces wear on the drive.
+
+Audex falls back to a full secure read, with sector-by-sector comparison and error recovery, if
+
+- neither database knows the disc, or
+- the checksum of the track is not confirmed.
+
+Well-known, undamaged CDs are done after a single read, while rare or scratched ones get the full treatment. See [Extraction & Verification Modes](#extraction--verification-modes) for the details.
+
 ---
 
 ## Requirements
