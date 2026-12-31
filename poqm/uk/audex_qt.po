@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-29 22:29+0200\n"
+"PO-Revision-Date: 2026-12-30 23:25+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -1779,7 +1779,7 @@ msgstr "Не вдалося зберегти мітки."
 #, qt-format
 msgctxt "Audex::TagWriter|"
 msgid "TagLib does not know .%1 files, they stay untagged."
-msgstr ""
+msgstr "TagLib на може працювати з файлами .%1, вони залишаться незмінними."
 
 #: encoding/tagwriter.cpp:318 encoding/tagwriter.cpp:330
 #: encoding/tagwriter.cpp:337 encoding/tagwriter.cpp:344
@@ -1787,12 +1787,12 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::TagWriter|"
 msgid "Cannot read %1 for tagging."
-msgstr ""
+msgstr "Не вдалося прочитати %1 для встановлення міток."
 
 #: metadata/cdinfo.cpp:75
 msgctxt "Audex::CDInfo|"
 msgid "pressed CD"
-msgstr ""
+msgstr "штампований КД"
 
 #: metadata/cdinfo.cpp:83
 msgctxt "Audex::CDInfo|medium"
@@ -1802,41 +1802,41 @@ msgstr "невідомий"
 #: metadata/gnudb.cpp:220 metadata/gnudb.cpp:435
 msgctxt "Audex::Gnudb|"
 msgid "gnudb: unexpected answer"
-msgstr ""
+msgstr "gnudb: неочікувана відповідь"
 
 #: metadata/gnudb.cpp:331
 msgctxt "Audex::Gnudb|"
 msgid "gnudb: the entry contains no titles"
-msgstr ""
+msgstr "gnudb: у запису не міститься заголовків"
 
 #: metadata/lookup.cpp:78
 msgctxt "Audex::MetadataLookup|"
 msgid "Provider was deleted"
-msgstr ""
+msgstr "Надавача даних було вилучено"
 
 #: metadata/metadata.cpp:56
 #, qt-format
 msgctxt "Audex::CoverArt|"
 msgid "%1 is not an image."
-msgstr ""
+msgstr "%1 не є зображенням."
 
 #: metadata/metadata.cpp:64
 msgctxt "Audex::CoverArt|"
 msgid "There is no cover to save."
-msgstr ""
+msgstr "Немає обкладинки для збереження."
 
 #: metadata/musicbrainz.cpp:99
 #, qt-format
 msgctxt "Audex::MusicBrainz|"
 msgid "Invalid MusicBrainz response: %1"
-msgstr ""
+msgstr "Некоректна відповідь MusicBrainz: %1"
 
 #. length of a track in the track list: %1 minutes, %2 seconds with two digits
 #: models/cdinfomodel.cpp:34
 #, qt-format
 msgctxt "Audex::CDInfoModel|track length"
 msgid "%1:%2"
-msgstr ""
+msgstr "%1:%2"
 
 #: models/cdinfomodel.cpp:115
 msgctxt "Audex::CDInfoModel|"
@@ -1858,23 +1858,23 @@ msgstr "Доріжка %1"
 #: models/cdinfomodel.cpp:174
 msgctxt "Audex::CDInfoModel|"
 msgid "Hidden track one audio (before track 1)"
-msgstr ""
+msgstr "Приховані звукові дані на першій доріжці (до доріжки 1)"
 
 #: models/cdinfomodel.cpp:176
 #, qt-format
 msgctxt "Audex::CDInfoModel|"
 msgid "Data track (session %1), cannot be ripped"
-msgstr ""
+msgstr "Доріжка даних (сеанс %1), не можна видобути"
 
 #: models/cdinfomodel.cpp:178
 #, qt-format
 msgctxt "Audex::CDInfoModel|"
 msgid "%n sector(s), LBA %1 – %2"
 msgid_plural "%n sector(s), LBA %1 – %2"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%n сектор, LBA %1 – %2"
+msgstr[1] "%n сектори, LBA %1 – %2"
+msgstr[2] "%n секторів, LBA %1 – %2"
+msgstr[3] "%n сектор, LBA %1 – %2"
 
 #: models/cdinfomodel.cpp:181
 msgctxt "Audex::CDInfoModel|"
@@ -1951,7 +1951,7 @@ msgstr[3] ""
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "Extracting track %1 failed: %2"
-msgstr ""
+msgstr "Не вдалося видобути доріжку %1: %2"
 
 #: online/accuraterip.cpp:336
 #, qt-format
@@ -1984,12 +1984,12 @@ msgstr[3] ""
 #: online/accuraterip.cpp:364
 msgctxt "Audex::AccurateRip|"
 msgid "AccurateRip verification"
-msgstr ""
+msgstr "Перевірка за допомогою AccurateRip"
 
 #: online/accuraterip.cpp:368
 msgctxt "Audex::AccurateRip|"
 msgid "Disc not found in the AccurateRip database."
-msgstr ""
+msgstr "Диска не знайдено у базі даних AccurateRip."
 
 #: online/accuraterip.cpp:408
 #, qt-format
@@ -2001,7 +2001,7 @@ msgstr "Доріжка %1"
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "%1: accurately ripped (%2, confidence %3 of %4 submissions)"
-msgstr ""
+msgstr "%1: точно видобуто (%2, довірчий рівень %3 з %4 подань)"
 
 #: online/accuraterip.cpp:424
 #, qt-format
@@ -2021,7 +2021,7 @@ msgstr ""
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "%1: not in database"
-msgstr ""
+msgstr "%1: немає у базі даних"
 
 #: online/accuraterip.cpp:448
 #, qt-format
@@ -2036,7 +2036,7 @@ msgstr[3] ""
 #: online/accuraterip.cpp:450
 msgctxt "Audex::AccurateRip|"
 msgid "All tracks accurately ripped."
-msgstr ""
+msgstr "Усі доріжки видобуто точно."
 
 #: online/accuraterip.cpp:452
 #, qt-format
