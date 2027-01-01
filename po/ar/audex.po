@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: audex\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:06+0000\n"
-"PO-Revision-Date: 2026-12-17 10:40+0400\n"
+"PO-Revision-Date: 2026-12-31 09:38+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -904,16 +904,14 @@ msgid "CD+G"
 msgstr "CD+G"
 
 #: dialogs/extractingprogressdialog.cpp:404
-#, fuzzy, kde-format
-#| msgid "Differing sectors of the CD+G graphics again"
+#, kde-format
 msgid "Some sectors of the CD+G graphics again"
-msgstr "القطاعات المختلفة لرسوم CD+G مرة أخرى"
+msgstr "بعض قطاعات رسوم CD+G مرة أخرى"
 
 #: dialogs/extractingprogressdialog.cpp:406
-#, fuzzy, kde-format
-#| msgid "Detect CD+G graphics"
+#, kde-format
 msgid "CD+G graphics"
-msgstr "اكتشف رسوم CD+G"
+msgstr "رسوم CD+G"
 
 #: dialogs/extractingprogressdialog.cpp:408
 #, kde-format
@@ -3692,13 +3690,16 @@ msgid ""
 "afterward. Contains no audio, <i>only</i> disc title and folder names.</p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>يسجل جميع أوامر المشغّل واستجاباته في ~/.cache/audex/"
+"recordings ثم ينقل الملف إلى مجلد الاستخراج باسم audex-recording.log. لا "
+"يحتوي على صوت، <i>فقط</i> عنوان القرص وأسماء المجلدات.</p></body></html>"
 
 #. i18n: Writes the commands sent to the CD drive to a log file
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_recordDrive)
 #: widgets/generalsettingswidgetUI.ui:50
 #, kde-format
 msgid "Log drive commands"
-msgstr ""
+msgstr "سجل أوامر المشغّل"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_metadata)
 #: widgets/generalsettingswidgetUI.ui:60
@@ -4012,13 +4013,7 @@ msgstr "في بداية المقطع الخاص بها"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cdgRead)
 #: widgets/generalsettingswidgetUI.ui:423
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>For discs on which &quot;Detect CD+G graphics&quot; "
-#| "found graphics: after the audio, read the sub-channel twice and save the "
-#| "CD+G graphics next to the audio files, one .cdg file per track or one for "
-#| "an image. Players such as VLC, mpv or karaoke software show them with the "
-#| "audio file of the same name.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>For discs on which &quot;Detect CD+G graphics&quot; "
 "found graphics: after the audio, read the sub-channel and save the CD+G "
@@ -4026,10 +4021,10 @@ msgid ""
 "image. Players such as VLC, mpv or karaoke software show them with the audio "
 "file of the same name.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>للأقراص التي وجد فيها &quot;اكتشف رسومات CD+G&quot; "
-"رسومات: بعد الصوت، اقرأ القناة الفرعية مرتين واحفظ رسومات CD+G بجوار ملفات "
-"الصوت، ملف .cdg واحد لكل مقطع أو واحد للصورة. تعرضها المشغلات مثل VLC أو mpv "
-"أو برامج الكاريوكي مع ملف الصوت الذي يحمل الاسم نفسه.</p></body></html>"
+"<html><head/><body><p>للأقراص التي وجد فيها &quot;اكتشاف رسوم CD+G&quot; "
+"رسومًا: بعد الصوت، اقرأ القناة الفرعية واحفظ رسوم CD+G بجوار ملفات الصوت، "
+"ملف .cdg واحد لكل مقطع أو واحد لصورة. تعرضها المشغلات مثل VLC أو mpv أو "
+"برامج الكاريوكي مع ملف الصوت ذي الاسم نفسه.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_cdgRead)
 #: widgets/generalsettingswidgetUI.ui:426

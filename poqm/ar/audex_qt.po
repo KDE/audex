@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-19 08:16+0400\n"
+"PO-Revision-Date: 2026-12-31 09:37+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -947,24 +947,16 @@ msgid "the drive does not deliver the raw sub-channel"
 msgstr "المشغّل لا يوفّر القناة الفرعية الخام"
 
 #: core/cdg.cpp:570 core/cdg.cpp:615
-#, fuzzy, qt-format
-#| msgctxt "Audex::Cdg|"
-#| msgid ""
-#| "Reading %n sector(s) of the CD+G sub-channel again: the two reads "
-#| "differ..."
-#| msgid_plural ""
-#| "Reading %n sector(s) of the CD+G sub-channel again: the two reads "
-#| "differ..."
+#, qt-format
 msgctxt "Audex::Cdg|"
 msgid "Reading %n sector(s) of the CD+G sub-channel again..."
 msgid_plural "Reading %n sector(s) of the CD+G sub-channel again..."
-msgstr[0] "إعادة قراءة قطاعات القناة الفرعية CD+G: القراءتان تختلفان..."
-msgstr[1] ""
-"إعادة قراءة القطاع الوحيد من القناة الفرعية CD+G: القراءتان تختلفان..."
-msgstr[2] "إعادة قراءة القطاعين من القناة الفرعية CD+G: القراءتان تختلفان..."
-msgstr[3] "إعادة قراءة %n قطاعات من القناة الفرعية CD+G: القراءتان تختلفان..."
-msgstr[4] "إعادة قراءة %n قطاعًا من القناة الفرعية CD+G: القراءتان تختلفان..."
-msgstr[5] "إعادة قراءة %n قطاع من القناة الفرعية CD+G: القراءتان تختلفان..."
+msgstr[0] "قراءة %n قطاع من القناة الفرعية CD+G مرة أخرى..."
+msgstr[1] "قراءة قطاع واحد من القناة الفرعية CD+G مرة أخرى..."
+msgstr[2] "قراءة قطاعين من القناة الفرعية CD+G مرة أخرى..."
+msgstr[3] "قراءة %n قطاعات من القناة الفرعية CD+G مرة أخرى..."
+msgstr[4] "قراءة %n قطاعًا من القناة الفرعية CD+G مرة أخرى..."
+msgstr[5] "قراءة %n قطاع من القناة الفرعية CD+G مرة أخرى..."
 
 #: core/cdg.cpp:593
 msgctxt "Audex::Cdg|"
@@ -2951,12 +2943,9 @@ msgid "The disc carries no CD+G graphics; no .cdg files are written."
 msgstr "لا يحمل القرص رسوم CD+G؛ لا تُكتب ملفات .cdg."
 
 #: utils/ripjob.cpp:502
-#, fuzzy
-#| msgctxt "Audex::RipJob|"
-#| msgid "Reading the CD+G graphics (the sub-channel, twice)..."
 msgctxt "Audex::RipJob|"
 msgid "Reading the CD+G graphics..."
-msgstr "قراءة رسوم CD+G (القناة الفرعية، مرتين)..."
+msgstr "قراءة رسوم CD+G..."
 
 #: utils/ripjob.cpp:532
 #, qt-format
@@ -2971,12 +2960,12 @@ msgid ""
 "CD+G: %n sector(s) could not be read; the graphics stored there are missing."
 msgid_plural ""
 "CD+G: %n sector(s) could not be read; the graphics stored there are missing."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "CD+G: تعذّرت قراءة القطاعات؛ الرسوم المخزنة فيها مفقودة."
+msgstr[1] "CD+G: تعذّرت قراءة قطاع واحد؛ الرسوم المخزنة فيه مفقودة."
+msgstr[2] "CD+G: تعذّرت قراءة قطاعين؛ الرسوم المخزنة فيهما مفقودة."
+msgstr[3] "CD+G: تعذّرت قراءة %n قطاعات؛ الرسوم المخزنة فيها مفقودة."
+msgstr[4] "CD+G: تعذّرت قراءة %n قطاعًا؛ الرسوم المخزنة فيها مفقودة."
+msgstr[5] "CD+G: تعذّرت قراءة %n قطاع؛ الرسوم المخزنة فيها مفقودة."
 
 #: utils/ripjob.cpp:538
 #, qt-format
@@ -3035,19 +3024,16 @@ msgstr[5] ""
 "بواسطة المشغّل."
 
 #: utils/ripjob.cpp:543
-#, fuzzy, qt-format
-#| msgctxt "Audex::RipJob|"
-#| msgid "CD+G: %n sector(s) read again, %1 without agreement."
-#| msgid_plural "CD+G: %n sector(s) read again, %1 without agreement."
+#, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G: %n sector(s) read again, %1 still with errors."
 msgid_plural "CD+G: %n sector(s) read again, %1 still with errors."
-msgstr[0] "CD+G: %n قطاع أُعيدت قراءته، %1 دون اتفاق."
-msgstr[1] "CD+G: قطاع واحد أُعيدت قراءته، %1 دون اتفاق."
-msgstr[2] "CD+G: قطاعان أُعيدت قراءتهما، %1 دون اتفاق."
-msgstr[3] "CD+G: %n قطاعات أُعيدت قراءتها، %1 دون اتفاق."
-msgstr[4] "CD+G: %n قطاعًا أُعيدت قراءته، %1 دون اتفاق."
-msgstr[5] "CD+G: %n قطاع أُعيدت قراءته، %1 دون اتفاق."
+msgstr[0] "CD+G: قراءة %n قطاع مرة أخرى، %1 لا يزال به أخطاء."
+msgstr[1] "CD+G: قراءة قطاع واحد مرة أخرى، %1 لا يزال به أخطاء."
+msgstr[2] "CD+G: قراءة قطاعين مرة أخرى، %1 لا يزال به أخطاء."
+msgstr[3] "CD+G: قراءة %n قطاعات مرة أخرى، %1 لا يزال به أخطاء."
+msgstr[4] "CD+G: قراءة %n قطاعًا مرة أخرى، %1 لا يزال به أخطاء."
+msgstr[5] "CD+G: قراءة %n قطاع مرة أخرى، %1 لا يزال به أخطاء."
 
 #: utils/ripjob.cpp:550
 msgctxt "Audex::RipJob|"

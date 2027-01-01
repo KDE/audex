@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-30 23:25+0200\n"
+"PO-Revision-Date: 2026-12-31 10:36+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -1932,20 +1932,20 @@ msgstr "Тривалість"
 msgctxt "Audex::AccurateRip|"
 msgid "No frame 450 match in %n probed track(s)."
 msgid_plural "No frame 450 match in %n probed track(s)."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Немає відповідника фрейма 450 у %n зондованій доріжці."
+msgstr[1] "Немає відповідника фрейма 450 у %n зондованих доріжках."
+msgstr[2] "Немає відповідника фрейма 450 у %n зондованих доріжках."
+msgstr[3] "Немає відповідника фрейма 450 у %n зондованій доріжці."
 
 #: online/accuraterip.cpp:303
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "Only %1 of %n probed track(s) match at offset %2."
 msgid_plural "Only %1 of %n probed track(s) match at offset %2."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Лише %1 з %n зондованої доріжки відповідає зміщенню %2."
+msgstr[1] "Лише %1 з %n зондованих доріжок відповідає зміщенню %2."
+msgstr[2] "Лише %1 з %n зондованих доріжок відповідає зміщенню %2."
+msgstr[3] "Лише %1 з %n зондованої доріжки відповідає зміщенню %2."
 
 #: online/accuraterip.cpp:330
 #, qt-format
@@ -1963,9 +1963,17 @@ msgid_plural ""
 "Offset %1: %2 of %n probed track(s) match, track %3 accurately ripped "
 "(confidence %4)."
 msgstr[0] ""
+"Зміщення %1: відповідність %2 з %n зондованої доріжки, доріжку %3 видобуто "
+"точно (рівень довіри %4)."
 msgstr[1] ""
+"Зміщення %1: відповідність %2 з %n зондованих доріжок, доріжку %3 видобуто "
+"точно (рівень довіри %4)."
 msgstr[2] ""
+"Зміщення %1: відповідність %2 з %n зондованих доріжок, доріжку %3 видобуто "
+"точно (рівень довіри %4)."
 msgstr[3] ""
+"Зміщення %1: відповідність %2 з %n зондованої доріжки, доріжку %3 видобуто "
+"точно (рівень довіри %4)."
 
 #: online/accuraterip.cpp:341
 #, qt-format
@@ -1977,9 +1985,17 @@ msgid_plural ""
 "Offset %1 matched frame 450 in %n track(s), but track %2 does not match the "
 "database."
 msgstr[0] ""
+"Зміщення %1 відповідного фрейма 450 у %n доріжці, але не вдалося знайти "
+"відповідник доріжки %2 у базі даних."
 msgstr[1] ""
+"Зміщення %1 відповідного фрейма 450 у %n доріжках, але не вдалося знайти "
+"відповідник доріжки %2 у базі даних."
 msgstr[2] ""
+"Зміщення %1 відповідного фрейма 450 у %n доріжках, але не вдалося знайти "
+"відповідник доріжки %2 у базі даних."
 msgstr[3] ""
+"Зміщення %1 відповідного фрейма 450 у %n доріжці, але не вдалося знайти "
+"відповідник доріжки %2 у базі даних."
 
 #: online/accuraterip.cpp:364
 msgctxt "Audex::AccurateRip|"
@@ -2010,12 +2026,15 @@ msgid ""
 "%1: accurately ripped, other pressing with offset %2 (confidence %3 of %4 "
 "submissions)"
 msgstr ""
+"%1: видобуто точно, інший варіант штампування зі зміщенням %2 (довірчий "
+"рівень %3 на основі %4 подань)"
 
 #: online/accuraterip.cpp:431
 #, qt-format
 msgctxt "Audex::AccurateRip|"
 msgid "%1: NOT accurately ripped (database expects %2, confidence %3)"
 msgstr ""
+"%1: НЕ видобуто точно (за базою даних мало бути %2, довірчий рівень %3)"
 
 #: online/accuraterip.cpp:437
 #, qt-format
@@ -2028,10 +2047,10 @@ msgstr "%1: немає у базі даних"
 msgctxt "Audex::AccurateRip|"
 msgid "Warning: %n track(s) could NOT be verified as accurate."
 msgid_plural "Warning: %n track(s) could NOT be verified as accurate."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Попередження: %n доріжку НЕ вдалося підтвердити як точну."
+msgstr[1] "Попередження: %n доріжки НЕ вдалося підтвердити як точну."
+msgstr[2] "Попередження: %n доріжок НЕ вдалося підтвердити як точну."
+msgstr[3] "Попередження: %n доріжку НЕ вдалося підтвердити як точну."
 
 #: online/accuraterip.cpp:450
 msgctxt "Audex::AccurateRip|"
@@ -2043,26 +2062,26 @@ msgstr "Усі доріжки видобуто точно."
 msgctxt "Audex::AccurateRip|"
 msgid "%n track(s) accurately ripped, %1 not present in the database."
 msgid_plural "%n track(s) accurately ripped, %1 not present in the database."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%n доріжку видобуто точно, %1 немає у базі даних."
+msgstr[1] "%n доріжки видобуто точно, %1 немає у базі даних."
+msgstr[2] "%n доріжок видобуто точно, %1 немає у базі даних."
+msgstr[3] "%n доріжку видобуто точно, %1 немає у базі даних."
 
 #: online/accuraterip.cpp:454
 msgctxt "Audex::AccurateRip|"
 msgid "No track is present in the AccurateRip database."
-msgstr ""
+msgstr "У базі даних AccurateRip немає жодної доріжки."
 
 #: online/accuraterip.cpp:523
 msgctxt "Audex::AccurateRip|"
 msgid "Not found on the server (404)."
-msgstr ""
+msgstr "Не знайдено на сервері (404)."
 
 #: online/blockingfetch.cpp:66 online/blockingfetch.cpp:100
 #, qt-format
 msgctxt "Audex::Online|"
 msgid "timeout after %1 s"
-msgstr ""
+msgstr "перевищення часу очікування за %1 с"
 
 #: online/blockingfetch.cpp:98
 msgctxt "Audex::Online|"
@@ -2072,56 +2091,56 @@ msgstr "скасовано"
 #: online/blockingfetch.cpp:108
 msgctxt "Audex::Online|"
 msgid "redirect not allowed"
-msgstr ""
+msgstr "переспрямовування заборонено"
 
 #: online/coverartarchive.cpp:54
 msgctxt "Audex::CoverArtArchive|"
 msgid "not a Cover Art Archive listing"
-msgstr ""
+msgstr "не є списком Cover Art Archive"
 
 #: online/coverartfetcher.cpp:78 online/coverartfetcher.cpp:144
 msgctxt "Audex::CoverArtFetcher|"
 msgid "No network access manager"
-msgstr ""
+msgstr "Немає керування доступом до мережі"
 
 #: online/coverartfetcher.cpp:78
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Invalid cover URL"
-msgstr ""
+msgstr "Некоректна адреса обкладинки"
 
 #: online/coverartfetcher.cpp:107
 #, qt-format
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Cover image exceeds %1 MiB"
-msgstr ""
+msgstr "Розмір зображення обкладинки перевищує %1 МіБ"
 
 #: online/coverartfetcher.cpp:125
 #, qt-format
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Cover download failed: %1"
-msgstr ""
+msgstr "Не вдалося отримати обкладинку: %1"
 
 #: online/coverartfetcher.cpp:131
 msgctxt "Audex::CoverArtFetcher|"
 msgid "The downloaded file is not an image"
-msgstr ""
+msgstr "Отриманий файл не є зображенням"
 
 #: online/coverartfetcher.cpp:144
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Invalid listing URL"
-msgstr ""
+msgstr "Некоректна адреса списку"
 
 #: online/coverartfetcher.cpp:167
 #, qt-format
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Cover listing failed: %1"
-msgstr ""
+msgstr "Не вдалося побудувати список обкладинок: %1"
 
 #: online/coverartfetcher.cpp:172
 #, qt-format
 msgctxt "Audex::CoverArtFetcher|"
 msgid "Cover listing unreadable: %1"
-msgstr ""
+msgstr "Непридатний до читання список обкладинок: %1"
 
 #: online/ctdb.cpp:187
 msgctxt "Audex::Ctdb|"
@@ -2131,39 +2150,39 @@ msgstr "неочікувана відповідь"
 #: online/ctdb.cpp:212
 msgctxt "Audex::Ctdb|"
 msgid "untrusted CTDB recovery URL"
-msgstr ""
+msgstr "ненадійна адреса відновлення за CTDB"
 
 #: online/ctdb.cpp:220
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "incomplete recovery data (%1 of %2 bytes)"
-msgstr ""
+msgstr "неповні дані для відновлення (%1 з %2 байтів)"
 
 #: online/ctdb.cpp:261
 msgctxt "Audex::Ctdb|"
 msgid "CUETools database (CTDB) verification"
-msgstr ""
+msgstr "Перевірка у базі даних CUETools (CTDB)"
 
 #: online/ctdb.cpp:262
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "TOC ID %1"
-msgstr ""
+msgstr "ідентифікатор TOC %1"
 
 #: online/ctdb.cpp:264
 msgctxt "Audex::Ctdb|"
 msgid "Disc not found in the CUETools database."
-msgstr ""
+msgstr "Диска не знайдено у базі даних CUETools."
 
 #: online/ctdb.cpp:375
 msgctxt "Audex::Ctdb|"
 msgid "different audio length or format"
-msgstr ""
+msgstr "різні тривалості звукових записів або різний формат записів"
 
 #: online/ctdb.cpp:377
 msgctxt "Audex::Ctdb|"
 msgid "not compared, not all tracks were ripped"
-msgstr ""
+msgstr "не порівняно, не усі доріжки видобуто"
 
 #: online/ctdb.cpp:387
 msgctxt "Audex::Ctdb|"
@@ -2173,13 +2192,13 @@ msgstr "не знайдено"
 #: online/ctdb.cpp:389
 msgctxt "Audex::Ctdb|"
 msgid "accurately ripped"
-msgstr ""
+msgstr "видобуто точно"
 
 #: online/ctdb.cpp:391
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "accurately ripped, other pressing with offset %1"
-msgstr ""
+msgstr "видобуто точно, інший штамп зі зміщенням %1"
 
 #: online/ctdb.cpp:427
 #, qt-format
@@ -2191,82 +2210,82 @@ msgstr "Доріжка %1"
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "%1: accurately ripped (confidence %2 of %3)"
-msgstr ""
+msgstr "%1: видобуто точно (довірчий рівень %2 з %3)"
 
 #: online/ctdb.cpp:435
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "%1: NOT accurately ripped"
-msgstr ""
+msgstr "%1: НЕ видобуто точно"
 
 #: online/ctdb.cpp:438
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "%1: cannot be verified (no track checksums in the database)"
-msgstr ""
+msgstr "%1: неможливо перевірити (у базі даних немає контрольних сум доріжок)"
 
 #: online/ctdb.cpp:443
 msgctxt "Audex::Ctdb|"
 msgid "Other pressings are only recognized when AccurateRip knows the disc."
-msgstr ""
+msgstr "Інші штампи буде розпізнано, лише якщо диск відомий AccurateRip."
 
 #: online/ctdb.cpp:448
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "Warning: %n track(s) do not match the CUETools database."
 msgid_plural "Warning: %n track(s) do not match the CUETools database."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Попередження: %n доріжка відповідає даним з бази даних CUETools."
+msgstr[1] "Попередження: %n доріжки відповідає даним з бази даних CUETools."
+msgstr[2] "Попередження: %n доріжок відповідає даним з бази даних CUETools."
+msgstr[3] "Попередження: %n доріжка відповідає даним з бази даних CUETools."
 
 #: online/ctdb.cpp:450
 msgctxt "Audex::Ctdb|"
 msgid "All tracks accurately ripped."
-msgstr ""
+msgstr "Усі доріжки видобуто точно."
 
 #: online/ctdb.cpp:452
 #, qt-format
 msgctxt "Audex::Ctdb|"
 msgid "%n track(s) accurately ripped, %1 cannot be verified."
 msgid_plural "%n track(s) accurately ripped, %1 cannot be verified."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%n доріжку видобуто точно, %1 не вдалося перевірити."
+msgstr[1] "%n доріжки видобуто точно, %1 не вдалося перевірити."
+msgstr[2] "%n доріжок видобуто точно, %1 не вдалося перевірити."
+msgstr[3] "%n доріжку видобуто точно, %1 не вдалося перевірити."
 
 #: online/gnudbprovider.cpp:153
 msgctxt "Audex::GnudbProvider|"
 msgid "gnudb needs an email address; see the settings"
-msgstr ""
+msgstr "gnudb потрібна адреса електронної пошти; див. параметри"
 
 #: online/gnudbprovider.cpp:157
 msgctxt "Audex::GnudbProvider|"
 msgid "No network access manager"
-msgstr ""
+msgstr "Немає керування доступом до мережі"
 
 #: online/musicbrainzprovider.cpp:106
 msgctxt "Audex::MusicBrainzProvider|"
 msgid "No network access manager"
-msgstr ""
+msgstr "Немає керування доступом до мережі"
 
 #: plugins/aiff/aiffencoder.cpp:128
 #, qt-format
 msgctxt "AiffEncoder|"
 msgid "%1 is not an AIFF file."
-msgstr ""
+msgstr "%1 не є файлом AIFF."
 
 #: plugins/aiff/aiffencoder.cpp:133 plugins/aiff/aiffencoder.cpp:144
 #, qt-format
 msgctxt "AiffEncoder|"
 msgid "%1 contains no audio data."
-msgstr ""
+msgstr "%1 не містить звукових даних."
 
 #: plugins/aiff/aiffencoder.cpp:141
 #, qt-format
 msgctxt "AiffEncoder|"
 msgid "%1 is not 16 bit stereo PCM at 44.1 kHz."
-msgstr ""
+msgstr "%1 не є 16-бітовим стерео-PCM з частотою 44,1 кГц."
 
 #: plugins/flac/flacencoder.cpp:33
 msgctxt "FlacEncoder|"
@@ -2278,87 +2297,94 @@ msgctxt "FlacEncoder|"
 msgid ""
 "0 = fastest, 8 = smallest files. The audio data is identical for all levels."
 msgstr ""
+"0 = найшвидший, 8 = найменші файли. Звукові дані є однаковими для усіх "
+"рівнів."
 
 #: plugins/flac/flacencoder.cpp:42
 msgctxt "FlacEncoder|"
 msgid "Verify while encoding"
-msgstr ""
+msgstr "Перевірити після кодування"
 
 #: plugins/flac/flacencoder.cpp:45
 msgctxt "FlacEncoder|"
 msgid "Decode the output in parallel and compare it with the input."
 msgstr ""
+"Декодувати виведені дані паралельно і порівнювати їх з вхідними даними."
 
 #: plugins/flac/flacencoder.cpp:68
 msgctxt "FlacEncoder|"
 msgid "Cannot create the FLAC encoder."
-msgstr ""
+msgstr "Не вдалося створити кодувальник FLAC."
 
 #: plugins/flac/flacencoder.cpp:86
 msgctxt "FlacEncoder|"
 msgid "Cannot configure the FLAC encoder."
-msgstr ""
+msgstr "Не вдалося налаштувати кодувальник FLAC."
 
 #: plugins/flac/flacencoder.cpp:93
 #, qt-format
 msgctxt "FlacEncoder|"
 msgid "Cannot start the FLAC encoder: %1"
-msgstr ""
+msgstr "Не вдалося запустити кодувальник FLAC: %1"
 
 #: plugins/flac/flacencoder.cpp:112
 msgctxt "FlacEncoder|"
 msgid "The FLAC encoder is not open."
-msgstr ""
+msgstr "Кодувальник FLAC не відкрито."
 
 #: plugins/flac/flacencoder.cpp:142
 msgctxt "FlacEncoder|"
 msgid "FLAC verification failed: the encoded audio differs from the input."
 msgstr ""
+"Помилка під час перевірки FLAC: закодовані звукові дані відрізняються від "
+"вхідних даних."
 
 #: plugins/flac/flacencoder.cpp:143
 #, qt-format
 msgctxt "FlacEncoder|"
 msgid "FLAC encoder error: %1"
-msgstr ""
+msgstr "Помилка кодувальника FLAC: %1"
 
 #: plugins/flac/flacencoder.cpp:177
 msgctxt "FlacEncoder|"
 msgid "Cannot create the FLAC decoder."
-msgstr ""
+msgstr "Не вдалося створити декодувальник FLAC."
 
 #: plugins/flac/flacencoder.cpp:182
 #, qt-format
 msgctxt "FlacEncoder|"
 msgid "Cannot open %1 for reading."
-msgstr ""
+msgstr "Не вдалося відкрити %1 для читання."
 
 #: plugins/flac/flacencoder.cpp:186
 #, qt-format
 msgctxt "FlacEncoder|"
 msgid "%1 is not 16 bit stereo audio at 44.1 kHz."
-msgstr ""
+msgstr "%1 не є 16-бітовим стереозвуком з частотою 44,1 кГц."
 
 #: plugins/flac/flacencoder.cpp:202
 msgctxt "FlacEncoder|"
 msgid "FLAC decoding failed: the MD5 checksum does not match."
 msgstr ""
+"Не вдалося декодувати FLAC: контрольна сума MD5 не збігається з еталонним "
+"значенням."
 
 #: plugins/flac/flacencoder.cpp:222
 #, qt-format
 msgctxt "FlacEncoder|"
 msgid "FLAC decoder error: %1"
-msgstr ""
+msgstr "Помилка декодувальника FLAC: %1"
 
 #: plugins/flac/flacencoder.cpp:230
 msgctxt "FlacEncoder|"
 msgid "Unexpected FLAC frame format."
-msgstr ""
+msgstr "Неочікуваний формат фрагментів FLAC."
 
 #: plugins/flac/flacencoder.cpp:256
 #, qt-format
 msgctxt "FlacEncoder|"
 msgid "FLAC decoding error: %1"
-msgstr ""
+msgstr "Помилка декодування FLAC: %1"
 
 #: plugins/mp3/lameencoder.cpp:31
 msgctxt "LameEncoder|"
@@ -2383,58 +2409,61 @@ msgstr "Стала бітова швидкість"
 #: plugins/mp3/lameencoder.cpp:39
 msgctxt "LameEncoder|"
 msgid "VBR quality (V0 = best)"
-msgstr ""
+msgstr "Якість VBR (V0 = найкраща)"
 
 #: plugins/mp3/lameencoder.cpp:44
 msgctxt "LameEncoder|"
 msgid "V0 ≈ 245 kbit/s, V2 ≈ 190 kbit/s, V5 ≈ 130 kbit/s"
-msgstr ""
+msgstr "V0 ≈ 245 кбіт/с, V2 ≈ 190 кбіт/с, V5 ≈ 130 кбіт/с"
 
 #: plugins/mp3/lameencoder.cpp:48
 msgctxt "LameEncoder|"
 msgid "ABR/CBR bitrate (kbit/s)"
-msgstr ""
+msgstr "Середня або стала бітова частота (кбіт/с)"
 
 #: plugins/mp3/lameencoder.cpp:53
 msgctxt "LameEncoder|"
 msgid "Constant bitrate uses the nearest MP3 bitrate."
 msgstr ""
+"Для сталої бітової частоти буде використано найближчу бітову частоту MP3."
 
 #: plugins/mp3/lameencoder.cpp:84
 msgctxt "LameEncoder|"
 msgid "Cannot create the LAME encoder."
-msgstr ""
+msgstr "Не вдалося створити кодувальник LAME."
 
 #: plugins/mp3/lameencoder.cpp:111
 msgctxt "LameEncoder|"
 msgid "Invalid LAME encoder settings."
-msgstr ""
+msgstr "Некоректні параметри кодувальника LAME."
 
 #: plugins/mp3/lameencoder.cpp:126 plugins/mp3/lameencoder.cpp:137
 #, qt-format
 msgctxt "LameEncoder|"
 msgid "LAME encoder error %1."
-msgstr ""
+msgstr "Помилка кодувальника LAME %1."
 
 #: plugins/mp3/lameencoder.cpp:133
 msgctxt "LameEncoder|"
 msgid "The LAME encoder is not open."
-msgstr ""
+msgstr "Кодувальник LAME не відкрито."
 
 #: plugins/mp3/lameencoder.cpp:156
 msgctxt "LameEncoder|"
 msgid "Cannot write the MP3 file."
-msgstr ""
+msgstr "Не вдалося записати файл MP3."
 
 #: plugins/opus/opusencoder.cpp:31
 msgctxt "OpusEncoder|"
 msgid "Bitrate (kbit/s)"
-msgstr ""
+msgstr "Бітова частота (кбіт/с)"
 
 #: plugins/opus/opusencoder.cpp:36
 msgctxt "OpusEncoder|"
 msgid "Variable bitrate target. 128–192 kbit/s is transparent for most music."
 msgstr ""
+"Ціль зі змінною бітовою частотою. 128–192 кбіт/с є достатнім для більшості "
+"музичних творів."
 
 #: plugins/opus/opusencoder.cpp:40
 msgctxt "OpusEncoder|"
@@ -2444,30 +2473,30 @@ msgstr "Складність"
 #: plugins/opus/opusencoder.cpp:67
 msgctxt "OpusEncoder|"
 msgid "Cannot create the Opus comment block."
-msgstr ""
+msgstr "Не вдалося створити блок коментаря Opus."
 
 #: plugins/opus/opusencoder.cpp:73
 #, qt-format
 msgctxt "OpusEncoder|"
 msgid "Cannot create the Opus file: %1"
-msgstr ""
+msgstr "Не вдалося створити файл Opus: %1"
 
 #: plugins/opus/opusencoder.cpp:79
 #, qt-format
 msgctxt "OpusEncoder|"
 msgid "Invalid Opus encoder settings: %1"
-msgstr ""
+msgstr "Некоректні параметри кодувальника Opus: %1"
 
 #: plugins/opus/opusencoder.cpp:88 plugins/opus/opusencoder.cpp:99
 #, qt-format
 msgctxt "OpusEncoder|"
 msgid "Opus encoder error: %1"
-msgstr ""
+msgstr "Помилка кодувальника Opus: %1"
 
 #: plugins/opus/opusencoder.cpp:95
 msgctxt "OpusEncoder|"
 msgid "The Opus encoder is not open."
-msgstr ""
+msgstr "Кодувальник Opus не відкрито."
 
 #: utils/discsource.cpp:60
 msgctxt "Audex::DiscSource|"
@@ -2475,23 +2504,25 @@ msgid ""
 "The drive stopped answering. Switch it off and on again (a USB drive: unplug "
 "it and plug it in again)."
 msgstr ""
+"Пристрій припинив відповідати. Вимкніть і увімкніть знову (для пристрою USB: "
+"від'єднайте і з'єднайте його знову)."
 
 #: utils/discsource.cpp:190
 msgctxt "Audex::DiscSource|"
 msgid "Simulated drive"
-msgstr ""
+msgstr "Імітований пристрій"
 
 #: utils/discsource.cpp:237
 #, qt-format
 msgctxt "Audex::DiscSource|"
 msgid "%1 is opened read-only; the read speed cannot be changed."
-msgstr ""
+msgstr "%1 відкрито лише для читання; зміна швидкості читання неможлива."
 
 #: utils/imagerepair.cpp:56
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "%1 files cannot be read back."
-msgstr ""
+msgstr "%1 файлів не вдалося знову прочитати."
 
 #: utils/imagerepair.cpp:66 utils/imagerepair.cpp:589
 msgctxt "Audex::ImageRepair|"
@@ -2624,52 +2655,52 @@ msgstr "Не вдалося виконати запис відновленого
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "Tagging the repaired image failed: %1"
-msgstr ""
+msgstr "Не вдалося встановити мітки відновленого образу: %1"
 
 #: utils/imagerepair.cpp:357
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "Backing up %1 failed; the repaired image is %2"
-msgstr ""
+msgstr "Не вдалося створити резервну копію %1; відновленим образом є %2"
 
 #: utils/imagerepair.cpp:365
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "Replacing %1 failed; the repaired image is %2"
-msgstr ""
+msgstr "Не вдалося замінити %1; відновлений образ — %2"
 
 #: utils/imagerepair.cpp:373
 msgctxt "Audex::ImageRepair|"
 msgid "Repaired: the image matches the database entry now."
-msgstr ""
+msgstr "Відновлено: тепер образ відповідає запису у базі даних."
 
 #: utils/imagerepair.cpp:375
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "The unrepaired image was kept as %1"
-msgstr ""
+msgstr "Невідновлений образ було збережено як %1"
 
 #: utils/imagerepair.cpp:434
 msgctxt "Audex::ImageRepair|"
 msgid "the audio read again reaches beyond the end of the image"
-msgstr ""
+msgstr "повторне читання звукових даних завело за кінець образу"
 
 #: utils/imagerepair.cpp:448
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "replacing %1 failed; the complete image is %2"
-msgstr ""
+msgstr "не вдалося замінити %1; повний образ — %2"
 
 #: utils/imagerepair.cpp:492
 #, qt-format
 msgctxt "Audex::ImageRepair|"
 msgid "%1 cannot be read back."
-msgstr ""
+msgstr "%1 не вдалося прочитати знову."
 
 #: utils/imagerepair.cpp:590
 msgctxt "Audex::ImageRepair|"
 msgid "the files are shorter than the disc"
-msgstr ""
+msgstr "файли коротші за диск"
 
 #: utils/ripjob.cpp:165
 #, qt-format
@@ -2681,18 +2712,18 @@ msgstr "Формат результатів «%1» є недоступним."
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Track %1 is not an audio track and is skipped."
-msgstr ""
+msgstr "Доріжка %1 не є звуковою доріжкою, її пропущено."
 
 #: utils/ripjob.cpp:197
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "No output file for track %1."
-msgstr ""
+msgstr "Немає виведеного файла для доріжки %1."
 
 #: utils/ripjob.cpp:221
 msgctxt "Audex::RipJob|"
 msgid "No audio tracks selected."
-msgstr ""
+msgstr "Не позначено звукових доріжок."
 
 #: utils/ripjob.cpp:226
 #, qt-format
@@ -2701,6 +2732,8 @@ msgid ""
 "Several tracks would be written to %1. Use a file name scheme that contains "
 "the track number."
 msgstr ""
+"Декілька доріжок буде записано до %1. Скористайтеся схемою назв файлів, у "
+"якій міститься номер доріжки."
 
 #: utils/ripjob.cpp:231
 #, qt-format
@@ -2724,7 +2757,7 @@ msgstr "Відкриття %1…"
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot open the drive: %1"
-msgstr ""
+msgstr "Не вдалося відкрити пристрій: %1"
 
 #: utils/ripjob.cpp:258
 #, qt-format
@@ -2740,9 +2773,29 @@ msgid_plural ""
 "for this: secure mode reports almost every sector as suspicious, fast mode "
 "delivers shifted audio."
 msgstr[0] ""
+"Цей пристрій зчитує дані неточно: під час тестування було виявлено, що після "
+"операції позиціювання зчитування відбувається зі зміщенням до %n фрагмента "
+"(немає «точного потоку» даних). Audex не може компенсувати цю похибку: у "
+"безпечному режимі майже кожен сектор позначається як підозрілий, а у "
+"швидкому режимі звукові дані буде зчитано зі зміщенням."
 msgstr[1] ""
+"Цей пристрій зчитує дані неточно: під час тестування було виявлено, що після "
+"операції позиціювання зчитування відбувається зі зміщенням до %n фрагментів "
+"(немає «точного потоку» даних). Audex не може компенсувати цю похибку: у "
+"безпечному режимі майже кожен сектор позначається як підозрілий, а у "
+"швидкому режимі звукові дані буде зчитано зі зміщенням."
 msgstr[2] ""
+"Цей пристрій зчитує дані неточно: під час тестування було виявлено, що після "
+"операції позиціювання зчитування відбувається зі зміщенням до %n фрагментів "
+"(немає «точного потоку» даних). Audex не може компенсувати цю похибку: у "
+"безпечному режимі майже кожен сектор позначається як підозрілий, а у "
+"швидкому режимі звукові дані буде зчитано зі зміщенням."
 msgstr[3] ""
+"Цей пристрій зчитує дані неточно: під час тестування було виявлено, що після "
+"операції позиціювання зчитування відбувається зі зміщенням до %n фрагмента "
+"(немає «точного потоку» даних). Audex не може компенсувати цю похибку: у "
+"безпечному режимі майже кожен сектор позначається як підозрілий, а у "
+"швидкому режимі звукові дані буде зчитано зі зміщенням."
 
 #: utils/ripjob.cpp:262
 msgctxt "Audex::RipJob|"
@@ -2751,6 +2804,11 @@ msgid ""
 "not tested). If so, secure mode reports almost every sector as suspicious "
 "and fast mode delivers shifted audio. The drive test measures it."
 msgstr ""
+"Пристрій повідомляє, що не забезпечує точного зчитування (немає «точного "
+"потоку» даних; перевірку не пройдено). У такому випадку у безпечному режимі "
+"майже кожен сектор позначається як підозрілий, а у швидкому режимі звукові "
+"дані буде зчитано зі зміщенням. Це можна виміряти за допомогою тестування "
+"пристрою."
 
 #: utils/ripjob.cpp:268
 msgctxt "Audex::RipJob|"
@@ -2758,16 +2816,19 @@ msgid ""
 "Pregaps, indexes and ISRCs are not read: the drive test found no usable Q "
 "sub-channel on this drive."
 msgstr ""
+"Попередні пропуски, покажчики і ISRC-коди не було зчитано: під час "
+"тестування пристрою на ньому не вдалося виявити придатний для використання "
+"підканал Q."
 
 #: utils/ripjob.cpp:271
 msgctxt "Audex::RipJob|"
 msgid "Reading pregaps, indexes and ISRCs from the Q sub-channel..."
-msgstr ""
+msgstr "Попередні пропуски читання, покажчики і ISRC з підканалу Q..."
 
 #: utils/ripjob.cpp:271
 msgctxt "Audex::RipJob|"
 msgid "Reading pregaps and indexes from the Q sub-channel..."
-msgstr ""
+msgstr "Попередні пропуски читання і покажчики з підканалу Q..."
 
 #: utils/ripjob.cpp:297
 msgctxt "Audex::RipJob|"
@@ -2775,16 +2836,18 @@ msgid ""
 "The pregaps stay at the end of the previous track: they could not be read "
 "from the Q sub-channel."
 msgstr ""
+"Попередні пропуски залишаються у кінці попереднього доріжки: їх неможливо "
+"було зчитати з підканалу Q."
 
 #: utils/ripjob.cpp:352
 msgctxt "Audex::RipJob|"
 msgid "Measuring the drive cache..."
-msgstr ""
+msgstr "Вимірюємо кеш пристрою…"
 
 #: utils/ripjob.cpp:360
 msgctxt "Audex::RipJob|"
 msgid "The drive did not answer while its cache was measured."
-msgstr ""
+msgstr "Пристрій не відповів під час вимірювання його кешу."
 
 #: utils/ripjob.cpp:365
 msgctxt "Audex::RipJob|"
@@ -2792,6 +2855,8 @@ msgid ""
 "The drive cache could not be defeated reliably; re-reads may be served from "
 "the cache."
 msgstr ""
+"Надійно вимкнути кеш пристрою не вдалося; повторні зчитування можуть "
+"виконуватися з кешу."
 
 #: utils/ripjob.cpp:373
 msgctxt "Audex::RipJob|"
@@ -2802,12 +2867,12 @@ msgstr "Шукаємо диск у базі даних AccurateRip…"
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "AccurateRip lookup failed: %1"
-msgstr ""
+msgstr "Не вдалося виконати пошук в AccurateRip: %1"
 
 #: utils/ripjob.cpp:379
 msgctxt "Audex::RipJob|"
 msgid "Disc not found in the AccurateRip database."
-msgstr ""
+msgstr "Диска не знайдено у базі даних AccurateRip."
 
 #. %1 is a number of samples, possibly negative
 #: utils/ripjob.cpp:393
@@ -2820,20 +2885,28 @@ msgid_plural ""
 "The AccurateRip database knows another pressing of this disc (offset %1 "
 "sample(s)); it is checked as well."
 msgstr[0] ""
+"У базі даних AccurateRip відомий інший відбиток цього диска (зміщення у %1 "
+"фрагмент); його буде також перевірено."
 msgstr[1] ""
+"У базі даних AccurateRip відомий інший відбиток цього диска (зміщення у %1 "
+"фрагменти); його буде також перевірено."
 msgstr[2] ""
+"У базі даних AccurateRip відомий інший відбиток цього диска (зміщення у %1 "
+"фрагментів); його буде також перевірено."
 msgstr[3] ""
+"У базі даних AccurateRip відомий інший відбиток цього диска (зміщення у %1 "
+"фрагмент); його буде також перевірено."
 
 #: utils/ripjob.cpp:402
 msgctxt "Audex::RipJob|"
 msgid "Looking up the disc in the CUETools database..."
-msgstr ""
+msgstr "Шукаємо диск у базі даних CUETools…"
 
 #: utils/ripjob.cpp:405
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CUETools database lookup failed: %1"
-msgstr ""
+msgstr "Не вдалося виконати пошук у базі даних CUETools: %1"
 
 #: utils/ripjob.cpp:417
 msgctxt "Audex::RipJob|"
@@ -2841,6 +2914,8 @@ msgid ""
 "Tracks cannot be replaced in this image afterwards; every track is read "
 "securely right away."
 msgstr ""
+"У цьому образі доріжки неможливо замінити згодом; кожна доріжка зчитується "
+"надійно й одразу."
 
 #: utils/ripjob.cpp:446
 msgctxt "Audex::RipJob|"
@@ -2848,22 +2923,25 @@ msgid ""
 "Tracks that AccurateRip or the CUETools database confirm after one read are "
 "kept; the others are read again securely."
 msgstr ""
+"Доріжки, підтвердження точності яких є у базі даних AccurateRip або CUETools "
+"після одного зчитування, буде збережено; решту буде зчитано повторно у "
+"безпечному режимі."
 
 #: utils/ripjob.cpp:450
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Extracting %n track(s) to %1"
 msgid_plural "Extracting %n track(s) to %1"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Видобування %n доріжки до %1"
+msgstr[1] "Видобування %n доріжок до %1"
+msgstr[2] "Видобування %n доріжок до %1"
+msgstr[3] "Видобування %n доріжки до %1"
 
 #: utils/ripjob.cpp:482
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Track %1 is HDCD encoded (%2)."
-msgstr ""
+msgstr "Доріжку %1 закодовано у HDCD (%2)."
 
 #: utils/ripjob.cpp:493
 msgctxt "Audex::RipJob|"
@@ -2871,11 +2949,13 @@ msgid ""
 "CD+G graphics are not read: the drive test found no raw sub-channel on this "
 "drive."
 msgstr ""
+"Графіка CD+G не зчитується: під час тестування пристрою не було виявлено "
+"необроблених даних підканалів."
 
 #: utils/ripjob.cpp:499 utils/ripjob.cpp:545
 msgctxt "Audex::RipJob|"
 msgid "The disc carries no CD+G graphics; no .cdg files are written."
-msgstr ""
+msgstr "Диск не містить графіки CD+G; файли .cdg не було записано."
 
 #: utils/ripjob.cpp:502
 msgctxt "Audex::RipJob|"
@@ -2896,9 +2976,17 @@ msgid ""
 msgid_plural ""
 "CD+G: %n sector(s) could not be read; the graphics stored there are missing."
 msgstr[0] ""
+"CD+G: не вдалося прочитати %n сектор; немає графічних даних, які там "
+"зберігалися."
 msgstr[1] ""
+"CD+G: не вдалося прочитати %n сектори; немає графічних даних, які там "
+"зберігалися."
 msgstr[2] ""
+"CD+G: не вдалося прочитати %n секторів; немає графічних даних, які там "
+"зберігалися."
 msgstr[3] ""
+"CD+G: не вдалося прочитати %n сектор; немає графічних даних, які там "
+"зберігалися."
 
 #: utils/ripjob.cpp:538
 #, qt-format
@@ -2910,9 +2998,17 @@ msgid_plural ""
 "CD+G: %n graphics pack(s), the sub-channel is %1 sector(s) off and de-"
 "interleaved by the drive."
 msgstr[0] ""
+"CD+G: %n пакет графічних даних; підканал зміщений на %1 сектор(ів), його "
+"вбудованість усунено пристроєм."
 msgstr[1] ""
+"CD+G: %n пакети графічних даних; підканал зміщений на %1 сектор(ів), його "
+"вбудованість усунено пристроєм."
 msgstr[2] ""
+"CD+G: %n пакетів графічних даних; підканал зміщений на %1 сектор(ів), його "
+"вбудованість усунено пристроєм."
 msgstr[3] ""
+"CD+G: %n пакет графічних даних; підканал зміщений на %1 сектор(ів), його "
+"вбудованість усунено пристроєм."
 
 #: utils/ripjob.cpp:539
 #, qt-format
@@ -2924,24 +3020,32 @@ msgid_plural ""
 "CD+G: %n graphics pack(s), the sub-channel is %1 sector(s) off and not de-"
 "interleaved by the drive."
 msgstr[0] ""
+"CD+G: %n пакет графічних даних; підканал зміщений на %1 сектор(ів), його "
+"вбудованість не усунено пристроєм."
 msgstr[1] ""
+"CD+G: %n пакети графічних даних; підканал зміщений на %1 сектор(ів), його "
+"вбудованість не усунено пристроєм."
 msgstr[2] ""
+"CD+G: %n пакетів графічних даних; підканал зміщений на %1 сектор(ів), його "
+"вбудованість не усунено пристроєм."
 msgstr[3] ""
+"CD+G: %n пакет графічних даних; підканал зміщений на %1 сектор(ів), його "
+"вбудованість не усунено пристроєм."
 
 #: utils/ripjob.cpp:543
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G: %n sector(s) read again, %1 still with errors."
 msgid_plural "CD+G: %n sector(s) read again, %1 still with errors."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "CD+G: %n сектор прочитано знову, %1 знову з помилками."
+msgstr[1] "CD+G: %n сектори прочитано знову, %1 знову з помилками."
+msgstr[2] "CD+G: %n секторів прочитано знову, %1 знову з помилками."
+msgstr[3] "CD+G: %n сектор прочитано знову, %1 знову з помилками."
 
 #: utils/ripjob.cpp:550
 msgctxt "Audex::RipJob|"
 msgid "The drive was disconnected, the rip was aborted."
-msgstr ""
+msgstr "Драйвер від'єднано, видобування перервано."
 
 #: utils/ripjob.cpp:555
 msgctxt "Audex::RipJob|"
@@ -2949,6 +3053,8 @@ msgid ""
 "The drive was disconnected after the audio was read; the CD+G graphics were "
 "not read completely."
 msgstr ""
+"Після зчитування звукових даних пристрій було від'єднано; графічні дані CD+G "
+"не було зчитано повністю."
 
 #: utils/ripjob.cpp:561
 msgctxt "Audex::RipJob|"
@@ -2956,17 +3062,20 @@ msgid ""
 "The drive stopped answering, the rip was aborted. Switch the drive off and "
 "on again (a USB drive: unplug it) before using it."
 msgstr ""
+"Пристрій припинив відповідати, процес видобування було перервано. Перед "
+"подальшим використанням вимкніть і знову увімкніть пристрій (якщо це "
+"пристрій USB — від’єднайте його та з’єднайте знову)."
 
 #: utils/ripjob.cpp:575
 msgctxt "Audex::RipJob|"
 msgid "Writing the tracks read again into the image..."
-msgstr ""
+msgstr "Запис доріжок, які знову прочитано, до образу..."
 
 #: utils/ripjob.cpp:593
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Tracks %1 were replaced in the image by their secure extraction."
-msgstr ""
+msgstr "Доріжки %1 було замінено в образі їхніми безпечно видобутими копіями."
 
 #: utils/ripjob.cpp:598
 #, qt-format
@@ -2975,12 +3084,14 @@ msgid ""
 "The tracks read again could not be written into the image (%1). It still "
 "contains their first read."
 msgstr ""
+"Доріжки, зчитані повторно, не вдалося записати до образу (%1). Він досі "
+"містить їхній перший варіант зчитування."
 
 #: utils/ripjob.cpp:623
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "Cannot write the HDCD tag into %1: %2"
-msgstr ""
+msgstr "Не вдалося записати мітку HDCD до %1: %2"
 
 #: utils/ripjob.cpp:650
 #, qt-format
@@ -2992,23 +3103,23 @@ msgstr "Не вдалося записати %1: %2"
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G graphics saved to %1."
-msgstr ""
+msgstr "Графіку CD+G збережено до %1."
 
 #: utils/ripjob.cpp:657
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "CD+G graphics saved as %n .cdg file(s) next to the tracks."
 msgid_plural "CD+G graphics saved as %n .cdg file(s) next to the tracks."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Графіку CD+G збережено як %n файл .cdg поруч із доріжками."
+msgstr[1] "Графіку CD+G збережено як %n файли .cdg поруч із доріжками."
+msgstr[2] "Графіку CD+G збережено як %n файлів .cdg поруч із доріжками."
+msgstr[3] "Графіку CD+G збережено як %n файл .cdg поруч із доріжками."
 
 #: utils/ripjob.cpp:683
 #, qt-format
 msgctxt "Audex::RipJob|"
 msgid "AccurateRip verification not performed: %1"
-msgstr ""
+msgstr "Перевірку в AccurateRip не виконано: %1"
 
 #: utils/ripjob.cpp:709
 msgctxt "Audex::RipJob|"
@@ -3023,9 +3134,17 @@ msgid ""
 msgid_plural ""
 "The image was repaired with the CUETools database (%n value(s) corrected)."
 msgstr[0] ""
+"Образ було відновлено за допомогою бази даних CUETools (%n значення, "
+"виправлено)."
 msgstr[1] ""
+"Образ було відновлено за допомогою бази даних CUETools (%n значення, "
+"виправлено)."
 msgstr[2] ""
+"Образ було відновлено за допомогою бази даних CUETools (%n значень, "
+"виправлено)."
 msgstr[3] ""
+"Образ було відновлено за допомогою бази даних CUETools (%n значення, "
+"виправлено)."
 
 #: utils/ripjob.cpp:733
 msgctxt "Audex::RipJob|"
