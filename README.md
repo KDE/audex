@@ -460,7 +460,7 @@ What is planned: To enable full FreeBSD support, probably only a CAM transport (
 
 Audex 27.04 fulfills a long-term vision: Twenty years after I started Audex, it combines an entirely new extraction engine of its own with the familiar GUI.
 
-The engine goes back to a private prototype I started in 2015. Over the past year I completed it with AI tools as an aid, mostly for refactoring, tests and bug hunting. I reviewed and review every single change before it went in. It is tested on three real drives with a selection of technically interesting audio CDs (e.g. HDCD and CD+G) and on simulated drives with as many kinds of read errors as possible.
+The engine goes back to a private prototype I started in 2015. Over the past year I completed it with AI tools as an aid, mostly for refactoring, tests and bug hunting. I carefully review every single change before merging it. It is tested on three real drives with a selection of technically interesting audio CDs (e.g. HDCD and CD+G) and on simulated drives with as many kinds of read errors as possible.
 
 As the maintainer, I retain full responsibility for all submitted code, ensuring it meets quality standards and complies with the project's license.
 
