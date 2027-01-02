@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: ru\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:06+0000\n"
-"PO-Revision-Date: 2026-12-25 07:48+0200\n"
+"PO-Revision-Date: 2026-12-30 07:45+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -3716,13 +3716,18 @@ msgid ""
 "afterward. Contains no audio, <i>only</i> disc title and folder names.</p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>Записывать все команды, отправленные приводу, и его "
+"ответы в ~/.cache/audex/recordings, а после копирования перемещать файл в "
+"папку со скопированными дорожками под именем audex-recording.log. Звук в "
+"файл не попадает — <i>только</i> название диска и имена папок.</p></body></"
+"html>"
 
 #. i18n: Writes the commands sent to the CD drive to a log file
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_recordDrive)
 #: widgets/generalsettingswidgetUI.ui:50
 #, kde-format
 msgid "Log drive commands"
-msgstr ""
+msgstr "Записывать команды привода в журнал"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_metadata)
 #: widgets/generalsettingswidgetUI.ui:60
